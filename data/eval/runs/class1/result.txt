@@ -1,0 +1,109 @@
+# class1 — result
+
+## Sentences (dev, 60), meaning 0–3
+  mc: 0.87; share ≥ 2: 7%; readers 0.87 / 0.85 / 0.88
+  cls: 0.83; share ≥ 2: 7%; readers 0.81 / 0.86 / 0.82
+  cls − mc: -0.04 [-0.12 … +0.05]
+  nouns other than SOMEONE 0–1 (n=20): +0.04 [-0.11 … +0.18]
+  nouns other than SOMEONE 2 (n=28): -0.10 [-0.24 … +0.04]
+  nouns other than SOMEONE 3+ (n=12): -0.03 [-0.17 … +0.11]
+  judges on 90 shared items: exact 59%, ±1 99%
+  anchors (expected → judges): 3→3/3/3; 3→1/3/3; 2→3/3/3; 2→1/2/3; 2→3/3/3; 1→0/0/0; 1→1/0/1; 1→0/2/1; 0→0/1/0; 0→0/0/0
+  taggers agree on 98% of 164 nouns; classes: person 64, animal 2, plant 1, food 1, body 3, clothing 6, tool 12, place 9, stuff 4, event 16, text 9, idea 37
+
+## By sentence, largest gain first
+34. +0.67 (mc 0.67, cls 1.33) All chance of fulfilling my destiny is over.
+     code: { MANY(=+5) CAN | o :idea } { DO | i } E { SOMEONE(=+5) TIME(=+3) | o :idea } { BEGIN(=+5) | i A+5 }
+     cls: All possibilities shaped my future, and it has ended.
+     cls: Everything possible is done to my future time; it ends completely.
+     cls: I do all that I can for my future, and it is finished.
+     mc: All abilities act on my future and come fully to an end.
+     mc: Doing all things, I have finished my future.
+     mc: All abilities act upon my future, and it is completely over.
+53. +0.67 (mc 0.83, cls 1.50) He walked straight up to the man sitting on the ground and bent over to look at him.
+     code: { MOVE SIDE(=+5) | i T-2 } { SAME | e } E { SOMEONE | o D+3 :person } { MOVE(=-5) LAND(=+5) | a } ; { SEE | i T-2 } E { SOMEONE | o :person }
+     cls: (He) went forward the same way to the person, still on dry ground; (he) saw someone.
+     cls: Someone moved forward equally toward the person, who stood on dry land; someone saw someone.
+     cls: The settled people advanced in the same way, and someone saw people.
+     mc: He advanced likewise toward the person, motionless on dry land; he saw someone.
+     mc: They similarly moved forward toward the person, stationary on land; they saw someone.
+     mc: Someone similarly advanced toward the person, still on dry land, and saw someone.
+28. +0.50 (mc 0.67, cls 1.17) A farm provides a wholesome and healthful environment for children.
+16. +0.50 (mc 0.17, cls 0.67) All these records have close, attractive sound and the performances by a variety of instrumentalists is characteristic.
+48. +0.50 (mc 1.33, cls 1.83) He clattered down the stairs and out of the door.
+57. +0.50 (mc 0.50, cls 1.00) Mike caught the ball just as the catcher slid into the bag.
+10. +0.50 (mc 0.83, cls 1.33) Jesus not only taught forgiveness, He gave us an example of it on the cross.
+12. +0.33 (mc 0.67, cls 1.00) He was obsessed by disease and poverty, by the melancholy of old age and the tyranny of lust.
+31. +0.33 (mc 0.67, cls 1.00) Its drafters discussed this vital point but left it out of their Constitution.
+47. +0.33 (mc 0.67, cls 1.00) I hated you when I first came in.
+59. +0.33 (mc 0.67, cls 1.00) Dr. Fortman says swimming would help your leg.
+24. +0.33 (mc 0.33, cls 0.67) So that his customers should not soil their hands, Feuchtwanger issued white gloves.
+25. +0.33 (mc 0.33, cls 0.67) Norton and Rochford fired wildly at the sounds of the motors.
+30. +0.33 (mc 1.67, cls 2.00) Ruthlessness at this time can be a very severe shock to the bride, both physically and psychologically.
+58. +0.17 (mc 1.33, cls 1.50) She was finally at rest in truth, of her own proud free choice.
+22. +0.17 (mc 0.00, cls 0.17) Promotion is too often based on longevity and time in salary grade instead of merit.
+27. +0.17 (mc 0.83, cls 1.00) The businessmen and racketeers also have a story.
+36. +0.17 (mc 0.83, cls 1.00) It appeals to those who were frustrated in the outcome of the Hungarian situation.
+49. +0.17 (mc 0.83, cls 1.00) In my sights I watched him looming bigger and bigger.
+50. +0.17 (mc 0.50, cls 0.67) They tracked mud on the oaken floor, on the carpet.
+52. +0.17 (mc 0.50, cls 0.67) He knew now what he was up against.
+3. +0.00 (mc 1.00, cls 1.00) The juror said the masked men had advised him to be lenient.
+15. +0.00 (mc 1.00, cls 1.00) In that function, he helps to rebut another legend about the Comedie.
+17. +0.00 (mc 1.00, cls 1.00) So I started making some calls of my own.
+26. +0.00 (mc 1.00, cls 1.00) This viewpoint has now been translated into action by the majority of people in this country.
+29. +0.00 (mc 1.00, cls 1.00) He felt nothing further need be said about the servant girl.
+40. +0.00 (mc 0.67, cls 0.67) This added a personal zest to class discussions and participation.
+43. +0.00 (mc 1.00, cls 1.00) I remember standing in a corner, watching Jessica act the hostess, serving soft drinks to her guests.
+45. +0.00 (mc 1.00, cls 1.00) His mother was nudging him, but he was still falling.
+54. +0.00 (mc 1.33, cls 1.33) Greg went up tight against the ceiling and led them back to their pass to home.
+55. +0.00 (mc 0.00, cls 0.00) Suddenly I understood why she had the umbrella.
+56. +0.00 (mc 1.00, cls 1.00) I chuckled aloud, and the mouthpiece fell out.
+60. +0.00 (mc 1.00, cls 1.00) He must have thought I was a tourist.
+20. -0.17 (mc 1.00, cls 0.83) Improves growth rate and feed efficiency of fattening beef animals.
+33. -0.17 (mc 1.00, cls 0.83) His eccentricity begins as a defense against boredom.
+38. -0.17 (mc 1.00, cls 0.83) The possibilities are few, and the total number of rules may be considerably greater.
+42. -0.17 (mc 0.67, cls 0.50) And in the economy of the book it is not peripheral but central.
+1. -0.17 (mc 0.33, cls 0.17) The bank installed a magnetic tape electronic data processing system to handle things.
+4. -0.17 (mc 1.67, cls 1.50) Then he attacked the two officers again and was again restrained, Slate related.
+8. -0.33 (mc 1.83, cls 1.50) The harder the choice, the more willing the league is to wade in.
+11. -0.33 (mc 0.67, cls 0.33) Except for the odd uptown sex maniac or an overeager Greek sailor, the people watch in calm absorption.
+13. -0.33 (mc 0.67, cls 0.33) And to an industry that prides itself on authenticity, he urged greater realism.
+19. -0.33 (mc 0.67, cls 0.33) It has multiple implications and possible headaches for your marketing program.
+44. -0.33 (mc 0.33, cls 0.00) That would have made things so much easier.
+51. -0.33 (mc 0.33, cls 0.00) They cringed under sodden covers, listening to the waves slop against the bottom.
+5. -0.33 (mc 1.00, cls 0.67) Reputedly it could outrun, underwater, the fastest destroyers.
+7. -0.33 (mc 1.00, cls 0.67) The planners in Taiwan struck me as realistic men.
+14. -0.33 (mc 1.00, cls 0.67) He wore the clothes of a laborer, and she was wondrously seductive in a yellow and orange dress.
+21. -0.33 (mc 1.00, cls 0.67) Neither are beds, thanks to air mattresses and sleeping bags.
+23. -0.33 (mc 1.00, cls 0.67) Straight vertical edges, such as those at the back seam of a sock, can be woven together invisibly.
+32. -0.33 (mc 1.00, cls 0.67) Looking at the diagram, we see that Af connection lines come in to each member.
+35. -0.33 (mc 0.83, cls 0.50) We are not now afraid of atomic bombs in the same way that people once feared comets.
+46. -0.33 (mc 1.00, cls 0.67) A strange wood creature came floating up from a patch of berry bushes.
+37. -0.50 (mc 1.33, cls 0.83) Additional entries must be made from time to time.
+2. -0.50 (mc 1.00, cls 0.50) The answer is that it was a combination of circumstances.
+9. -0.50 (mc 1.00, cls 0.50) At the left is a pair of dressy straw pumps in a light, but crisp texture.
+18. -0.50 (mc 1.17, cls 0.67) One of those parts is that of evil, evil Barnaba, the spy.
+6. -0.67 (mc 1.00, cls 0.33) And there has been no effort since the election to pull it back together.
+     code: LA [ { SIDE(=-5) TIME | e } { RULE(=+5) THINK | o result D+3 :event } ] { DO WANT | o M-5 D-3 :event } { HAPPEN | i T-2 R+3 } E [ { JOIN SIDE(=-5) | i } ]
+     cls: If in the past the verdict was decided, an unwanted deed happened after, and they rejoined.
+     cls: If the official decision was made long ago, some unwanted event happened later, which joined back.
+     cls: If the official decision came earlier, an unintended action happened afterward, and then went back.
+     mc: Long ago, after the official decision, an unwanted act happened and they withdrew.
+     mc: If a verdict was earlier, an unwanted act happened later; they reunited.
+     mc: If the ruling came earlier, a refusal happened afterward and was sent back.
+39. -0.67 (mc 1.67, cls 1.00) For more explicit expositions, one must distinguish different types of analyses.
+     code: LA [ { CAN(=-3) KNOW | a } { TEXT SAY | o N+3 :text } ] ; { SOMEONE | o :person } { SAME(=-5) SEE | i M+4 } E { SAME(=-5) ART(=-5) KNOW | o N+3 :event }
+     cls: If speech texts are hard to know, a person certainly sees opposite technical events.
+     cls: If hard-to-know texts are spoken, someone certainly sees the opposite of technical knowledge events.
+     cls: If texts are hard to know, a person certainly disagrees with scientific facts.
+     mc: When written statements are hard to know, someone certainly sees opposite technical knowledge.
+     mc: If statements are hard to understand, someone certainly overlooks the ignorance of science.
+     mc: If the texts are hard to understand, someone surely misreads technical knowledge.
+41. -0.67 (mc 1.00, cls 0.33) Its value was Af from the above data.
+     code: { VALUE | o D+3 :idea } { SAME(=+5) | i T-2 } "Af" { TEXT KNOW | o D+3 :text } { ABOVE(=+5) | a }
+     cls: The value was the same as "Af", the textbook, the highest.
+     cls: The value was the same as "Af"; the informative text is superb.
+     cls: The value was equal to "Af" in the textbook above.
+     mc: The price was the same for "Af"; the informative text was high.
+     mc: The value was the same as Af's, and the knowledge text was higher.
+     mc: The value was identical to Af; the textbook is higher.
