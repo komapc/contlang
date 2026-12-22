@@ -1,0 +1,20 @@
+1. 1=HE
+2. 1=SHE
+3. 1=I 4=I 6=YOU
+4. 1=HE 4=HE
+5. 1=HE 4=HE
+6. 6=HE 8=HE
+7. 6=HE
+8. 2=HE 6=HE
+9. 1=HE 3=I
+10. 1=HE
+11. 1=I 5=SHE
+12. 1=WE 8=WE
+13. none
+14. 1=HE 8=HE 11=HE 14=HE
+15. 1=HE 4=THEY
+16. 5=THEY 7=THEY
+17. 3=HE 11=WE
+18. none
+19. 1=HE 3=HE
+20. 6=THEY

@@ -1,0 +1,1409 @@
+[
+{
+"from": "bench1 dev 3",
+"s": "The juror said the masked men had advised him to be lenient.",
+"old": "{ RULE(=+5) THINK PART(=-2) | o agent D+3 } { SAY | i T-2 } [ { SEX(=+5) SOMEONE | o N+3 D+3 } [ { JOIN | i } E { LONG(=-5) BODY SIDE(=+5) | o N+3 } ] { SAY THINK | i T-2 R-3 } E { SEX(=+5) SOMEONE | o D+3 } [ { TOUCH(=-5) THINK(=+5) | i } ] ]",
+"disagree": [],
+"marked": [
+[
+7,
+"HE"
+]
+],
+"new": "{ RULE(=+5) THINK PART(=-2) | o agent D+3 } { SAY | i T-2 } [ { SEX(=+5) SOMEONE | o N+3 D+3 } [ { JOIN | i } E { LONG(=-5) BODY SIDE(=+5) | o N+3 } ] { SAY THINK | i T-2 R-3 } E { HE | o } [ { TOUCH(=-5) THINK(=+5) | i } ] ]",
+"block": 0
+},
+{
+"from": "bench1 dev 59",
+"s": "Dr. Fortman says swimming would help your leg.",
+"old": "{ KNOW(=+5) BODY | o agent } \"Fortman\" { SAY | i } E [ { MOVE LAND(=-5) BODY | o } { CHANGE GOOD(=+3) | i T+2 } E { BODY MOVE ABOVE(=-5) | o D+3 } PI { SOMEONE(=+3) | o } ]",
+"disagree": [],
+"marked": [
+[
+6,
+"YOU"
+]
+],
+"new": "{ KNOW(=+5) BODY | o agent } \"Fortman\" { SAY | i } E [ { MOVE LAND(=-5) BODY | o } { CHANGE GOOD(=+3) | i T+2 } E { BODY MOVE ABOVE(=-5) | o D+3 } PI { YOU | o } ]",
+"block": 1
+},
+{
+"from": "bench1 dev 29",
+"s": "He felt nothing further need be said about the servant girl.",
+"old": "{ SOMEONE(=-5) SEX(=+5) | o } { THINK | i T-2 } [ { MANY(=+3) | a C+3 } { SAY | o } PI { DO PLACE LIVE | o agent D+3 } { SEX(=-5) BIG(=-2) | a } { VALUE(=+4) | i M-5 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+]
+],
+"new": "{ HE | o } { THINK | i T-2 } [ { MANY(=+3) | a C+3 } { SAY | o } PI { DO PLACE LIVE | o agent D+3 } { SEX(=-5) BIG(=-2) | a } { VALUE(=+4) | i M-5 } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 4",
+"s": "Then he attacked the two officers again and was again restrained, Slate related.",
+"old": "{ TIME SIDE(=+5) | e } { SEX(=+5) SOMEONE | o D+3 } { FIGHT BEGIN(=-5) | i T-2 } { HAPPEN SIDE(=-5) | e } E \"2\" { RULE(=+4) FIGHT | o agent N+1 D+3 } ; { SEX(=+5) SOMEONE | o D+3 } { HAPPEN SIDE(=-5) | e } { MOVE(=-5) | i T-2 V-4 K+5 } ; { \"Slate\" | o } { SAY | i T-2 }",
+"disagree": [],
+"marked": [
+[
+2,
+"HE"
+],
+[
+6,
+"HE"
+]
+],
+"new": "{ TIME SIDE(=+5) | e } { HE | o } { FIGHT BEGIN(=-5) | i T-2 } { HAPPEN SIDE(=-5) | e } E \"2\" { RULE(=+4) FIGHT | o agent N+1 D+3 } ; { HE | o } { HAPPEN SIDE(=-5) | e } { MOVE(=-5) | i T-2 V-4 K+5 } ; { \"Slate\" | o } { SAY | i T-2 }",
+"block": 1
+},
+{
+"from": "bench2 a 33",
+"s": "Mr. Rosenberg suggested that they go out and find one.",
+"old": "{ SOMEONE SEX(=+5) | o } { \"Rosenberg\" | a } { SAY WANT(=+2) | i T-2 } E [ { SOMEONE(=-5) | o N+3 } { MOVE INSIDE(=-4) | i T+2 } AND { GIVE(=0) SEE | i A+5 } E { \"1\" | a } { THING(=-5) | o D-3 } ]",
+"disagree": [],
+"marked": [
+[
+4,
+"THEY"
+]
+],
+"new": "{ SOMEONE SEX(=+5) | o } { \"Rosenberg\" | a } { SAY WANT(=+2) | i T-2 } E [ { THEY | o } { MOVE INSIDE(=-4) | i T+2 } AND { GIVE(=0) SEE | i A+5 } E { \"1\" | a } { THING(=-5) | o D-3 } ]",
+"block": 0
+},
+{
+"from": "bench2 a 48",
+"s": "They stopped expecting her to die the next minute, but only in the next day or two.",
+"old": "{ SOMEONE(=-5) | o N+3 } { BEGIN(=+5) THINK | i T-2 } [ { SOMEONE SEX(=-5) | o D+3 } { BEGIN(=+5) LIVE | i R+3 } { TIME(=+1) PART(=-5) | e D+3 } ] ; { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { THINK | i T-2 } [ { SOMEONE SEX(=-5) | o D+3 } { BEGIN(=+5) LIVE | i R+3 } { INSIDE(=+5) | e } { TIME(=+1) | a D+3 } \"1\" { THINK(=-3) | e } \"2\" { TIME HEAT ABOVE | o N+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"THEY"
+],
+[
+3,
+"SHE"
+],
+[
+7,
+"THEY"
+],
+[
+9,
+"SHE"
+]
+],
+"new": "{ THEY | o } { BEGIN(=+5) THINK | i T-2 } [ { SHE | o } { BEGIN(=+5) LIVE | i R+3 } { TIME(=+1) PART(=-5) | e D+3 } ] ; { SAME(=-5) | e } { THEY | o } { THINK | i T-2 } [ { SHE | o } { BEGIN(=+5) LIVE | i R+3 } { INSIDE(=+5) | e } { TIME(=+1) | a D+3 } \"1\" { THINK(=-3) | e } \"2\" { TIME HEAT ABOVE | o N+3 } ]",
+"block": 1
+},
+{
+"from": "bench2 a 9",
+"s": "He wants me to do everything for him.",
+"old": "{ SOMEONE(=-4) SEX(=+5) | o } { WANT(=+2) | i } E [ { SOMEONE(=+5) | o } { DO | i } E { THING MANY(=+5) | o } FOR { SOMEONE(=-4) SEX(=+5) | o D+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+3,
+"I"
+],
+[
+6,
+"HE"
+]
+],
+"new": "{ HE | o } { WANT(=+2) | i } E [ { I | o } { DO | i } E { THING MANY(=+5) | o } FOR { HE | o } ]",
+"block": 0
+},
+{
+"from": "bench1 hold 31",
+"s": "As a nation we can successfully pursue these objectives only from a position of broadly based strength.",
+"old": "LA [ { SOMEONE(=+5) | o N+3 } { TOUCH(=+4) CAN | i M-5 } { MANY(=+4) DO | e } ] { SOMEONE(=+5) PART(=+5) LAND | o D+3 } { CAN | e } { DO GOOD | i M-5 } E { SAME(=+5) | a } { WANT THINK(=+5) | o result N+3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"WE"
+]
+],
+"new": "LA [ { WE | o } { TOUCH(=+4) CAN | i M-5 } { MANY(=+4) DO | e } ] { SOMEONE(=+5) PART(=+5) LAND | o D+3 } { CAN | e } { DO GOOD | i M-5 } E { SAME(=+5) | a } { WANT THINK(=+5) | o result N+3 }",
+"block": 1
+},
+{
+"from": "bench1 dev 13",
+"s": "And to an industry that prides itself on authenticity, he urged greater realism.",
+"old": "{ SEX(=+5) SOMEONE | o } { SAY WANT | i T-2 } E { KNOW HAPPEN SAME(=+5) | o quality C+3 } FOR { VALUE DO PART(=+5) | o D-3 } [ { WANT SAY GOOD | i } E { SAME(=+5) BEGIN(=-5) | o quality D+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+]
+],
+"new": "{ HE | o } { SAY WANT | i T-2 } E { KNOW HAPPEN SAME(=+5) | o quality C+3 } FOR { VALUE DO PART(=+5) | o D-3 } [ { WANT SAY GOOD | i } E { SAME(=+5) BEGIN(=-5) | o quality D+3 } ]",
+"block": 0
+},
+{
+"from": "bench1 hold 42",
+"s": "On playing some typical situations before a jury of his peers he showed some characteristics rated as unsatisfactory.",
+"old": "LA [ { SOMEONE SEX(=+5) | o } { ART(=+5) DO | i T-2 } E { HAPPEN SAME(=+3) | o N+1 } ; { SOMEONE THINK(=+5) PART(=+5) | o D-3 } FROM { SOMEONE SAME(=+5) | o N+3 } { SEE | i T-2 A+0 } E { SOMEONE SEX(=+5) | o } ] { SOMEONE SEX(=+5) | o } { SEE | i T-2 K+3 } E { SOMEONE SAME(=-4) | o quality N+1 } [ { THING | o N+3 D+3 } { THINK(=+5) MEASURE | i T-2 V-4 } { GOOD(=-2) | a } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+7,
+"HE"
+],
+[
+8,
+"HE"
+]
+],
+"new": "LA [ { HE | o } { ART(=+5) DO | i T-2 } E { HAPPEN SAME(=+3) | o N+1 } ; { SOMEONE THINK(=+5) PART(=+5) | o D-3 } FROM { SOMEONE SAME(=+5) | o N+3 } { SEE | i T-2 A+0 } E { HE | o } ] { HE | o } { SEE | i T-2 K+3 } E { SOMEONE SAME(=-4) | o quality N+1 } [ { THING | o N+3 D+3 } { THINK(=+5) MEASURE | i T-2 V-4 } { GOOD(=-2) | a } ]",
+"block": 1
+},
+{
+"from": "bench2 a 55",
+"s": "She was holding on to his rock with one hand.",
+"old": "{ SOMEONE SEX(=-5) | o D+3 } { JOIN TOUCH(=+4) | i T-2 A0 } E { THING(=-5) BIG | o D+3 } PI { SOMEONE(=-5) SEX(=+5) | o } { BODY PART(=-2) GIVE(=-5) | e } \"1\"",
+"disagree": [],
+"marked": [
+[
+1,
+"SHE"
+],
+[
+4,
+"HE"
+]
+],
+"new": "{ SHE | o } { JOIN TOUCH(=+4) | i T-2 A0 } E { THING(=-5) BIG | o D+3 } PI { HE | o } { BODY PART(=-2) GIVE(=-5) | e } \"1\"",
+"block": 0
+},
+{
+"from": "bench1 dev 56",
+"s": "I chuckled aloud, and the mouthpiece fell out.",
+"old": "{ SOMEONE(=+5) | o } { SAY MOOD(=+5) | i T-2 } { SAY(=+3) | e } ; { PART(=-2) | o D+3 } FOR { BODY CONSUME | o D+3 } { MOVE ABOVE(=-5) INSIDE(=-5) | i T-2 }",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+]
+],
+"new": "{ I | o } { SAY MOOD(=+5) | i T-2 } { SAY(=+3) | e } ; { PART(=-2) | o D+3 } FOR { BODY CONSUME | o D+3 } { MOVE ABOVE(=-5) INSIDE(=-5) | i T-2 }",
+"block": 1
+},
+{
+"from": "bench1 hold 24",
+"s": "Finish installing and connecting up your furnace and your water heater before you wall them in.",
+"old": "{ BEGIN(=+5) | i ! } E [ { MOVE JOIN(=+5) PLACE | i } AND { JOIN(=+5) | i } E { HEAT(=+5) BIG(=+3) | o tool } FOR { PLACE LIVE | o } PI { SOMEONE(=+3) | o } AND { HEAT(=+4) LAND(=-5) GRAIN(=-3) | o tool } PI { SOMEONE(=+3) | o } ] ; { TIME(=+1) | e R+3 } { SOMEONE(=+3) | o } { JOIN(=-5) INSIDE(=+5) TOUCH(=+4) | i T+2 } E { SOMEONE(=-5) THING(=-5) | o N+3 }",
+"disagree": [],
+"marked": [
+[
+6,
+"YOU"
+],
+[
+8,
+"YOU"
+],
+[
+10,
+"YOU"
+]
+],
+"new": "{ BEGIN(=+5) | i ! } E [ { MOVE JOIN(=+5) PLACE | i } AND { JOIN(=+5) | i } E { HEAT(=+5) BIG(=+3) | o tool } FOR { PLACE LIVE | o } PI { YOU | o } AND { HEAT(=+4) LAND(=-5) GRAIN(=-3) | o tool } PI { YOU | o } ] ; { TIME(=+1) | e R+3 } { YOU | o } { JOIN(=-5) INSIDE(=+5) TOUCH(=+4) | i T+2 } E { SOMEONE(=-5) THING(=-5) | o N+3 }",
+"block": 0
+},
+{
+"from": "bench1 hold 20",
+"s": "Then, after emasculation, he was eased up for a couple of weeks.",
+"old": "{ SIDE(=+5) TIME | e } LA [ { SOMEONE SEX(=+5) | o } { SEX(=+5) BODY JOIN(=-5) | i V-4 T-2 R-3 } ] { SOMEONE SEX(=+5) | o } { GIVE | i V-4 T-2 } E { CAN(=+5) | a } { DO | o N+3 } { \"14\" | a } { TIME LIVE(=-2) | o N+3 }",
+"disagree": [],
+"marked": [
+[
+2,
+"HE"
+],
+[
+4,
+"HE"
+]
+],
+"new": "{ SIDE(=+5) TIME | e } LA [ { HE | o } { SEX(=+5) BODY JOIN(=-5) | i V-4 T-2 R-3 } ] { HE | o } { GIVE | i V-4 T-2 } E { CAN(=+5) | a } { DO | o N+3 } { \"14\" | a } { TIME LIVE(=-2) | o N+3 }",
+"block": 1
+},
+{
+"from": "bench1 hold 10",
+"s": "Soon they will begin to hunt down the traitors they are assured are in our midst.",
+"old": "{ TIME(=+1) | e } { SOMEONE(=-5) | o N+3 } { BEGIN(=-5) | i T+2 } E [ { SEE MOVE GIVE(=-5) | i } E { SOMEONE FRIEND(=-5) RULE(=-5) | o N+3 D+3 } [ { SOMEONE(=-5) | o N+3 } { SAY KNOW(=+5) | i V-4 M+4 } E [ { SOMEONE FRIEND(=-5) | o N+3 D+3 } { INSIDE(=+5) | i } E { SOMEONE(=+5) | o N+3 } ] ] ]",
+"disagree": [],
+"marked": [
+[
+2,
+"THEY"
+],
+[
+6,
+"THEY"
+],
+[
+10,
+"WE"
+]
+],
+"new": "{ TIME(=+1) | e } { THEY | o } { BEGIN(=-5) | i T+2 } E [ { SEE MOVE GIVE(=-5) | i } E { SOMEONE FRIEND(=-5) RULE(=-5) | o N+3 D+3 } [ { THEY | o } { SAY KNOW(=+5) | i V-4 M+4 } E [ { SOMEONE FRIEND(=-5) | o N+3 D+3 } { INSIDE(=+5) | i } E { WE | o } ] ] ]",
+"block": 0
+},
+{
+"from": "bench1 hold 30",
+"s": "His head cannot contain enough sense to command a regiment, much less a corps.",
+"old": "{ BODY ABOVE(=+5) | o } PI { SOMEONE(=-5) SEX(=+5) | o } { CAN INSIDE(=+5) | i M-5 } E { MANY(=+2) | a } { KNOW(=+5) THINK | o quality } FOR [ { RULE(=+4) DO | i } E { PART(=+5) SOMEONE FIGHT(=+5) | o D-3 } ] ; { SOMEONE(=-5) SEX(=+5) | o } { CAN RULE(=+4) | i M-5 I+5 } E { PART(=+5) SOMEONE FIGHT(=+5) | o D-3 } { BIG(=+5) | a C+3 }",
+"disagree": [],
+"marked": [
+[
+2,
+"HE"
+],
+[
+8,
+"HE"
+]
+],
+"new": "{ BODY ABOVE(=+5) | o } PI { HE | o } { CAN INSIDE(=+5) | i M-5 } E { MANY(=+2) | a } { KNOW(=+5) THINK | o quality } FOR [ { RULE(=+4) DO | i } E { PART(=+5) SOMEONE FIGHT(=+5) | o D-3 } ] ; { HE | o } { CAN RULE(=+4) | i M-5 I+5 } E { PART(=+5) SOMEONE FIGHT(=+5) | o D-3 } { BIG(=+5) | a C+3 }",
+"block": 1
+},
+{
+"from": "bench1 hold 36",
+"s": "They made it, killed every last one of the Krauts, took the village on schedule.",
+"old": "{ SOMEONE(=-5) | o N+3 } { CAN DO GOOD | i T-2 A+5 } ; { LIVE(=-5) DO | i T-2 A+5 } E { MANY(=+5) | a } { FIGHT(=+5) FRIEND(=-5) SOMEONE | o N+5 D+3 } PI \"Germany\" ; { GIVE(=-5) | i T-2 } E { PLACE LIVE PART(=+5) | o D+3 } { BIG(=-3) | a } { SAME(=+5) | e } LIKE { TIME DO TEXT | o D+3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"THEY"
+]
+],
+"new": "{ THEY | o } { CAN DO GOOD | i T-2 A+5 } ; { LIVE(=-5) DO | i T-2 A+5 } E { MANY(=+5) | a } { FIGHT(=+5) FRIEND(=-5) SOMEONE | o N+5 D+3 } PI \"Germany\" ; { GIVE(=-5) | i T-2 } E { PLACE LIVE PART(=+5) | o D+3 } { BIG(=-3) | a } { SAME(=+5) | e } LIKE { TIME DO TEXT | o D+3 }",
+"block": 0
+},
+{
+"from": "bench1 hold 4",
+"s": "By his own confession, Maris is an angry young man.",
+"old": "\"Maris\" { SOMEONE SAME(=+5) | e } { SAY KNOW(=+5) | i } E [ { SOMEONE SEX(=+5) | o } { SAME(=+5) | i } E { FEEL(=+5) FRIEND(=-4) | a } { LIVE BEGIN(=-4) | a } { SOMEONE SEX(=+5) | o D-3 } ]",
+"disagree": [
+[
+1,
+"HE"
+]
+],
+"marked": [
+[
+3,
+"HE"
+]
+],
+"new": "\"Maris\" { SOMEONE SAME(=+5) | e } { SAY KNOW(=+5) | i } E [ { HE | o } { SAME(=+5) | i } E { FEEL(=+5) FRIEND(=-4) | a } { LIVE BEGIN(=-4) | a } { SOMEONE SEX(=+5) | o D-3 } ]",
+"block": 1
+},
+{
+"from": "bench2 a 57",
+"s": "I had always thought she was so beautiful.",
+"old": "{ SOMEONE(=+5) | o } { MANY(=+5) | e } { THINK | i T-2 R-3 } [ { SOMEONE SEX(=-5) | o D+3 } { GOOD(=+5) SEE ART | i T-2 I+4 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+],
+[
+4,
+"SHE"
+]
+],
+"new": "{ I | o } { MANY(=+5) | e } { THINK | i T-2 R-3 } [ { SHE | o } { GOOD(=+5) SEE ART | i T-2 I+4 } ]",
+"block": 0
+},
+{
+"from": "bench2 a 43",
+"s": "They were going to follow it for part of their journey.",
+"old": "LA [ { PART(=-2) TIME | e } { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=-5) | i T-2 } ] { SOMEONE(=-5) | o N+3 } { MOVE SAME(=+5) | i T-2 R+3 } E { THING | o D+3 }",
+"disagree": [],
+"marked": [
+[
+2,
+"THEY"
+],
+[
+4,
+"THEY"
+]
+],
+"new": "LA [ { PART(=-2) TIME | e } { THEY | o } { MOVE NEAR(=-5) | i T-2 } ] { THEY | o } { MOVE SAME(=+5) | i T-2 R+3 } E { THING | o D+3 }",
+"block": 1
+},
+{
+"from": "bench1 hold 55",
+"s": "She was blonde, and young, and nice and round in a tight white dress.",
+"old": "{ LONG(=-5) BODY ABOVE(=+5) | o N+3 D+3 } PI { SOMEONE SEX(=-5) | o } { SEE SAME(=+5) | i T-2 } E \"Au\" ; { SOMEONE SEX(=-5) | o } { LIVE TIME BIG(=-3) | i T-2 } AND { GOOD(=+3) } AND { BODY BIG(=+2) GOOD(=+3) } ; { SOMEONE SEX(=-5) | o } { BODY JOIN | i T-2 A+0 } E { LONG(=-5) BODY SEX(=-5) | o tool D-3 } LIKE { HEAT(=-4) GRAIN(=0) | o } ; { LONG(=-5) BODY | o tool D+3 } { NEAR(=+5) BODY | i T-2 }",
+"disagree": [],
+"marked": [
+[
+2,
+"SHE"
+],
+[
+4,
+"SHE"
+],
+[
+8,
+"SHE"
+]
+],
+"new": "{ LONG(=-5) BODY ABOVE(=+5) | o N+3 D+3 } PI { SHE | o } { SEE SAME(=+5) | i T-2 } E \"Au\" ; { SHE | o } { LIVE TIME BIG(=-3) | i T-2 } AND { GOOD(=+3) } AND { BODY BIG(=+2) GOOD(=+3) } ; { SHE | o } { BODY JOIN | i T-2 A+0 } E { LONG(=-5) BODY SEX(=-5) | o tool D-3 } LIKE { HEAT(=-4) GRAIN(=0) | o } ; { LONG(=-5) BODY | o tool D+3 } { NEAR(=+5) BODY | i T-2 }",
+"block": 0
+},
+{
+"from": "bench1 dev 35",
+"s": "We are not now afraid of atomic bombs in the same way that people once feared comets.",
+"old": "{ SOMEONE(=+5) | o N+3 } { TIME(=0) | e } { FEEL(=+5) GOOD(=-4) LIVE(=-5) | i M-5 } E { FIGHT(=+5) HEAT(=+5) | o tool N+3 } FROM { PART(=-5) BIG(=-5) | o N+3 } { SAME(=+5) | e } [ { SOMEONE | o N+3 } { TIME(=-4) | e } { FEEL(=+5) GOOD(=-4) LIVE(=-5) | i T-2 } E { ABOVE(=+5) HEAT(=+5) MOVE(=+5) | o N+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"WE"
+]
+],
+"new": "{ WE | o } { TIME(=0) | e } { FEEL(=+5) GOOD(=-4) LIVE(=-5) | i M-5 } E { FIGHT(=+5) HEAT(=+5) | o tool N+3 } FROM { PART(=-5) BIG(=-5) | o N+3 } { SAME(=+5) | e } [ { SOMEONE | o N+3 } { TIME(=-4) | e } { FEEL(=+5) GOOD(=-4) LIVE(=-5) | i T-2 } E { ABOVE(=+5) HEAT(=+5) MOVE(=+5) | o N+3 } ]",
+"block": 1
+},
+{
+"from": "bench1 dev 19",
+"s": "It has multiple implications and possible headaches for your marketing program.",
+"old": "{ THING(=-5) | o D+3 } { JOIN | i } E { HAPPEN | o result N+3 } AND { GOOD(=-3) HAPPEN | o N+3 M-3 } FOR { THINK VALUE GIVE(=+5) | o D+3 } PI { SOMEONE(=+3) | o }",
+"disagree": [],
+"marked": [
+[
+6,
+"YOU"
+]
+],
+"new": "{ THING(=-5) | o D+3 } { JOIN | i } E { HAPPEN | o result N+3 } AND { GOOD(=-3) HAPPEN | o N+3 M-3 } FOR { THINK VALUE GIVE(=+5) | o D+3 } PI { YOU | o }",
+"block": 0
+},
+{
+"from": "bench1 dev 7",
+"s": "The planners in Taiwan struck me as realistic men.",
+"old": "{ SOMEONE(=+5) | o } { THINK | i T-2 } [ { THINK DO SIDE(=+5) | o agent N+3 D+3 } PI \"Taiwan\" { SEX(=+5) SOMEONE | i N+3 } { KNOW CAN HAPPEN | a } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+]
+],
+"new": "{ I | o } { THINK | i T-2 } [ { THINK DO SIDE(=+5) | o agent N+3 D+3 } PI \"Taiwan\" { SEX(=+5) SOMEONE | i N+3 } { KNOW CAN HAPPEN | a } ]",
+"block": 1
+},
+{
+"from": "bench2 a 39",
+"s": "So far as I can see, there is only one way out for the positivist.",
+"old": "LA [ { SOMEONE(=+5) | o } { KNOW(=0) | i } ] { MANY(=-1) | e } { \"1\" | a } { PLACE MOVE INSIDE(=-5) | o } FOR { THINK ART(=+4) | o agent D+3 } [ { WANT | i } E { KNOW SEE ART(=-5) | o } ] { HAPPEN | i }",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+]
+],
+"new": "LA [ { I | o } { KNOW(=0) | i } ] { MANY(=-1) | e } { \"1\" | a } { PLACE MOVE INSIDE(=-5) | o } FOR { THINK ART(=+4) | o agent D+3 } [ { WANT | i } E { KNOW SEE ART(=-5) | o } ] { HAPPEN | i }",
+"block": 0
+},
+{
+"from": "bench2 a 8",
+"s": "He is the first top administration officer to see the bottom of the slump.",
+"old": "{ SOMEONE(=-4) SEX(=+5) | o } { SAME(=+5) | i } E { RULE(=+4) SOMEONE | o D+3 } { ABOVE(=+5) | a } { BEGIN(=-5) | a C+5 } PI { RULE(=+4) LAND | o D+3 } [ { SEE | i } E { PLACE ABOVE(=-5) | o D+3 } PI { CHANGE ABOVE(=-5) VALUE | o D+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+]
+],
+"new": "{ HE | o } { SAME(=+5) | i } E { RULE(=+4) SOMEONE | o D+3 } { ABOVE(=+5) | a } { BEGIN(=-5) | a C+5 } PI { RULE(=+4) LAND | o D+3 } [ { SEE | i } E { PLACE ABOVE(=-5) | o D+3 } PI { CHANGE ABOVE(=-5) VALUE | o D+3 } ]",
+"block": 1
+},
+{
+"from": "bench1 dev 17",
+"s": "So I started making some calls of my own.",
+"old": "{ HAPPEN SIDE(=+5) | e } { SOMEONE(=+5) | o } { BEGIN(=-5) DO | i T-2 } E { SAY NEAR(=-5) | o N+1 } { SOMEONE(=+5) | e }",
+"disagree": [],
+"marked": [
+[
+2,
+"I"
+],
+[
+5,
+"I"
+]
+],
+"new": "{ HAPPEN SIDE(=+5) | e } { I | o } { BEGIN(=-5) DO | i T-2 } E { SAY NEAR(=-5) | o N+1 } { I | e }",
+"block": 0
+},
+{
+"from": "bench1 hold 57",
+"s": "I felt good and satisfied, looking at the snake.",
+"old": "{ SOMEONE(=+5) | o } { FEEL GOOD(=+3) | i T-2 } AND { FEEL(=-3) MOOD(=+3) } ; LA [ { SOMEONE(=+5) | o } { SEE | i T-2 A+0 } E \"Serpentes\" ]",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+],
+[
+4,
+"I"
+]
+],
+"new": "{ I | o } { FEEL GOOD(=+3) | i T-2 } AND { FEEL(=-3) MOOD(=+3) } ; LA [ { I | o } { SEE | i T-2 A+0 } E \"Serpentes\" ]",
+"block": 1
+},
+{
+"from": "bench2 a 54",
+"s": "I must say the figure was well made up.",
+"old": "{ SOMEONE(=+5) | o } { SAY | i K+5 V-4 } [ { BODY | o D+3 } { ART CHANGE SEE | i T-2 V-4 } { GOOD(=+4) | e } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+]
+],
+"new": "{ I | o } { SAY | i K+5 V-4 } [ { BODY | o D+3 } { ART CHANGE SEE | i T-2 V-4 } { GOOD(=+4) | e } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 45",
+"s": "His mother was nudging him, but he was still falling.",
+"old": "{ SEX(=-5) LIVE GIVE(=+5) | o agent D+3 } PI { SOMEONE(=-5) SEX(=+5) | o } { MOVE TOUCH(=-2) | i T-2 A0 } E { SOMEONE(=-5) SEX(=+5) | o } ; { SAME(=-5) | e } { SOMEONE(=-5) SEX(=+5) | o } { CHANGE(=-5) | e } { MOVE ABOVE(=-5) CARE(=-5) | i T-2 A0 }",
+"disagree": [],
+"marked": [
+[
+2,
+"HE"
+],
+[
+4,
+"HE"
+],
+[
+6,
+"HE"
+]
+],
+"new": "{ SEX(=-5) LIVE GIVE(=+5) | o agent D+3 } PI { HE | o } { MOVE TOUCH(=-2) | i T-2 A0 } E { HE | o } ; { SAME(=-5) | e } { HE | o } { CHANGE(=-5) | e } { MOVE ABOVE(=-5) CARE(=-5) | i T-2 A0 }",
+"block": 1
+},
+{
+"from": "bench2 a 29",
+"s": "In combat, helping your CO make a fool of himself might mean getting yourself killed.",
+"old": "LA [ { FIGHT(=+5) | o } { HAPPEN | i } ] [ { SOMEONE(=+3) | o } { DO FRIEND(=+4) | i } E { SOMEONE RULE(=+4) FIGHT(=+5) | o D+3 } PI { SOMEONE(=+3) | o } [ { SOMEONE(=-2) SEX(=+5) | o } { KNOW(=-5) DO | i } ] ] { HAPPEN | i M-3 } E [ { SOMEONE(=+3) | o } { LIVE(=-5) | i V-4 } ]",
+"disagree": [],
+"marked": [
+[
+3,
+"YOU"
+],
+[
+6,
+"YOU"
+],
+[
+7,
+"HE"
+],
+[
+10,
+"YOU"
+]
+],
+"new": "LA [ { FIGHT(=+5) | o } { HAPPEN | i } ] [ { YOU | o } { DO FRIEND(=+4) | i } E { SOMEONE RULE(=+4) FIGHT(=+5) | o D+3 } PI { YOU | o } [ { HE | o } { KNOW(=-5) DO | i } ] ] { HAPPEN | i M-3 } E [ { YOU | o } { LIVE(=-5) | i V-4 } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 33",
+"s": "His eccentricity begins as a defense against boredom.",
+"old": "{ SAME(=-4) DO | o quality } PI { SOMEONE(=-5) SEX(=+5) | o } { BEGIN(=-5) | i } { SAME | e } { CARE(=+5) | o tool } [ { SOMEONE(=-5) SEX(=+5) | o } { FIGHT | i } E { FEEL(=-5) GOOD(=-3) | o quality } ]",
+"disagree": [],
+"marked": [
+[
+2,
+"HE"
+],
+[
+6,
+"HE"
+]
+],
+"new": "{ SAME(=-4) DO | o quality } PI { HE | o } { BEGIN(=-5) | i } { SAME | e } { CARE(=+5) | o tool } [ { HE | o } { FIGHT | i } E { FEEL(=-5) GOOD(=-3) | o quality } ]",
+"block": 1
+},
+{
+"from": "bench2 a 35",
+"s": "Each failed catastrophically in an invasion of Russia and each brought ruin on the country that worshipped him.",
+"old": "LA [ { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { FIGHT(=+5) MOVE INSIDE(=+4) | i T-2 } E { \"Russia\" | o } ] { SOMEONE(=-2) SEX(=+5) | o } { DO GOOD(=-5) | i T-2 } { MOOD(=-5) | e I+4 } ; { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { CHANGE GOOD(=-5) | i T-2 } E { LAND | o D+3 } [ { WANT(=+5) ABOVE(=+5) | i T-2 } E { SOMEONE(=-2) SEX(=+5) | o } ]",
+"disagree": [],
+"marked": [
+[
+4,
+"HE"
+],
+[
+11,
+"HE"
+]
+],
+"new": "LA [ { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { FIGHT(=+5) MOVE INSIDE(=+4) | i T-2 } E { \"Russia\" | o } ] { HE | o } { DO GOOD(=-5) | i T-2 } { MOOD(=-5) | e I+4 } ; { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { CHANGE GOOD(=-5) | i T-2 } E { LAND | o D+3 } [ { WANT(=+5) ABOVE(=+5) | i T-2 } E { HE | o } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 49",
+"s": "In my sights I watched him looming bigger and bigger.",
+"old": "{ SOMEONE(=+5) | o } { SEE | i T-2 A0 } E { SOMEONE(=-5) SEX(=+5) | o } PI { SEE FIGHT | o tool D+3 } ; { SOMEONE(=-5) SEX(=+5) | o } { SEE CHANGE BIG(=+5) | i T-2 A0 } { CHANGE | e C+3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+],
+[
+3,
+"HE"
+],
+[
+5,
+"HE"
+]
+],
+"new": "{ I | o } { SEE | i T-2 A0 } E { HE | o } PI { SEE FIGHT | o tool D+3 } ; { HE | o } { SEE CHANGE BIG(=+5) | i T-2 A0 } { CHANGE | e C+3 }",
+"block": 1
+},
+{
+"from": "bench2 a 49",
+"s": "He let go of the shirt, and Jess slumped to the floor.",
+"old": "{ SOMEONE(=-5) SEX(=+5) | o } { BEGIN(=+5) TOUCH JOIN | i T-2 } E { LONG(=-5) BODY ABOVE | o D+3 } ; \"Jess\" { MOVE ABOVE(=-5) LIVE(=-2) | i T-2 } { LAND(=+5) PLACE ABOVE(=-5) | e D+3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+]
+],
+"new": "{ HE | o } { BEGIN(=+5) TOUCH JOIN | i T-2 } E { LONG(=-5) BODY ABOVE | o D+3 } ; \"Jess\" { MOVE ABOVE(=-5) LIVE(=-2) | i T-2 } { LAND(=+5) PLACE ABOVE(=-5) | e D+3 }",
+"block": 0
+},
+{
+"from": "bench2 a 5",
+"s": "To accomplish this would necessitate some changes in methods, he said.",
+"old": "{ SOMEONE(=-4) SEX(=+5) | o } { SAY | i T-2 } E [ [ { DO BEGIN(=+5) GOOD | i } E { WANT DO | o result D+3 } { NEAR(=+5) | a } ] { WANT VALUE(=+5) | i T+2 } E { CHANGE | o N+3 } { MANY(=0) | a } PI { DO RULE | o N+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+]
+],
+"new": "{ HE | o } { SAY | i T-2 } E [ [ { DO BEGIN(=+5) GOOD | i } E { WANT DO | o result D+3 } { NEAR(=+5) | a } ] { WANT VALUE(=+5) | i T+2 } E { CHANGE | o N+3 } { MANY(=0) | a } PI { DO RULE | o N+3 } ]",
+"block": 1
+},
+{
+"from": "bench1 hold 9",
+"s": "But our outlook has been, and continues to be, defensive.",
+"old": "{ SAME(=-5) JOIN | e } { THINK SEE | o D+3 } PI { SOMEONE(=+5) | o N+3 } { FIGHT CARE(=+5) | i T-2 A0 } [ { BEGIN(=-5) FIGHT | i M-5 } ] ; AND { CHANGE(=-5) | i }",
+"disagree": [],
+"marked": [
+[
+3,
+"WE"
+]
+],
+"new": "{ SAME(=-5) JOIN | e } { THINK SEE | o D+3 } PI { WE | o } { FIGHT CARE(=+5) | i T-2 A0 } [ { BEGIN(=-5) FIGHT | i M-5 } ] ; AND { CHANGE(=-5) | i }",
+"block": 0
+},
+{
+"from": "bench1 dev 51",
+"s": "They cringed under sodden covers, listening to the waves slop against the bottom.",
+"old": "{ SOMEONE(=-5) | o N+3 } { CHANGE BIG(=-3) | i T-2 } { FEEL GOOD(=-4) | e } ; { SOMEONE(=-5) | o N+3 } { ABOVE(=-5) | i T-2 } E { LONG(=-5) | o N+3 } { LAND(=-5) | a I+4 } ; { SOMEONE(=-5) | o N+3 } { SAY CONSUME(=+5) | i T-2 A0 } E [ { LAND(=-5) MOVE ABOVE | o N+3 D+3 } { MOVE SAY | i T-2 A0 } E { ABOVE(=-5) PART | o D+3 } PI { LAND(=-5) MOVE | o tool D+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"THEY"
+],
+[
+4,
+"THEY"
+],
+[
+8,
+"THEY"
+]
+],
+"new": "{ THEY | o } { CHANGE BIG(=-3) | i T-2 } { FEEL GOOD(=-4) | e } ; { THEY | o } { ABOVE(=-5) | i T-2 } E { LONG(=-5) | o N+3 } { LAND(=-5) | a I+4 } ; { THEY | o } { SAY CONSUME(=+5) | i T-2 A0 } E [ { LAND(=-5) MOVE ABOVE | o N+3 D+3 } { MOVE SAY | i T-2 A0 } E { ABOVE(=-5) PART | o D+3 } PI { LAND(=-5) MOVE | o tool D+3 } ]",
+"block": 1
+},
+{
+"from": "bench1 dev 50",
+"s": "They tracked mud on the oaken floor, on the carpet.",
+"old": "{ SOMEONE(=-5) | o N+3 } { CHANGE GOOD(=-3) | i T-2 } E { ABOVE(=-5) LONG(=+5) TOUCH(=+4) | o D+3 } AND { ABOVE(=-5) LONG(=-5) | o D+3 } ; { LAND GRAIN(=-2) | o } PI { BODY ABOVE(=-5) | o N+3 } PI { SOMEONE(=-5) | o N+3 } { JOIN(=+5) | i T-2 } E { THING(=-5) | o N+3 D+3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"THEY"
+],
+[
+7,
+"THEY"
+]
+],
+"new": "{ THEY | o } { CHANGE GOOD(=-3) | i T-2 } E { ABOVE(=-5) LONG(=+5) TOUCH(=+4) | o D+3 } AND { ABOVE(=-5) LONG(=-5) | o D+3 } ; { LAND GRAIN(=-2) | o } PI { BODY ABOVE(=-5) | o N+3 } PI { THEY | o } { JOIN(=+5) | i T-2 } E { THING(=-5) | o N+3 D+3 }",
+"block": 0
+},
+{
+"from": "bench1 hold 58",
+"s": "He stepped into the dugout, wondering why Deegan was always looking for trouble.",
+"old": "{ SOMEONE SEX(=+5) | o } { MOVE INSIDE(=+5) | i T-2 } E { PLACE INSIDE(=+5) LAND(=+5) | o D+3 } ; { SOMEONE SEX(=+5) | o } { WANT KNOW | i T-2 A+0 } E { HAPPEN | o agent D+3 } [ \"Deegan\" { WANT FIGHT(=0) | i T-2 } { MANY(=+5) TIME | e } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+4,
+"HE"
+]
+],
+"new": "{ HE | o } { MOVE INSIDE(=+5) | i T-2 } E { PLACE INSIDE(=+5) LAND(=+5) | o D+3 } ; { HE | o } { WANT KNOW | i T-2 A+0 } E { HAPPEN | o agent D+3 } [ \"Deegan\" { WANT FIGHT(=0) | i T-2 } { MANY(=+5) TIME | e } ]",
+"block": 1
+},
+{
+"from": "bench1 hold 49",
+"s": "Probably his horse would be close to where he was hiding.",
+"old": "\"Equus\" FOR { SOMEONE SEX(=+5) | o } { PLACE NEAR(=+4) | i M+3 } E { PLACE | o D+3 } [ { SOMEONE SEX(=+5) | o } { MOVE(=-5) | i T-2 A+0 } ; { SOMEONE(=-5) | o N+3 } { SEE CAN(=-5) | i T-2 } E { SOMEONE SEX(=+5) | o } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+4,
+"HE"
+],
+[
+8,
+"HE"
+]
+],
+"new": "\"Equus\" FOR { HE | o } { PLACE NEAR(=+4) | i M+3 } E { PLACE | o D+3 } [ { HE | o } { MOVE(=-5) | i T-2 A+0 } ; { SOMEONE(=-5) | o N+3 } { SEE CAN(=-5) | i T-2 } E { HE | o } ]",
+"block": 0
+},
+{
+"from": "bench1 hold 29",
+"s": "He was a Londoner, married, with three sons.",
+"old": "{ SOMEONE(=-5) SEX(=+5) | o } { SOMEONE PLACE LIVE | i T-2 } PI \"London\" AND { JOIN(=+5) SOMEONE RULE(=+5) | i T-2 A+5 } AND { GIVE(=0) | i T-2 } E { \"3\" | a } { SOMEONE SEX(=+5) HAPPEN | o result N+3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+]
+],
+"new": "{ HE | o } { SOMEONE PLACE LIVE | i T-2 } PI \"London\" AND { JOIN(=+5) SOMEONE RULE(=+5) | i T-2 A+5 } AND { GIVE(=0) | i T-2 } E { \"3\" | a } { SOMEONE SEX(=+5) HAPPEN | o result N+3 }",
+"block": 1
+},
+{
+"from": "bench2 a 56",
+"s": "They want a letter from me on his motives, interests and leadership.",
+"old": "{ SOMEONE(=-5) | o N+3 } { WANT | i } E { TEXT NEAR(=-5) GIVE | o D-3 } [ { SOMEONE(=+5) | o } { TEXT | i T+2 } E { SOMEONE(=-5) SEX(=+5) | a } { WANT HAPPEN | o agent N+3 } AND { WANT KNOW | o N+3 } AND { RULE SIDE(=+5) | o quality } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"THEY"
+],
+[
+4,
+"I"
+],
+[
+6,
+"HE"
+]
+],
+"new": "{ THEY | o } { WANT | i } E { TEXT NEAR(=-5) GIVE | o D-3 } [ { I | o } { TEXT | i T+2 } E { HE | a } { WANT HAPPEN | o agent N+3 } AND { WANT KNOW | o N+3 } AND { RULE SIDE(=+5) | o quality } ]",
+"block": 0
+},
+{
+"from": "bench2 a 46",
+"s": "He made the decision with his eyes open, or so he thought.",
+"old": "{ SOMEONE(=-5) SEX(=+5) | o } { THINK | i T-2 } [ { SOMEONE(=-5) SEX(=+5) | o } { DO | i T-2 } E { THINK(=+5) | o result D+3 } { KNOW(=0) | e I+5 } ] ; { SAME(=-5) | e } { SOMEONE(=-5) SEX(=+5) | o } { CARE(=-5) | i T-2 M-3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+3,
+"HE"
+],
+[
+8,
+"HE"
+]
+],
+"new": "{ HE | o } { THINK | i T-2 } [ { HE | o } { DO | i T-2 } E { THINK(=+5) | o result D+3 } { KNOW(=0) | e I+5 } ] ; { SAME(=-5) | e } { HE | o } { CARE(=-5) | i T-2 M-3 }",
+"block": 1
+},
+{
+"from": "bench1 hold 32",
+"s": "There were times that he worked with both lyricists simultaneously.",
+"old": "{ TIME MANY(=-1) | e } { SOMEONE(=-5) SEX(=+5) | o } { DO ART | i T-2 } { JOIN(=+5) | e } E { \"2\" | a } { TEXT | o agent N+3 D+3 } FOR { SAY ART(=+5) | o N+3 } { TIME SAME(=+5) | e }",
+"disagree": [],
+"marked": [
+[
+2,
+"HE"
+]
+],
+"new": "{ TIME MANY(=-1) | e } { HE | o } { DO ART | i T-2 } { JOIN(=+5) | e } E { \"2\" | a } { TEXT | o agent N+3 D+3 } FOR { SAY ART(=+5) | o N+3 } { TIME SAME(=+5) | e }",
+"block": 0
+},
+{
+"from": "bench1 dev 15",
+"s": "In that function, he helps to rebut another legend about the Comedie.",
+"old": "LA [ { SEX(=+5) SOMEONE | o } { DO | i } E { RULE DO | o D+3 } ] { SEX(=+5) SOMEONE | o } { DO FRIEND | i } [ { SAY SAME(=-5) | i } E { SAY TIME(=-5) | o result D-3 } { SAME(=-5) | a } PI { PLACE ART | o } \"Comedie\" ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+4,
+"HE"
+]
+],
+"new": "LA [ { HE | o } { DO | i } E { RULE DO | o D+3 } ] { HE | o } { DO FRIEND | i } [ { SAY SAME(=-5) | i } E { SAY TIME(=-5) | o result D-3 } { SAME(=-5) | a } PI { PLACE ART | o } \"Comedie\" ]",
+"block": 1
+},
+{
+"from": "bench1 dev 14",
+"s": "He wore the clothes of a laborer, and she was wondrously seductive in a yellow and orange dress.",
+"old": "{ SEX(=+5) SOMEONE | o } { LONG(=-5) BODY JOIN | i T-2 } E { LONG(=-5) BODY | o N+3 D+3 } PI { DO TOUCH(=+4) | o agent D-3 } ; { SEX(=-5) SOMEONE | o } { LONG(=-5) BODY JOIN | i T-2 } E { LONG(=-5) BODY | o D-3 } LIKE { HEAT(=+5) SEE | o } ; { SEX(=-5) SOMEONE | o } { SAME(=-4) GOOD | e } { SEX WANT | i T-2 K+5 I+4 }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+5,
+"SHE"
+],
+[
+9,
+"SHE"
+]
+],
+"new": "{ HE | o } { LONG(=-5) BODY JOIN | i T-2 } E { LONG(=-5) BODY | o N+3 D+3 } PI { DO TOUCH(=+4) | o agent D-3 } ; { SHE | o } { LONG(=-5) BODY JOIN | i T-2 } E { LONG(=-5) BODY | o D-3 } LIKE { HEAT(=+5) SEE | o } ; { SHE | o } { SAME(=-4) GOOD | e } { SEX WANT | i T-2 K+5 I+4 }",
+"block": 0
+},
+{
+"from": "bench1 hold 28",
+"s": "Six of the science teachers were present, and we had great fun.",
+"old": "{ \"6\" | o } PI { KNOW(=+5) | o agent N+3 D+3 } FOR { ART(=-5) KNOW | o } { PLACE NEAR(=+5) | i T-2 } ; { SOMEONE(=+5) | o N+3 } { FIGHT(=-5) MOOD(=+5) | i T-2 I+4 }",
+"disagree": [],
+"marked": [
+[
+5,
+"WE"
+]
+],
+"new": "{ \"6\" | o } PI { KNOW(=+5) | o agent N+3 D+3 } FOR { ART(=-5) KNOW | o } { PLACE NEAR(=+5) | i T-2 } ; { WE | o } { FIGHT(=-5) MOOD(=+5) | i T-2 I+4 }",
+"block": 1
+},
+{
+"from": "bench2 a 47",
+"s": "It was nothing, though his heart was thumping wildly.",
+"old": "{ THING | o D+3 } { SAME(=+5) | i T-2 } { MANY(=-5) THING | o } ; { SAME(=-5) | e } { SOMEONE(=-5) SEX(=+5) | a } { BODY PART(=-2) LIVE | o D+3 } FOR { MOVE GRAIN(=-3) | o } { MOVE(=+5) TOUCH(=+4) | i T-2 A0 } { FEEL(=+5) | e I+4 }",
+"disagree": [],
+"marked": [
+[
+5,
+"HE"
+]
+],
+"new": "{ THING | o D+3 } { SAME(=+5) | i T-2 } { MANY(=-5) THING | o } ; { SAME(=-5) | e } { HE | a } { BODY PART(=-2) LIVE | o D+3 } FOR { MOVE GRAIN(=-3) | o } { MOVE(=+5) TOUCH(=+4) | i T-2 A0 } { FEEL(=+5) | e I+4 }",
+"block": 0
+},
+{
+"from": "bench1 hold 43",
+"s": "Into the emptiness of the street, and his spirit, moved a form.",
+"old": "{ BODY SEE | o D-3 } { MOVE INSIDE(=+5) | i T-2 } E { THING MANY(=-5) | o quality D+3 } PI { PLACE MOVE LAND(=+5) | o D+3 } AND { LIVE THINK INSIDE(=+5) | o } PI { SOMEONE SEX(=+5) | o }",
+"disagree": [],
+"marked": [
+[
+6,
+"HE"
+]
+],
+"new": "{ BODY SEE | o D-3 } { MOVE INSIDE(=+5) | i T-2 } E { THING MANY(=-5) | o quality D+3 } PI { PLACE MOVE LAND(=+5) | o D+3 } AND { LIVE THINK INSIDE(=+5) | o } PI { HE | o }",
+"block": 1
+},
+{
+"from": "bench1 hold 48",
+"s": "He turned slowly and began to crawl back up the bank toward the rampart.",
+"old": "{ SOMEONE SEX(=+5) | o } { BODY CHANGE SIDE(=-4) | i T-2 } { MOVE(=-3) | e } ; { SOMEONE SEX(=+5) | o } { BEGIN(=-5) | i T-2 } [ { MOVE BODY LAND(=+5) | i } { SIDE(=-4) | e } AND { ABOVE(=+4) } E { LAND(=0) ABOVE | o D+3 } { NEAR(=+2) | e } E { LAND ABOVE(=+4) INSIDE(=0) | o D+3 } FOR { FIGHT(=+5) | o } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+4,
+"HE"
+]
+],
+"new": "{ HE | o } { BODY CHANGE SIDE(=-4) | i T-2 } { MOVE(=-3) | e } ; { HE | o } { BEGIN(=-5) | i T-2 } [ { MOVE BODY LAND(=+5) | i } { SIDE(=-4) | e } AND { ABOVE(=+4) } E { LAND(=0) ABOVE | o D+3 } { NEAR(=+2) | e } E { LAND ABOVE(=+4) INSIDE(=0) | o D+3 } FOR { FIGHT(=+5) | o } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 34",
+"s": "All chance of fulfilling my destiny is over.",
+"old": "{ MANY(=+5) | a } { CAN HAPPEN | o } [ { SOMEONE(=+5) | o } { DO BEGIN(=+5) | i } E { THINK(=+5) TIME(=+5) HAPPEN | o } PI { SOMEONE(=+5) | o } ] { BEGIN(=+5) | i A+5 }",
+"disagree": [],
+"marked": [
+[
+3,
+"I"
+],
+[
+6,
+"I"
+]
+],
+"new": "{ MANY(=+5) | a } { CAN HAPPEN | o } [ { I | o } { DO BEGIN(=+5) | i } E { THINK(=+5) TIME(=+5) HAPPEN | o } PI { I | o } ] { BEGIN(=+5) | i A+5 }",
+"block": 1
+},
+{
+"from": "bench1 dev 32",
+"s": "Looking at the diagram, we see that Af connection lines come in to each member.",
+"old": "LA [ { SEE | i } E { ART(=-5) SEE TEXT | o D+3 } ] ; { SOMEONE(=+5) | o N+3 } { SEE | i } E [ \"Af\" { JOIN TEXT LONG(=0) | o N+3 } { MOVE NEAR(=+5) | i } E { MANY(=+5) | a } { LONG(=+5) PART(=-2) | o } ]",
+"disagree": [],
+"marked": [
+[
+3,
+"WE"
+]
+],
+"new": "LA [ { SEE | i } E { ART(=-5) SEE TEXT | o D+3 } ] ; { WE | o } { SEE | i } E [ \"Af\" { JOIN TEXT LONG(=0) | o N+3 } { MOVE NEAR(=+5) | i } E { MANY(=+5) | a } { LONG(=+5) PART(=-2) | o } ]",
+"block": 0
+},
+{
+"from": "bench2 a 58",
+"s": "Yet even then we did nothing much but talk, and maybe neck a little.",
+"old": "{ SAME(=-5) | e } { TIME(=-2) | e D+3 } { SOMEONE(=+5) | o N+3 } { DO | i T-2 } E { MANY(=-5) BIG | a } { THING | o } { JOIN(=-5) | e } { SAY | o } ; AND { THINK(=-3) | e } { BODY TOUCH(=-4) WANT(=+5) | i T-2 I-5 }",
+"disagree": [],
+"marked": [
+[
+3,
+"WE"
+]
+],
+"new": "{ SAME(=-5) | e } { TIME(=-2) | e D+3 } { WE | o } { DO | i T-2 } E { MANY(=-5) BIG | a } { THING | o } { JOIN(=-5) | e } { SAY | o } ; AND { THINK(=-3) | e } { BODY TOUCH(=-4) WANT(=+5) | i T-2 I-5 }",
+"block": 1
+},
+{
+"from": "bench1 dev 43",
+"s": "I remember standing in a corner, watching Jessica act the hostess, serving soft drinks to her guests.",
+"old": "{ SOMEONE(=+5) | o } { THINK TIME(=-3) | i } E [ { SOMEONE(=+5) | o } { MOVE(=-5) ABOVE(=+5) | i T-2 A0 } E { PLACE JOIN SIDE | o D-3 } ; { SOMEONE(=+5) | o } { SEE | i T-2 A0 } E [ \"Jessica\" { DO | i T-2 A0 } E { DO | o } LIKE { SEX(=-5) PLACE LIVE | o agent D+3 } ; \"Jessica\" { GIVE(=+5) | i T-2 A0 } E { GRAIN(=-3) CONSUME(=+5) HEAT(=-2) | o N+3 } ; { FRIEND MOVE NEAR(=+5) | o agent N+3 D+3 } PI \"Jessica\" { GIVE(=0) | i T-2 } E { THING(=-5) | o N+3 D+3 } ] ]",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+],
+[
+3,
+"I"
+],
+[
+6,
+"I"
+]
+],
+"new": "{ I | o } { THINK TIME(=-3) | i } E [ { I | o } { MOVE(=-5) ABOVE(=+5) | i T-2 A0 } E { PLACE JOIN SIDE | o D-3 } ; { I | o } { SEE | i T-2 A0 } E [ \"Jessica\" { DO | i T-2 A0 } E { DO | o } LIKE { SEX(=-5) PLACE LIVE | o agent D+3 } ; \"Jessica\" { GIVE(=+5) | i T-2 A0 } E { GRAIN(=-3) CONSUME(=+5) HEAT(=-2) | o N+3 } ; { FRIEND MOVE NEAR(=+5) | o agent N+3 D+3 } PI \"Jessica\" { GIVE(=0) | i T-2 } E { THING(=-5) | o N+3 D+3 } ] ]",
+"block": 0
+},
+{
+"from": "bench1 hold 54",
+"s": "Three hours later, while we were bailing desperately, a dot of land came into view.",
+"old": "{ TIME(=+2) | e } \"3\" { TIME MEASURE(=-5) PART(=-2) | o N+3 } ; LA [ { SOMEONE(=+5) | o N+3 } { JOIN(=-5) | i T-2 A+0 } E { GRAIN(=-3) | o D+3 } PI { LAND(=-5) MOVE | o tool D+3 } { FEEL(=+5) MOOD(=-4) | e } ] { LAND(=+5) BIG(=-5) | o D-3 } { SEE BEGIN(=-5) | i T-2 V-4 }",
+"disagree": [],
+"marked": [
+[
+3,
+"WE"
+]
+],
+"new": "{ TIME(=+2) | e } \"3\" { TIME MEASURE(=-5) PART(=-2) | o N+3 } ; LA [ { WE | o } { JOIN(=-5) | i T-2 A+0 } E { GRAIN(=-3) | o D+3 } PI { LAND(=-5) MOVE | o tool D+3 } { FEEL(=+5) MOOD(=-4) | e } ] { LAND(=+5) BIG(=-5) | o D-3 } { SEE BEGIN(=-5) | i T-2 V-4 }",
+"block": 1
+},
+{
+"from": "bench1 hold 50",
+"s": "Russ gave him a brutal thrust that tumbled him over flat on his stomach.",
+"old": "\"Russ\" { GIVE(=+5) | i T-2 } { SOMEONE SEX(=+5) | o } E { TOUCH(=+5) MOVE FRIEND(=-5) | o D-3 } [ { THING | o D+3 } { MOVE ABOVE(=-5) CHANGE | i T-2 K+5 } E { SOMEONE SEX(=+5) | o } { BODY LAND(=+5) SAME(=+5) | e } E { BODY SIDE(=+5) | o D+3 } PI { SOMEONE SEX(=+5) | o } ]",
+"disagree": [],
+"marked": [
+[
+2,
+"HE"
+],
+[
+6,
+"HE"
+],
+[
+9,
+"HE"
+]
+],
+"new": "\"Russ\" { GIVE(=+5) | i T-2 } { HE | o } E { TOUCH(=+5) MOVE FRIEND(=-5) | o D-3 } [ { THING | o D+3 } { MOVE ABOVE(=-5) CHANGE | i T-2 K+5 } E { HE | o } { BODY LAND(=+5) SAME(=+5) | e } E { BODY SIDE(=+5) | o D+3 } PI { HE | o } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 53",
+"s": "He walked straight up to the man sitting on the ground and bent over to look at him.",
+"old": "{ SOMEONE(=-5) SEX(=+5) | o } { SIDE(=+5) CHANGE(=-5) | e } { MOVE NEAR(=+5) | i T-2 } E { SOMEONE SEX(=+5) | o D+3 } [ { MOVE(=-5) ABOVE(=-2) | i T-2 A0 } E { LAND(=+5) | o D+3 } ] ; { SOMEONE(=-5) SEX(=+5) | o } { MOVE BODY ABOVE(=-3) | i T-2 } ; { SOMEONE(=-5) SEX(=+5) | o } { SEE | i T-2 } E { SOMEONE SEX(=+5) | o D+3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+7,
+"HE"
+],
+[
+9,
+"HE"
+],
+[
+11,
+"HE"
+]
+],
+"new": "{ HE | o } { SIDE(=+5) CHANGE(=-5) | e } { MOVE NEAR(=+5) | i T-2 } E { SOMEONE SEX(=+5) | o D+3 } [ { MOVE(=-5) ABOVE(=-2) | i T-2 A0 } E { LAND(=+5) | o D+3 } ] ; { HE | o } { MOVE BODY ABOVE(=-3) | i T-2 } ; { HE | o } { SEE | i T-2 } E { HE | o }",
+"block": 1
+},
+{
+"from": "bench1 hold 59",
+"s": "But now he was happy she would let him straighten out her life and take care of her.",
+"old": "{ SAME(=-5) THINK | e } { TIME(=0) | e } { SOMEONE SEX(=+5) | o } { MOOD(=+3) | i T-2 } [ { SOMEONE SEX(=-5) | o } { CAN | i T+2 K+0 } E { SOMEONE SEX(=+5) | o } [ { CHANGE GOOD(=+3) RULE | i } E { LIVE | o quality } PI { SOMEONE SEX(=-5) | o } ; AND { CARE FRIEND(=+4) | i } E { SOMEONE SEX(=-5) SAME(=+5) | o D+3 } ] ]",
+"disagree": [],
+"marked": [
+[
+3,
+"HE"
+],
+[
+5,
+"SHE"
+],
+[
+7,
+"HE"
+],
+[
+10,
+"SHE"
+],
+[
+12,
+"SHE"
+]
+],
+"new": "{ SAME(=-5) THINK | e } { TIME(=0) | e } { HE | o } { MOOD(=+3) | i T-2 } [ { SHE | o } { CAN | i T+2 K+0 } E { HE | o } [ { CHANGE GOOD(=+3) RULE | i } E { LIVE | o quality } PI { SHE | o } ; AND { CARE FRIEND(=+4) | i } E { SHE | o } ] ]",
+"block": 0
+},
+{
+"from": "bench1 dev 58",
+"s": "She was finally at rest in truth, of her own proud free choice.",
+"old": "{ SOMEONE(=-5) SEX(=-5) | o } { BEGIN(=+5) | e } { HAPPEN | e M+4 } { FEEL(=-5) | i T-2 } ; { SOMEONE(=-5) SEX(=-5) | o } { THINK(=+5) WANT | i T-2 R-3 V+4 } E { HAPPEN | o D+3 } { FEEL GOOD(=+4) | e } ; { SOMEONE MANY(=-5) | o } { DO | i T-2 K+5 } E { SOMEONE(=-5) SEX(=-5) | o }",
+"disagree": [],
+"marked": [
+[
+1,
+"SHE"
+],
+[
+5,
+"SHE"
+],
+[
+11,
+"SHE"
+]
+],
+"new": "{ SHE | o } { BEGIN(=+5) | e } { HAPPEN | e M+4 } { FEEL(=-5) | i T-2 } ; { SHE | o } { THINK(=+5) WANT | i T-2 R-3 V+4 } E { HAPPEN | o D+3 } { FEEL GOOD(=+4) | e } ; { SOMEONE MANY(=-5) | o } { DO | i T-2 K+5 } E { SHE | o }",
+"block": 1
+},
+{
+"from": "bench1 hold 34",
+"s": "His earliest work reflected heavy influences from English and continental writers.",
+"old": "{ TIME(=-5) BEGIN(=-5) | a C+5 } { DO ART | o result } PI { SOMEONE(=-5) SEX(=+5) | o } { SEE GIVE(=+5) | i T-2 } E { CHANGE | o result N+3 } { BIG(=+4) | a } FROM { TEXT | o agent N+3 } PI \"England\" AND { TEXT | o agent N+3 } PI { LAND(=+5) BIG(=+5) | o } PI \"Europe\"",
+"disagree": [],
+"marked": [
+[
+3,
+"HE"
+]
+],
+"new": "{ TIME(=-5) BEGIN(=-5) | a C+5 } { DO ART | o result } PI { HE | o } { SEE GIVE(=+5) | i T-2 } E { CHANGE | o result N+3 } { BIG(=+4) | a } FROM { TEXT | o agent N+3 } PI \"England\" AND { TEXT | o agent N+3 } PI { LAND(=+5) BIG(=+5) | o } PI \"Europe\"",
+"block": 0
+},
+{
+"from": "bench2 a 45",
+"s": "It was a relief to shift in his mind to technical problems.",
+"old": "[ { SOMEONE(=-5) SEX(=+5) | o } { CHANGE BEGIN(=-5) THINK | i } E { ART(=-5) | a } { CAN(=-3) HAPPEN | o N+3 } ] { SAME(=+5) | i T-2 } { FEEL(=-5) GOOD | o D-3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+]
+],
+"new": "[ { HE | o } { CHANGE BEGIN(=-5) THINK | i } E { ART(=-5) | a } { CAN(=-3) HAPPEN | o N+3 } ] { SAME(=+5) | i T-2 } { FEEL(=-5) GOOD | o D-3 }",
+"block": 1
+},
+{
+"from": "bench2 a 44",
+"s": "The name fell with lazy affectionate remembrance from her lips.",
+"old": "{ SOMEONE SEX(=-5) | o D+3 } { SAY | i T-2 } E { SAY | o result D+3 } FOR { KNOW SOMEONE | o } { MOVE(=-3) FEEL(=-4) | e } { FRIEND(=+4) WANT | e } { KNOW TIME(=-3) | e }",
+"disagree": [],
+"marked": [
+[
+1,
+"SHE"
+]
+],
+"new": "{ SHE | o } { SAY | i T-2 } E { SAY | o result D+3 } FOR { KNOW SOMEONE | o } { MOVE(=-3) FEEL(=-4) | e } { FRIEND(=+4) WANT | e } { KNOW TIME(=-3) | e }",
+"block": 0
+},
+{
+"from": "bench1 dev 47",
+"s": "I hated you when I first came in.",
+"old": "LA [ { SOMEONE(=+5) | o } { BEGIN(=-5) | e } { MOVE INSIDE(=+5) | i T-2 } ] { SOMEONE(=+5) | o } { WANT(=-5) FRIEND(=-5) | i T-2 } E { SOMEONE(=+3) | o }",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+],
+[
+4,
+"I"
+],
+[
+6,
+"YOU"
+]
+],
+"new": "LA [ { I | o } { BEGIN(=-5) | e } { MOVE INSIDE(=+5) | i T-2 } ] { I | o } { WANT(=-5) FRIEND(=-5) | i T-2 } E { YOU | o }",
+"block": 1
+},
+{
+"from": "bench1 dev 52",
+"s": "He knew now what he was up against.",
+"old": "{ SOMEONE(=-5) SEX(=+5) | o } { TIME(=0) | e } { KNOW(=+5) | i T-2 } E [ { SOMEONE(=-5) SEX(=+5) | o } { FIGHT | i T-2 A0 } E { CAN(=-3) THING | o D+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+4,
+"HE"
+]
+],
+"new": "{ HE | o } { TIME(=0) | e } { KNOW(=+5) | i T-2 } E [ { HE | o } { FIGHT | i T-2 A0 } E { CAN(=-3) THING | o D+3 } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 48",
+"s": "He clattered down the stairs and out of the door.",
+"old": "{ SOMEONE(=-5) SEX(=+5) | o } { MOVE(=+3) ABOVE(=-5) SAY(=+5) | i T-2 } E { PLACE MOVE ABOVE | o D+3 } ; { SOMEONE(=-5) SEX(=+5) | o } { MOVE INSIDE(=-5) | i T-2 } E { PLACE MOVE INSIDE(=+5) | o D+3 }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+4,
+"HE"
+]
+],
+"new": "{ HE | o } { MOVE(=+3) ABOVE(=-5) SAY(=+5) | i T-2 } E { PLACE MOVE ABOVE | o D+3 } ; { HE | o } { MOVE INSIDE(=-5) | i T-2 } E { PLACE MOVE INSIDE(=+5) | o D+3 }",
+"block": 1
+},
+{
+"from": "bench2 a 2",
+"s": "President Kennedy, in signing the relief measure into law, stressed he regarded it as an exception.",
+"old": "LA [ { RULE(=+4) ABOVE(=+5) LAND | o agent } \"Kennedy\" { TIME SAME(=+5) | e } { CHANGE RULE(=+5) TEXT | i T-2 } E { TEXT RULE | o D+3 } FOR { DO GIVE(=+5) GOOD | o } ] { SOMEONE(=-4) SEX(=+5) | o D+3 } { SAY VALUE(=+5) FEEL(=+4) | i T-2 } E [ { SOMEONE(=-4) SEX(=+5) | o D+3 } { THINK | i T-2 } E [ { TEXT RULE | o D+3 } { SAME(=-4) | i D-3 } ] ]",
+"disagree": [],
+"marked": [
+[
+6,
+"HE"
+],
+[
+8,
+"HE"
+]
+],
+"new": "LA [ { RULE(=+4) ABOVE(=+5) LAND | o agent } \"Kennedy\" { TIME SAME(=+5) | e } { CHANGE RULE(=+5) TEXT | i T-2 } E { TEXT RULE | o D+3 } FOR { DO GIVE(=+5) GOOD | o } ] { HE | o } { SAY VALUE(=+5) FEEL(=+4) | i T-2 } E [ { HE | o } { THINK | i T-2 } E [ { TEXT RULE | o D+3 } { SAME(=-4) | i D-3 } ] ]",
+"block": 0
+},
+{
+"from": "bench1 hold 17",
+"s": "Whatever the cause, his mood in the fifties rarely rises above the level of the capably sardonic.",
+"old": "LA [ { HAPPEN | o agent D+3 } { CAN | i } E { MANY(=+5) | a } { THING | o } ] { FEEL MOOD | o } PI { SOMEONE SEX(=+5) | o } PI { TIME \"1950\" | o D+3 } { MANY(=-1) TIME | e } { MOVE ABOVE(=+4) | i } E { MEASURE(=0) | o D+3 } PI { CAN ART | a } { SAY MOOD(=+5) FRIEND(=-4) | o quality }",
+"disagree": [],
+"marked": [
+[
+6,
+"HE"
+]
+],
+"new": "LA [ { HAPPEN | o agent D+3 } { CAN | i } E { MANY(=+5) | a } { THING | o } ] { FEEL MOOD | o } PI { HE | o } PI { TIME \"1950\" | o D+3 } { MANY(=-1) TIME | e } { MOVE ABOVE(=+4) | i } E { MEASURE(=0) | o D+3 } PI { CAN ART | a } { SAY MOOD(=+5) FRIEND(=-4) | o quality }",
+"block": 1
+},
+{
+"from": "bench2 a 24",
+"s": "That way he can truck his parts right indoors and unload them under the roof.",
+"old": "{ HAPPEN SAME(=+5) | e } { SOMEONE(=-2) SEX(=+5) | o } { CAN | e } { MOVE BIG(=+3) THING(=-5) | i K+3 } E { THING(=-5) PART DO | o N+3 D+3 } PI { SOMEONE(=-2) SEX(=+5) | o } { INSIDE(=+5) PLACE LIVE | e } AND { MOVE ABOVE(=-4) THING(=-5) | i K+3 } E { SOMEONE(=-5) THING(=-5) | o N+3 } [ { ABOVE(=-5) | i } E { PART ABOVE(=+5) | o D+3 } PI { PLACE LIVE | o D+3 } ]",
+"disagree": [],
+"marked": [
+[
+2,
+"HE"
+],
+[
+6,
+"HE"
+]
+],
+"new": "{ HAPPEN SAME(=+5) | e } { HE | o } { CAN | e } { MOVE BIG(=+3) THING(=-5) | i K+3 } E { THING(=-5) PART DO | o N+3 D+3 } PI { HE | o } { INSIDE(=+5) PLACE LIVE | e } AND { MOVE ABOVE(=-4) THING(=-5) | i K+3 } E { SOMEONE(=-5) THING(=-5) | o N+3 } [ { ABOVE(=-5) | i } E { PART ABOVE(=+5) | o D+3 } PI { PLACE LIVE | o D+3 } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 60",
+"s": "He must have thought I was a tourist.",
+"old": "{ SOMEONE(=-5) SEX(=+5) | o } { THINK | i T-2 M+4 } E [ { SOMEONE(=+5) | o } { SAME(=+5) | i T-2 } { NEAR(=-5) MOVE SEE | o agent D-3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+3,
+"I"
+]
+],
+"new": "{ HE | o } { THINK | i T-2 M+4 } E [ { I | o } { SAME(=+5) | i T-2 } { NEAR(=-5) MOVE SEE | o agent D-3 } ]",
+"block": 1
+},
+{
+"from": "bench1 dev 12",
+"s": "He was obsessed by disease and poverty, by the melancholy of old age and the tyranny of lust.",
+"old": "{ SEX(=+5) SOMEONE | o } { THINK FEEL(=+5) | i T-2 I+4 } E { BODY GOOD(=-3) | o } AND { VALUE MANY(=-5) | o quality } AND { MOOD(=-3) | o } PI { LIVE BEGIN(=+3) | o } AND { RULE(=+4) FRIEND(=-5) | o quality } PI { SEX WANT | o quality }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+]
+],
+"new": "{ HE | o } { THINK FEEL(=+5) | i T-2 I+4 } E { BODY GOOD(=-3) | o } AND { VALUE MANY(=-5) | o quality } AND { MOOD(=-3) | o } PI { LIVE BEGIN(=+3) | o } AND { RULE(=+4) FRIEND(=-5) | o quality } PI { SEX WANT | o quality }",
+"block": 0
+},
+{
+"from": "bench1 dev 55",
+"s": "Suddenly I understood why she had the umbrella.",
+"old": "{ SOMEONE(=+5) | o } { MOVE(=+5) | e } { KNOW(=+5) | i T-2 A-5 } E { HAPPEN | o agent D+3 } [ { SOMEONE(=-5) SEX(=-5) | o } { MOVE JOIN | i T-2 A0 } E { LONG(=-5) ABOVE(=+5) LAND(=-5) | o tool D+3 } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"I"
+],
+[
+5,
+"SHE"
+]
+],
+"new": "{ I | o } { MOVE(=+5) | e } { KNOW(=+5) | i T-2 A-5 } E { HAPPEN | o agent D+3 } [ { SHE | o } { MOVE JOIN | i T-2 A0 } E { LONG(=-5) ABOVE(=+5) LAND(=-5) | o tool D+3 } ]",
+"block": 1
+},
+{
+"from": "bench1 hold 35",
+"s": "All we wanted to do was to stand very quietly and look and look and look.",
+"old": "{ SOMEONE(=+5) | o N+3 } { WANT | i T-2 } E [ { MOVE(=-5) | i } { SAY(=-5) | e I+4 } AND { SEE | i A0 } AND { SEE | i A0 } AND { SEE | i A0 } ] ; { SOMEONE(=+5) | o N+3 } { WANT | i T-2 M-5 } E { SAME(=-5) DO | o }",
+"disagree": [],
+"marked": [
+[
+1,
+"WE"
+],
+[
+8,
+"WE"
+]
+],
+"new": "{ WE | o } { WANT | i T-2 } E [ { MOVE(=-5) | i } { SAY(=-5) | e I+4 } AND { SEE | i A0 } AND { SEE | i A0 } AND { SEE | i A0 } ] ; { WE | o } { WANT | i T-2 M-5 } E { SAME(=-5) DO | o }",
+"block": 0
+},
+{
+"from": "bench1 hold 46",
+"s": "He drew toward the composite design from his meticulously accurate memory, without need to consult his sketches.",
+"old": "{ SOMEONE SEX(=+5) | o } { DO | i T-2 A+0 } E { SEE TEXT ART | o result D-3 } ; { SEE TEXT | o result D+3 } { MOVE NEAR(=+4) | i T-2 A+0 } E { THINK ART | o result D+3 } { JOIN PART(=+5) | a } ; { SOMEONE SEX(=+5) | o } { KNOW TIME(=-3) | i T-2 } { CARE(=+5) SAME(=+5) | e I+4 } ; [ { SOMEONE SEX(=+5) | o } { SEE SIDE(=-4) | i } E { SEE TEXT BEGIN(=-5) | o result N+3 } PI { SOMEONE SEX(=+5) | o } ] { VALUE(=+5) | i T-2 M-5 }",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+8,
+"HE"
+],
+[
+11,
+"HE"
+],
+[
+14,
+"HE"
+]
+],
+"new": "{ HE | o } { DO | i T-2 A+0 } E { SEE TEXT ART | o result D-3 } ; { SEE TEXT | o result D+3 } { MOVE NEAR(=+4) | i T-2 A+0 } E { THINK ART | o result D+3 } { JOIN PART(=+5) | a } ; { HE | o } { KNOW TIME(=-3) | i T-2 } { CARE(=+5) SAME(=+5) | e I+4 } ; [ { HE | o } { SEE SIDE(=-4) | i } E { SEE TEXT BEGIN(=-5) | o result N+3 } PI { HE | o } ] { VALUE(=+5) | i T-2 M-5 }",
+"block": 1
+},
+{
+"from": "bench1 hold 60",
+"s": "He saw later that they had made their marriage too quickly.",
+"old": "{ SOMEONE SEX(=+5) | o } { KNOW SEE | i T-2 R+3 } { TIME(=+2) | e } [ { SOMEONE(=-5) | o N+3 } { DO | i T-2 R-3 } E { JOIN FRIEND(=+5) RULE(=+5) | o D+3 } FOR { SEX(=-5) | o } AND { SEX(=+5) | o } { MOVE(=+5) | e I+5 } { CARE(=-4) | e } ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+4,
+"THEY"
+]
+],
+"new": "{ HE | o } { KNOW SEE | i T-2 R+3 } { TIME(=+2) | e } [ { THEY | o } { DO | i T-2 R-3 } E { JOIN FRIEND(=+5) RULE(=+5) | o D+3 } FOR { SEX(=-5) | o } AND { SEX(=+5) | o } { MOVE(=+5) | e I+5 } { CARE(=-4) | e } ]",
+"block": 0
+},
+{
+"from": "bench1 dev 54",
+"s": "Greg went up tight against the ceiling and led them back to their pass to home.",
+"old": "\"Greg\" { MOVE ABOVE(=+5) | i T-2 } ; \"Greg\" { NEAR(=+5) | i T-2 I+5 } E { ABOVE(=+5) LONG(=+5) | o D+3 } ; \"Greg\" { MOVE RULE | i T-2 } E { SOMEONE(=-5) | o N+3 } { SIDE(=-5) | e } ; { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=+5) | i T-2 } E { PLACE MOVE | o D+3 } FOR { PLACE LIVE | o }",
+"disagree": [],
+"marked": [
+[
+5,
+"THEY"
+],
+[
+7,
+"THEY"
+]
+],
+"new": "\"Greg\" { MOVE ABOVE(=+5) | i T-2 } ; \"Greg\" { NEAR(=+5) | i T-2 I+5 } E { ABOVE(=+5) LONG(=+5) | o D+3 } ; \"Greg\" { MOVE RULE | i T-2 } E { THEY | o } { SIDE(=-5) | e } ; { THEY | o } { MOVE NEAR(=+5) | i T-2 } E { PLACE MOVE | o D+3 } FOR { PLACE LIVE | o }",
+"block": 1
+},
+{
+"from": "bench1 dev 10",
+"s": "Jesus not only taught forgiveness, He gave us an example of it on the cross.",
+"old": "\"Jesus\" { KNOW(=+5) | i T-2 } E { GIVE FRIEND CARE(=-5) | o quality } ; { SEX(=+5) SOMEONE | o D+3 } { JOIN | e } { GIVE FRIEND CARE(=-5) | i T-2 } E { FRIEND(=-5) | o N+3 D+3 } { LONG(=+5) LIVE(=-5) | e } ; { THING(=-5) | o D+3 } { SAME(=+5) | i T-2 } E { KNOW(=+5) SEE | o tool D-3 } FOR { SOMEONE(=+5) | o N+3 }",
+"disagree": [],
+"marked": [
+[
+3,
+"HE"
+],
+[
+11,
+"WE"
+]
+],
+"new": "\"Jesus\" { KNOW(=+5) | i T-2 } E { GIVE FRIEND CARE(=-5) | o quality } ; { HE | o } { JOIN | e } { GIVE FRIEND CARE(=-5) | i T-2 } E { FRIEND(=-5) | o N+3 D+3 } { LONG(=+5) LIVE(=-5) | e } ; { THING(=-5) | o D+3 } { SAME(=+5) | i T-2 } E { KNOW(=+5) SEE | o tool D-3 } FOR { WE | o }",
+"block": 0
+},
+{
+"from": "bench1 hold 13",
+"s": "He may have a point in urging that decadent themes be given fewer prizes.",
+"old": "{ SOMEONE SEX(=+5) | o } { THINK CARE(=+5) | i M-3 } LA [ { SOMEONE SEX(=+5) | o } { SAY WANT | i I+4 } E [ { GOOD(=-4) CHANGE ABOVE(=-4) | a } { ART THINK | o N+3 } { GIVE(=0) | i } E { FIGHT(=-5) GIVE THING | o N+3 C-3 } ] ]",
+"disagree": [],
+"marked": [
+[
+1,
+"HE"
+],
+[
+3,
+"HE"
+]
+],
+"new": "{ HE | o } { THINK CARE(=+5) | i M-3 } LA [ { HE | o } { SAY WANT | i I+4 } E [ { GOOD(=-4) CHANGE ABOVE(=-4) | a } { ART THINK | o N+3 } { GIVE(=0) | i } E { FIGHT(=-5) GIVE THING | o N+3 C-3 } ] ]",
+"block": 1
+},
+{
+"from": "bench1 dev 31",
+"s": "Its drafters discussed this vital point but left it out of their Constitution.",
+"old": "{ BEGIN(=-5) TEXT | o agent N+3 D+3 } { SAY GIVE(=0) | i T-2 } E { VALUE(=+5) THINK | o D+3 } ; { SAME(=-5) | e } { ABOVE(=+5) RULE(=+5) TEXT | o D+3 } PI { SOMEONE(=-5) | o N+3 } { JOIN(=+5) | i T-2 M-5 } E { THINK | o D+3 }",
+"disagree": [],
+"marked": [
+[
+6,
+"THEY"
+]
+],
+"new": "{ BEGIN(=-5) TEXT | o agent N+3 D+3 } { SAY GIVE(=0) | i T-2 } E { VALUE(=+5) THINK | o D+3 } ; { SAME(=-5) | e } { ABOVE(=+5) RULE(=+5) TEXT | o D+3 } PI { THEY | o } { JOIN(=+5) | i T-2 M-5 } E { THINK | o D+3 }",
+"block": 0
+}
+]
