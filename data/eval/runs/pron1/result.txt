@@ -1,0 +1,1198 @@
+# pron1 — result
+
+## 79 sentences with personal pronouns, meaning 0–3; 95 % intervals
+  old 1.17; new 1.22; share ≥ 2: 20% / 25%
+  new − old +0.05 [-0.08 … +0.17]  ← decides (sentences and readers resampled)
+  only sentences resampled [-0.00 … +0.10]
+  readers old 1.19 / 1.16 / 1.06 / 1.19 / 1.14 / 1.23 / 1.05 / 1.00 / 1.53 / 1.14 / 1.17 / 1.19; new 1.11 / 1.36 / 1.27 / 1.15 / 1.23 / 1.24 / 1.45 / 1.13 / 1.26 / 1.28 / 1.24 / 0.87
+  every pronoun of the sentence is in the reading: old 61%, new 97%, difference +0.36 [+0.26 … +0.47]
+  by source: bench1 dev (n=31) -0.00; bench1 hold (n=27) +0.07; bench2 a (n=21) +0.09
+  words per code 8.6, replaced 1.9; roots per code 15.0 → 13.5 (I not counted)
+  judges: exact 73%, ±1 100%; anchor error 0.20–0.50
+
+## By sentence, largest gain first
+4. +0.75 (bench1 dev 4) Then he attacked the two officers again and was again restrained, Slate related.
+   old 0.92: { TIME SIDE(=+5) | e } { SEX(=+5) SOMEONE | o D+3 } { FIGHT BEGIN(=-5) | i T-2 } { HAPPEN SIDE(=-5) | e } E "2" { RULE(=+4) FIGHT | o agent N+1 D+3 } ; { SEX(=+5) SOMEONE | o D+3 } { HAPPEN SIDE(=-5) | e } { MOVE(=-5) | i T-2 V-4 K+5 } ; { "Slate" | o } { SAY | i T-2 }
+        1.0 Later, the man began a fight, and it happened in reverse; two official fighters were involved, the man was forced to stand still, and "Slate" spoke.
+        0.5 Later, the man began a game; again, "2" the official of the fight. The man was forced to stand still again. Slate said.
+        1.5 Earlier, the man had started a fight with two soldiers; previously he had been forced to stay still; Slate said.
+        1.0 Later, after the game had begun, the man was forced to stand still by a couple of commanders, and Slate spoke.
+        1.0 Later the man started a war; in response, two military leaders were forced to move, Slate said.
+        0.5 Later, the man began the game before two referees, though he had earlier been forced to stand still, as Slate said.
+   new 1.67: { TIME SIDE(=+5) | e } { HE | o } { FIGHT BEGIN(=-5) | i T-2 } { HAPPEN SIDE(=-5) | e } E "2" { RULE(=+4) FIGHT | o agent N+1 D+3 } ; { HE | o } { HAPPEN SIDE(=-5) | e } { MOVE(=-5) | i T-2 V-4 K+5 } ; { "Slate" | o } { SAY | i T-2 }
+        2.5 Later, he began to fight again with a couple of military commanders, was forced to halt again, and Slate said so.
+        1.5 Later he started a quarrel, and back then two authorities fought; he was forced back against his will. Slate said.
+        1.5 Later he started a fight with the two officers; before that he had been forced to move, and Slate said so.
+        1.5 Soon he began to fight and retreated before two commanders; he was forced to stand still, Slate said.
+        2.0 Later, he started a fight with two soldiers. In return he was made to stand still. Slate said so.
+        1.0 In the far future he will end his fighting; it happened backward, to two war governors; he was forced to stand still; "Slate" says.
+79. +0.58 (bench1 dev 31) Its drafters discussed this vital point but left it out of their Constitution.
+   old 1.50: { BEGIN(=-5) TEXT | o agent N+3 D+3 } { SAY GIVE(=0) | i T-2 } E { VALUE(=+5) THINK | o D+3 } ; { SAME(=-5) | e } { ABOVE(=+5) RULE(=+5) TEXT | o D+3 } PI { SOMEONE(=-5) | o N+3 } { JOIN(=+5) | i T-2 M-5 } E { THINK | o D+3 }
+        1.0 The first writers spoke the precious thought; differently, the high official documents of others were not joined to the thought.
+        1.5 The original authors gave the important idea; differently, the highest official texts of theirs did not unite with that thought.
+        1.0 The original authors said the valued idea; by contrast, the supreme law text in others did not join the thought.
+        2.0 The authors told us the key idea; in contrast, their highest official document did not include that idea.
+        1.5 The original authors conveyed the important idea, while the supreme charter of others did not add a thought.
+        2.0 The first authors stated important ideas, while their constitution did not add the thought.
+   new 2.08: { BEGIN(=-5) TEXT | o agent N+3 D+3 } { SAY GIVE(=0) | i T-2 } E { VALUE(=+5) THINK | o D+3 } ; { SAME(=-5) | e } { ABOVE(=+5) RULE(=+5) TEXT | o D+3 } PI { THEY | o } { JOIN(=+5) | i T-2 M-5 } E { THINK | o D+3 }
+        2.0 The early writers stated the precious idea; differently, the supreme official documents of theirs never connected with that idea.
+        2.0 The new writers stated the key idea; by contrast, the highest official text of theirs did not include that idea.
+        2.0 The authors stated the key idea; otherwise, they never joined their supreme legal document to the idea.
+        2.0 The first authors said and gave a valuable idea; in contrast, the top official texts did not add that idea.
+        2.5 The writers said the important idea, but differently; they did not add that idea to their constitution.
+        2.0 The original authors stated the important view; conversely, they did not add that view to their supreme constitution.
+16. +0.58 (bench1 hold 30) His head cannot contain enough sense to command a regiment, much less a corps.
+   old 1.42: { BODY ABOVE(=+5) | o } PI { SOMEONE(=-5) SEX(=+5) | o } { CAN INSIDE(=+5) | i M-5 } E { MANY(=+2) | a } { KNOW(=+5) THINK | o quality } FOR [ { RULE(=+4) DO | i } E { PART(=+5) SOMEONE FIGHT(=+5) | o D-3 } ] ; { SOMEONE(=-5) SEX(=+5) | o } { CAN RULE(=+4) | i M-5 I+5 } E { PART(=+5) SOMEONE FIGHT(=+5) | o D-3 } { BIG(=+5) | a C+3 }
+        1.0 The head of the man could not enter much wisdom for the governors who lead a fighting group, and he could not rule utterly over that group, which grew bigger.
+        1.5 The head of a man cannot enter many kinds of wisdom for officials who command a band of fighters; a man could not fully rule over a larger band of fighters.
+        2.5 A man's head cannot take in much knowledge for commanding soldiers; he is utterly unable to command an army, which is far bigger.
+        1.5 The upper part of his body cannot, for commanding a soldier, enter several kinds of wisdom; he absolutely cannot command a soldier, which is a far greater matter.
+        1.0 The upper body of a man cannot enter much knowledge of thought, for officials acting on a band of fighters; he certainly cannot officially face a group of soldiers, which is much bigger.
+        1.0 His upper body could not enter, with many forms of wisdom for officials who govern a crowd; and he could not at all authorize a larger crowd.
+   new 2.00: { BODY ABOVE(=+5) | o } PI { HE | o } { CAN INSIDE(=+5) | i M-5 } E { MANY(=+2) | a } { KNOW(=+5) THINK | o quality } FOR [ { RULE(=+4) DO | i } E { PART(=+5) SOMEONE FIGHT(=+5) | o D-3 } ] ; { HE | o } { CAN RULE(=+4) | i M-5 I+5 } E { PART(=+5) SOMEONE FIGHT(=+5) | o D-3 } { BIG(=+5) | a C+3 }
+        2.5 His head could not take in many ideas of knowledge for leading a band of fighters, and he was utterly unable to rule an even larger band.
+        1.0 The upper body of him cannot inwardly grasp much understanding for officials who act for a combatant; he absolutely cannot govern a whole fighter, a much bigger one.
+        2.0 His mind cannot grasp much of the knowledge meant for the authorities acting against a fighting group; he cannot at all govern that group, which is far greater.
+        2.5 His head cannot hold many ideas for whoever commands an army; he absolutely cannot command an even bigger army.
+        2.0 His head cannot grasp much wisdom about how authority acts against a group of fighters; he utterly cannot control a much bigger group of fighters.
+        2.0 His head cannot grasp much of the wisdom needed for governing, and he cannot at all govern a band of fighters, much more than that.
+18. +0.42 (bench1 hold 4) By his own confession, Maris is an angry young man.
+   old 1.75: "Maris" { SOMEONE SAME(=+5) | e } { SAY KNOW(=+5) | i } E [ { SOMEONE SEX(=+5) | o } { SAME(=+5) | i } E { FEEL(=+5) FRIEND(=-4) | a } { LIVE BEGIN(=-4) | a } { SOMEONE SEX(=+5) | o D-3 } ]
+        1.0 "Maris" likewise says he knows that the man is the same as an excited, hostile, newly living man.
+        1.0 Maris similarly said: a man is identical with a fresh, intensely hostile man.
+        3.0 Maris likewise said he is an angry young man.
+        1.0 Maris likewise informed them that a man was exactly like a fierce, hostile young man.
+        1.5 Maris indeed said that a man is exactly the same: fiercely hostile, newly born, a man.
+        3.0 Maris announces that he is a fiercely hostile young man.
+   new 2.17: "Maris" { SOMEONE SAME(=+5) | e } { SAY KNOW(=+5) | i } E [ { HE | o } { SAME(=+5) | i } E { FEEL(=+5) FRIEND(=-4) | a } { LIVE BEGIN(=-4) | a } { SOMEONE SEX(=+5) | o D-3 } ]
+        3.0 Maris likewise said he was an intensely resentful young man.
+        1.5 Maris likewise informed him that he was just like a fiercely hostile, newly living man.
+        2.0 Maris likewise says he knows: he is a man who has been hostile since his early life.
+        3.0 Maris himself says plainly that he is exactly like a fiercely hostile young man.
+        2.0 Maris likewise announced that he was a passionately hostile, ailing man.
+        1.5 Maris likewise tells him that he is the same as a newly alive, fiercely hostile man.
+7. +0.33 (bench2 a 9) He wants me to do everything for him.
+   old 2.67: { SOMEONE(=-4) SEX(=+5) | o } { WANT(=+2) | i } E [ { SOMEONE(=+5) | o } { DO | i } E { THING MANY(=+5) | o } FOR { SOMEONE(=-4) SEX(=+5) | o D+3 } ]
+        3.0 A man desires that I do everything for the man.
+        2.0 Men want me to do many things for them.
+        3.0 A man wants me to do everything for him.
+        3.0 Some man wants me to do everything for him.
+        3.0 A man wants me to do everything for him.
+        2.0 A man wants me to do everything for the other man.
+   new 3.00: { HE | o } { WANT(=+2) | i } E [ { I | o } { DO | i } E { THING MANY(=+5) | o } FOR { HE | o } ]
+        3.0 He somewhat wants me to do everything for him.
+        3.0 He wants me to do everything for him.
+        3.0 He wants me to do everything for him.
+        3.0 He wants me to do everything for him.
+        3.0 He wants me to do everything for him.
+        3.0 He wants me to do everything for him.
+13. +0.33 (bench1 hold 24) Finish installing and connecting up your furnace and your water heater before you wall them in.
+   old 0.75: { BEGIN(=+5) | i ! } E [ { MOVE JOIN(=+5) PLACE | i } AND { JOIN(=+5) | i } E { HEAT(=+5) BIG(=+3) | o tool } FOR { PLACE LIVE | o } PI { SOMEONE(=+3) | o } AND { HEAT(=+4) LAND(=-5) GRAIN(=-3) | o tool } PI { SOMEONE(=+3) | o } ] ; { TIME(=+1) | e R+3 } { SOMEONE(=+3) | o } { JOIN(=-5) INSIDE(=+5) TOUCH(=+4) | i T+2 } E { SOMEONE(=-5) THING(=-5) | o N+3 }
+        0.0 Go into the house and light a great fire for your home and a hot vessel beside you; soon afterward you will push the others inside.
+        1.0 Start! Move and join the place, and join a large heater for your home and a water heater for yours. Soon after, you will firmly fix the things of others inside.
+        1.0 Stop! Move and join the place, and attach the large heater for a home within you and the hot liquid tool among you; soon afterward, you will firmly seal in the others.
+        0.5 Finish! Go and join a big heater for a dwelling of yours and a warm liquid appliance of yours; soon after, you will firmly separate others from inside.
+        1.0 Finish! Move in and attach a large heater for your home and a water heater of yours; soon after, you will disconnect their things.
+        1.0 Finish moving in and installing a big fireplace for your home and a hot-water heater for you; soon after, you will remove them from the inside of something hard.
+   new 1.08: { BEGIN(=+5) | i ! } E [ { MOVE JOIN(=+5) PLACE | i } AND { JOIN(=+5) | i } E { HEAT(=+5) BIG(=+3) | o tool } FOR { PLACE LIVE | o } PI { YOU | o } AND { HEAT(=+4) LAND(=-5) GRAIN(=-3) | o tool } PI { YOU | o } ] ; { TIME(=+1) | e R+3 } { YOU | o } { JOIN(=-5) INSIDE(=+5) TOUCH(=+4) | i T+2 } E { SOMEONE(=-5) THING(=-5) | o N+3 }
+        1.0 Start! Go and connect a big heater for your home, and a water heater for yourself; soon afterward, you will remove the hard inner parts from other people's things.
+        1.0 Finish by entering and connecting the large heater for your home and the water heater; soon afterward you will disconnect them.
+        1.5 Stop moving things around, attach a big heater for your house, and attach your water heater. Soon after, you will separate the rigid inner things from others.
+        1.0 Stop! Go and join the place, connecting a large heater for your home and a water heater of yours; soon you will strongly take things out from inside, away from others.
+        1.0 Start! Go in and attach a big stove for your home, and attach your kettle; soon after, you will take out the inside objects.
+        1.0 Start! Move, join, and attach a big heater for your home, and a hot water tool of yours; soon after, you will shove into the inanimate things.
+29. +0.33 (bench2 a 54) I must say the figure was well made up.
+   old 0.75: { SOMEONE(=+5) | o } { SAY | i K+5 V-4 } [ { BODY | o D+3 } { ART CHANGE SEE | i T-2 V-4 } { GOOD(=+4) | e } ]
+        1.0 I was forced to say that the body was portrayed well.
+        1.0 I was made to say that the body was artfully changed and well seen.
+        0.0 I was made to say that the body was well shown through technology.
+        1.0 I was forced to say that the body had been well transformed by technology.
+        0.5 I am forced to be spoken of, while the body was reshaped well by technology.
+        1.0 I was made to say that the body was filmed well.
+   new 1.08: { I | o } { SAY | i K+5 V-4 } [ { BODY | o D+3 } { ART CHANGE SEE | i T-2 V-4 } { GOOD(=+4) | e } ]
+        1.0 I was made to say that the body was changed by art and seen well.
+        1.5 I am forced to say that the body was transformed by art, and quite well.
+        1.0 I was made to say that the body was well changed by technology.
+        1.0 I was forced to say that the body had been well seen after being changed.
+        1.0 I was forced to say that the body was portrayed quite well in art.
+        1.0 I was made to say that the body had been well shaped by art.
+61. +0.33 (bench1 hold 34) His earliest work reflected heavy influences from English and continental writers.
+   old 1.42: { TIME(=-5) BEGIN(=-5) | a C+5 } { DO ART | o result } PI { SOMEONE(=-5) SEX(=+5) | o } { SEE GIVE(=+5) | i T-2 } E { CHANGE | o result N+3 } { BIG(=+4) | a } FROM { TEXT | o agent N+3 } PI "England" AND { TEXT | o agent N+3 } PI { LAND(=+5) BIG(=+5) | o } PI "Europe"
+        1.5 The earliest works of certain men showed very great changes, drawn from the writers of England and the writers of the great continent of Europe.
+        1.5 The oldest works of art by men showed great changes made by writers in England and in Europe.
+        2.0 The oldest craft of a certain man showed great changes from writers in England and writers on the European continent.
+        1.5 The earliest artworks of men showed great changes from the writers of England and from the writers of the European continent.
+        1.0 His earliest artwork was shown to be a large change from the writing of English authors and of authors across Europe.
+        1.0 The oldest human invention displayed large changes from writers in England and in Europe.
+   new 1.75: { TIME(=-5) BEGIN(=-5) | a C+5 } { DO ART | o result } PI { HE | o } { SEE GIVE(=+5) | i T-2 } E { CHANGE | o result N+3 } { BIG(=+4) | a } FROM { TEXT | o agent N+3 } PI "England" AND { TEXT | o agent N+3 } PI { LAND(=+5) BIG(=+5) | o } PI "Europe"
+        1.5 His very earliest handicrafts showed great transformations, drawn from English writers and from European writers.
+        2.0 His oldest artwork displayed very large changes from English writers and from writers of Europe.
+        2.0 His earliest artwork showed big changes from writers of England and from writers of the continent of Europe.
+        2.0 The very earliest artistic results of his showed many large changes from the writers of England and from the writers of Europe, the vast continent.
+        2.0 The earliest artwork he showed reflected large changes from English writers and from writers in Europe.
+        1.0 The oldest artworks that he saw gave rise to large changes, from the writers of England and of the continent of Europe.
+42. +0.33 (bench1 hold 29) He was a Londoner, married, with three sons.
+   old 1.25: { SOMEONE(=-5) SEX(=+5) | o } { SOMEONE PLACE LIVE | i T-2 } PI "London" AND { JOIN(=+5) SOMEONE RULE(=+5) | i T-2 A+5 } AND { GIVE(=0) | i T-2 } E { "3" | a } { SOMEONE SEX(=+5) HAPPEN | o result N+3 }
+        1.0 He lived in London, fully joined the rulers, and gave three male-related results.
+        1.0 A man lived in London, fully joined the legal system, and traded "3" with the men's outcomes.
+        2.0 He lived in London, had joined the government, and fathered three sons.
+        1.0 He lived in London, fully joined the ruling body, and exchanged three outcomes for men.
+        1.0 He lived in London, had fully joined the legal community, and had given three results.
+        1.5 He lived in London, fully joined the government, and had three sons.
+   new 1.58: { HE | o } { SOMEONE PLACE LIVE | i T-2 } PI "London" AND { JOIN(=+5) SOMEONE RULE(=+5) | i T-2 A+5 } AND { GIVE(=0) | i T-2 } E { "3" | a } { SOMEONE SEX(=+5) HAPPEN | o result N+3 }
+        2.0 He lived in London, joined the government, and had three sons.
+        1.5 He lived in London and fully joined the official authority, and he had three sons.
+        1.5 He lived in London, had joined the police, and had three sons.
+        1.5 He lives in London, has joined the ruling government, and had three sons.
+        2.0 He lived in London and had joined the police, and he had three sons.
+        1.0 He lived in London, fully joined the rulers, gave the third, and the results of events for men.
+23. +0.25 (bench1 dev 19) It has multiple implications and possible headaches for your marketing program.
+   old 0.58: { THING(=-5) | o D+3 } { JOIN | i } E { HAPPEN | o result N+3 } AND { GOOD(=-3) HAPPEN | o N+3 M-3 } FOR { THINK VALUE GIVE(=+5) | o D+3 } PI { SOMEONE(=+3) | o }
+        0.5 The thing connects to events, and perhaps to bad events, for the precious gift of your thought.
+        1.0 The objects are connected to the results, and bad outcomes may follow, because of your value-giving thought.
+        0.0 The inert object joins the outcomes and perhaps harmful events, for the decision to give value, within you.
+        0.5 The inanimate thing joins the results and the possibly-not-bad events for the important decision of yours.
+        0.5 The inanimate things combine with events, and with bad, unlikely events, within your funding decision.
+        1.0 The thing leads to results and possibly to bad events, for your idea of generosity.
+   new 0.83: { THING(=-5) | o D+3 } { JOIN | i } E { HAPPEN | o result N+3 } AND { GOOD(=-3) HAPPEN | o N+3 M-3 } FOR { THINK VALUE GIVE(=+5) | o D+3 } PI { YOU | o }
+        1.0 The object joins in, which causes consequences and unlikely bad events for your thoughtful donors.
+        1.5 The thing leads to consequences and perhaps bad events, for your most important decision.
+        1.0 The object links the consequences and the possibly bad events for your important contribution.
+        0.5 Things add to the results, and bad events are unlikely for your valued thinking.
+        0.5 A stone is attached to the consequences, and possibly to bad consequences as well, for your considered donation.
+        0.5 Inanimate things are added to events and to some bad events too, possibly, for the sake of your valuable gifts.
+49. +0.25 (bench2 a 47) It was nothing, though his heart was thumping wildly.
+   old 0.58: { THING | o D+3 } { SAME(=+5) | i T-2 } { MANY(=-5) THING | o } ; { SAME(=-5) | e } { SOMEONE(=-5) SEX(=+5) | a } { BODY PART(=-2) LIVE | o D+3 } FOR { MOVE GRAIN(=-3) | o } { MOVE(=+5) TOUCH(=+4) | i T-2 A0 } { FEEL(=+5) | e I+4 }
+        0.5 The thing was identical to nothing; differently, a male organ for blood was struck hard and felt very intensely.
+        1.0 The thing was the same; there was nothing else. Differently, the male's living limbs, meant for flowing liquid, were pushed hard and felt very intensely.
+        1.0 The thing was like nothing else; differently, a male heart rushed intensely.
+        0.5 The thing was identical to none of them; conversely, the male's living parts rushed to touch the liquid, feeling it intensely.
+        0.0 The thing was the same as nothing else, and differently, another man's living body part, for the flow of liquid, rushed hard and felt very intensely.
+        0.5 The thing was the same, nothing more; otherwise, a man's living limb hurried to touch flowing water and felt intensely.
+   new 0.83: { THING | o D+3 } { SAME(=+5) | i T-2 } { MANY(=-5) THING | o } ; { SAME(=-5) | e } { HE | a } { BODY PART(=-2) LIVE | o D+3 } FOR { MOVE GRAIN(=-3) | o } { MOVE(=+5) TOUCH(=+4) | i T-2 A0 } { FEEL(=+5) | e I+4 }
+        0.0 The thing was unlike any other; quite differently, his living body parts were for the moving liquids, which rushed hard, and he felt intensely.
+        1.5 The thing was like nothing else; differently, his heart pounded hard and intensely.
+        0.0 The thing was like nothing; conversely, his living part was for a flowing liquid, and he quickly touched it, very intensely.
+        1.0 The thing stayed the same, nothing else was alike, and differently, his living part flowed like liquid, rushing hard as he felt intensely excited.
+        0.5 The thing was exactly nothing; differently, his body part lived for the flow of liquid, and he had pushed hard, feeling intensely.
+        2.0 Nothing remained the same; differently, his heart pounded hard for the blood flow, and he felt intensely excited.
+75. +0.25 (bench1 hold 60) He saw later that they had made their marriage too quickly.
+   old 1.42: { SOMEONE SEX(=+5) | o } { KNOW SEE | i T-2 R+3 } { TIME(=+2) | e } [ { SOMEONE(=-5) | o N+3 } { DO | i T-2 R-3 } E { JOIN FRIEND(=+5) RULE(=+5) | o D+3 } FOR { SEX(=-5) | o } AND { SEX(=+5) | o } { MOVE(=+5) | e I+5 } { CARE(=-4) | e } ]
+        1.5 A man will realize later that others earlier made the great alliance for women, and for men, with extreme haste and carelessness.
+        1.0 A man will come to know and see this later; others had already formed the friendly alliance for women and men, acting very quickly and carelessly.
+        1.5 Later, a man learned that they had earlier formed a friendly alliance for women and men, rushing carelessly.
+        2.0 A man soon came to know and see that they had earlier made the official friendship agreement for women and men, moving extremely fast and a bit carelessly.
+        1.0 A man soon learned that others had earlier formed a friendly alliance for a woman and a man, acting very hastily and somewhat carelessly.
+        1.5 The man later understood that others had earlier conducted marriages for women and for men, very hastily and carelessly.
+   new 1.67: { HE | o } { KNOW SEE | i T-2 R+3 } { TIME(=+2) | e } [ { THEY | o } { DO | i T-2 R-3 } E { JOIN FRIEND(=+5) RULE(=+5) | o D+3 } FOR { SEX(=-5) | o } AND { SEX(=+5) | o } { MOVE(=+5) | e I+5 } { CARE(=-4) | e } ]
+        1.5 He would come to know it later: earlier, they had formed a bond of friendship and authority for women and men, acting rashly and carelessly.
+        1.5 He later learned that, for some time, they had earlier quickly and carelessly formed the official friendly union for women and men.
+        2.0 He will understand in the near future that they had earlier performed the official marriage of women and men, very hastily and carelessly.
+        1.0 He saw and knew it soon after; they had earlier joined the most friendly and supreme rule for women and for men, moving extremely fast and carelessly.
+        2.0 He understood later that they had earlier arranged the official, friendly union of women and men, quickly and carelessly.
+        2.0 He later learned that they had earlier formed the friendly alliance for women and men, hastily and carelessly.
+6. +0.25 (bench2 a 48) They stopped expecting her to die the next minute, but only in the next day or two.
+   old 0.58: { SOMEONE(=-5) | o N+3 } { BEGIN(=+5) THINK | i T-2 } [ { SOMEONE SEX(=-5) | o D+3 } { BEGIN(=+5) LIVE | i R+3 } { TIME(=+1) PART(=-5) | e D+3 } ] ; { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { THINK | i T-2 } [ { SOMEONE SEX(=-5) | o D+3 } { BEGIN(=+5) LIVE | i R+3 } { INSIDE(=+5) | e } { TIME(=+1) | a D+3 } "1" { THINK(=-3) | e } "2" { TIME HEAT ABOVE | o N+3 } ]
+        0.0 Others began to think, as a man started to live soon, a crumb-sized part; differently, others thought the man began living inside, perhaps in the upward heat times.
+        0.5 They began to think the woman would live only briefly; otherwise, they thought she had truly begun to live, doubting "1" and "2" in the summers.
+        0.5 They concluded; the woman died shortly afterwards. On the other hand, they thought the woman would soon die, inwardly, within one doubtful or two summers.
+        0.5 They had finally stopped thinking; otherwise, they had thought the woman began living shortly afterward, inside, in the coming time, with less thought, for two summers.
+        1.0 They finished thinking; on the contrary, they thought the man would end his life within the near future, perhaps in one or two hours.
+        1.0 They stopped thinking, and the woman who was about to die soon was viewed differently; they thought about her, and about the hot seasons ahead of her.
+   new 0.83: { THEY | o } { BEGIN(=+5) THINK | i T-2 } [ { SHE | o } { BEGIN(=+5) LIVE | i R+3 } { TIME(=+1) PART(=-5) | e D+3 } ] ; { SAME(=-5) | e } { THEY | o } { THINK | i T-2 } [ { SHE | o } { BEGIN(=+5) LIVE | i R+3 } { INSIDE(=+5) | e } { TIME(=+1) | a D+3 } "1" { THINK(=-3) | e } "2" { TIME HEAT ABOVE | o N+3 } ]
+        0.5 They stopped thinking, since she died soon after; on the contrary, they thought she died one to two years later.
+        0.5 They finished thinking: she ended her life shortly after, inwardly, in the near time. Differently, they thought she had ended her life inwardly soon, after one doubtful step, two summers.
+        1.5 They finally thought she would soon die; otherwise they thought she would die within one or two hot, high periods.
+        0.0 They began to think she would soon start living, a little at a time; conversely, they thought she had started living inwardly, with doubt, and that there were two fevers.
+        1.5 They stopped thinking she would die shortly after; otherwise they thought she would die soon, maybe within one or two summers.
+        1.0 They began to think she would soon start living; otherwise they think she began living inside, soon, doubting "1" and "2" summers.
+10. +0.25 (bench1 hold 42) On playing some typical situations before a jury of his peers he showed some characteristics rated as unsatisfactory.
+   old 0.75: LA [ { SOMEONE SEX(=+5) | o } { ART(=+5) DO | i T-2 } E { HAPPEN SAME(=+3) | o N+1 } ; { SOMEONE THINK(=+5) PART(=+5) | o D-3 } FROM { SOMEONE SAME(=+5) | o N+3 } { SEE | i T-2 A+0 } E { SOMEONE SEX(=+5) | o } ] { SOMEONE SEX(=+5) | o } { SEE | i T-2 K+3 } E { SOMEONE SAME(=-4) | o quality N+1 } [ { THING | o N+3 D+3 } { THINK(=+5) MEASURE | i T-2 V-4 } { GOOD(=-2) | a } ]
+        1.0 If he had practiced art, and a group of decisions from those same people had seen him, he made a few different people look at him, and the things were judged fairly good.
+        0.5 When a man did art, a few similar events happened; a decisive thinker, from people who identically saw a man, made a few mediocre people see the things, which were measured and fairly good.
+        1.0 When he created a few ordinary works, a council of like people saw him. He showed a few peculiarities; the things that were measured were fairly good.
+        0.5 When a man made art from a few ordinary events, and a thinker made of identical people who had seen a man, a man was made to see the qualities of a few people whose things were judged slightly poor.
+        0.5 When a man had technically done a few ordinary things, a group of identical decisions saw him; he saw a few special people, and the things were fairly well judged.
+        1.0 After he practiced art and a committee made up of identical people saw him, he showed them a few differences, which they judged rather poor.
+   new 1.00: LA [ { HE | o } { ART(=+5) DO | i T-2 } E { HAPPEN SAME(=+3) | o N+1 } ; { SOMEONE THINK(=+5) PART(=+5) | o D-3 } FROM { SOMEONE SAME(=+5) | o N+3 } { SEE | i T-2 A+0 } E { HE | o } ] { HE | o } { SEE | i T-2 K+3 } E { SOMEONE SAME(=-4) | o quality N+1 } [ { THING | o N+3 D+3 } { THINK(=+5) MEASURE | i T-2 V-4 } { GOOD(=-2) | a } ]
+        1.0 When he performed art at a few similar events, a jury of peers saw him, and he showed a few special qualities, and the things judged by measure were fairly good.
+        1.0 When he practised art, similar events occurred; a decider of a whole, from identical people, saw him. He made someone see a few special people, the things being judged as rather poor.
+        1.0 When he did artistic work on a few ordinary events, and a group of identical people saw him, he had a few unusual people see the things that were judged, not well, by measure.
+        1.0 If he did some artistic, ordinary acts and people who had decided like him saw him, he showed some people with the opposite character the things that were measured as poor.
+        1.0 If he skillfully carried out a few ordinary things, and a group of identical people who had seen him made a decision, he made someone see a few different qualities; the things were judged rather poor.
+        1.0 When he studied the humanities, a few ordinary events happened; a committee of identical people watched him, and he made some special people judge the things as rather good.
+26. +0.25 (bench2 a 8) He is the first top administration officer to see the bottom of the slump.
+   old 1.00: { SOMEONE(=-4) SEX(=+5) | o } { SAME(=+5) | i } E { RULE(=+4) SOMEONE | o D+3 } { ABOVE(=+5) | a } { BEGIN(=-5) | a C+5 } PI { RULE(=+4) LAND | o D+3 } [ { SEE | i } E { PLACE ABOVE(=-5) | o D+3 } PI { CHANGE ABOVE(=-5) VALUE | o D+3 } ]
+        1.0 The man is the same as the highest ruler, one of the earliest members of the national government, who has seen the fall of prices below.
+        1.0 A man is identical with the ruler, higher and earliest, under the land's authority, who sees the low place in the fall of value.
+        1.0 He was the same as the most senior official, the very first of the state, who watched the cellar of falling prices.
+        1.0 A man is exactly the same as the leader, the most fundamental authority of the country, who sees the lowest place of falling value.
+        1.0 A man is the same as the high-ranking official, the primary authority of the state, who sees the low place and the decline in value.
+        1.0 He is the same as the earliest senior official of the country, who sees the lower places in the decline of value.
+   new 1.25: { HE | o } { SAME(=+5) | i } E { RULE(=+4) SOMEONE | o D+3 } { ABOVE(=+5) | a } { BEGIN(=-5) | a C+5 } PI { RULE(=+4) LAND | o D+3 } [ { SEE | i } E { PLACE ABOVE(=-5) | o D+3 } PI { CHANGE ABOVE(=-5) VALUE | o D+3 } ]
+        2.0 He is the very chief official of the state, its foremost figure, who sees the bottom of the falling value.
+        1.5 He was like the highest-ranking authority figure of the national government, who looked at the lower place of the fall in value.
+        1.0 He resembles the high official, the very first of the national authority; he watches the lowest place, where prices fall.
+        1.0 He is exactly like the highest authority over people, the most primitive in the land's rule, who sees the lower place in the lower value of change.
+        1.0 He is the most senior official of the national government, who sees lower places and declining values.
+        1.0 He is the same as the highest official, the earliest in the nation's government, who sees the lowest place in the value of the change.
+52. +0.25 (bench1 dev 34) All chance of fulfilling my destiny is over.
+   old 1.08: { MANY(=+5) | a } { CAN HAPPEN | o } [ { SOMEONE(=+5) | o } { DO BEGIN(=+5) | i } E { THINK(=+5) TIME(=+5) HAPPEN | o } PI { SOMEONE(=+5) | o } ] { BEGIN(=+5) | i A+5 }
+        0.0 Many things are possible: I began to act on my decided far-future events, and I began fully.
+        1.0 All possibilities, in which I begin doing the events of future thought within me, have finally ended.
+        2.5 All the possibilities of what I had decided for my own future have now come to an end.
+        0.0 All possibilities, which I began to plan for my distant future, have begun.
+        1.5 All possibilities of my beginning future events come to an end.
+        1.5 All possibilities of my future decisions have completely ended.
+   new 1.33: { MANY(=+5) | a } { CAN HAPPEN | o } [ { I | o } { DO BEGIN(=+5) | i } E { THINK(=+5) TIME(=+5) HAPPEN | o } PI { I | o } ] { BEGIN(=+5) | i A+5 }
+        2.0 Every possibility of my own future that I begin to decide has come to an end.
+        2.0 All possibilities, that I finish the events I decided for my future, end entirely.
+        0.0 Everything that can happen is something I finish deciding about my own distant future.
+        2.0 All possibilities, in which I start to do the far-future events I imagine within me, come to an end.
+        2.0 Every possibility, including my own final decisions, has ended.
+        0.0 Many things are possible: I begin doing, and the thought of my eternal events; I have completely begun.
+58. +0.25 (bench1 dev 53) He walked straight up to the man sitting on the ground and bent over to look at him.
+   old 1.42: { SOMEONE(=-5) SEX(=+5) | o } { SIDE(=+5) CHANGE(=-5) | e } { MOVE NEAR(=+5) | i T-2 } E { SOMEONE SEX(=+5) | o D+3 } [ { MOVE(=-5) ABOVE(=-2) | i T-2 A0 } E { LAND(=+5) | o D+3 } ] ; { SOMEONE(=-5) SEX(=+5) | o } { MOVE BODY ABOVE(=-3) | i T-2 } ; { SOMEONE(=-5) SEX(=+5) | o } { SEE | i T-2 } E { SOMEONE SEX(=+5) | o D+3 }
+        1.0 He, unchanged, came close in front of the woman, who had stood still just above the dry land; he moved his body slightly up and saw the woman.
+        1.0 A man suddenly rushed toward the man, who had moved low down onto dry ground. A man moved his body. A man saw the man.
+        2.0 He, unchanged, approached the man lying on the ground; he crouched and saw the man.
+        1.0 He steadily came forward to the man, who stood up on the ground; he raised his body slightly and saw him.
+        1.5 He still approached the man, who had stepped down onto the ground; he lifted himself up and saw the man.
+        2.0 Still moving forward, he approached the man who had been standing on the ground, lowered his body, and saw him.
+   new 1.67: { HE | o } { SIDE(=+5) CHANGE(=-5) | e } { MOVE NEAR(=+5) | i T-2 } E { SOMEONE SEX(=+5) | o D+3 } [ { MOVE(=-5) ABOVE(=-2) | i T-2 A0 } E { LAND(=+5) | o D+3 } ] ; { HE | o } { MOVE BODY ABOVE(=-3) | i T-2 } ; { HE | o } { SEE | i T-2 } E { HE | o }
+        2.0 He stood his ground, approached the man who was sinking toward the ground, bent down, and saw him.
+        1.5 He went forward unchanged and approached the man, who had descended to the ground. He raised his body; he saw him.
+        1.0 He still came close to the man, who was moving slightly down toward the ground; his body moved a little down; he saw himself.
+        2.0 He immediately approached the man, who had climbed down to the ground; he lowered his body; he saw him.
+        1.5 He went ahead unchanged and approached the man, who stood on the ground; he lowered his body; he saw him.
+        2.0 He stepped back and moved close to the man, who stood still on the dry land; he moved his body somewhat above; he saw him.
+11. +0.25 (bench2 a 55) She was holding on to his rock with one hand.
+   old 0.83: { SOMEONE SEX(=-5) | o D+3 } { JOIN TOUCH(=+4) | i T-2 A0 } E { THING(=-5) BIG | o D+3 } PI { SOMEONE(=-5) SEX(=+5) | o } { BODY PART(=-2) GIVE(=-5) | e } "1"
+        2.0 The woman embraced the great object of a man, gripping it with one hand.
+        0.5 The women firmly joined the big thing belonging to the men, seizing it bodily, one.
+        0.0 The woman firmly attached the large object to a man's body, taking one part.
+        1.5 The woman clung to a large object belonging to a man, grabbing it just once.
+        0.5 The woman attached the big thing of another man by hand, as one.
+        0.5 The woman tightly fastened the man's large object, grabbing it once.
+   new 1.08: { SHE | o } { JOIN TOUCH(=+4) | i T-2 A0 } E { THING(=-5) BIG | o D+3 } PI { HE | o } { BODY PART(=-2) GIVE(=-5) | e } "1"
+        0.5 She firmly fixed the big object of his, and he partly grabbed number one.
+        1.5 She firmly attached the big thing of his, seizing it with one hand.
+        0.5 She attached his large object by hand — "1".
+        1.0 She firmly fastened his large object, partly gripping it, 1.
+        1.0 She firmly attached the big object to one of his limbs.
+        2.0 She touched his big inanimate object by grabbing it with one hand.
+5. +0.17 (bench2 a 33) Mr. Rosenberg suggested that they go out and find one.
+   old 1.00: { SOMEONE SEX(=+5) | o } { "Rosenberg" | a } { SAY WANT(=+2) | i T-2 } E [ { SOMEONE(=-5) | o N+3 } { MOVE INSIDE(=-4) | i T+2 } AND { GIVE(=0) SEE | i A+5 } E { "1" | a } { THING(=-5) | o D-3 } ]
+        1.0 A man named Rosenberg said that others would go outside and would have completely seen one thing.
+        1.0 A man named Rosenberg said he wanted them to go inside and to see one thing completed.
+        1.0 The Rosenberg man said they would go out and had seen one thing.
+        1.0 Mr. Rosenberg said he wanted them to leave and to have seen one thing.
+        1.0 A man, Rosenberg, said he wanted them to move outside and then fully see a single stone.
+        1.0 Rosenberg, a man, said that others will leave and will have obtained one thing.
+   new 1.17: { SOMEONE SEX(=+5) | o } { "Rosenberg" | a } { SAY WANT(=+2) | i T-2 } E [ { THEY | o } { MOVE INSIDE(=-4) | i T+2 } AND { GIVE(=0) SEE | i A+5 } E { "1" | a } { THING(=-5) | o D-3 } ]
+        1.0 A man, Rosenberg, said he wanted them to go inside and completely examine the first thing.
+        2.0 A man named Rosenberg suggested that they go inside and find one thing.
+        1.0 A man, Rosenberg, said that they will go inside and have seen one object.
+        1.0 A man named Rosenberg said he wanted them to move inside and to finish seeing one inanimate object.
+        1.0 A man named Rosenberg said he wanted them to go inside and to have seen a certain object.
+        1.0 A man named Rosenberg said he wanted them to leave and had seen a single object.
+17. +0.17 (bench1 hold 36) They made it, killed every last one of the Krauts, took the village on schedule.
+   old 1.33: { SOMEONE(=-5) | o N+3 } { CAN DO GOOD | i T-2 A+5 } ; { LIVE(=-5) DO | i T-2 A+5 } E { MANY(=+5) | a } { FIGHT(=+5) FRIEND(=-5) SOMEONE | o N+5 D+3 } PI "Germany" ; { GIVE(=-5) | i T-2 } E { PLACE LIVE PART(=+5) | o D+3 } { BIG(=-3) | a } { SAME(=+5) | e } LIKE { TIME DO TEXT | o D+3 }
+        1.5 Others could do well; all the enemies of Germany had been killed, and they seized the smaller communities just as the historical record describes.
+        1.5 They could once do good completely; they had completely killed all the enemies of Germany; and they seized the whole inhabited region, similarly small, like the historical record.
+        1.0 They were able to do good; all the enemy fighters in Germany had died; they took the smaller home area, exactly as history records.
+        1.0 They could manage well, and they had destroyed all the enemies of Germany; they seized the whole populated territory, somewhat smaller, exactly as the historical text describes.
+        2.0 They could do well, having killed all the hostile warriors of Germany, and seized the small, populated region exactly like history.
+        1.0 They could do good; having killed all of Germany's enemies, they seized a small community, exactly like history records.
+   new 1.50: { THEY | o } { CAN DO GOOD | i T-2 A+5 } ; { LIVE(=-5) DO | i T-2 A+5 } E { MANY(=+5) | a } { FIGHT(=+5) FRIEND(=-5) SOMEONE | o N+5 D+3 } PI "Germany" ; { GIVE(=-5) | i T-2 } E { PLACE LIVE PART(=+5) | o D+3 } { BIG(=-3) | a } { SAME(=+5) | e } LIKE { TIME DO TEXT | o D+3 }
+        1.0 They could do good completely; the killers, all the hostile fighters of Germany, seized the whole living territory, quite large, exactly like the history text.
+        1.5 They were able to do good. They killed all the enemy soldiers of Germany; they seized the entire smaller homeland, just as in the historical text.
+        2.0 They could do good; they killed all the enemy soldiers of "Germany"; they took over a town, rather small, exactly like in history.
+        2.0 They managed well; they killed all the enemy soldiers in Germany, and they took a small town exactly as described in a history book.
+        1.0 They could do well; they killed all of Germany's enemies and seized the whole small country, exactly as in history.
+        1.5 They could do good; they killed all the enemies in Germany; they seized the small world, just as history records.
+27. +0.17 (bench1 dev 17) So I started making some calls of my own.
+   old 1.00: { HAPPEN SIDE(=+5) | e } { SOMEONE(=+5) | o } { BEGIN(=-5) DO | i T-2 } E { SAY NEAR(=-5) | o N+1 } { SOMEONE(=+5) | e }
+        1.0 Afterwards I myself began to say a few foreign words.
+        1.0 Later, I started to say a few distant words myself.
+        1.0 In the future, I began to say a few faraway words myself.
+        1.0 Things moved forward: I started saying a few distant words, to me.
+        1.0 Soon, I began to say a few distant words by myself.
+        1.0 Afterward, I began whispering a few distant words to myself.
+   new 1.17: { HAPPEN SIDE(=+5) | e } { I | o } { BEGIN(=-5) DO | i T-2 } E { SAY NEAR(=-5) | o N+1 } { I | e }
+        1.0 Luckily, I began to whisper a few distant words myself.
+        1.0 Luckily, I started to send a few distant messages to myself.
+        1.0 Later I began to say a few words myself.
+        1.0 Suddenly I stopped and said a few distant words myself.
+        2.0 Recently I started sending a few long-distance messages myself.
+        1.0 Later, I too began to speak a few distant words.
+31. +0.17 (bench2 a 29) In combat, helping your CO make a fool of himself might mean getting yourself killed.
+   old 1.00: LA [ { FIGHT(=+5) | o } { HAPPEN | i } ] [ { SOMEONE(=+3) | o } { DO FRIEND(=+4) | i } E { SOMEONE RULE(=+4) FIGHT(=+5) | o D+3 } PI { SOMEONE(=+3) | o } [ { SOMEONE(=-2) SEX(=+5) | o } { KNOW(=-5) DO | i } ] ] { HAPPEN | i M-3 } E [ { SOMEONE(=+3) | o } { LIVE(=-5) | i V-4 } ]
+        0.5 Should war break out, you might befriend your military leaders and a foolish man, and it might not happen that you are killed.
+        1.5 When war breaks out, if you act kindly toward your military leaders and a young man acts foolishly, you may well be killed.
+        1.0 If war happens, you befriend the military among you, where a foolish man acts; it may well not happen, and you may be killed.
+        1.0 When war breaks out, you kindly treat your military leaders, among whom is a foolish man, and it may not come about that you are killed.
+        1.0 When war happens, you act kindly toward your commander, a man who knows nothing, and it may happen that you are killed.
+        1.0 If war breaks out, you kindly serve your military authorities, which a foolish man controls, and you may be killed.
+   new 1.17: LA [ { FIGHT(=+5) | o } { HAPPEN | i } ] [ { YOU | o } { DO FRIEND(=+4) | i } E { SOMEONE RULE(=+4) FIGHT(=+5) | o D+3 } PI { YOU | o } [ { HE | o } { KNOW(=-5) DO | i } ] ] { HAPPEN | i M-3 } E [ { YOU | o } { LIVE(=-5) | i V-4 } ]
+        1.0 When war breaks out and you act kindly toward your authority soldiers, whom he does not know, you may be killed.
+        1.0 When war breaks out, if you befriend the military leaders of your side, whom he does not understand, it may happen that you are killed.
+        2.0 If war breaks out, being friendly to your army, which he commands foolishly, may get you killed.
+        1.0 If war breaks out, and you act kindly toward the authority of your war, though he does not know it, it may not happen, and you will be killed.
+        1.0 If war breaks out, and you are kind to your military people, whom he does not know, something may happen to you, and you will be killed.
+        1.0 If war breaks out, you should kindly treat your military leaders, who do not know what to do; it may happen that you are killed.
+43. +0.17 (bench2 a 56) They want a letter from me on his motives, interests and leadership.
+   old 1.00: { SOMEONE(=-5) | o N+3 } { WANT | i } E { TEXT NEAR(=-5) GIVE | o D-3 } [ { SOMEONE(=+5) | o } { TEXT | i T+2 } E { SOMEONE(=-5) SEX(=+5) | a } { WANT HAPPEN | o agent N+3 } AND { WANT KNOW | o N+3 } AND { RULE SIDE(=+5) | o quality } ]
+        1.0 They want a letter sent abroad; I will write to the masculine hopefuls, the curious seekers, and the leaders of progress.
+        1.0 They want the distant message, and I will write to men about the causes of desire, the desire for knowledge, and the progress of the law.
+        1.0 They wanted a foreign letter; I will write it to the men who hope for events, who seek knowledge, and to the leadership.
+        1.0 They want a document about distant donation; I will write it for male others: those who want events, those who want to know, and the front-line leadership.
+        1.0 They want a remote text that I will write to a man: an instigator, a curious person, and a progressive.
+        1.0 Others want a letter; I will write to male initiators, seekers of knowledge, and leaders.
+   new 1.17: { THEY | o } { WANT | i } E { TEXT NEAR(=-5) GIVE | o D-3 } [ { I | o } { TEXT | i T+2 } E { HE | a } { WANT HAPPEN | o agent N+3 } AND { WANT KNOW | o N+3 } AND { RULE SIDE(=+5) | o quality } ]
+        1.0 They want a letter from abroad; I will write to him, who is eager for events and knowledge and possesses leadership.
+        1.0 They want a distant letter. I will write to his hopeful supporters, his curious people, and his official standing.
+        1.0 They want a letter from abroad; I will write to his followers who desire events, who desire knowledge, and to the progressive authority.
+        2.0 They want the distant letter given; I will write to him about the causes of events, his desires for knowledge, and his forward-looking authority.
+        1.0 They want the letter from abroad; I will write to people who want events, to people who want knowledge, and to people who want to lead.
+        1.0 They want a distant text; I will write it, and he is the instigator of desires, a curious seeker, and a forward-looking leader.
+65. +0.17 (bench1 dev 52) He knew now what he was up against.
+   old 1.00: { SOMEONE(=-5) SEX(=+5) | o } { TIME(=0) | e } { KNOW(=+5) | i T-2 } E [ { SOMEONE(=-5) SEX(=+5) | o } { FIGHT | i T-2 A0 } E { CAN(=-3) THING | o D+3 } ]
+        1.0 A man now knew that another man had fought the difficult thing.
+        1.0 Men knew it then, and they fought the difficult thing.
+        1.0 The man now knew that a man had fought the hard thing.
+        1.0 Now a man knew that another man had fought the difficult task.
+        1.0 He now informed that another man fought the difficult thing.
+        1.0 He now tells people that he struggled with the difficult thing.
+   new 1.17: { HE | o } { TIME(=0) | e } { KNOW(=+5) | i T-2 } E [ { HE | o } { FIGHT | i T-2 A0 } E { CAN(=-3) THING | o D+3 } ]
+        1.0 He now knows: he fought and did the difficult thing.
+        1.0 He now knew that he had fought the hard thing.
+        2.0 He now knew that he had fought the difficult thing.
+        1.0 At that time he knew well that he had fought the difficult thing.
+        1.0 He now informed them that he had fought the difficult thing.
+        1.0 He then informed them that he had fought the hard thing.
+8. +0.17 (bench1 hold 31) As a nation we can successfully pursue these objectives only from a position of broadly based strength.
+   old 0.25: LA [ { SOMEONE(=+5) | o N+3 } { TOUCH(=+4) CAN | i M-5 } { MANY(=+4) DO | e } ] { SOMEONE(=+5) PART(=+5) LAND | o D+3 } { CAN | e } { DO GOOD | i M-5 } E { SAME(=+5) | a } { WANT THINK(=+5) | o result N+3 }
+        0.5 If we can hardly do much, our land can scarcely do well, so we must reach the same decisions.
+        0.0 When we cannot easily touch, many do; the whole world cannot do good, and is the same as the ideas we want.
+        0.0 When we often cannot cope, our whole country cannot make the same decisions.
+        0.5 If we struggle to manage many tasks, the whole nation may not do well, and it wants the same aspirations.
+        0.0 When we often cannot do it, our country cannot possibly make the same decisions good.
+        0.5 If we often cannot be firm, the whole nation may be unable to reach identical decisions.
+   new 0.42: LA [ { WE | o } { TOUCH(=+4) CAN | i M-5 } { MANY(=+4) DO | e } ] { SOMEONE(=+5) PART(=+5) LAND | o D+3 } { CAN | e } { DO GOOD | i M-5 } E { SAME(=+5) | a } { WANT THINK(=+5) | o result N+3 }
+        0.5 If it is not hard for us to do most of it, the whole nation still may not do well toward the same goals.
+        0.0 If we are unable to do much, the whole nation cannot do well; they are exactly the same as the strongest desires.
+        1.0 If we can hardly do much, our country cannot make the same good decisions.
+        0.0 If we can hardly touch it often, the people of the whole country cannot manage well with the same decisions.
+        1.0 When we often find it hard to act, our country can easily fail to reach the same decisions.
+        0.0 When we are unable to touch in many ways, all of humanity cannot do good, identically, and wishes the decisions.
+9. +0.17 (bench1 dev 13) And to an industry that prides itself on authenticity, he urged greater realism.
+   old 0.75: { SEX(=+5) SOMEONE | o } { SAY WANT | i T-2 } E { KNOW HAPPEN SAME(=+5) | o quality C+3 } FOR { VALUE DO PART(=+5) | o D-3 } [ { WANT SAY GOOD | i } E { SAME(=+5) BEGIN(=-5) | o quality D+3 } ]
+        1.0 A man said he wanted greater certainty for a precious whole deed, and wanted to speak well of the original sameness.
+        1.0 A man said he wanted more certain knowledge of what happened, for the sake of a precious whole action; he wanted to speak well, just as at the start.
+        0.5 A man said he wanted more certainty for a valuable deed, namely to speak well of the beginning.
+        1.0 A man said he wanted greater knowledge of identical events for a valuable part of the work; he wanted to speak well of the same beginning.
+        0.0 A man said he wanted a greater sameness of understanding, for a collective effort, to speak well from the very same beginning.
+        1.0 A man said he wanted more knowledge of the same events for an essential part, wishing to speak well of the same beginning.
+   new 0.92: { HE | o } { SAY WANT | i T-2 } E { KNOW HAPPEN SAME(=+5) | o quality C+3 } FOR { VALUE DO PART(=+5) | o D-3 } [ { WANT SAY GOOD | i } E { SAME(=+5) BEGIN(=-5) | o quality D+3 } ]
+        0.5 He said he wanted more knowledge of identical events, for the valuable making of a whole, wanting to speak well of the very same beginning.
+        1.0 He said he wanted greater certainty about events, for an important complete effort; he wanted to speak well of the same beginning.
+        1.0 He said he wanted more knowledge of what happens for the valuable whole task, and wanted to speak well of the same beginning.
+        1.0 He said he wanted the most exact knowledge of what happened, for a valuable deed; he wanted to speak well of its precise beginning.
+        1.0 He said he wanted greater certainty for an important matter, wanting to speak well of the perfect beginning.
+        1.0 He said he wanted the highest quality of knowing events, for a valuable, complete deed, and wanted to speak well of the identical origin.
+35. +0.17 (bench2 a 49) He let go of the shirt, and Jess slumped to the floor.
+   old 0.75: { SOMEONE(=-5) SEX(=+5) | o } { BEGIN(=+5) TOUCH JOIN | i T-2 } E { LONG(=-5) BODY ABOVE | o D+3 } ; "Jess" { MOVE ABOVE(=-5) LIVE(=-2) | i T-2 } { LAND(=+5) PLACE ABOVE(=-5) | e D+3 }
+        1.0 Another man finished attaching the upper garment; Jess lay down on the hard ground below.
+        1.0 The men began to put on the tops; Jess lay down to sleep on the ground.
+        0.0 The man finally firmly attached the overhead cable; Jess stayed still a little, below on the dry ground.
+        1.0 That man finally fastened the cloth above; Jess lay down to sleep on the ground below.
+        1.0 Another man ended the contact of the upper garment, and Jess went down to sleep on the lower ground.
+        0.5 The man finished putting on the upper garment, and Jess lay down to sleep downstairs.
+   new 0.92: { HE | o } { BEGIN(=+5) TOUCH JOIN | i T-2 } E { LONG(=-5) BODY ABOVE | o D+3 } ; "Jess" { MOVE ABOVE(=-5) LIVE(=-2) | i T-2 } { LAND(=+5) PLACE ABOVE(=-5) | e D+3 }
+        1.0 He began to put on the upper garment; Jess fell asleep down on the solid ground.
+        1.0 He began firmly attaching the top garment; Jess lay down to sleep on the hard floor below.
+        1.0 He finished attaching the top fabric; Jess fell asleep downstairs.
+        1.0 He finished touching and joining the upper clothes; Jess sank down, half-asleep, to the dry ground below.
+        0.5 He began to join the upper threads; Jess lay down to sleep on the ground.
+        1.0 He began to attach the upper gloves; Jess went down, half asleep, to the dry ground below.
+45. +0.17 (bench1 hold 32) There were times that he worked with both lyricists simultaneously.
+   old 0.92: { TIME MANY(=-1) | e } { SOMEONE(=-5) SEX(=+5) | o } { DO ART | i T-2 } { JOIN(=+5) | e } E { "2" | a } { TEXT | o agent N+3 D+3 } FOR { SAY ART(=+5) | o N+3 } { TIME SAME(=+5) | e }
+        0.5 Rarely did a certain man also do the work of two writers of literature, always.
+        1.0 Men rarely created art together, and two of the writers did so for the orators at the same time.
+        1.0 Seldom did a man create art, and he also added second writers for literature at the same time.
+        1.5 Rarely did a man make art together with the two writers, for the artistic statements, at the same time.
+        0.5 Rarely, another man also built something for two writers, for speeches about art, at the same time.
+        1.0 He rarely also created two literary works for writers at the same time.
+   new 1.08: { TIME MANY(=-1) | e } { HE | o } { DO ART | i T-2 } { JOIN(=+5) | e } E { "2" | a } { TEXT | o agent N+3 D+3 } FOR { SAY ART(=+5) | o N+3 } { TIME SAME(=+5) | e }
+        0.5 He seldom made art; he fully joined the second group of writers who speak about art, always.
+        2.0 Occasionally he worked on art together with the two writers, for the artistic speakers, at the same time.
+        1.0 Recently he made art, and he also wrote, as the second writer, for speakers of art, at the same time.
+        1.0 He rarely practiced art together with the second writers, for the arts speakers, always at the same time.
+        1.0 He rarely made art; at the same time he also wrote for two authors, for performers of art.
+        1.0 He rarely made art; he also worked with two writers on eloquent speeches at the same time.
+14. +0.17 (bench1 hold 20) Then, after emasculation, he was eased up for a couple of weeks.
+   old 0.58: { SIDE(=+5) TIME | e } LA [ { SOMEONE SEX(=+5) | o } { SEX(=+5) BODY JOIN(=-5) | i V-4 T-2 R-3 } ] { SOMEONE SEX(=+5) | o } { GIVE | i V-4 T-2 } E { CAN(=+5) | a } { DO | o N+3 } { "14" | a } { TIME LIVE(=-2) | o N+3 }
+        1.0 Later, when his body had been separated from him, he was given fourteen years of easy tasks.
+        0.0 Later, once a man had been separated, he was given full capacity for deeds: fourteen past years.
+        1.5 In the future, once the man had been castrated, he was given easy tasks for fourteen years.
+        0.5 Later, when a man had been removed earlier, he was given great abilities for fourteen years.
+        0.5 Later, after a man had been killed, he was given easy work for fourteen years.
+        0.0 Later, if he had been altered beforehand, he was given the ability to do fourteen things over many years of dormancy.
+   new 0.75: { SIDE(=+5) TIME | e } LA [ { HE | o } { SEX(=+5) BODY JOIN(=-5) | i V-4 T-2 R-3 } ] { HE | o } { GIVE | i V-4 T-2 } E { CAN(=+5) | a } { DO | o N+3 } { "14" | a } { TIME LIVE(=-2) | o N+3 }
+        1.0 Later, when he had been divided as a man, he was given easy tasks at the age of fourteen.
+        0.5 Afterward, after he had been separated as a male body, he was granted many easy tasks, fourteen years' worth of life.
+        1.0 Later, after he had been cut off from men, he was given easy tasks at fourteen years of age.
+        1.0 Later, when a man had been separated from his body, he was granted fourteen easy tasks of living.
+        0.0 Later, if he had been separated as a male, he was given the power to do many things, at fourteen years of age.
+        1.0 In the future, when he had been separated as a man in body, he was given easy deeds: fourteen short lifetimes.
+70. +0.17 (bench1 dev 60) He must have thought I was a tourist.
+   old 2.00: { SOMEONE(=-5) SEX(=+5) | o } { THINK | i T-2 M+4 } E [ { SOMEONE(=+5) | o } { SAME(=+5) | i T-2 } { NEAR(=-5) MOVE SEE | o agent D-3 } ]
+        2.0 He certainly thought that I was the same as a distant traveler-observer.
+        2.0 A man certainly thought that I was identical to a distant observer.
+        2.0 He certainly thought I was just like a distant observer.
+        2.0 He certainly thought I was exactly like a distant observer.
+        2.0 He certainly thought I was the same as a distant observer.
+        2.0 He surely thought I was just the same as an observer who had travelled far.
+   new 2.17: { HE | o } { THINK | i T-2 M+4 } E [ { I | o } { SAME(=+5) | i T-2 } { NEAR(=-5) MOVE SEE | o agent D-3 } ]
+        2.0 He probably thought I was the very traveling observer.
+        2.5 He certainly thought I was exactly the same as a far-travelling observer.
+        2.0 He certainly thought I was the same as a distant traveler.
+        2.0 He is certain that I was exactly like a traveling observer.
+        2.5 He certainly thought that I was exactly like a distant observer.
+        2.0 He certainly thinks I am the same as a traveler far away.
+3. +0.08 (bench1 dev 29) He felt nothing further need be said about the servant girl.
+   old 0.75: { SOMEONE(=-5) SEX(=+5) | o } { THINK | i T-2 } [ { MANY(=+3) | a C+3 } { SAY | o } PI { DO PLACE LIVE | o agent D+3 } { SEX(=-5) BIG(=-2) | a } { VALUE(=+4) | i M-5 } ]
+        1.0 A man thought the more numerous words of the resident, of a smaller woman, were not valued.
+        0.5 They thought that the many speeches of the local resident, a small woman, would certainly not be worth much.
+        1.0 A man thought that more words spoken by the housekeeper about a small woman were not worthwhile.
+        0.0 A man thought that many more of the residents' words were something the young women did not value.
+        1.0 He thought that the residents' more numerous remarks about the young woman did not matter.
+        1.0 He thought that more statements of the housewife, a grown woman, were not valued.
+   new 0.83: { HE | o } { THINK | i T-2 } [ { MANY(=+3) | a C+3 } { SAY | o } PI { DO PLACE LIVE | o agent D+3 } { SEX(=-5) BIG(=-2) | a } { VALUE(=+4) | i M-5 } ]
+        1.0 He thought that the more numerous remarks of the housewives, the smaller women, were not valuable.
+        1.0 He thought that the many words of the adult female homemaker were not valuable.
+        1.0 He thought that the statements of the housewife, a rather large woman, did not matter.
+        1.0 He thought that more remarks about the adult women who live there were not worth much.
+        0.0 He thought that the words of the residents, and more of the women's words, were not valued.
+        1.0 He thought that the many remarks of the local inhabitants, and of the young women, were not important.
+39. +0.08 (bench1 dev 50) They tracked mud on the oaken floor, on the carpet.
+   old 0.33: { SOMEONE(=-5) | o N+3 } { CHANGE GOOD(=-3) | i T-2 } E { ABOVE(=-5) LONG(=+5) TOUCH(=+4) | o D+3 } AND { ABOVE(=-5) LONG(=-5) | o D+3 } ; { LAND GRAIN(=-2) | o } PI { BODY ABOVE(=-5) | o N+3 } PI { SOMEONE(=-5) | o N+3 } { JOIN(=+5) | i T-2 } E { THING(=-5) | o N+3 D+3 }
+        0.5 Others deteriorated: the lower hard beam and the lower cloth; the dust of others' lower bodies was joined to the inanimate things.
+        0.0 They made worse the lower hard beams and the lower cloth; a small piece of land of their lower bodies joined the stones.
+        0.0 They damaged the hard overhead beam and the low cord; sand in the bodies below them added the objects.
+        1.0 They damaged the lower hard beam and the lower thread; some soil from their lower bodies attached itself to the things.
+        0.0 They became worse with the rigid lower beam and the lower thread, while water from the lower bodies of others added the inanimate things.
+        0.5 They worsened the hard lower beam and the lower thread, and attached the dust of the lower bodies of others to the things.
+   new 0.42: { THEY | o } { CHANGE GOOD(=-3) | i T-2 } E { ABOVE(=-5) LONG(=+5) TOUCH(=+4) | o D+3 } AND { ABOVE(=-5) LONG(=-5) | o D+3 } ; { LAND GRAIN(=-2) | o } PI { BODY ABOVE(=-5) | o N+3 } PI { THEY | o } { JOIN(=+5) | i T-2 } E { THING(=-5) | o N+3 D+3 }
+        0.5 They spoiled the hard wooden beams below and the lower cloth; some parts of the land from the lower bodies they joined to the stones.
+        0.5 They badly damaged the lower hard beam and the lower cloth; they attached stones to the soil beneath them.
+        0.5 They worsened the lower hard beams and the lower fabrics; the dust of the lower bodies that they had attached to the objects.
+        0.5 They made things worse by changing the hard lower garments and the low cloth; then they joined the inanimate objects from the lower dusty ground.
+        0.0 They got worse: they went down the hard beam and the low rope, a bit of soil from the bodies below, and they added the inanimate objects.
+        0.5 They spoiled the lower timbers and the lower fabrics, and added a patch of ground among their corpses to the lifeless things.
+63. +0.08 (bench2 a 44) The name fell with lazy affectionate remembrance from her lips.
+   old 1.00: { SOMEONE SEX(=-5) | o D+3 } { SAY | i T-2 } E { SAY | o result D+3 } FOR { KNOW SOMEONE | o } { MOVE(=-3) FEEL(=-4) | e } { FRIEND(=+4) WANT | e } { KNOW TIME(=-3) | e }
+        1.0 The woman spoke her statement for someone's knowledge, slowly and kindly, as she knew the past.
+        0.5 The women gave a speech for the public, calmly and kindly, as is known from history.
+        1.0 The woman calmly and kindly made her statement to the scholar of old.
+        1.0 The woman said a statement for someone knowledgeable, calmly and kindly, with knowledge of the past.
+        1.5 The woman said the statement to an acquaintance slowly, calmly, warmly, and from memory.
+        1.0 The woman once said a statement, calmly and affectionately, to an acquaintance.
+   new 1.08: { SHE | o } { SAY | i T-2 } E { SAY | o result D+3 } FOR { KNOW SOMEONE | o } { MOVE(=-3) FEEL(=-4) | e } { FRIEND(=+4) WANT | e } { KNOW TIME(=-3) | e }
+        1.0 She said a statement for acquaintances: calmly, warmly, and eagerly, as she recently came to know.
+        2.0 She said the statement to someone she knows, slowly and calmly, kindly and remembering the past.
+        1.0 She said the statement for an informed person, quietly and kindly, as was known before.
+        0.5 She said the statement for someone's knowledge, moving calmly, wanting kindly, and knowing briefly.
+        1.0 She said the statement to an informed person, calmly and kindly, as is known from before.
+        1.0 She made the statement to the people who knew, calmly and kindly, as they had known before.
+77. +0.08 (bench1 dev 10) Jesus not only taught forgiveness, He gave us an example of it on the cross.
+   old 1.25: "Jesus" { KNOW(=+5) | i T-2 } E { GIVE FRIEND CARE(=-5) | o quality } ; { SEX(=+5) SOMEONE | o D+3 } { JOIN | e } { GIVE FRIEND CARE(=-5) | i T-2 } E { FRIEND(=-5) | o N+3 D+3 } { LONG(=+5) LIVE(=-5) | e } ; { THING(=-5) | o D+3 } { SAME(=+5) | i T-2 } E { KNOW(=+5) SEE | o tool D-3 } FOR { SOMEONE(=+5) | o N+3 }
+        2.0 Jesus taught forgiveness; the man also forgave the enemies forever; the object was the same, a lesson for us.
+        1.0 Jesus knew forgiveness; the man, together with others, forgave his enemies forever; the stone was the same as a lens for us.
+        1.0 Jesus taught generosity; the man together gave carelessly to his enemies for a long time; the object was identical to a teaching tool for us.
+        1.0 Jesus knew careless generosity; the man together with the long-dead enemies gave; the inanimate thing was identical to an instrument of knowledge for us.
+        1.0 Jesus taught reckless generosity, and the man, together, gave with careless kindness to the enemies long dead, and the thing is the same, a teaching aid for us.
+        1.5 Jesus taught careless kindness; the man also gave carelessly to enemies, forever; the same thing was a teaching aid for us.
+   new 1.33: "Jesus" { KNOW(=+5) | i T-2 } E { GIVE FRIEND CARE(=-5) | o quality } ; { HE | o } { JOIN | e } { GIVE FRIEND CARE(=-5) | i T-2 } E { FRIEND(=-5) | o N+3 D+3 } { LONG(=+5) LIVE(=-5) | e } ; { THING(=-5) | o D+3 } { SAME(=+5) | i T-2 } E { KNOW(=+5) SEE | o tool D-3 } FOR { WE | o }
+        1.5 Jesus taught charity; he fully showed mercy toward enemies in the long past; the creatures were just like a lesson for us.
+        1.0 Jesus knew well the quality of generous kindness; he, together with them, forgave his enemies for a long time; the thing was for us a tool of knowledge and sight.
+        1.0 Jesus knew the quality of careless charity; he also gave careless charity to enemies, permanently; that thing was exactly the tool of insight for us.
+        1.0 Jesus knew well the careless quality of giving friendship; he also joined in giving careless friendship to enemies for a long time; and the inanimate thing was exactly a tool of knowledge for us.
+        2.0 Jesus taught mercy; he also forgave his enemies forever; the same thing served as a teaching tool for us.
+        1.5 Jesus taught the virtue of generosity; he also gave charity to his enemies forever; inanimate things were the same as a teaching tool for us.
+30. +0.08 (bench1 dev 45) His mother was nudging him, but he was still falling.
+   old 1.00: { SEX(=-5) LIVE GIVE(=+5) | o agent D+3 } PI { SOMEONE(=-5) SEX(=+5) | o } { MOVE TOUCH(=-2) | i T-2 A0 } E { SOMEONE(=-5) SEX(=+5) | o } ; { SAME(=-5) | e } { SOMEONE(=-5) SEX(=+5) | o } { CHANGE(=-5) | e } { MOVE ABOVE(=-5) CARE(=-5) | i T-2 A0 }
+        1.0 The mother touched him gently, but differently, he quietly changed and moved down carelessly.
+        1.0 The mother of a man gently moved and touched him; differently, a man stayed unchanged, moving down carelessly.
+        1.0 His mother gently moved him; he, unchanged, dropped carelessly.
+        1.0 His mother moved gently toward him, while he, differently, stayed unchanged and fell carelessly.
+        1.0 The mother of him gently moved him; on the other hand, he, unchanged, carelessly moved down.
+        1.0 His mother gently moved him; he, unchanged in a different way, carelessly moved down.
+   new 1.08: { SEX(=-5) LIVE GIVE(=+5) | o agent D+3 } PI { HE | o } { MOVE TOUCH(=-2) | i T-2 A0 } E { HE | o } ; { SAME(=-5) | e } { HE | o } { CHANGE(=-5) | e } { MOVE ABOVE(=-5) CARE(=-5) | i T-2 A0 }
+        1.0 His mother touched him gently, but he stayed put and carelessly fell down.
+        1.0 His mother gently moved toward him; in contrast, he changed and carelessly moved downward.
+        1.5 His mother gently touched him; otherwise he did not change, and he carelessly fell down.
+        1.0 His mother gently touched him; otherwise he did not change, and carelessly went down.
+        1.0 His mother moved gently toward him; otherwise he did not change and fell down carelessly.
+        1.0 The mother of him gently moved toward him; likewise he stayed put, moving carefully above.
+62. +0.08 (bench2 a 45) It was a relief to shift in his mind to technical problems.
+   old 1.50: [ { SOMEONE(=-5) SEX(=+5) | o } { CHANGE BEGIN(=-5) THINK | i } E { ART(=-5) | a } { CAN(=-3) HAPPEN | o N+3 } ] { SAME(=+5) | i T-2 } { FEEL(=-5) GOOD | o D-3 }
+        1.0 When he began to think about technical difficulties, he was still a calm, good man.
+        1.5 A man who began to think technically about difficult events remained the same, feeling calm and well.
+        2.0 He began to rethink difficult technical matters, yet he stayed exactly the same, feeling calm and good.
+        2.0 He changed how he thought about difficult technical events, yet remained exactly the same, with a serene sense of well-being.
+        1.0 He, who began thinking of difficult scientific events, remained the same, with a calm, good feeling.
+        1.5 He began to think about technical difficulties, and he remained a calm person.
+   new 1.58: [ { HE | o } { CHANGE BEGIN(=-5) THINK | i } E { ART(=-5) | a } { CAN(=-3) HAPPEN | o N+3 } ] { SAME(=+5) | i T-2 } { FEEL(=-5) GOOD | o D-3 }
+        1.0 As he revised his first idea of hard technical problems, the same calm feeling remained.
+        2.0 When he began to think about difficult technical events, it was the same: a calm, good feeling.
+        1.5 When he began to think technically about hard events, he remained the same, with a calm, good feeling.
+        2.0 He began to consider technical difficulties, and it remained the same: a kind of calm well-being.
+        1.0 He began to rethink difficult technical issues; he remained in a calm state of mind.
+        2.0 He began changing his thoughts toward difficult technical events; the same happened, and he felt a calm sense of good.
+76. +0.08 (bench1 dev 54) Greg went up tight against the ceiling and led them back to their pass to home.
+   old 1.17: "Greg" { MOVE ABOVE(=+5) | i T-2 } ; "Greg" { NEAR(=+5) | i T-2 I+5 } E { ABOVE(=+5) LONG(=+5) | o D+3 } ; "Greg" { MOVE RULE | i T-2 } E { SOMEONE(=-5) | o N+3 } { SIDE(=-5) | e } ; { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=+5) | i T-2 } E { PLACE MOVE | o D+3 } FOR { PLACE LIVE | o }
+        1.0 Greg rose and came very close to the high beam; Greg moved by rule toward others, backward, and others came near the place of movement, a place to live.
+        1.0 Greg rose; Greg approached intensely and reached the tall beam. Greg officially moved; they moved backward and moved close to the transit point for a home.
+        2.0 Greg rose; Greg came very close to the beam; Greg led them backwards; they moved toward the station for a home.
+        1.0 Greg rose, stood very near the tall beam, led them back, and they came close to a station meant for housing.
+        1.0 Greg went up; Greg, very close, reached the tall mast; Greg officially sent them back; they moved close to the station, for a home.
+        1.0 Greg rose, then drew very near the tall wooden beam, then officially went back, while they moved toward the transit point for a residence.
+   new 1.25: "Greg" { MOVE ABOVE(=+5) | i T-2 } ; "Greg" { NEAR(=+5) | i T-2 I+5 } E { ABOVE(=+5) LONG(=+5) | o D+3 } ; "Greg" { MOVE RULE | i T-2 } E { THEY | o } { SIDE(=-5) | e } ; { THEY | o } { MOVE NEAR(=+5) | i T-2 } E { PLACE MOVE | o D+3 } FOR { PLACE LIVE | o }
+        1.0 Greg went up, came right up to the high beam, and sent them back, and they came close to the station in search of a house.
+        1.5 Greg rose; Greg approached the upper beam; Greg acted officially and pushed them backward; they drew near the station for a home.
+        1.5 Greg went up; Greg came very close to the upper plank; Greg officially sent them back; they came near the station, which served as a home.
+        1.5 Greg rose up; Greg drew very close to the tall beam; Greg took the lead and sent them back; they came to a station for a home.
+        1.0 Greg rose up. Greg approached the ceiling beam completely. Greg obeyed them and turned back; they approached the station meant for living.
+        1.0 "Greg" rises; "Greg" comes right up to the topmost beam; "Greg" moves to rule, and they step back; they move close to the place, a living place.
+1. +0.00 (bench1 dev 3) The juror said the masked men had advised him to be lenient.
+   old 0.83: { RULE(=+5) THINK PART(=-2) | o agent D+3 } { SAY | i T-2 } [ { SEX(=+5) SOMEONE | o N+3 D+3 } [ { JOIN | i } E { LONG(=-5) BODY SIDE(=+5) | o N+3 } ] { SAY THINK | i T-2 R-3 } E { SEX(=+5) SOMEONE | o D+3 } [ { TOUCH(=-5) THINK(=+5) | i } ] ]
+        1.0 The minister said that the men who joined the front garments had earlier said and thought that the man had gently decided.
+        0.5 The legislator said that the men, who had joined the front-facing ranks, had told the man, who made a gentle decision.
+        0.5 The judge said the men, joining the forward fabrics, had said earlier that the man decided gently.
+        1.0 The legal expert said that the men joined the front cords; earlier he had said the man would decide gently.
+        1.5 The judge said that the men who link arms had earlier told the man to go gently.
+        0.5 The legislator said that men who wear front clothing had previously said that the man decided to touch gently.
+   new 0.83: { RULE(=+5) THINK PART(=-2) | o agent D+3 } { SAY | i T-2 } [ { SEX(=+5) SOMEONE | o N+3 D+3 } [ { JOIN | i } E { LONG(=-5) BODY SIDE(=+5) | o N+3 } ] { SAY THINK | i T-2 R-3 } E { HE | o } [ { TOUCH(=-5) THINK(=+5) | i } ] ]
+        1.0 The chief advisor said that the men had joined the front garments, and earlier had told him to decide softly.
+        0.5 The official decision-maker said that the men who attached the front garments had earlier said he decided gently.
+        1.0 The judge said that the men, who joined the front fabric panels, had said that he gently decided.
+        1.0 An official said that a man who had joined them had earlier decided to be gentle with him.
+        1.0 The judge said that the men who joined the cloth had said earlier that he would decide gently.
+        0.5 The leading thinker said that the men joined the front pieces; earlier, he had said that he decided gently.
+15. +0.00 (bench1 hold 10) Soon they will begin to hunt down the traitors they are assured are in our midst.
+   old 1.08: { TIME(=+1) | e } { SOMEONE(=-5) | o N+3 } { BEGIN(=-5) | i T+2 } E [ { SEE MOVE GIVE(=-5) | i } E { SOMEONE FRIEND(=-5) RULE(=-5) | o N+3 D+3 } [ { SOMEONE(=-5) | o N+3 } { SAY KNOW(=+5) | i V-4 M+4 } E [ { SOMEONE FRIEND(=-5) | o N+3 D+3 } { INSIDE(=+5) | i } E { SOMEONE(=+5) | o N+3 } ] ] ]
+        1.0 Soon others will begin to see, move, and seize the hostile rulers; others will certainly be informed, and the enemies will enter among us.
+        1.5 Soon others will begin to see the thieves, the lawless enemies, and they will surely be told that the enemies are inside us.
+        1.0 Soon they will begin to watch, move, and seize the hostile rulers, who are certainly told that the enemies enter us.
+        1.0 Soon they will start to see, move, and seize the hostile informal people, who are certainly known to speak; the hostile people enter us.
+        1.0 Soon others will begin to see, move and seize the lawless enemies, and others are certainly told that the enemies enter us.
+        1.0 Soon they will begin to see, move, and seize the hostile authorities, who are certainly told to enter us.
+   new 1.08: { TIME(=+1) | e } { THEY | o } { BEGIN(=-5) | i T+2 } E [ { SEE MOVE GIVE(=-5) | i } E { SOMEONE FRIEND(=-5) RULE(=-5) | o N+3 D+3 } [ { THEY | o } { SAY KNOW(=+5) | i V-4 M+4 } E [ { SOMEONE FRIEND(=-5) | o N+3 D+3 } { INSIDE(=+5) | i } E { WE | o } ] ] ]
+        1.0 Soon they will begin to seize the hostile, lawless people, and it will certainly be said that the enemies are inside us.
+        1.0 Soon they will begin to watch and seize the hostile, unofficial people, who are said to know for certain that those enemies are inside us.
+        1.5 Soon they will start to watch and seize the enemies of the authority; it is certainly said that the enemies are inside us.
+        1.0 Soon they will begin to see, move, and seize the hostile, lawless enemies, who are certainly said to be known as the ones who come inside us.
+        1.0 Soon they will start to see the criminals seized; it is certainly reported that enemies are inside us.
+        1.0 Soon they will begin to watch the enemy rulers being seized, as it is certainly reported that enemies have entered us.
+21. +0.00 (bench1 hold 55) She was blonde, and young, and nice and round in a tight white dress.
+   old 0.92: { LONG(=-5) BODY ABOVE(=+5) | o N+3 D+3 } PI { SOMEONE SEX(=-5) | o } { SEE SAME(=+5) | i T-2 } E "Au" ; { SOMEONE SEX(=-5) | o } { LIVE TIME BIG(=-3) | i T-2 } AND { GOOD(=+3) } AND { BODY BIG(=+2) GOOD(=+3) } ; { SOMEONE SEX(=-5) | o } { BODY JOIN | i T-2 A+0 } E { LONG(=-5) BODY SEX(=-5) | o tool D-3 } LIKE { HEAT(=-4) GRAIN(=0) | o } ; { LONG(=-5) BODY | o tool D+3 } { NEAR(=+5) BODY | i T-2 }
+        1.5 The tops of women looked like gold; women of old lived, were good, and were well built; a woman put on a dress like snow, and the cloth was close to the body.
+        1.0 The women's blouses looked exactly like gold; the women once lived small, good and healthy lives, wearing a cold-looking, snow-like garment that was worn close to the body.
+        0.5 The overhead cables of the men saw the same gold; the man once lived small, good, and well-built; he joined a cold, female thread-tool, and the cord-tool came near the body.
+        0.5 The upper cords of a woman saw gold; a woman lived briefly, as a good and fairly large person; a woman joined a female cord-like tool resembling cold powder; and the cord tool came near the body.
+        0.5 The upper garments of a woman looked the same as gold, a woman lived briefly but healthy and well, and a woman sewed with a needle like snow, which came close to the body.
+        1.5 The upper garments of a woman resembled gold; a woman lived briefly, well, with a big healthy body; a woman wore a dress like snow; the garment clung close.
+   new 0.92: { LONG(=-5) BODY ABOVE(=+5) | o N+3 D+3 } PI { SHE | o } { SEE SAME(=+5) | i T-2 } E "Au" ; { SHE | o } { LIVE TIME BIG(=-3) | i T-2 } AND { GOOD(=+3) } AND { BODY BIG(=+2) GOOD(=+3) } ; { SHE | o } { BODY JOIN | i T-2 A+0 } E { LONG(=-5) BODY SEX(=-5) | o tool D-3 } LIKE { HEAT(=-4) GRAIN(=0) | o } ; { LONG(=-5) BODY | o tool D+3 } { NEAR(=+5) BODY | i T-2 }
+        1.0 Her upper garments looked exactly like gold; she had once lived modestly, good and well-built; she put on a bra as white as snow, and the garment lay close to her body.
+        0.5 She clearly saw gold in her upper garments. She lived a short time ago, was good, and had a good, fairly large body. She fastened a sewing tool that looked like cold ice; the thread tool came close to her body.
+        1.0 The upper fabrics of hers matched "Au"; she had a short life and was good, and her body was fairly large and good; she attached the female cloth like frost; the cloth came close to the body.
+        1.0 She tried on her shirts, lived briefly, was healthy and well, and dressed in a white dress like snow, and the cloth came close.
+        1.0 Her upper garments matched "Au"; she lived briefly, was good, and her body was large and fine; she sewed with a needle like ice; the thread came near.
+        1.0 His arms looked the same as gold; she was once small, good, and well built; she put on gloves like snow; the gloves hugged her body.
+33. +0.00 (bench2 a 35) Each failed catastrophically in an invasion of Russia and each brought ruin on the country that worshipped him.
+   old 1.00: LA [ { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { FIGHT(=+5) MOVE INSIDE(=+4) | i T-2 } E { "Russia" | o } ] { SOMEONE(=-2) SEX(=+5) | o } { DO GOOD(=-5) | i T-2 } { MOOD(=-5) | e I+4 } ; { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { CHANGE GOOD(=-5) | i T-2 } E { LAND | o D+3 } [ { WANT(=+5) ABOVE(=+5) | i T-2 } E { SOMEONE(=-2) SEX(=+5) | o } ]
+        1.0 When all men went to war with Russia, a man did terrible harm, tragically; all men worsened the land, and wanted a man greatly.
+        1.0 When all the men invaded Russia, one man did terrible harm, very tragically; all the men made the land worse, and strongly wanted to rise above that man.
+        1.0 When all the men invaded Russia, one man tragically did harm, and all the men worsened the land, which craved to rise above them.
+        1.0 When all the men went to war with Russia, one man tragically did harm; all the men ruined the land, craving to rise above a man.
+        1.0 When all men invaded Russia, a man did badly and tragically, and all men turned the land bad, craving power over a man.
+        1.0 If all men had invaded Russia, he did wrong, very tragically; all men ruined the land and wanted dominance over him.
+   new 1.00: LA [ { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { FIGHT(=+5) MOVE INSIDE(=+4) | i T-2 } E { "Russia" | o } ] { HE | o } { DO GOOD(=-5) | i T-2 } { MOOD(=-5) | e I+4 } ; { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { CHANGE GOOD(=-5) | i T-2 } E { LAND | o D+3 } [ { WANT(=+5) ABOVE(=+5) | i T-2 } E { HE | o } ]
+        1.0 When all the men invaded Russia, he committed terrible tragic deeds; those men ruined the land, which had earnestly wanted to rise above him.
+        1.0 When all the men invaded Russia, he did something tragically bad; all the men badly damaged the land, and they strongly wanted him to lead.
+        1.0 If all the men invaded Russia, he fared badly and was very sad; all the men worsened the land, and craved him intensely.
+        1.0 When all the men fought inside Russia, he did badly and was very sad; all the men made the land worse, wanting him to rise up.
+        1.0 When all the men fought in Russia, he did very badly and tragically; the men worsened the land, and they wanted him at the top.
+        1.0 If all men invaded Russia, he tragically did harm; all men then ruined the land, and they adored him.
+51. +0.00 (bench1 hold 48) He turned slowly and began to crawl back up the bank toward the rampart.
+   old 2.00: { SOMEONE SEX(=+5) | o } { BODY CHANGE SIDE(=-4) | i T-2 } { MOVE(=-3) | e } ; { SOMEONE SEX(=+5) | o } { BEGIN(=-5) | i T-2 } [ { MOVE BODY LAND(=+5) | i } { SIDE(=-4) | e } AND { ABOVE(=+4) } E { LAND(=0) ABOVE | o D+3 } { NEAR(=+2) | e } E { LAND ABOVE(=+4) INSIDE(=0) | o D+3 } FOR { FIGHT(=+5) | o } ]
+        2.0 A man slowly turned his body back; another man began to walk backward and upward near the upper shore toward the highland for war.
+        2.0 The man slowly turned his body; the man began to move backward and upward toward the high ground, close to the heights, for war.
+        2.0 A man turned back slowly; then a man began to move back and up toward the ground near the surface, for battle.
+        2.0 A man turned his body away slowly; another man began to move his body backward and upward toward the edge of the high ground, for the battle.
+        2.0 A man turned his body slowly around and began to crawl backward and upward close to the surface, toward the high edge, for war.
+        2.0 A man turned slowly away, and began to move backward and up onto the hillside, near the ridge, for battle.
+   new 2.00: { HE | o } { BODY CHANGE SIDE(=-4) | i T-2 } { MOVE(=-3) | e } ; { HE | o } { BEGIN(=-5) | i T-2 } [ { MOVE BODY LAND(=+5) | i } { SIDE(=-4) | e } AND { ABOVE(=+4) } E { LAND(=0) ABOVE | o D+3 } { NEAR(=+2) | e } E { LAND ABOVE(=+4) INSIDE(=0) | o D+3 } FOR { FIGHT(=+5) | o } ]
+        2.0 He slowly turned back; he began to march back on dry land and up onto the upper ground near the frontier for war.
+        2.0 He slowly turned his body back; then he began to move back and upward toward the hill, near the highland for battle.
+        2.0 He stepped back a little, then began to move his body backward and upward toward the ground above, close by, the high ground for battle.
+        2.0 He turned his body backward, moving slowly; then he began to move his body backward over dry land and up toward the ground above, nearly reaching the upper land inside, for war.
+        2.0 He turned slowly and began to walk backward, and went to the high ground nearby, for battle.
+        2.0 He slowly changed his body back; he began to walk backward and upward toward the nearby hill and then the highland for the war.
+59. +0.00 (bench1 hold 59) But now he was happy she would let him straighten out her life and take care of her.
+   old 2.00: { SAME(=-5) THINK | e } { TIME(=0) | e } { SOMEONE SEX(=+5) | o } { MOOD(=+3) | i T-2 } [ { SOMEONE SEX(=-5) | o } { CAN | i T+2 K+0 } E { SOMEONE SEX(=+5) | o } [ { CHANGE GOOD(=+3) RULE | i } E { LIVE | o quality } PI { SOMEONE SEX(=-5) | o } ; AND { CARE FRIEND(=+4) | i } E { SOMEONE SEX(=-5) SAME(=+5) | o D+3 } ] ]
+        2.0 On the contrary, a man is now glad that a woman will be able to improve the official life of women and care kindly for the same woman.
+        2.0 Differently, a man is now glad that a woman will be able to improve the laws for the quality of women's lives, and to care kindly for that same woman.
+        2.0 Contrarily, the man is now happy, and a woman will be able to let him improve the rules of a woman's life, caring kindly for her.
+        2.0 In contrast, a man is now glad that a woman will be able to improve the rules of women's lives, and to care kindly for the same woman.
+        2.0 Conversely, now a man is glad that a woman will be able to help a man improve the law and the quality of life of a woman, and she treats that same woman kindly.
+        2.0 Unexpectedly, he is now glad, since a woman can let him improve the rules of women's lives and kindly look after that same woman.
+   new 2.00: { SAME(=-5) THINK | e } { TIME(=0) | e } { HE | o } { MOOD(=+3) | i T-2 } [ { SHE | o } { CAN | i T+2 K+0 } E { HE | o } [ { CHANGE GOOD(=+3) RULE | i } E { LIVE | o quality } PI { SHE | o } ; AND { CARE FRIEND(=+4) | i } E { SHE | o } ] ]
+        2.0 Doubtfully, he is now glad; she will be able to let him reform the rules for the quality of her life, and to care for her as a friend.
+        2.0 Contrary to what one thinks, he is now glad; she will be able to let him improve the rules of her life, and she will care kindly for her.
+        2.0 On the other hand, now he was glad that she would be able to let him improve the rules for her quality of life, and to care kindly for her.
+        2.0 Unlike before, he was glad at that time; she could let him improve the rules for the quality of her life, and carefully be kind to her.
+        2.0 Contrarily, now he is glad; she will let him improve the rules of her good life, and she will kindly look after her.
+        2.0 Conversely, he is now glad that she will let him improve the rules of her life, and he kindly cares for her.
+67. +0.00 (bench2 a 2) President Kennedy, in signing the relief measure into law, stressed he regarded it as an exception.
+   old 1.00: LA [ { RULE(=+4) ABOVE(=+5) LAND | o agent } "Kennedy" { TIME SAME(=+5) | e } { CHANGE RULE(=+5) TEXT | i T-2 } E { TEXT RULE | o D+3 } FOR { DO GIVE(=+5) GOOD | o } ] { SOMEONE(=-4) SEX(=+5) | o D+3 } { SAY VALUE(=+5) FEEL(=+4) | i T-2 } E [ { SOMEONE(=-4) SEX(=+5) | o D+3 } { THINK | i T-2 } E [ { TEXT RULE | o D+3 } { SAME(=-4) | i D-3 } ] ]
+        1.0 When President Kennedy always changed the official text for good deeds, the man said with great passion that he thought the official document was special.
+        1.0 When President Kennedy, at that same time, changed the official text for the public good, the men passionately said that they thought the official text was different.
+        1.0 When the governor above the land, in Kennedy's time, amended the law for good deeds, the man spoke with passion and thought the law was different.
+        1.0 When Kennedy, the country's top leader, simultaneously amended the official text in favor of good deeds, the man said with strong feeling that he had thought the official text was different.
+        1.0 When President Kennedy simultaneously amended the official text for the public good, the man praised it, thinking that the charter was special.
+        1.0 If President Kennedy had always amended the law for charitable purposes, the man enthusiastically declared that he thought the law was special.
+   new 1.00: LA [ { RULE(=+4) ABOVE(=+5) LAND | o agent } "Kennedy" { TIME SAME(=+5) | e } { CHANGE RULE(=+5) TEXT | i T-2 } E { TEXT RULE | o D+3 } FOR { DO GIVE(=+5) GOOD | o } ] { HE | o } { SAY VALUE(=+5) FEEL(=+4) | i T-2 } E [ { HE | o } { THINK | i T-2 } E [ { TEXT RULE | o D+3 } { SAME(=-4) | i D-3 } ] ]
+        1.0 When Kennedy, the high official, at the same time officially changed the written rules for doing good, he passionately said that he thought the official text was special.
+        1.0 When the national leader Kennedy at that time changed the official text for the common good, he said with strong feeling that he thought the official document was different.
+        1.0 If President Kennedy, at that very time, amended the official text for the sake of good deeds, he said emphatically that he thought the official text was special.
+        1.0 When Kennedy, the nation's highest authority, changed the official law at that very moment for a great good, he said it was extremely valuable and exciting; he thought the official text differed.
+        1.0 If the leader Kennedy at the same time amended the official law for doing good, he strongly said he had thought the official text was special.
+        1.0 When President Kennedy amended the constitution for the public good at that time, he gravely declared that he thought the constitution was different.
+73. +0.00 (bench1 hold 35) All we wanted to do was to stand very quietly and look and look and look.
+   old 2.00: { SOMEONE(=+5) | o N+3 } { WANT | i T-2 } E [ { MOVE(=-5) | i } { SAY(=-5) | e I+4 } AND { SEE | i A0 } AND { SEE | i A0 } AND { SEE | i A0 } ] ; { SOMEONE(=+5) | o N+3 } { WANT | i T-2 M-5 } E { SAME(=-5) DO | o }
+        2.0 We wanted to stand still, whisper quietly, and keep looking; we did not want something different done.
+        2.0 We wanted to stand still, to whisper very intensely, and to look, look, and look; we did not want the opposite deeds.
+        2.0 We wanted to stand still, whisper softly, and keep watching, watch, watch; we did not want to do anything different.
+        2.0 We wanted to stand still, whisper intensely, and keep watching; but we did not want the opposite.
+        2.0 We wanted to stay still, to whisper very quietly, and to keep seeing, but we did not want the opposite.
+        2.0 We wanted to stand very quietly and keep watching; we did not want the opposite.
+   new 2.00: { WE | o } { WANT | i T-2 } E [ { MOVE(=-5) | i } { SAY(=-5) | e I+4 } AND { SEE | i A0 } AND { SEE | i A0 } AND { SEE | i A0 } ] ; { WE | o } { WANT | i T-2 M-5 } E { SAME(=-5) DO | o }
+        2.0 We wanted to stand still, whisper intensely, and simply watch, watch, watch; we did not want to do the opposite.
+        2.0 We wanted to stand still, whisper very softly, and look, look, and look. We did not want the opposite.
+        2.0 We wanted to move quietly and keep looking; we did not want to do the opposite.
+        2.0 We wanted to move quietly and watch, watch, watch; we did not want to do the same thing.
+        2.0 We wanted to stand still, whisper intensely, and keep watching; we did not want to do something different.
+        2.0 We wanted to stand quietly and watch, watch, watch; we did not want the opposite.
+12. +0.00 (bench1 dev 56) I chuckled aloud, and the mouthpiece fell out.
+   old 1.00: { SOMEONE(=+5) | o } { SAY MOOD(=+5) | i T-2 } { SAY(=+3) | e } ; { PART(=-2) | o D+3 } FOR { BODY CONSUME | o D+3 } { MOVE ABOVE(=-5) INSIDE(=-5) | i T-2 }
+        1.0 We told funny stories quite well, and the part meant for the body's food moved down and out.
+        1.5 I joked loudly; the portion for the body's food moved down and out.
+        1.5 I joked loudly; a bite fell from my mouth.
+        1.0 I spoke cheerfully and somewhat loudly; a portion for the meal went outside.
+        1.0 I mildly told a funny story; a part for the body's food went out.
+        0.0 I cheerfully said that the small part meant for eating had gone down.
+   new 1.00: { I | o } { SAY MOOD(=+5) | i T-2 } { SAY(=+3) | e } ; { PART(=-2) | o D+3 } FOR { BODY CONSUME | o D+3 } { MOVE ABOVE(=-5) INSIDE(=-5) | i T-2 }
+        1.5 I joked loudly, and a bite of food for the mouth fell out.
+        0.5 I spoke rather funnily, more loudly; the portion for food went down outside.
+        1.5 I joked loudly; the portion meant for food was taken away.
+        1.5 I cheerfully shouted loudly, and a tooth fell out of my mouth.
+        1.0 I was joking, speaking rather loudly; the part meant for eating had dropped out.
+        0.0 I spoke very gravely, speaking more; a few parts for the body's food moved downward and inward.
+22. +0.00 (bench1 dev 35) We are not now afraid of atomic bombs in the same way that people once feared comets.
+   old 0.58: { SOMEONE(=+5) | o N+3 } { TIME(=0) | e } { FEEL(=+5) GOOD(=-4) LIVE(=-5) | i M-5 } E { FIGHT(=+5) HEAT(=+5) | o tool N+3 } FROM { PART(=-5) BIG(=-5) | o N+3 } { SAME(=+5) | e } [ { SOMEONE | o N+3 } { TIME(=-4) | e } { FEEL(=+5) GOOD(=-4) LIVE(=-5) | i T-2 } E { ABOVE(=+5) HEAT(=+5) MOVE(=+5) | o N+3 } ]
+        1.0 Now we do not feel bad or dead about weapons made of tiny pieces, just the same, though long ago we felt bad about high-speed rockets.
+        0.0 We do not feel terribly dead now. We have guns made of tiny parts, exactly. We earlier felt quite dead and launched rockets.
+        1.0 We now do not feel the weapons made of tiny particles, just as we once felt the missiles.
+        0.5 We do not feel intensely hopeless now, and the firearms made from tiny parts are exactly like the people who long ago felt desperate facing rockets.
+        0.5 We do not feel terribly lifeless right now; we made weapons from tiny fragments, just as we earlier felt lifeless toward the rising flames.
+        0.5 We do not now feel intense unease, and we use weapons made of tiny pieces, exactly the same as when they earlier felt unease and moved hot things upward.
+   new 0.58: { WE | o } { TIME(=0) | e } { FEEL(=+5) GOOD(=-4) LIVE(=-5) | i M-5 } E { FIGHT(=+5) HEAT(=+5) | o tool N+3 } FROM { PART(=-5) BIG(=-5) | o N+3 } { SAME(=+5) | e } [ { SOMEONE | o N+3 } { TIME(=-4) | e } { FEEL(=+5) GOOD(=-4) LIVE(=-5) | i T-2 } E { ABOVE(=+5) HEAT(=+5) MOVE(=+5) | o N+3 } ]
+        0.5 Today we do not feel terribly lifeless; our guns are built from tiny parts, much as people earlier were stricken by rockets.
+        0.5 Right now we cannot intensely feel that awful deathlike feeling, and we equally have fire-weapons made of tiny parts, as people long ago felt that deadness toward hot, fast movements.
+        1.0 We are not now feeling particularly dead, and our weapons are made of the same tiny particles that people once felt rushing upward in fire.
+        0.5 We do not feel at all dreadful now; we use hot, rushing weapons made of small pieces, just as people long ago did.
+        1.0 We are not currently feeling terribly bad about dying, and we use guns made of tiny crumbs, just as some people who felt badly about dying did with rockets.
+        0.0 Right now we are not at all excited about living; we fight with fiery weapons made of tiny pieces, exactly as before, while some people long ago felt lively and moved high with heat.
+36. +0.00 (bench2 a 5) To accomplish this would necessitate some changes in methods, he said.
+   old 1.25: { SOMEONE(=-4) SEX(=+5) | o } { SAY | i T-2 } E [ [ { DO BEGIN(=+5) GOOD | i } E { WANT DO | o result D+3 } { NEAR(=+5) | a } ] { WANT VALUE(=+5) | i T+2 } E { CHANGE | o N+3 } { MANY(=0) | a } PI { DO RULE | o N+3 } ]
+        1.0 He said that the good actions he began had a near result he wanted, and he will value some changes in the acts of the rulers.
+        1.0 A man said that a close, well-ended outcome will value some changes within lawful acts.
+        1.5 He said that finishing the nearly desired outcome well, he would value some changes in official procedures.
+        1.0 A man said that the immediate result of wanting to do good will be to value some changes to the rules.
+        1.0 He said that the immediate desire to begin doing good would soon want valuable changes among some lawful deeds.
+        2.0 He said that the near-term wish to finish the good work will require some changes to official procedures.
+   new 1.25: { HE | o } { SAY | i T-2 } E [ [ { DO BEGIN(=+5) GOOD | i } E { WANT DO | o result D+3 } { NEAR(=+5) | a } ] { WANT VALUE(=+5) | i T+2 } E { CHANGE | o N+3 } { MANY(=0) | a } PI { DO RULE | o N+3 } ]
+        2.0 He said that finishing the nearby goal well would call for some important changes to policy.
+        1.0 He said that finishing well, the desired result is close; he will value many changes, some of the rules of conduct.
+        1.5 He said that the good ending he wanted was near, and that he would value some changes to the rules of conduct.
+        1.0 He said that the good deeds he has begun are close to what he wants, and that he will value many changes in legal acts.
+        1.0 He said he had stopped doing well and that the result he wanted was near; he will value several changes in the rules.
+        1.0 He says that good deeds bring the desired results close, and that he will value changing several rules of authority.
+40. +0.00 (bench1 hold 58) He stepped into the dugout, wondering why Deegan was always looking for trouble.
+   old 1.33: { SOMEONE SEX(=+5) | o } { MOVE INSIDE(=+5) | i T-2 } E { PLACE INSIDE(=+5) LAND(=+5) | o D+3 } ; { SOMEONE SEX(=+5) | o } { WANT KNOW | i T-2 A+0 } E { HAPPEN | o agent D+3 } [ "Deegan" { WANT FIGHT(=0) | i T-2 } { MANY(=+5) TIME | e } ]
+        1.5 He entered the inner interior of the land and wanted to know the cause; "Deegan" wanted to quarrel forever.
+        1.0 A man entered the inland. A man wanted to know the cause; Deegan always wanted a quarrel.
+        2.0 He entered the building, wanting to learn the cause, while Deegan always wanted to fight.
+        1.0 A man entered the interior of the country, and a man wanted to know the reason Deegan always quarreled.
+        1.0 A man entered the heartland and wanted to know the cause, and Deegan always wanted a fight.
+        1.5 He went inland and wanted to know the cause, while Deegan always wanted a contest.
+   new 1.33: { HE | o } { MOVE INSIDE(=+5) | i T-2 } E { PLACE INSIDE(=+5) LAND(=+5) | o D+3 } ; { HE | o } { WANT KNOW | i T-2 A+0 } E { HAPPEN | o agent D+3 } [ "Deegan" { WANT FIGHT(=0) | i T-2 } { MANY(=+5) TIME | e } ]
+        1.5 He entered the heartland and wanted to know the cause, since Deegan always wanted a fight.
+        1.0 He went inland; he wanted to know the cause; Deegan always wanted to quarrel.
+        1.0 He went deep into the interior of the country; he wanted to learn the cause, which was Deegan, who always wanted to fight.
+        1.5 He went into the interior; he wanted to know the cause, while Deegan wanted to fight all the time.
+        2.0 He went into the interior and wanted to find the cause, since Deegan always wanted to fight.
+        1.0 He moved deep into the interior of the land; he wants to learn the cause of events; "Deegan" wants to fight for a very long time.
+48. +0.00 (bench1 hold 28) Six of the science teachers were present, and we had great fun.
+   old 1.92: { "6" | o } PI { KNOW(=+5) | o agent N+3 D+3 } FOR { ART(=-5) KNOW | o } { PLACE NEAR(=+5) | i T-2 } ; { SOMEONE(=+5) | o N+3 } { FIGHT(=-5) MOOD(=+5) | i T-2 I+4 }
+        2.0 Six of the science teachers were here, and we played a very funny game.
+        1.0 Six of the knowers, for science, were near the place; we, very amusingly, played a game.
+        2.5 Six of the science teachers were here; we played very happily.
+        2.5 Six of the science teachers were here, and we were playing a very merry game.
+        2.5 Six of the teachers were here for science; we joked around a lot.
+        1.0 Six of the teachers, for technical knowledge, were close to the place; we were very amused.
+   new 1.92: { "6" | o } PI { KNOW(=+5) | o agent N+3 D+3 } FOR { ART(=-5) KNOW | o } { PLACE NEAR(=+5) | i T-2 } ; { WE | o } { FIGHT(=-5) MOOD(=+5) | i T-2 I+4 }
+        2.5 Six of the science teachers were here, and we were playing a very funny game.
+        2.0 Six of the scholars of science were nearby; we played a very funny game.
+        2.0 Six teachers of the exact sciences were in a nearby place; we bickered playfully.
+        2.0 Six of the teachers of science were nearby; we played very joyfully.
+        2.0 Six teachers of science were nearby; we played cheerfully.
+        1.0 Six of the knowers are for the sake of "technology"; the place was near; we played with great excitement.
+68. +0.00 (bench1 hold 17) Whatever the cause, his mood in the fifties rarely rises above the level of the capably sardonic.
+   old 1.00: LA [ { HAPPEN | o agent D+3 } { CAN | i } E { MANY(=+5) | a } { THING | o } ] { FEEL MOOD | o } PI { SOMEONE SEX(=+5) | o } PI { TIME "1950" | o D+3 } { MANY(=-1) TIME | e } { MOVE ABOVE(=+4) | i } E { MEASURE(=0) | o D+3 } PI { CAN ART | a } { SAY MOOD(=+5) FRIEND(=-4) | o quality }
+        1.0 If the cause can do everything, the mood of the man of 1950 seldom rises to a measure skillful in art, with a funnily hostile quality of speech.
+        1.0 When the cause can do everything, the mood in a man of 1950 rarely rises above the measure of skill in art: a sarcastic quality of speech.
+        1.0 When the cause can do everything, the man's feelings in 1950 seldom rise to the level of technical skill, and sarcasm.
+        1.0 When the Creator, who can do all things, felt emotions toward men that rarely rose above the level of skilled verbal hostility in 1950.
+        1.0 If a cause can affect all things, a man's emotions in 1950 recently rose to a level of technical skill, along with hostile wit.
+        1.0 If the cause can do all things, his amusement from 1950 rarely rises to the measure of a skilled, sarcastic tone.
+   new 1.00: LA [ { HAPPEN | o agent D+3 } { CAN | i } E { MANY(=+5) | a } { THING | o } ] { FEEL MOOD | o } PI { HE | o } PI { TIME "1950" | o D+3 } { MANY(=-1) TIME | e } { MOVE ABOVE(=+4) | i } E { MEASURE(=0) | o D+3 } PI { CAN ART | a } { SAY MOOD(=+5) FRIEND(=-4) | o quality }
+        1.0 When anything is possible for the cause, his cheerful mood of the 1950s seldom rose to the level of technical skill, with its satirical edge.
+        1.0 When the cause can do everything, the feeling of his mood in 1950 rarely rose to the normal measure of skilled art: a funny, unfriendly way of speaking.
+        1.0 When the cause could make all things, his feeling of the 1950s briefly rose to the level of skill, with a hostile, joking quality.
+        1.0 If the cause can do everything, his mood in 1950 rarely rose to the level of an artful, sarcastic manner.
+        2.0 If the cause can do anything, his mood in 1950 rarely rose to a skilled, hostile sarcasm.
+        0.0 When events can happen in many ways, he had a mood in 1950; a few times he rose to a level of skill, speaking with great cheer but without friendliness.
+78. +0.00 (bench1 hold 13) He may have a point in urging that decadent themes be given fewer prizes.
+   old 0.50: { SOMEONE SEX(=+5) | o } { THINK CARE(=+5) | i M-3 } LA [ { SOMEONE SEX(=+5) | o } { SAY WANT | i I+4 } E [ { GOOD(=-4) CHANGE ABOVE(=-4) | a } { ART THINK | o N+3 } { GIVE(=0) | i } E { FIGHT(=-5) GIVE THING | o N+3 C-3 } ] ]
+        0.5 He may think carefully when he says he really wants bad, rising changes in artistic ideas, and he trades fewer war goods.
+        0.5 A man may think carefully, if a man strongly says he wants a terrible decline; artists must give fewer things in fights.
+        0.5 He may think carefully when he very strongly says that declining technical ideas yield fewer games.
+        0.0 A man may not think carefully if he strongly says he wants to give out poorer, declining ideas and fewer trivial things.
+        1.0 He probably thought carefully when he strongly said he wanted bad ideas given, and fewer things of conflict handed out.
+        0.5 He may think carefully when he eagerly speaks of bad increases in artistic decisions, and gives fewer items.
+   new 0.50: { HE | o } { THINK CARE(=+5) | i M-3 } LA [ { HE | o } { SAY WANT | i I+4 } E [ { GOOD(=-4) CHANGE ABOVE(=-4) | a } { ART THINK | o N+3 } { GIVE(=0) | i } E { FIGHT(=-5) GIVE THING | o N+3 C-3 } ] ]
+        0.5 He thinks very carefully; if he says he strongly wants to give artistic ideas a gentler upward push, he should give fewer sports goods.
+        0.5 When he said he very much wanted a poor kind of rising change in art-ideas, he gave away fewer things in games.
+        0.5 He may be thinking carefully; when he strongly says he wants the badly rising changes in the arts of thought, he gives less of the things meant for fighting.
+        1.5 He may be thinking carefully when he firmly says that bad ideas should get fewer toys.
+        0.0 He probably thinks very carefully; if he strongly insists on offering poorer ideas, he gives out fewer games.
+        0.0 He maybe thinks carefully; when he strongly says he wants a slightly upward-changed, mildly bad set of art-thoughts, he gives less battle-things.
+47. -0.08 (bench1 dev 14) He wore the clothes of a laborer, and she was wondrously seductive in a yellow and orange dress.
+   old 1.08: { SEX(=+5) SOMEONE | o } { LONG(=-5) BODY JOIN | i T-2 } E { LONG(=-5) BODY | o N+3 D+3 } PI { DO TOUCH(=+4) | o agent D-3 } ; { SEX(=-5) SOMEONE | o } { LONG(=-5) BODY JOIN | i T-2 } E { LONG(=-5) BODY | o D-3 } LIKE { HEAT(=+5) SEE | o } ; { SEX(=-5) SOMEONE | o } { SAME(=-4) GOOD | e } { SEX WANT | i T-2 K+5 I+4 }
+        1.5 A man dressed in the garments of a hard worker, and a woman dressed in a garment like fire; a woman, especially, was intensely compelled to desire.
+        1.5 A man wore the clothes of a hard worker; a woman wore clothes like flames; and a woman was intensely forced to desire.
+        1.0 A man stitched the threads of a hard worker; a woman stitched a thread like a flame, and a woman equally was forced to desire strongly.
+        1.0 A man's wiry body joined the wiry bodies of a hard-working person; a woman's wiry body joined a wiry body like a blaze; and a woman in a similarly good state strongly made someone want it very intensely.
+        0.5 A man sewed the clothes of a tailor, a woman sewed a cloth like a flame, and a woman was strongly driven to desire.
+        1.0 A man put on a laborer's clothing, a woman put on a flame-colored garment, and a woman was especially and strongly made to desire.
+   new 1.00: { HE | o } { LONG(=-5) BODY JOIN | i T-2 } E { LONG(=-5) BODY | o N+3 D+3 } PI { DO TOUCH(=+4) | o agent D-3 } ; { SHE | o } { LONG(=-5) BODY JOIN | i T-2 } E { LONG(=-5) BODY | o D-3 } LIKE { HEAT(=+5) SEE | o } ; { SHE | o } { SAME(=-4) GOOD | e } { SEX WANT | i T-2 K+5 I+4 }
+        1.0 He sewed the garments of the carpenters; she sewed a garment as bright as fire; she especially made men desire her intensely.
+        1.0 He sewed the workers' fabrics; she sewed a cloth like a flame; she, uniquely well, forced him to desire it intensely.
+        1.0 He sewed the clothes of the hard workers; she sewed the clothes like a lamp; she very strongly made him desire her.
+        1.0 He dressed in the clothes of a hard-touching worker; she dressed in clothes like bright light; she was strangely well, and was intensely forced to desire.
+        1.0 He sewed the cloth of a tailor; she sewed the cloth like the sun, and she sewed exceptionally well, and she made him want it intensely.
+        1.0 He put on the gloves of a worker; she put on a glove like a flame; she was similarly good, forced to desire intensely.
+69. -0.08 (bench2 a 24) That way he can truck his parts right indoors and unload them under the roof.
+   old 0.92: { HAPPEN SAME(=+5) | e } { SOMEONE(=-2) SEX(=+5) | o } { CAN | e } { MOVE BIG(=+3) THING(=-5) | i K+3 } E { THING(=-5) PART DO | o N+3 D+3 } PI { SOMEONE(=-2) SEX(=+5) | o } { INSIDE(=+5) PLACE LIVE | e } AND { MOVE ABOVE(=-4) THING(=-5) | i K+3 } E { SOMEONE(=-5) THING(=-5) | o N+3 } [ { ABOVE(=-5) | i } E { PART ABOVE(=+5) | o D+3 } PI { PLACE LIVE | o D+3 } ]
+        1.0 Certainly a man can easily make the machines of a man move indoors, and force the things down to the upper part of the house.
+        1.0 In the same way, a man can force a big object to move, the parts of that man's things, inside the living place, and also force things downward, to the upper part of the dwelling.
+        0.5 Surely a man can easily make the big objects move, the parts of inanimate things, inside a house, and make other things fall, the top part in the dwelling.
+        1.0 Likewise, a man may possibly force big objects to move the parts of inanimate things inside the living area, and force others or things to descend to the top part of the living place.
+        1.0 Likewise, a man can force the large inanimate parts of another man to move indoors, and can force their objects to fall to the top of the house.
+        1.0 Likewise, a man may have the parts of a big object moved indoors and lowered to the upper floor of the house.
+   new 0.83: { HAPPEN SAME(=+5) | e } { HE | o } { CAN | e } { MOVE BIG(=+3) THING(=-5) | i K+3 } E { THING(=-5) PART DO | o N+3 D+3 } PI { HE | o } { INSIDE(=+5) PLACE LIVE | e } AND { MOVE ABOVE(=-4) THING(=-5) | i K+3 } E { SOMEONE(=-5) THING(=-5) | o N+3 } [ { ABOVE(=-5) | i } E { PART ABOVE(=+5) | o D+3 } PI { PLACE LIVE | o D+3 } ]
+        1.0 Similarly, he easily made heavy objects move inside his home, and made things fall down to the upper parts of the house.
+        1.0 By coincidence, he can force the large machine parts to move inside his home, and he can force others to lower things from the upper part of his house.
+        0.5 Likewise he could make large objects move — the small pieces inside his home — and he forced others down, so that they fell onto the top part of the house.
+        1.0 Likewise, he can easily make a big thing move, forcing the inanimate parts to do their work inside his home, and he can force other things to move, as the upper part of the home goes down.
+        1.0 Likewise, he can make large machines move with their parts at home, and he can bring the things down, which then fall on the roof of the house.
+        0.5 Likewise, he was able to force heavy machines into motion, and while he stayed inside the house, he forced the people below to descend from the top of the house.
+44. -0.08 (bench2 a 46) He made the decision with his eyes open, or so he thought.
+   old 1.75: { SOMEONE(=-5) SEX(=+5) | o } { THINK | i T-2 } [ { SOMEONE(=-5) SEX(=+5) | o } { DO | i T-2 } E { THINK(=+5) | o result D+3 } { KNOW(=0) | e I+5 } ] ; { SAME(=-5) | e } { SOMEONE(=-5) SEX(=+5) | o } { CARE(=-5) | i T-2 M-3 }
+        1.5 He thought he did the decided result, fully aware; differently, he may have been careless.
+        1.0 A man thought that a man made the decision, fully aware. Differently, a man may not care.
+        2.5 He thought he had made the decision with full awareness; conversely, he may have been careless.
+        1.5 He thought he had reached a conclusion he knew very well; otherwise, he may have been careless.
+        1.5 He thought he very knowledgeably made a decision; on the contrary, he may have been careless.
+        2.5 He thought he had made the decision knowingly, though perhaps he was careless.
+   new 1.67: { HE | o } { THINK | i T-2 } [ { HE | o } { DO | i T-2 } E { THINK(=+5) | o result D+3 } { KNOW(=0) | e I+5 } ] ; { SAME(=-5) | e } { HE | o } { CARE(=-5) | i T-2 M-3 }
+        2.0 He thought he had made the decision, fully aware of it; on the contrary, he was probably careless.
+        1.0 He thought that he had carried out the firm decision, knowing it well; differently, he was perhaps careless.
+        1.5 He thought that he had acted and had fully understood the result; otherwise he may have been careless.
+        2.0 He thinks he carried out the idea with full awareness; but otherwise he was possibly careless.
+        2.0 He thought he had made the decision, fully aware of it; otherwise, he probably did not care.
+        1.5 He thinks he made the decision, and otherwise he may have been careless.
+56. -0.08 (bench1 hold 54) Three hours later, while we were bailing desperately, a dot of land came into view.
+   old 1.58: { TIME(=+2) | e } "3" { TIME MEASURE(=-5) PART(=-2) | o N+3 } ; LA [ { SOMEONE(=+5) | o N+3 } { JOIN(=-5) | i T-2 A+0 } E { GRAIN(=-3) | o D+3 } PI { LAND(=-5) MOVE | o tool D+3 } { FEEL(=+5) MOOD(=-4) | e } ] { LAND(=+5) BIG(=-5) | o D-3 } { SEE BEGIN(=-5) | i T-2 V-4 }
+        1.0 Later there were three small parts; when we separated the liquid by the pump tool, with excited yet sad moods, a small dry plot was seen to begin.
+        1.0 Later, for three brief moments, when we separated, the liquid in boats made us intensely sad; a small piece of land was first seen.
+        2.0 Three minutes later, while we bailed water from the boat, very sadly, a small island came into view.
+        2.0 Three minutes later, after we had drained the water from the boat with great sorrow, a small island appeared.
+        2.0 Later, three brief moments passed; when we sadly left the water in the boat, a small dry land was first seen.
+        1.5 Later, after we had separated from the liquid by boat in three brief periods, an islet was first sighted.
+   new 1.50: { TIME(=+2) | e } "3" { TIME MEASURE(=-5) PART(=-2) | o N+3 } ; LA [ { WE | o } { JOIN(=-5) | i T-2 A+0 } E { GRAIN(=-3) | o D+3 } PI { LAND(=-5) MOVE | o tool D+3 } { FEEL(=+5) MOOD(=-4) | e } ] { LAND(=+5) BIG(=-5) | o D-3 } { SEE BEGIN(=-5) | i T-2 V-4 }
+        2.0 After three intervals, when we drained the water from the boat, feeling intensely sad, a small patch of dry land was first spotted.
+        2.0 Soon, three periods passed; after we separated the liquid from the boat, sorrowfully, a small piece of land was first sighted.
+        1.0 Recently, three intervals of time went by; when we parted sadly from the water of the boat, a small piece of land was seen first.
+        2.0 Within three hours, when we sadly left the water by boat, an island began to appear.
+        1.0 Three moments later, after we intensely and sadly drained the liquid with a pump, a vast tract of land was seen to begin.
+        1.0 Later, three short periods; while we separated the liquid with a land-moving tool, feeling somewhat bad, a tiny dry land was seen at the start, passively.
+19. -0.08 (bench2 a 57) I had always thought she was so beautiful.
+   old 0.83: { SOMEONE(=+5) | o } { MANY(=+5) | e } { THINK | i T-2 R-3 } [ { SOMEONE SEX(=-5) | o D+3 } { GOOD(=+5) SEE ART | i T-2 I+4 } ]
+        1.0 I always had thought earlier that the woman admired art very much.
+        1.0 I always used to think the women admired art very much.
+        1.0 I always thought earlier that the woman greatly appreciated the art.
+        0.5 I always thought the woman had seen excellent art.
+        0.5 I always thought that the woman admired art very much.
+        1.0 I had always thought that the woman appreciated art greatly.
+   new 0.75: { I | o } { MANY(=+5) | e } { THINK | i T-2 R-3 } [ { SHE | o } { GOOD(=+5) SEE ART | i T-2 I+4 } ]
+        0.5 I thought about it a lot earlier: she was intensely good at art.
+        1.0 I always thought she had seen truly excellent art.
+        1.0 I always thought she had been very good at art.
+        0.0 I often thought earlier that she had seen the art very well.
+        1.0 I completely thought earlier that she was extremely good at art.
+        1.0 I always thought, before, that she appreciated art very much.
+25. -0.08 (bench2 a 39) So far as I can see, there is only one way out for the positivist.
+   old 0.75: LA [ { SOMEONE(=+5) | o } { KNOW(=0) | i } ] { MANY(=-1) | e } { "1" | a } { PLACE MOVE INSIDE(=-5) | o } FOR { THINK ART(=+4) | o agent D+3 } [ { WANT | i } E { KNOW SEE ART(=-5) | o } ] { HAPPEN | i }
+        1.0 When I know, rarely does one exit occur for the philosopher who wants to learn science.
+        0.0 When I know it, it rarely happens that a single exit is for the designer, who wants to know technical things.
+        0.5 If I know it, only rarely does one exit happen for an artist who wants to understand optics.
+        1.0 If I am aware, one way out rarely occurs for the thinker who wants to learn about technology.
+        1.0 If I know it, a single exit rarely happens for the designer who wants technical knowledge.
+        1.0 If I know, rarely does a single exit happen for a philosopher who wants science.
+   new 0.67: LA [ { I | o } { KNOW(=0) | i } ] { MANY(=-1) | e } { "1" | a } { PLACE MOVE INSIDE(=-5) | o } FOR { THINK ART(=+4) | o agent D+3 } [ { WANT | i } E { KNOW SEE ART(=-5) | o } ] { HAPPEN | i }
+        0.0 When I know this, the first exit is rarely meant for designers who want to understand technology, and that happens.
+        1.0 If I know correctly, a single exit rarely appears for the artist who wants to see technical knowledge.
+        0.0 If I know it, rarely does an outdoor place happen for the artistic thinker who wants technical knowledge.
+        0.5 When I know it, a single place rarely moves outside for the artistic thinker who wants to see less art; it happens.
+        1.5 If I know, there is only one exit for the philosopher who wants to learn science, and that happens.
+        1.0 If I know, one rarely finds an exit for the thinker who wants to learn science; it happens.
+2. -0.08 (bench1 dev 59) Dr. Fortman says swimming would help your leg.
+   old 1.00: { KNOW(=+5) BODY | o agent } "Fortman" { SAY | i } E [ { MOVE LAND(=-5) BODY | o } { CHANGE GOOD(=+3) | i T+2 } E { BODY MOVE ABOVE(=-5) | o D+3 } PI { SOMEONE(=+3) | o } ]
+        1.0 The anatomist "Fortman" says that a body moving through the water will improve, and the falling body is among you.
+        1.0 Doctor Fortman says the swimmer will improve your sinking.
+        1.0 The doctor Fortman said that the swimmer will recover from your fall.
+        1.0 The physician, Fortman, said the boat would improve the way your body falls.
+        1.0 Fortman, an anatomist, said that a diver will improve your lower-body movement.
+        1.0 Fortman, a body trainer, says that the swimmer will improve your fall.
+   new 0.92: { KNOW(=+5) BODY | o agent } "Fortman" { SAY | i } E [ { MOVE LAND(=-5) BODY | o } { CHANGE GOOD(=+3) | i T+2 } E { BODY MOVE ABOVE(=-5) | o D+3 } PI { YOU | o } ]
+        2.0 Fortman, a fitness coach, said that swimming will improve your diving.
+        1.0 Doctor Fortman says that the swimmer will improve, and that the downward movement of your body is yours.
+        0.5 Fortman the physician said the ship would improve, and your body would go down.
+        0.5 The doctor Fortman said that the sailor will improve, and that the decline of the body is within you.
+        1.0 Doctor Fortman says that the swimmer will improve, as your body falls.
+        0.5 A learned expert, "Fortman", says that the body lying low on the land will improve, and that the body moves down from you.
+50. -0.08 (bench1 hold 43) Into the emptiness of the street, and his spirit, moved a form.
+   old 0.83: { BODY SEE | o D-3 } { MOVE INSIDE(=+5) | i T-2 } E { THING MANY(=-5) | o quality D+3 } PI { PLACE MOVE LAND(=+5) | o D+3 } AND { LIVE THINK INSIDE(=+5) | o } PI { SOMEONE SEX(=+5) | o }
+        0.5 A bodily view entered the few things about the place of dry-land movement, along with the inner living thought of a man.
+        0.5 An eye entered the nothing, on land, and the inner life of a man.
+        2.0 A face came into the emptiness of the street and into the soul of a man.
+        1.0 A mirror entered the emptiness of the land and the inner life of a man.
+        0.5 A mirror entered the void of a ground-place, along with a man's inner life.
+        0.5 A glimpse of the body moved into the emptiness of the dry ground and into his inner life.
+   new 0.75: { BODY SEE | o D-3 } { MOVE INSIDE(=+5) | i T-2 } E { THING MANY(=-5) | o quality D+3 } PI { PLACE MOVE LAND(=+5) | o D+3 } AND { LIVE THINK INSIDE(=+5) | o } PI { HE | o }
+        1.0 An eye moved into the void of the road and into his inner life.
+        0.0 A mirror moved inside, reflecting nothing of the airport and his inner life.
+        1.0 An eye entered the emptiness of the plain, and his inner self.
+        1.0 An eye moved into the emptiness of the road, and into his soul.
+        1.0 An eye moved deep into the emptiness of the desert, and his inner life moved with it.
+        0.5 The eye moves inward toward a few things, in a place where movement lies on dry ground, and the inner life of thought belongs to him.
+54. -0.08 (bench2 a 58) Yet even then we did nothing much but talk, and maybe neck a little.
+   old 1.00: { SAME(=-5) | e } { TIME(=-2) | e D+3 } { SOMEONE(=+5) | o N+3 } { DO | i T-2 } E { MANY(=-5) BIG | a } { THING | o } { JOIN(=-5) | e } { SAY | o } ; AND { THINK(=-3) | e } { BODY TOUCH(=-4) WANT(=+5) | i T-2 I-5 }
+        1.0 Differently, earlier, we did many small things separately and said so, and doubtfully, the body barely wanted to be touched softly.
+        0.5 Differently, we earlier did few big things and spoke separately; and doubtfully, the body barely craved softness.
+        1.5 In the past we did few big things apart from words, and doubtfully we barely touched each other.
+        1.5 Previously, we did only minor things apart from speech, and doubtfully we barely wanted to touch the body softly.
+        0.5 On the contrary, in the past we did one tiny thing apart from that speech; and perhaps our body barely craved tenderness.
+        1.0 Recently we did none of the big things separately, said nothing, and doubtfully hardly touched each other.
+   new 0.92: { SAME(=-5) | e } { TIME(=-2) | e D+3 } { WE | o } { DO | i T-2 } E { MANY(=-5) BIG | a } { THING | o } { JOIN(=-5) | e } { SAY | o } ; AND { THINK(=-3) | e } { BODY TOUCH(=-4) WANT(=+5) | i T-2 I-5 }
+        1.0 Earlier, we did a few small things apart, and we barely wanted any physical contact.
+        1.0 Formerly we made nothing big apart from speaking separately; and doubtfully, they were barely caressed.
+        1.0 Formerly we did few great things and set the words aside; we thought lightly, and our bodies barely craved softness.
+        1.0 Otherwise, earlier we did almost nothing big; we dropped what was said; and we perhaps weakly wanted to be touched.
+        0.5 Previously we did not do large things separately, and we spoke; perhaps the body barely wanted to be touched.
+        1.0 Earlier, we did hardly anything large, and we separated our speech; we were thoughtless, and our bodies barely touched out of strong wanting.
+72. -0.08 (bench1 dev 55) Suddenly I understood why she had the umbrella.
+   old 0.75: { SOMEONE(=+5) | o } { MOVE(=+5) | e } { KNOW(=+5) | i T-2 A-5 } E { HAPPEN | o agent D+3 } [ { SOMEONE(=-5) SEX(=-5) | o } { MOVE JOIN | i T-2 A0 } E { LONG(=-5) ABOVE(=+5) LAND(=-5) | o tool D+3 } ]
+        1.0 I quickly came to know the cause when she joined with a high cable over the sea.
+        0.5 I quickly began to learn that something happened. A woman moved and joined, using a rope to haul from the water.
+        0.0 I quickly began to inform the instigator, while she moved across by the bridge.
+        1.0 I quickly learned the cause, which she attached with a tall rope.
+        1.0 I quickly learned the cause: she had attached a sail.
+        1.0 I quickly began explaining the cause, once she had joined with the sail.
+   new 0.67: { I | o } { MOVE(=+5) | e } { KNOW(=+5) | i T-2 A-5 } E { HAPPEN | o agent D+3 } [ { SHE | o } { MOVE JOIN | i T-2 A0 } E { LONG(=-5) ABOVE(=+5) LAND(=-5) | o tool D+3 } ]
+        1.0 I quickly came to understand the cause, as she was fastening with a rope.
+        0.5 I quickly began to understand the cause, while she was tying it with the rope.
+        1.0 I hurried; I began to understand the cause: she was attaching the sail.
+        1.0 I rushed off, having just come to know the cause, while she was tying it with a rope.
+        0.5 I quickly learned the cause: she had connected a hose.
+        0.0 I quickly came to know what had happened; she moved to join, using a thread-like tool above the land.
+34. -0.08 (bench1 dev 49) In my sights I watched him looming bigger and bigger.
+   old 1.17: { SOMEONE(=+5) | o } { SEE | i T-2 A0 } E { SOMEONE(=-5) SEX(=+5) | o } PI { SEE FIGHT | o tool D+3 } ; { SOMEONE(=-5) SEX(=+5) | o } { SEE CHANGE BIG(=+5) | i T-2 A0 } { CHANGE | e C+3 }
+        1.0 We saw him through the war scope, and he watched a huge change become even more change.
+        1.5 I saw a man through the battle-scope. A man saw a huge change, changing more.
+        1.0 I saw him with binoculars; he saw a huge change and changed more.
+        1.5 I saw him through a battle-scope, and he saw a huge change, changing even more.
+        1.0 I saw him through a battle scope; he saw a huge change, changing more.
+        1.0 I saw him through binoculars, and he saw great changes, changing even more.
+   new 1.08: { I | o } { SEE | i T-2 A0 } E { HE | o } PI { SEE FIGHT | o tool D+3 } ; { HE | o } { SEE CHANGE BIG(=+5) | i T-2 A0 } { CHANGE | e C+3 }
+        1.0 I saw him through binoculars, and he noticed a huge change, which grew even more.
+        1.0 I saw him through the war-scope; he witnessed a huge change, changing more.
+        1.0 I saw him through his field glasses; he saw a huge change, and it changed further.
+        1.5 He saw him through binoculars; he witnessed a huge change, and things changed even more.
+        1.5 I saw him through a scope; he saw a huge change, changing even more.
+        0.5 I see him among the weapons; he sees a great change, and changes more.
+57. -0.17 (bench1 hold 50) Russ gave him a brutal thrust that tumbled him over flat on his stomach.
+   old 2.17: "Russ" { GIVE(=+5) | i T-2 } { SOMEONE SEX(=+5) | o } E { TOUCH(=+5) MOVE FRIEND(=-5) | o D-3 } [ { THING | o D+3 } { MOVE ABOVE(=-5) CHANGE | i T-2 K+5 } E { SOMEONE SEX(=+5) | o } { BODY LAND(=+5) SAME(=+5) | e } E { BODY SIDE(=+5) | o D+3 } PI { SOMEONE SEX(=+5) | o } ]
+        1.0 Russ gave a man a harsh, hostile blow; the thing was forced down and changed, and a man in the same way, toward the front of a man's body.
+        3.0 Russ gave the man a hard blow; the force knocked the man down, and he fell flat on the ground, face first.
+        2.0 Russ gave the man a hard blow; the thing forced him down to the ground, facing forward.
+        2.0 Russ gave a man a hard, hostile blow; the thing forced a man down, bodily on the same ground, against the front of his body.
+        2.0 Russ delivered a hostile shove to a man, and the thing forced a man flat onto the front of another man's body.
+        3.0 Russ gave a man a violent blow, and the thing forced him to fall flat on his face.
+   new 2.00: "Russ" { GIVE(=+5) | i T-2 } { HE | o } E { TOUCH(=+5) MOVE FRIEND(=-5) | o D-3 } [ { THING | o D+3 } { MOVE ABOVE(=-5) CHANGE | i T-2 K+5 } E { HE | o } { BODY LAND(=+5) SAME(=+5) | e } E { BODY SIDE(=+5) | o D+3 } PI { HE | o } ]
+        2.0 Russ gave him a hard, hostile blow; the thing forced him to fall and change, and he landed exactly on dry ground, on his own front side.
+        2.5 Russ hit him hard, and the blow forced him to fall flat on his chest.
+        3.0 Russ gave him a hard blow, which forced him to fall flat on his front.
+        1.0 Russ handed him a harsh enemy; the thing forced him to fall and change, and he became exactly like dry land, facing his own front.
+        2.0 Russ attacked him, and he was forced down and lay flat on his front.
+        1.5 Russ gave him a hostile strike; the thing was forced to fall and change, and he lay down on the ground, his own front body exposed.
+28. -0.17 (bench1 hold 57) I felt good and satisfied, looking at the snake.
+   old 2.25: { SOMEONE(=+5) | o } { FEEL GOOD(=+3) | i T-2 } AND { FEEL(=-3) MOOD(=+3) } ; LA [ { SOMEONE(=+5) | o } { SEE | i T-2 A+0 } E "Serpentes" ]
+        2.0 I felt good and somewhat glad after I had seen "Serpentes".
+        2.5 I felt good and calmly glad when I saw "Serpentes".
+        2.5 I felt good and somewhat cheerful when I saw "Serpentes."
+        2.5 I felt good and somewhat cheerful when I saw the snakes, Serpentes.
+        2.5 When I saw "Serpentes," I felt good and somewhat glad.
+        1.5 I felt quite good and mildly cheerful when I saw "Serpentes."
+   new 2.08: { I | o } { FEEL GOOD(=+3) | i T-2 } AND { FEEL(=-3) MOOD(=+3) } ; LA [ { I | o } { SEE | i T-2 A+0 } E "Serpentes" ]
+        2.5 I felt good and cheerful when I saw the snakes.
+        2.0 When I had seen Serpentes, I felt good and moderately cheerful.
+        2.5 I felt good, calm and glad when I saw Serpentes.
+        2.0 I feel fairly good and cheerful, though, when I see snakes.
+        2.0 I felt good and somewhat cheerful, and when I saw Serpentes, I felt the same.
+        1.5 When I see "Serpentes", I feel good and somewhat glad.
+53. -0.17 (bench1 dev 32) Looking at the diagram, we see that Af connection lines come in to each member.
+   old 1.00: LA [ { SEE | i } E { ART(=-5) SEE TEXT | o D+3 } ] ; { SOMEONE(=+5) | o N+3 } { SEE | i } E [ "Af" { JOIN TEXT LONG(=0) | o N+3 } { MOVE NEAR(=+5) | i } E { MANY(=+5) | a } { LONG(=+5) PART(=-2) | o } ]
+        1.0 When one looks at the technical text, we see the "Af" documents move close to every plank.
+        1.0 When one reads technical documents, we see that the linked "Af" texts come close to all the long parts.
+        1.0 If you look at the screen, we see the "Af" text links rush to every plank.
+        1.0 When one looks at the technical text, we see that the "Af" links quickly reach every small piece of the long thing.
+        1.0 If one sees the technical text, we see the combined writings of "Af" come close to all the beams.
+        1.0 If one reads the scientific document, we see that the texts linked to "Af" move close to all the beams.
+   new 0.83: LA [ { SEE | i } E { ART(=-5) SEE TEXT | o D+3 } ] ; { WE | o } { SEE | i } E [ "Af" { JOIN TEXT LONG(=0) | o N+3 } { MOVE NEAR(=+5) | i } E { MANY(=+5) | a } { LONG(=+5) PART(=-2) | o } ]
+        0.0 When you look at poor-quality writing, we look at Africa, and we come very close to most of its long borders.
+        1.0 When we read the scientific text, we see the "Af" connected documents rushing toward all the long parts.
+        1.0 If you look at the technical document, we see that the "Af" connectors are coming close, and every one of them is a wooden plank.
+        1.0 When we looked at the technical text, we saw the Af documents joined together, and we moved very close to all the long pieces.
+        1.0 When one reads the scientific text, we see that the "Af" documents all come close to the beams.
+        1.0 If you look at the science text, we see that the linked documents of Af approach all the wooden parts.
+74. -0.17 (bench1 hold 46) He drew toward the composite design from his meticulously accurate memory, without need to consult his sketches.
+   old 1.08: { SOMEONE SEX(=+5) | o } { DO | i T-2 A+0 } E { SEE TEXT ART | o result D-3 } ; { SEE TEXT | o result D+3 } { MOVE NEAR(=+4) | i T-2 A+0 } E { THINK ART | o result D+3 } { JOIN PART(=+5) | a } ; { SOMEONE SEX(=+5) | o } { KNOW TIME(=-3) | i T-2 } { CARE(=+5) SAME(=+5) | e I+4 } ; [ { SOMEONE SEX(=+5) | o } { SEE SIDE(=-4) | i } E { SEE TEXT BEGIN(=-5) | o result N+3 } PI { SOMEONE SEX(=+5) | o } ] { VALUE(=+5) | i T-2 M-5 }
+        1.0 He did the art-viewing and saw the text result, moved close to the artistic thought, and fully joined it; he knew the past very carefully and identically, and he was not valuable.
+        1.0 A man made a work of visual art; the text approached the idea of art, wholly united. A man faithfully remembered; a man saw the early texts of a man. It did not matter.
+        1.5 He made a sketch; the image came close to the finished design; he carefully remembered it. Looking back at his earliest drawings, he judged them unimportant.
+        1.0 A man made a diagram, the picture drew closer to a unified theory, and a man knew the past precisely, but the one who looked back at the earliest texts of a man was not important.
+        1.0 A man made a diagram, and the text approached a unified theory; a man had known the earlier facts very carefully, but a man reviewing the first writings of a man did not matter.
+        1.0 He made a sketch, brought the document close to the design, and the two were joined together; he had known this very precisely, and looking back at his earliest writings did not matter.
+   new 0.92: { HE | o } { DO | i T-2 A+0 } E { SEE TEXT ART | o result D-3 } ; { SEE TEXT | o result D+3 } { MOVE NEAR(=+4) | i T-2 A+0 } E { THINK ART | o result D+3 } { JOIN PART(=+5) | a } ; { HE | o } { KNOW TIME(=-3) | i T-2 } { CARE(=+5) SAME(=+5) | e I+4 } ; [ { HE | o } { SEE SIDE(=-4) | i } E { SEE TEXT BEGIN(=-5) | o result N+3 } PI { HE | o } ] { VALUE(=+5) | i T-2 M-5 }
+        1.0 He wrote an art review and drew close to its unified artistic concept, and he knew the past very precisely, but looking back at his earliest writings did not matter.
+        1.0 He wrote a work of literature and read the text, drawing close to the artistic idea, which was complete. He knew the past exactly and carefully; looking back at his early writings, it did not matter.
+        1.0 He made a sketch, then a unified design; he carefully remembered the past, and his own earliest drawings were not valued.
+        1.0 He made an illustrated book; he brought it to a finished artistic concept; he knew the past well and carefully; looking back at his early texts did not matter to him.
+        1.0 He made a drawing and moved close to a unified design; he knew the past very well, but looking back at his own first notes did not matter.
+        0.5 He made an art-text; the texts came near and joined the thought of art. He had known it before and cared deeply about the same; looking back at his first texts, he was not considered important.
+20. -0.17 (bench2 a 43) They were going to follow it for part of their journey.
+   old 0.50: LA [ { PART(=-2) TIME | e } { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=-5) | i T-2 } ] { SOMEONE(=-5) | o N+3 } { MOVE SAME(=+5) | i T-2 R+3 } E { THING | o D+3 }
+        0.0 When others had gone far away a short while before, they later acted identically toward the thing.
+        1.0 When they briefly went far away, they afterwards moved exactly as the thing did.
+        0.5 When they had gone away for a moment, they later returned to the thing.
+        0.5 When they had briefly departed, they later imitated the thing.
+        0.5 When they had briefly gone far away, they later returned to the very same thing.
+        0.5 When they had briefly moved far away, they later moved in exactly the same way toward the thing.
+   new 0.33: LA [ { PART(=-2) TIME | e } { THEY | o } { MOVE NEAR(=-5) | i T-2 } ] { THEY | o } { MOVE SAME(=+5) | i T-2 R+3 } E { THING | o D+3 }
+        0.0 Shortly after they went away, they repeated the thing.
+        0.5 Shortly after they left, they came back to the same thing.
+        0.5 Some time ago, when they had moved far away, they later moved in exactly the same way toward the thing.
+        0.5 If at times they had traveled far, they afterwards moved the very same thing.
+        0.0 When they briefly moved far away, they later repeated the same thing.
+        0.5 Having recently moved far away, they moved in exactly the same way as the thing.
+41. -0.25 (bench1 hold 49) Probably his horse would be close to where he was hiding.
+   old 1.50: "Equus" FOR { SOMEONE SEX(=+5) | o } { PLACE NEAR(=+4) | i M+3 } E { PLACE | o D+3 } [ { SOMEONE SEX(=+5) | o } { MOVE(=-5) | i T-2 A+0 } ; { SOMEONE(=-5) | o N+3 } { SEE CAN(=-5) | i T-2 } E { SOMEONE SEX(=+5) | o } ]
+        1.5 A horse for a man is probably near the place; a man stood still, and others could not see the man.
+        1.0 Horses are probably near the place of men; the man stood still, while the others could not see him.
+        1.5 A horse for a man probably stands near the place, where the man stood still while they could not see him.
+        1.0 The horse, Equus, is probably near the place made for a man; a man went down, and they could not see him.
+        2.0 For a man, Equus is probably near the place where a man stood still, and others could not see him.
+        2.0 The horse is for him, near the place where he stood still; others could not see him.
+   new 1.25: "Equus" FOR { HE | o } { PLACE NEAR(=+4) | i M+3 } E { PLACE | o D+3 } [ { HE | o } { MOVE(=-5) | i T-2 A+0 } ; { SOMEONE(=-5) | o N+3 } { SEE CAN(=-5) | i T-2 } E { HE | o } ]
+        1.0 Equus was for him: he probably lived near the place where he once stood still, while others could not see him.
+        2.0 Equus is his horse; it is probably near the place where he stood still, and they could not see him.
+        1.0 Equus will probably come to the place for him, where he stood still; others could not see him.
+        1.0 Equus was meant for him; he is probably near the place, where he moved, and others could hardly see him.
+        1.0 For him, "Equus" probably approaches the place; he stood still, and others could not see him.
+        1.5 For him, a horse is probably near the place; he stopped moving; others could not see him.
+55. -0.25 (bench1 dev 43) I remember standing in a corner, watching Jessica act the hostess, serving soft drinks to her guests.
+   old 2.00: { SOMEONE(=+5) | o } { THINK TIME(=-3) | i } E [ { SOMEONE(=+5) | o } { MOVE(=-5) ABOVE(=+5) | i T-2 A0 } E { PLACE JOIN SIDE | o D-3 } ; { SOMEONE(=+5) | o } { SEE | i T-2 A0 } E [ "Jessica" { DO | i T-2 A0 } E { DO | o } LIKE { SEX(=-5) PLACE LIVE | o agent D+3 } ; "Jessica" { GIVE(=+5) | i T-2 A0 } E { GRAIN(=-3) CONSUME(=+5) HEAT(=-2) | o N+3 } ; { FRIEND MOVE NEAR(=+5) | o agent N+3 D+3 } PI "Jessica" { GIVE(=0) | i T-2 } E { THING(=-5) | o N+3 D+3 } ] ]
+        2.0 I thought about the past; I stood up at a meeting place and saw: Jessica acted as the woman of the house; Jessica gave cool drinks; the close friends of Jessica got the things.
+        2.0 I remember that I rose and went to the neighboring place. I saw Jessica do as the local woman does; Jessica gave warm drinks, and Jessica's close friends gave them the things.
+        2.0 I remember standing up at the meeting point; I saw Jessica act like a housewife; Jessica gave cold drinks; friends came close to Jessica and exchanged things.
+        2.0 I remember climbing to a meeting point, where I saw Jessica doing the same as the women who lived there; Jessica served hot soup, and Jessica's guests exchanged things.
+        2.0 Thinking back, I stood up at a meeting place and saw Jessica do something like a housewife, while she gave cold drinks and her neighbors gave the things.
+        2.0 I recalled going to a side door, where I saw Jessica acting like a housewife, handing out cool drinks, while Jessica's neighbors received the things.
+   new 1.75: { I | o } { THINK TIME(=-3) | i } E [ { I | o } { MOVE(=-5) ABOVE(=+5) | i T-2 A0 } E { PLACE JOIN SIDE | o D-3 } ; { I | o } { SEE | i T-2 A0 } E [ "Jessica" { DO | i T-2 A0 } E { DO | o } LIKE { SEX(=-5) PLACE LIVE | o agent D+3 } ; "Jessica" { GIVE(=+5) | i T-2 A0 } E { GRAIN(=-3) CONSUME(=+5) HEAT(=-2) | o N+3 } ; { FRIEND MOVE NEAR(=+5) | o agent N+3 D+3 } PI "Jessica" { GIVE(=0) | i T-2 } E { THING(=-5) | o N+3 D+3 } ] ]
+        1.5 I think I recently rose up; I saw Jessica doing what the housewife does; Jessica gave a cool drink; her close friends gave her things.
+        2.0 I remember that I once moved up to a connecting place; I saw Jessica act like a homemaker; Jessica gave hot drinks; Jessica's close friends gave her things.
+        2.0 I thought I climbed up to the front entrance; I saw Jessica acting like a housewife, Jessica handing out cool drinks, and Jessica's guests receiving things.
+        1.0 I thought briefly that I had gone up and joined the back room; I saw Jessica act like a female resident, handed a cold drink, and friends who came near Jessica gave things to others.
+        2.0 I remember standing still above, at the joined side, and I saw Jessica act like a woman living there, Jessica give warm drinks, and a close friend of hers give things.
+        2.0 I think I remember that I climbed to the landing; I saw Jessica do what a housewife does; Jessica served warm drinks; Jessica's visitors gave the things.
+24. -0.25 (bench1 dev 7) The planners in Taiwan struck me as realistic men.
+   old 1.42: { SOMEONE(=+5) | o } { THINK | i T-2 } [ { THINK DO SIDE(=+5) | o agent N+3 D+3 } PI "Taiwan" { SEX(=+5) SOMEONE | i N+3 } { KNOW CAN HAPPEN | a } ]
+        1.5 He thought that the forward-looking doers in Taiwan were men who knew such events were possible.
+        1.0 I thought the forward-thinking people in Taiwan were men who could be known.
+        1.0 I thought the planners of Taiwan, who are men, were predictable.
+        2.0 I thought the planners of Taiwan were men who knew what could happen.
+        1.5 I thought the leaders of Taiwan were men whose actions were predictable.
+        1.5 I thought the forward-looking thinkers of Taiwan were men, and that this was understandable.
+   new 1.17: { I | o } { THINK | i T-2 } [ { THINK DO SIDE(=+5) | o agent N+3 D+3 } PI "Taiwan" { SEX(=+5) SOMEONE | i N+3 } { KNOW CAN HAPPEN | a } ]
+        1.0 I think Taiwan's leaders are men, and that much could be known.
+        1.5 I think that the forward-thinking leaders of Taiwan are men who can be understood.
+        1.5 I think the progressive people in Taiwan are men who know it can happen.
+        1.0 I think the progressive people in Taiwan are men who know that it is possible.
+        1.0 I think the advocates of Taiwan, who are men, know that this can happen.
+        1.0 I think the leaders of Taiwan are men, and such things are plausible.
+32. -0.25 (bench1 dev 33) His eccentricity begins as a defense against boredom.
+   old 0.75: { SAME(=-4) DO | o quality } PI { SOMEONE(=-5) SEX(=+5) | o } { BEGIN(=-5) | i } { SAME | e } { CARE(=+5) | o tool } [ { SOMEONE(=-5) SEX(=+5) | o } { FIGHT | i } E { FEEL(=-5) GOOD(=-3) | o quality } ]
+        0.5 Special craftsmanship belongs to him; he begins similarly with careful tools, and he fights with calm but poor results.
+        1.0 The special nature of a man begins likewise with a tool of care, as a man fights terrible feelings.
+        0.5 His special nature began in the same way, using careful means, as he fought for peace of mind.
+        0.5 His similar conduct begins the same way with a careful tool, as he quarrels over quiet discontent.
+        1.0 His special act began likewise with a careful tool, while he fought against a dull feeling.
+        1.0 His different conduct begins just the same, with a careful instrument, as he fights for an unpleasant calm.
+   new 0.50: { SAME(=-4) DO | o quality } PI { HE | o } { BEGIN(=-5) | i } { SAME | e } { CARE(=+5) | o tool } [ { HE | o } { FIGHT | i } E { FEEL(=-5) GOOD(=-3) | o quality } ]
+        1.5 His unusual way of acting also began with a tool of care, as he fought for inner calm.
+        0.0 His extraordinary deed began just as carefully, as he fought for a poor kind of calm.
+        0.5 His special quality began in a similar way, with a careful tool; he fought for a calm, decent state.
+        0.0 Some different kind of conduct in him: he starts, similarly, with careful means, fighting for a calm of lower quality.
+        0.0 A different kind of action in him began similarly with a careful tool, while he fought for peace.
+        1.0 The special quality of his doing, which began the same way with careful instruments, is that he fights for a lowered sense of well-being.
+60. -0.25 (bench1 dev 58) She was finally at rest in truth, of her own proud free choice.
+   old 1.83: { SOMEONE(=-5) SEX(=-5) | o } { BEGIN(=+5) | e } { HAPPEN | e M+4 } { FEEL(=-5) | i T-2 } ; { SOMEONE(=-5) SEX(=-5) | o } { THINK(=+5) WANT | i T-2 R-3 V+4 } E { HAPPEN | o D+3 } { FEEL GOOD(=+4) | e } ; { SOMEONE MANY(=-5) | o } { DO | i T-2 K+5 } E { SOMEONE(=-5) SEX(=-5) | o }
+        1.0 He was ending, the event certainly happened, and he felt calm; earlier he had deliberately decided to want the event gladly, and no one forced him to do so.
+        2.0 A woman ended, certainly happened, and felt calm. A woman had decided before to want the event, happily. Nobody forced a woman.
+        2.0 Finally she certainly felt calm; she had deliberately chosen the event, which was pleasantly felt; no one forced her.
+        2.0 She finally felt truly calm; she had deliberately wanted the event beforehand, happily, and few people forced her.
+        2.0 She at last certainly felt calm; she had deliberately wanted the event to happen pleasantly; no one forced her.
+        2.0 She finally felt calm, having deliberately intended the event with pleasure, and no one made her act.
+   new 1.58: { SHE | o } { BEGIN(=+5) | e } { HAPPEN | e M+4 } { FEEL(=-5) | i T-2 } ; { SHE | o } { THINK(=+5) WANT | i T-2 R-3 V+4 } E { HAPPEN | o D+3 } { FEEL GOOD(=+4) | e } ; { SOMEONE MANY(=-5) | o } { DO | i T-2 K+5 } E { SHE | o }
+        1.5 Finally, she was calm; she had decided on purpose to want the event, happily, and no one forced her.
+        2.0 She certainly ended up calm; earlier she deliberately decided to want the event, feeling good. Nobody forced her to do it.
+        2.0 At last it surely happened, and she was calm; she had decided beforehand to want it, and felt very good about it; no one forced her.
+        1.0 She certainly began to feel calm; she thought she had earlier wanted the event and felt very good; nobody forced her.
+        2.0 She finally felt calm; she had earlier deliberately decided on the event and felt good about it; no one forced her.
+        1.0 She certainly begins to feel calm; she had earlier decided to deliberately let something happen that felt good; nobody forced her.
+64. -0.25 (bench1 dev 47) I hated you when I first came in.
+   old 2.75: LA [ { SOMEONE(=+5) | o } { BEGIN(=-5) | e } { MOVE INSIDE(=+5) | i T-2 } ] { SOMEONE(=+5) | o } { WANT(=-5) FRIEND(=-5) | i T-2 } E { SOMEONE(=+3) | o }
+        3.0 When I first entered, I hated you cruelly.
+        3.0 When I first entered, I was hostile toward you.
+        3.0 When I first entered, I despised you.
+        1.5 If I entered first, I despised you.
+        3.0 When I first entered, I hated you.
+        3.0 When I first went in, I despised you.
+   new 2.50: LA [ { I | o } { BEGIN(=-5) | e } { MOVE INSIDE(=+5) | i T-2 } ] { I | o } { WANT(=-5) FRIEND(=-5) | i T-2 } E { YOU | o }
+        3.0 When I first went in, I was hostile toward you.
+        2.0 When I began to go in, I came to hate you as an enemy.
+        2.0 When I first moved in, I hated you as an enemy.
+        3.0 When I started to go inside, I hated you as an enemy.
+        3.0 When I first went inside, I hated you.
+        2.0 Just after I moved inside, I hate you as an enemy.
+38. -0.33 (bench1 dev 51) They cringed under sodden covers, listening to the waves slop against the bottom.
+   old 1.00: { SOMEONE(=-5) | o N+3 } { CHANGE BIG(=-3) | i T-2 } { FEEL GOOD(=-4) | e } ; { SOMEONE(=-5) | o N+3 } { ABOVE(=-5) | i T-2 } E { LONG(=-5) | o N+3 } { LAND(=-5) | a I+4 } ; { SOMEONE(=-5) | o N+3 } { SAY CONSUME(=+5) | i T-2 A0 } E [ { LAND(=-5) MOVE ABOVE | o N+3 D+3 } { MOVE SAY | i T-2 A0 } E { ABOVE(=-5) PART | o D+3 } PI { LAND(=-5) MOVE | o tool D+3 } ]
+        1.0 They shrank and felt bad, went down to the very wet cloth, and listened to the upper water-things speaking of the lower part with the water-moving tool.
+        1.0 They shrank a little, uneasily; they dropped the wet cords and listened to the swimmers below the ship.
+        1.0 They shrank a little and felt rather sad; they sank into very wet cloth; they listened to the rain speaking beneath the boat.
+        1.0 They changed a little and felt quite unhappy; they sank very low among thin cloths, and they listened to sailors who went below by boat.
+        1.0 They changed slightly and felt bad; they sank into watery threads; they read the rising waters, which spoke of the lower part of a boat.
+        1.0 They changed slightly and unpleasantly, fell into very watery strands, and listened as the rising waves spoke the low part from a boat.
+   new 0.67: { THEY | o } { CHANGE BIG(=-3) | i T-2 } { FEEL GOOD(=-4) | e } ; { THEY | o } { ABOVE(=-5) | i T-2 } E { LONG(=-5) | o N+3 } { LAND(=-5) | a I+4 } ; { THEY | o } { SAY CONSUME(=+5) | i T-2 A0 } E [ { LAND(=-5) MOVE ABOVE | o N+3 D+3 } { MOVE SAY | i T-2 A0 } E { ABOVE(=-5) PART | o D+3 } PI { LAND(=-5) MOVE | o tool D+3 } ]
+        1.0 They shrank a little, feeling bad, sank into very watery cloths, and listened to sailors who went down and talked about the bottom of the ship.
+        1.0 They shrank and felt rather bad; they went down on many cords, very watery; they listened as the boats spoke of the lower part of the vessel.
+        1.0 They changed somewhat, feeling unhappy; they went down and lowered sea ropes, and listened to the waves roaring against the lower part of the boat.
+        0.5 They changed a little and felt rather poorly; they dropped some soaked ropes; and they said they consumed the lowest bits in the boat.
+        0.0 They changed somewhat, feeling badly; they dropped wet threads; they listened to fountains, talking about the lower parts with a pump.
+        0.5 They shrank somewhat and felt rather poorly; they went down to very low threads, very much on the ground; they took in and said the low-moving things, which move down through the low-ground tool.
+46. -0.33 (bench1 dev 15) In that function, he helps to rebut another legend about the Comedie.
+   old 0.83: LA [ { SEX(=+5) SOMEONE | o } { DO | i } E { RULE DO | o D+3 } ] { SEX(=+5) SOMEONE | o } { DO FRIEND | i } [ { SAY SAME(=-5) | i } E { SAY TIME(=-5) | o result D-3 } { SAME(=-5) | a } PI { PLACE ART | o } "Comedie" ]
+        1.0 If a man acts by law, he acts kindly, and he says the opposite of an old saying, one of the arts, "Comedie".
+        0.5 If a man enforces the law, he acts kindly; he speaks differently, giving a speech from the past, one of the Comédie.
+        1.0 When a man follows the rules, he befriends others, contradicting a different account of the "Comedie" theatre.
+        1.0 When a man does his duty, he treats people kindly, and he contradicts an old saying in a different way at the Comedie theater.
+        1.0 When a man does the official act, he acts friendly, saying something opposite to an old remark, different in a technical place called "Comedie."
+        0.5 If a man carries out an official duty, he befriends someone who says something different in the Comédie theatre about an earlier remark.
+   new 0.50: LA [ { HE | o } { DO | i } E { RULE DO | o D+3 } ] { HE | o } { DO FRIEND | i } [ { SAY SAME(=-5) | i } E { SAY TIME(=-5) | o result D-3 } { SAME(=-5) | a } PI { PLACE ART | o } "Comedie" ]
+        0.5 If he does his duty, he acts kindly and says something different from what the Comédie theatre says.
+        0.5 Once he had carried out the official duty, he acted kindly; he said something different, an old account, unlike the theatre of the "Comedie".
+        0.5 When he enforces the law, he behaves kindly; he speaks in a way unlike an old remark from the Comédie theatre.
+        0.5 If he does what the law requires, he befriends someone who translates an ancient story, different from the theatre "Comedie".
+        0.5 If he obeys the rules, he behaves kindly, contradicting an old saying, a different one from the Comédie.
+        0.5 When he governs by rule, he makes friends; he says the opposite of the art of "Comedie", as a result.
+66. -0.33 (bench1 dev 48) He clattered down the stairs and out of the door.
+   old 1.25: { SOMEONE(=-5) SEX(=+5) | o } { MOVE(=+3) ABOVE(=-5) SAY(=+5) | i T-2 } E { PLACE MOVE ABOVE | o D+3 } ; { SOMEONE(=-5) SEX(=+5) | o } { MOVE INSIDE(=-5) | i T-2 } E { PLACE MOVE INSIDE(=+5) | o D+3 }
+        1.5 He shouted up at the place above, and he went outside the house.
+        0.5 A man shouted down toward the place of descent; a man moved outside toward the inside place.
+        2.0 He went down the stairs shouting; he went out through the door.
+        1.5 He hurried down, shouting toward the mountain, then went outside through the entrance.
+        1.0 He shouted down to the lower place; then he went out toward the inner room.
+        1.0 He shouted as he went down past the rising place, and then he withdrew to the inner place.
+   new 0.92: { HE | o } { MOVE(=+3) ABOVE(=-5) SAY(=+5) | i T-2 } E { PLACE MOVE ABOVE | o D+3 } ; { HE | o } { MOVE INSIDE(=-5) | i T-2 } E { PLACE MOVE INSIDE(=+5) | o D+3 }
+        1.0 He hurried down, shouting, to the station, and then he went out toward the inner terminal.
+        1.0 He shouted down toward the stairs; he went outside, toward the entrance.
+        2.0 He walked down the way, shouting; then he left through the entrance.
+        0.5 He stepped down and loudly spoke of the airport; he moved inward into the terminal.
+        1.0 He shouted down at the lift; then he went out through the entrance.
+        0.0 He speaks downward to a place where things move upward; he moves outward to a place where things move inward.
+37. -0.42 (bench1 hold 9) But our outlook has been, and continues to be, defensive.
+   old 1.08: { SAME(=-5) JOIN | e } { THINK SEE | o D+3 } PI { SOMEONE(=+5) | o N+3 } { FIGHT CARE(=+5) | i T-2 A0 } [ { BEGIN(=-5) FIGHT | i M-5 } ] ; AND { CHANGE(=-5) | i }
+        1.0 In contrast, our view is that we fought a careful war, though we did not start it, and we stayed the same.
+        1.5 Apart, our view was that we fought carefully but did not start the fight, and we stayed the same.
+        1.0 Separately, my view carefully fought, though it did not begin the fight, and remained unchanged.
+        0.5 Separately, our view is that we fought carefully, that we did not start the fight, and that we stayed the same.
+        1.5 Separately, our opinion fought hard but carefully, without starting a war, and we stayed the same.
+        1.0 Separately, our views fought carefully without starting any fight, and they remained unchanged.
+   new 0.67: { SAME(=-5) JOIN | e } { THINK SEE | o D+3 } PI { WE | o } { FIGHT CARE(=+5) | i T-2 A0 } [ { BEGIN(=-5) FIGHT | i M-5 } ] ; AND { CHANGE(=-5) | i }
+        1.0 Differently, our views: we fought carefully, and surely did not start the fight; and things stayed the same.
+        0.5 In contrast, our opinion: we debated carefully but did not start a fight, and the situation remained the same.
+        0.5 Separately, we debated our views thoroughly; a quarrel never started, and things stayed the same.
+        1.0 Differently, the thought of us carefully fighting never began a fight; and things stayed the same.
+        0.5 Apart from our view, we fought carefully; we did not start the fight, and we stayed the same.
+        0.5 Conversely, our view is that we fought carefully without starting the war; and we remained unchanged.
+71. -0.50 (bench1 dev 12) He was obsessed by disease and poverty, by the melancholy of old age and the tyranny of lust.
+   old 1.67: { SEX(=+5) SOMEONE | o } { THINK FEEL(=+5) | i T-2 I+4 } E { BODY GOOD(=-3) | o } AND { VALUE MANY(=-5) | o quality } AND { MOOD(=-3) | o } PI { LIVE BEGIN(=+3) | o } AND { RULE(=+4) FRIEND(=-5) | o quality } PI { SEX WANT | o quality }
+        1.0 A man felt strongly a poor body, worthlessness, and sadness of life's beginning, and hostile authority of male desire.
+        1.0 A man was intensely obsessed with sickness, worthlessness, sorrow at the start of life, the tyranny of power, and male desire.
+        2.0 The man was intensely resolved about bodily harm, worthlessness, sorrow over the end of life, and the tyranny of male desire.
+        2.0 A man thought very intensely about a poor body, the worthlessness and sadness of birth, and the hostile authority of male desire.
+        2.0 A man felt very strongly about the poor physique, the worthlessness, and the sadness of late life, and about the hostile authority of male desire.
+        2.0 The man intensely thought about pain, worthlessness, and sadness at the end of life, along with the oppression of male desire.
+   new 1.17: { HE | o } { THINK FEEL(=+5) | i T-2 I+4 } E { BODY GOOD(=-3) | o } AND { VALUE MANY(=-5) | o quality } AND { MOOD(=-3) | o } PI { LIVE BEGIN(=+3) | o } AND { RULE(=+4) FRIEND(=-5) | o quality } PI { SEX WANT | o quality }
+        2.0 He thought intensely about bad bodies, the worthlessness of many things, the sadness of the beginning of life, and the hostile authority of male desire.
+        1.0 He thought intensely about his poor body, worthlessness, sadness in early life, and the hostility of desire.
+        1.0 He thought very intensely about a rather poor body, about worthlessness, about the sadness of youth, and about the hostile authority of desire.
+        1.0 He thought intensely about a sick body, worthlessness, and sadness at the approaching end of life, and about the hostility of authority and sexual desire.
+        1.0 He intensely felt about the bad body, the worthlessness, the sadness of the beginning of life, the hostile authority, and desire.
+        1.0 He thought very intensely about the poor body, the worthlessness, the sorrow of life's beginning, the tyranny of desire.
