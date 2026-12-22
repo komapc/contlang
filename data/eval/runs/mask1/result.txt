@@ -1,0 +1,677 @@
+# mask1 — result
+
+## Sentences (bench2 a, 60), meaning 0–3; 97.5 % intervals
+  tp: 1.85; share ≥ 2: 67%; readers 1.77 / 1.85 / 1.91 / 1.88 / 1.86
+  mask: 1.51; share ≥ 2: 42%; readers 1.53 / 1.49 / 1.52 / 1.48
+  gloss: 1.38; share ≥ 2: 32%; readers 1.33 / 1.43 / 1.31 / 1.38 / 1.42
+  rev: 1.22; share ≥ 2: 24%; readers 1.16 / 1.31 / 1.12 / 1.32 / 1.18
+  mask − rev: +0.29 [+0.11 … +0.47]; readers resampled [+0.07 … +0.49]; without the lowest reader of each arm +0.28 [+0.08 … +0.47]
+  gloss − rev: +0.16 [+0.00 … +0.32]; readers resampled [-0.05 … +0.35]; without the lowest reader of each arm +0.15 [-0.02 … +0.33]
+  mask − tp: -0.35 [-0.46 … -0.24]; readers resampled [-0.48 … -0.20]; without the lowest reader of each arm -0.36 [-0.47 … -0.25] (for information)
+  gloss − tp: -0.48 [-0.59 … -0.36]; readers resampled [-0.62 … -0.33]; without the lowest reader of each arm -0.48 [-0.60 … -0.36] (for information)
+  gloss − mask: -0.13 [-0.20 … -0.06]; readers resampled [-0.25 … -0.02]; without the lowest reader of each arm -0.12 [-0.21 … -0.04] (for information)
+  tp − rev: +0.64 [+0.47 … +0.80]; readers resampled [+0.43 … +0.83]; without the lowest reader of each arm +0.63 [+0.45 … +0.81] (for information)
+  judges on 1140 shared items: exact 70%, ±1 99%
+  anchor error by judge: 0.30 / 0.30 / 0.50 / 0.30 / 0.50 / 0.30 / 0.30 / 0.50 / 0.30 / 0.50
+
+## By sentence, largest mask − tp first
+20. +0.40 (tp 1.60, mask 2.00, gloss 1.80, rev 1.20) There are two sides of a coin for this decision.
+     tp: jan li pini toki e ni: ona li pali e seme. pini toki ni li sama mani sike, li jo e sinpin tu. pona li lon. ike li lon.
+        mask 2.0 A person finished speaking and asked, "What are they doing?"; this finished speech is like a coin with two faces, one good and one bad.
+        mask 2.0 A person has finished speaking about this by asking what they have done; that finished speech is like a money cycle with two faces, where good exists and bad exists too.
+        mask 2.0 A person finished saying this: "What does it do?" and this finished speech is like a coin with two faces, where there is good and there is bad.
+        mask 2.0 A person finishes speaking this, asking what he does: the finished speech is like a money circle with two faces, where good exists and bad exists.
+        gloss 1.5 A person finishes speaking this: what do they make? This finished speech is the same as a circle of money, and has two faces; good is there, and bad is there.
+        gloss 2.0 A person finishes saying this: what do they make? This finished speech is like a coin with two faces, where good is there and bad is there.
+        gloss 2.0 A person finished speaking this: they make what? This finished speech is the same as a money circle, having two fronts; good is there, and bad is there.
+        gloss 1.5 Someone has finished saying this, asking what they are making; this conclusion is the same as a money cycle and has two faces, and good exists and bad exists.
+        gloss 2.0 A person finished speaking this, asking what they make, and this finished speech is the same as a circle of money, which has two faces, while good is real and bad is real.
+44. +0.35 (tp 1.40, mask 1.75, gloss 1.70, rev 0.60) The name fell with lazy affectionate remembrance from her lips.
+     tp: tenpo pini la jan meli li toki e nimi pi jan ante. ona li toki kepeken tenpo suli, kepeken wawa ala. ona li sona sin e jan ni, li pilin olin tawa jan ni.
+        mask 2.0 In the past, a woman spoke a word belonging to another person; she spoke for a long time without force, and came to know this person anew and felt love toward them.
+        mask 1.5 In the past, a woman spoke another person's word; they spoke at length, without force, and had new understanding of this person and felt love toward this person.
+        mask 1.5 In the past, a woman spoke the name of another person, speaking for a long time but not forcefully, and she learned something new about this person and feels love toward this person.
+        mask 2.0 When time has passed, a woman speaks a word about another person, speaking for a long time with no force, and she comes to know this person anew and feels love toward them.
+        gloss 1.5 In the past a woman spoke the word of a different person, and they spoke for a long time without being forceful, and they newly got to know this person, feeling love for them.
+        gloss 1.5 In the past, a woman spoke a word of a different person, and they speak for a long time but not forcefully, and they come to know a new person and feel love toward this person.
+        gloss 2.0 In the past, a woman spoke the word of a different person; she spoke with great time, using no strength; she knew this new person and felt love toward this person.
+        gloss 1.5 In the past a woman spoke the words of another person, and they spoke for a long time without force, and they came to know this new person and felt love toward them.
+        gloss 2.0 In the past, a woman spoke another person's word, and they speak for a long time without force, and they newly know this person and feel love for them.
+28. +0.30 (tp 1.20, mask 1.50, gloss 1.00, rev 0.40) The next stage ahead is that of making it thoroughly at home in the local community.
+     tp: pali nanpa sin li ni: ijo sin ni li kama pona mute lon kulupu pi ma lili ni. kulupu ni li kama pilin e ni: ijo ni li ijo pi kulupu sama.
+        mask 1.0 The first new making is this: this new thing becomes very good among the groups in these few lands, and this group comes to feel that this thing is like that of a similar group.
+        mask 2.0 The new sequence of steps says this: this new thing has become very good in the society of this small land, and this society has come to feel that this thing is like its own.
+        mask 2.0 The next step is this: this new thing will be very good for the small community in this land, and the community comes to feel that this thing is like the community itself.
+        mask 1.0 The first new creation is this new thing that comes to be very good, existing in this small place, and this community comes to feel that the thing is a thing like the whole community.
+        gloss 1.0 Make a new number: this new thing comes very well to this small group of land, and this group comes to feel that this thing is the same as the group itself.
+        gloss 1.0 Make a new number: this new thing comes to be good in many ways for this small land's group, which comes to feel that this thing is a thing of the same group.
+        gloss 1.0 Make the new number: this new thing comes in good quantity at the small land group; this group comes to feel this: this thing is a thing of the same group.
+        gloss 1.0 A new number is this: this new thing is coming with many good things at this small group in the land, and this group comes to feel this: this thing is the same thing as the group.
+        gloss 1.0 Making a new number is this: this new thing comes out well for many, at this small land of a group, and this group comes to feel that this thing is the same as the group's thing.
+15. +0.23 (tp 1.90, mask 2.12, gloss 1.70, rev 1.50) On the whole, audiences will like this performance.
+     tp: tenpo kama la, jan mute pi kute en lukin li pilin pona tan musi ni. jan lili taso li pilin ike.
+        mask 2.0 When time comes, many people who listen and watch feel good about this game, while only a few feel bad.
+        mask 2.0 When the time comes, many people who listen and see feel good because of this game, but few people feel bad.
+        mask 2.0 In the future, many people who listen and watch will feel good because of this game, and only a few will feel bad.
+        mask 2.5 When the time comes, many people who listen and look feel good about this play, but only a few feel bad.
+        gloss 1.5 In the coming time, many people who hear and see will feel good from this fun, while a small person only feels bad.
+        gloss 1.5 In the future, many people who hear and see will feel good because of this fun, but only a few people will feel bad.
+        gloss 1.5 In the future context, many people who hear and see will feel good from this fun, while a small person only feels bad.
+        gloss 2.0 In the future, many people who hear and see will feel good from this fun, but a small person will feel bad.
+        gloss 2.0 When the time comes, many people who hear and see feel good from this fun, though a small person feels bad.
+46. +0.15 (tp 1.60, mask 1.75, gloss 1.80, rev 1.40) He made the decision with his eyes open, or so he thought.
+     tp: tenpo pini la jan mije li pini toki insa, li wile e nasin wan. ona li pilin e ni: ona li sona pona e ale pi nasin ni. taso ken la ona li sona ala.
+        mask 1.5 In the past, a man finished speaking within himself and wanted a way, and he felt that he understood well everything about this way, though in some sense he may know nothing.
+        mask 2.0 In the past, a man finished speaking inwardly and needed one method; they felt that they had good knowledge of all the methods of this, but perhaps they lacked knowledge.
+        mask 2.0 In the past, the man finished speaking inwardly and needed one method, and he feels that he knows all of this method well, but in that case he may know nothing.
+        mask 1.5 When the time is over, the man who has finished his inner speech wants one way, and he feels that he knows everything good about this way, but it may be that he knows nothing at all.
+        gloss 2.0 In the past a man finished speaking inside and wanted one way, and they felt this: they knew all of this way well, but they may not know.
+        gloss 2.0 In the past a man finished speaking inwardly and wanted one way, and they feel that they know all the good of this way, but perhaps they do not know.
+        gloss 2.0 In the past, a man finished speaking from inside and wanted one way; they feel this: they know all the good of this way; but in context, where possible, they do not know.
+        gloss 1.5 In the past a man finished speaking inwardly and wanted one way, and they felt this, knowing all the good of this way, but perhaps they did not know.
+        gloss 1.5 In the past, a man finished speaking inside and wanted one way, and he felt this: he knew all of this way well, but in context, he did not know.
+51. +0.12 (tp 1.00, mask 1.12, gloss 1.20, rev 1.20) Thinking fast, Tilghman never hesitated for one instant.
+     tp: jan Tilghman li toki insa kepeken tenpo lili mute. tenpo ala la ona li awen tan pilin tu. ona li pali lon tenpo sama.
+        mask 1.0 Tilghman spoke inwardly for a short while; with no time left, they stayed between two feelings and made something much like the moment itself.
+        mask 0.5 Tilghman spoke inwardly for many brief moments, and when there was no time, they stayed because of two feelings, doing things as if they were in one time.
+        mask 1.5 Tilghman often speaks inwardly for short periods, and at no time does he stay because of two feelings, since he does things at the same time.
+        mask 1.5 Tilghman speaks inwardly, using very little time; in the absence of time he stays between two feelings, and he acts within the same time.
+        gloss 1.0 Tilghman speaks inside, using many short moments; when there is no time, they remain apart from the two feelings, and they make things at the same time.
+        gloss 2.0 Tilghman often speaks inwardly, taking little time, and at no time do they stay divided in feeling, since they make it at the same time.
+        gloss 1.0 Tilghman speaks from inside, using many short moments; in a time that is not, they stay from feeling two; they make things at the same time.
+        gloss 1.0 Tilghman speaks inwardly, often, using little time; without time they stay with two feelings, and they make things at the same time.
+        gloss 1.0 Tilghman speaks inside, using many short moments, and without time they remain from feeling two things, so they make it exist at the same time.
+19. +0.05 (tp 1.70, mask 1.75, gloss 1.40, rev 1.60) However, some formulas are used more than others.
+     tp: taso nasin nanpa pi sitelen lili li mute. jan li kepeken mute e nasin nanpa ni. jan li kepeken lili e nasin nanpa ante.
+        mask 1.5 Only the first method of small images is very numerous, so a person uses many of this first method, while another person uses few of a different method.
+        mask 2.0 But the number of small images is large: a person uses many for this numbering method, and uses few for a different numbering method.
+        mask 1.5 But the number system has many small symbols, so a person uses many numbers of this system and few of the other.
+        mask 2.0 But the first method of small images is used very often: a person uses the first method a great deal, while a person uses a different first method only a little.
+        gloss 1.0 But the number of small images is many: a person uses many ways of this number, and uses small ways of a different number.
+        gloss 2.0 But the number of small images is large, so a person uses many of these methods, while another person uses a few different methods.
+        gloss 1.5 But the first way of small images is common; a person uses many of this first method, and a person uses a small one of a different first method.
+        gloss 1.5 But the number of small images is large; a person uses many of this way of counting, and a person uses a small, different way of counting.
+        gloss 1.0 But the way of counting small images has many, so a person uses many ways of this number, while another person uses a small, different number method.
+8. +0.02 (tp 2.10, mask 2.12, gloss 2.10, rev 1.30) He is the first top administration officer to see the bottom of the slump.
+     tp: ona li jan lawa suli pi kulupu lawa ma. esun ma li kama anpa. ona li lukin e ni: kama anpa ni li lon anpa suli, li ken pini. ona li jan lawa nanpa wan pi lukin ni.
+        mask 2.5 They are the chief of the group's land, where the market lies low; they see that this low ground lies deep and may come to an end, and they are the first leader to notice it.
+        mask 2.0 They have a large leader of the society of the land; the market land declines, and they see this decline as great and perhaps finished; they have the first leader who sees this.
+        mask 2.0 It is the chief of the community's land, and the market land is falling; it sees this: this fall is a big drop, and it may be over; it is the first leader to see this.
+        mask 2.0 He is the leading figure of the community's governance in the land; the land's market is becoming depressed, and he tries to see that this coming depression is low and large, and he may bring it to an end, being the first leader to attempt this.
+        gloss 2.0 They are the big head of the land's group, the land market comes down, and they see this: this coming down is at a big bottom that can end, and they are the first leader of people to see this.
+        gloss 2.0 They are the great leader of the group that leads the land; the land market is declining, and they see that this decline is at a great low and can end, since they are the first leader to see this.
+        gloss 2.0 They are a great leader of the group's head of the land; the market land comes down; they see this: this coming down is at the big bottom and can finish; they are the first leader to see this.
+        gloss 2.5 They are the big leader of a group, the head of the land; the market land is coming down, and they see this: this decline is at a big low and can finish, and they are the first leader to see this.
+        gloss 2.0 They are the great leader of a group that leads the land, and market land comes down, and they see this: this coming down is at a great low point and can end, so they are the number one leader in seeing this.
+3. +0.00 (tp 1.00, mask 1.00, gloss 1.00, rev 0.40) A secret conspiracy of manufacturers is hardly such a vehicle.
+     tp: kulupu pi jan pali ijo li pali ike lon len, li toki ala tawa jan ante. kulupu ni li nasin pona ala tawa ni.
+        mask 1.0 A group whose members make harmful things hidden under cloth says nothing to other people, and this group has no good way of dealing with this.
+        mask 1.0 A society of people who do harm, with bad things hidden under cover, speaks nothing to others; this society has no good way toward this.
+        mask 1.0 A community of people who make bad things and keep them in cloth does not speak to other people, and it has no good way of dealing with this.
+        mask 1.0 A community member makes things, and the bad things they make exist in clothing, yet they say nothing to another person, and this community is not a good way to do this.
+        gloss 1.0 A group of people makes things that go badly with cloth, and does not speak to a different person; this group is not good in its approach to this.
+        gloss 1.0 A group of people who make things makes bad cloth and does not speak to other people, and this group is not a good way to do this.
+        gloss 1.0 A group of people makes things that make bad cloth, and does not speak to a different person; this group is not a good way to this.
+        gloss 1.0 A group of people makes things that are bad for clothing and do not speak to other people, and this group is not a good way to do this.
+        gloss 1.0 A group of people makes things, and they make bad things out of cloth and do not speak to different people, so this group has no good way of doing this.
+26. +0.00 (tp 2.00, mask 2.00, gloss 2.00, rev 1.10) It had a festering hole as big as a silver dollar.
+     tp: tenpo pini la sijelo ona li jo e lupa pakala jaki. telo jaki li kama tan lupa ni. lupa ni li suli sama sike mani kiwen walo.
+        mask 2.0 In the past, their body had a damaged opening, and dirty water came out of it; this opening was as big as a round white stone coin.
+        mask 2.0 In the past, their bodies had a broken, dirty opening; dirty water came through this opening, and this opening is big, like a round coin of white stone.
+        mask 2.0 Once, its body had a toxic, broken opening, from which toxic water comes, and this opening is large, like a round coin of hard white metal.
+        mask 2.0 When time has passed, their body has a broken, toxic opening, from which toxic water comes, and this opening is big, like a silver coin.
+        gloss 2.0 In the past their body had a broken, dirty hole, and dirty water came from this hole, which was as big as a white stone circle of money.
+        gloss 2.0 In the past their body had a dirty, broken hole, from which dirty water comes, and this hole is as big as a round white stone coin.
+        gloss 2.0 In the past, their body had a hole broken by dirt; dirty water comes from this hole, and this hole is big, the same as a round white stone of money.
+        gloss 2.0 In the past their body had a broken, dirty hole, and dirty water came from this hole, which is as big as a white stone coin.
+        gloss 2.0 In the past, their body had a dirty, broken hole, from which dirty water came, and this hole is as big as a round white stone coin.
+18. -0.02 (tp 1.90, mask 1.88, gloss 1.70, rev 1.40) Others huddled under the trees outside the fence.
+     tp: tenpo pini la, jan ante mute li awen lon anpa pi kasi suli mute. jan ni li poka mute, li pilin e sijelo pi jan poka. ona mute li lon selo pi sinpin palisa.
+        mask 1.5 In the past, many other people stayed beneath a great tree, and this person stood near many of them, feeling the presence of the person beside him, while many of them lay against the outer surface of the rod.
+        mask 2.0 In the past, many different people stayed beneath large trees; this person had many sides and felt the body of each side, and they, many, were on the outside of the sticks.
+        mask 2.0 Once it was over, many other people stayed under the big trees; this person is near many and feels the body of the person beside them, and many of them are on the outer surface at the front of a pole.
+        mask 2.0 When time has passed, another person stays very low among the big plants, very close, feeling for the body beside them, and many of them are on the outer side of the rod fence.
+        gloss 1.5 In the past many different people stayed at the low part of a very big plant, and this person, beside many others, felt the body of the person at their side; many of them were at the skin of the front stick.
+        gloss 1.5 In the past many different people stayed at the base of a big plant, and this person sits beside many, feeling the body of the person at their side, while many of them are at the outer skin of the front stick.
+        gloss 2.0 In the past, many different people stayed beneath a big plant; this person is beside many others and feels the body of the person at their side; many of them are at the skin of the front stick.
+        gloss 2.0 Long ago, many other people were staying beneath many big plants, and this person was near many others and felt the body of the person beside them, while many of them were at the edge of a fence.
+        gloss 1.5 In the past, many different people stayed beneath the large plants, and this person stays very close to the side, feeling the body of a person beside them, while many of them are on the outer skin of a stick at the front.
+23. -0.02 (tp 1.40, mask 1.38, gloss 1.00, rev 1.20) The second two pieces lap over the inner member of the keelson and butt against the outer member.
+     tp: palisa tu pi nanpa tu li kama. palisa suli pi anpa tomo tawa telo li jo e palisa insa e palisa selo. palisa tu ni li lon sewi pi palisa insa, li len e ona. pini pi palisa tu ni li pilin wawa e palisa selo.
+        mask 1.5 The second of two rods appears; the large rod at the bottom of the waterside house has an inner rod and an outer rod, and this second rod lies high within the inner rod and covers them, and the finish of this second rod feels strong against the outer rod.
+        mask 1.0 The second pair of sticks arrives; a big stick below the waterfront house holds a stick inside it, toward its outer layer, and the two sticks sit above the inner one and cover it, and the finished pair gives strength to the outer layer.
+        mask 2.0 A second pair of rods arrives; a large rod below the house, toward the water, has an inner rod inside its outer shell, and this pair is above the inner rod, which covers it, and the end of this pair feels strong on the outer shell.
+        mask 1.0 The second pair of rods will come to be, and once finished, this pair, lying above the inner rods and covering them, feels strong against their outer skin, just as a large rod of the low water-facing house holds rods inside and an outer layer.
+        gloss 1.0 The second stick comes next, and a big stick down by the house at the water has a stick inside it with a skin; this second stick sits up inside the stick and covers them, and its end feels the strong stick skin.
+        gloss 1.0 The second of two sticks comes; a big stick from a lower boat in the water has a stick inside its skin, and this second stick lies above the inner stick, covering them, and the end of this second stick feels the strong skin of the stick.
+        gloss 1.0 The second stick of the second comes; a big stick of the lower water house has a stick inside, a stick skin; this second stick is up in the inside of the stick, covering them; and the finish of this second stick feels a strong stick skin.
+        gloss 1.0 The second stick of the number two is coming, and a big stick of the lower house by the water has a stick inside the stick's skin; this second stick is up at the top of the stick inside, covering them, and the end of this second stick feels strong on the stick's skin.
+        gloss 1.0 Two sticks, the second number, come, and a big stick at the low house by the water has a stick inside it, a stick skin, and the second stick is above the inside stick, clothing them, while the tip of this second stick feels the strong skin of a stick.
+25. -0.02 (tp 2.40, mask 2.38, gloss 2.10, rev 0.40) A tsunami is not a single wave but a series.
+     tp: telo nena suli ike li kama tan tawa pi ma. ona li nena telo wan ala. ona li nena telo mute. nena telo wan li kama, tenpo kama la nena telo ante li kama.
+        mask 2.5 A large, harmful wave comes from the land; it does not strike the water just once but many times, and when one wave arrives, as time comes, a different wave follows.
+        mask 2.0 A big, bad wave comes from the land toward them; they do not have one wave but many, and when one wave comes, a different wave comes too.
+        mask 2.5 A huge, dangerous wave comes toward land; it is not a single wave, since it has many, so when one wave comes, another comes in the future.
+        mask 2.5 A large, bad wave is coming toward the land; it does not have a single wave but many, and when one wave arrives, at the time of its coming, another wave comes.
+        gloss 2.0 Big, bad water bumps come from the land; they do not bump just one water, they bump many, and when one water bump comes, a different water bump comes too.
+        gloss 2.0 A big bad wave comes from the land; they do not hit one wave, they hit many waves, one wave comes, and in the future a different wave comes.
+        gloss 2.5 A big, bad wave comes from the direction of the land; they do not hit one wave, they hit many; one wave comes, and in a future context a different wave comes.
+        gloss 2.0 A big, bad water bump is coming from the land; they do not bump one water, they bump many waters, and one water bump is coming, and in the coming time a different water bump is coming.
+        gloss 2.0 A big bad wave comes from the land, and they do not hit a single wave but many waves, and when one wave comes, a different wave comes at the time.
+41. -0.03 (tp 0.90, mask 0.88, gloss 0.80, rev 0.90) The diagonalizable operator is the special case of this in which Af for each i.
+     tp: nasin nanpa wan li ken kama pona lili kepeken ante: nanpa ona li lon linja wan taso, tan sewi tawa anpa. nasin nanpa ni li wan lili pi nasin suli ni. lon nasin ni la sitelen Af li lon. ni li lon tawa sitelen I ale.
+        mask 1.0 The first way can improve things in a few different ways, but the first one lies on only one line, running from high to low; this small first way is part of a larger way, in which the image Af exists and points toward the picture I of everything.
+        mask 1.0 A first method can be good in a few ways, by means of a different approach: they have one rope, which runs from up to down; this numbered method is one of a few large methods, and the image Af is present in it, related to the image I of everything.
+        mask 1.0 A first method can become good and simple when used another way, since its number sits on one string but goes up and down, and this number method is a small part of the large method, in which the symbol Af exists, leading toward the symbol I, which is all.
+        mask 0.5 One first method may become good, a little, by using another, since the first of them exists as a single rope only, from above toward below; this first method is a small part of the big method, and in it exists the symbol Af, which exists toward the whole of the symbol I.
+        gloss 1.0 The first way can come up as a good small thing, using a different number: they are at the single string only, going from top to bottom; this numbered way is one small part of a big way, and in this way the image Af is present, and this is directed toward my whole image.
+        gloss 1.0 The first way can become a good, small, different use: their number is on one string from top to bottom; this numbered way is one small part of a big way, and in this way an image named Af exists, which is there for an image of all of me.
+        gloss 0.5 The first way can become good and small by using something different: first, it exists only as one string, read from top to bottom; the second way is one small version of the big ways; in this way the image Af exists, and this is directed to the image of all of us.
+        gloss 1.0 A first way can be a good, small, different use: the number they have on one string, from top to bottom, but this number is one small part of a big way, and in this way an image named Af exists, which belongs to all my images.
+        gloss 0.5 The first way can come out good and small, using something different, since the number they are on a string, only, runs from top to bottom, and this number is one small part of a big way, so in this way the image Af exists, toward the image of I, all of it.
+32. -0.07 (tp 1.70, mask 1.62, gloss 1.30, rev 0.80) Much of this lacked the active support of the pastor.
+     tp: tenpo pini la pali mute ni li lon. taso jan lawa pi tomo sewi li pali ala mute li pana ala e wawa tawa ona.
+        mask 1.5 In the past, a great deal of this kind of making existed, but only a leader of the high houses made little of it and gave them no strength.
+        mask 2.0 In the past, there was much of this work; but the leader of the upper house did not do much and gave them no strength.
+        mask 1.5 Once this is done, many tasks remain, but the head of the upper house does little and gives them no strength.
+        mask 1.5 When time has passed, much of this work exists, but the leader of the upper house does very little and gives them no strength.
+        gloss 1.5 In the past many of these things were made and were there, but a person heading the upper house does not make many, and does not give strength to them.
+        gloss 1.0 In the past, many made this and it existed, but the leader of the upper house does not make many and gives no strength to them.
+        gloss 1.0 In the past, making many of this existed; but the leader of the upper house did not make many, and did not give the strong thing to them.
+        gloss 1.0 In the past many of these things existed, but the head of the upper house did not make many and did not give strength to them.
+        gloss 2.0 In the past, many of these things were made, but the person heading the upper house does not make many, and does not give strength to them.
+53. -0.07 (tp 1.20, mask 1.12, gloss 1.00, rev 0.60) For the unseen, ghostlike rifleman aimed a little higher the third time.
+     tp: ni li tan ni: jan pi ilo moli linja li lawa e ilo ona tawa sewi lili lon tenpo nanpa tu wan. jan li ken ala lukin e jan ni. jan ni li sama kon pi jan moli.
+        mask 1.5 This comes from this: a person's noose-machine is controlled upward by a little device at the second moment, and no one can see this person, who is like the spirit of a dead person.
+        mask 1.0 This is because a person who operates a rope-cutting machine controls the machines higher up in second place, and that person cannot see the person here, who is like the spirit of a dead person.
+        mask 1.0 This is because a person's string-killing device has its controlling head tilted slightly up at the twenty-first moment, so that no one can see this person, who is like the spirit of a dead person.
+        mask 1.0 This happens because of this: a person whose killing device is a rope controls the device upward, a small one, present at the second time, alone; a person cannot try to see this person, who is like the breath of a dead person.
+        gloss 1.0 This is because of this: a person with a dead string-tool leads the tool they raise a little toward the moment numbered two-one; a person cannot see that person, and this person has the same spirit as a dead person.
+        gloss 1.0 This is because of this: a person of the dead-string tool controls the small tool they hold up at the twenty-first time, a person cannot see this person, and this person has the same spirit as a dead person.
+        gloss 1.0 This comes from this: a person of the dead tool-string leads the tool they use upward, small, at the second-one time; a person cannot see this person, who is the same air as a dead person.
+        gloss 1.0 This comes from this: the owner of the broken-string tool controls the tool they bring up, small, at the twenty-first time; a person cannot see this person, who is the same spirit as a dead person.
+        gloss 1.0 This comes from this: a person of the dead string-tool leads their tool upward, small, at the second time, the first, and since a person cannot see this person, this person has the same spirit as a dead person.
+27. -0.08 (tp 2.20, mask 2.12, gloss 2.40, rev 1.00) There were no words to say this but there was no need.
+     tp: tenpo pini la nimi li lon ala tawa toki e ni. taso ni li ike ala, tan ni: jan li sona e ni. jan li wile ala e nimi.
+        mask 2.0 In the past, a word had no place in speaking this; yet this is not truly bad, since a person knows it and needs no word for it.
+        mask 2.5 In the past, there was no word for this in speech; but this is not bad, because a person knows this, and a person does not need the word.
+        mask 2.0 In the past, the name was not in this speech, but this is not bad, because the person knows it, and a person does not need the name.
+        mask 2.0 When time has passed, no word exists for speaking about this, and though this is not bad, a person knows it and simply does not want the word.
+        gloss 2.0 In the past the word was not there to speak this, but this is not bad, because a person knows this and a person does not want the word.
+        gloss 2.0 In the past no word existed to say this, but this is not bad, because a person knows this and does not want the word.
+        gloss 3.0 In the past, the word was not there to speak this; but this is not bad, because of this: a person knows this, and a person does not want the word.
+        gloss 2.0 In the past there was no word to say this, but this is not bad, and because of this a person knows it, and a person does not want the word.
+        gloss 3.0 In the past, there was no word to speak this, but this is not bad, since from this a person knows it, and a person does not want the word.
+31. -0.08 (tp 2.20, mask 2.12, gloss 1.90, rev 1.00) The promise that the lion and the lamb will lie down together was given in the future tense.
+     tp: jan li pana e toki pi wile awen: tenpo kama la soweli wawa pi linja lawa mute en soweli lili walo li lape lon poka, li utala ala. toki ni li kepeken nasin toki pi tenpo kama.
+        mask 2.0 A person offers a speech about what they want to keep: as time comes, a strong beast with many heads, along with a few white animals resting beside it, does not fight, and this speech uses the way of speaking about the coming time.
+        mask 2.0 A person gives a speech about a need to stay: in the coming time, many strong land animals with rope-like leaders, and small white animals, sleep beside each other and do not fight; this speech uses a method of speech for the coming time.
+        mask 2.0 A person gives a speech that asks for patience: in the future, a strong land animal with a lot of hair on its head and a small white animal will rest nearby, and there will be no fight, and this speech uses a way of speaking about the future.
+        mask 2.5 A person gives a speech wishing to stay: in the coming time, a strong animal with reins and a small white animal rest side by side without fighting, and this speech uses the manner of speaking of the time to come.
+        gloss 2.0 A person gives a speech about wanting to stay, saying that in the coming time a strong animal with many string-like heads and a small white animal sleep side by side, not fighting; this speech uses the way of speaking of the coming time.
+        gloss 2.0 A person gives a speech about wanting to stay: in the future, a strong, hairy animal and a small white animal will sleep side by side and not fight, and this speech uses the way of future speaking.
+        gloss 1.5 A person gives the speech of wanting to stay: in the future context, the strong animal of many string-heads, and a small white animal sleeps at the side and does not fight; this speech uses the way of speaking of the future.
+        gloss 2.0 A person gives a speech about wanting to stay; in the future a strong animal with many hairy heads and a small white animal sleep side by side and do not fight, and this speech uses a way of talking about the future.
+        gloss 2.0 A person gives a speech about wanting to stay, and when the time comes, a strong animal with many string-heads and a small white animal sleep beside it and do not fight, so this speech uses the way of speaking of the time to come.
+30. -0.10 (tp 2.10, mask 2.00, gloss 1.70, rev 1.10) Sprouted grains and seeds are used in salads and dishes such as chop suey.
+     tp: pan en mama lili pi kasi li open kama kasi sin. jan li moku e ona lon moku lete pi kasi mute. jan li kepeken ona lon moku seli sin, sama moku pi ma Sonko.
+        mask 2.0 Grain and a few parent plants begin to produce a new plant; a person eats them along with cold food from many plants, and uses them in new hot food, similar to the food of the land of Sonko.
+        mask 2.0 Grain and a young plant-parent begin to grow a new plant; a person eats the cold foods of many plants, and uses them to cook a new meal, like the food of the land Sonko.
+        mask 2.0 Grain and a small seed begin to form a new plant, and a person eats it as raw food among many plants, and a person uses it in new hot food, similar to the food of the land Sonko.
+        mask 2.0 Grain and the young caretakers of plants begin to come as new plants; a person eats them, and they are found in large amounts as raw plant food, and a person uses them to make new cooked food, like all the food of the land of Sonko.
+        gloss 1.5 Grain and a small parent plant begin to come up as a new plant; a person eats them as cold food from many plants, and a person uses them to eat newly cooked food, the same as the food of the land Sonko.
+        gloss 1.5 Grain and a small parent plant begin, and a new plant comes; a person eats them as cold food from many plants, and a person uses them to eat newly cooked food, the same food as the land of Sonko.
+        gloss 2.0 Grain and a small parent of plants begin to become a new plant; a person eats them, eating the cold of many plants; a person uses them to eat freshly cooked food, the same food as the land of Sonko.
+        gloss 1.5 Grain and the small parents of plants begin to come as a new plant; a person eats them, eating the cold of many plants, and a person uses them to eat new cooked food, the same eating as the land of Sonko.
+        gloss 2.0 Grain and the small parent of plants begin to come as a new plant, and a person eats them as a cold meal of many plants, and a person uses them to eat freshly cooked food, the same way people eat in the land of Sonko.
+56. -0.15 (tp 1.90, mask 1.75, gloss 1.30, rev 1.60) They want a letter from me on his motives, interests and leadership.
+     tp: kulupu ni li wile e ni: mi pana e lipu toki tawa ona. lipu la mi toki e jan mije. mi toki e tan pi pali ona. mi toki e ijo suli tawa ona. mi toki e nasin lawa ona tawa jan.
+        mask 1.5 This group wants this: I will give them written words, and in those documents I speak to a man, speaking of how they are made, of a great matter, and of the way their leaders guide a person.
+        mask 2.0 This society must do this: I give them a document in which I speak to a man, I speak about the reasons for their work, I speak about big things, and I speak about their main methods toward people.
+        mask 1.5 This community asks this of me: I will give a written statement to it, a document in which I speak to a man about how it is made, about a big matter, and about the main method of it for a person.
+        mask 2.0 This community wants this: I send a document that speaks to them, a document in which I speak to a man, I speak about what they make, I speak about the important things to them, and I speak about their method of control toward a person.
+        gloss 1.0 This group wants me to give them a speech on paper, and in the context of the paper I speak to a man, I speak about what they make, I say something big to them, and I speak of the way they control people.
+        gloss 1.5 This group wants this: I give them a written speech; on paper I speak to a man, I speak from what made them, I speak a big thing to them, and I speak about the way their leader relates to a person.
+        gloss 1.0 This group wants this: I give the paper speech to them; in the paper context I speak to a man; I speak from making them; I speak a big thing to them; I speak the way of their head to a person.
+        gloss 1.0 This group wants this: I give a speech on paper to them, and on paper I speak to a man, and I speak from what they make, and I speak a big thing to them, and I speak about the way their head works to a person.
+        gloss 2.0 This group wants this: I give them a letter, speak to a man in writing, speak to them about their making, about an important matter, and about how they lead people.
+12. -0.20 (tp 1.20, mask 1.00, gloss 1.00, rev 0.80) Just the barest suggestion of a heel is found on teenage pumps.
+     tp: meli pi suli kama li kepeken len pi anpa noka. len ni li jo e palisa lon anpa pi monsi noka. palisa ni li lili mute mute. jan li ken lukin lili taso e ona.
+        mask 1.0 An adult woman who arrives uses cloth at the bottom of her foot; the cloth holds a rod behind the foot, and that rod is very small, so a person can see only a little of it.
+        mask 1.0 An adult woman uses a cloth at her feet; this cloth carries a stick at the back of the leg, the stick is very small, and a person can see only a little of it.
+        mask 1.0 A grown woman uses cloth on her lower legs; this cloth has a stick below, behind the lower leg, and this stick is very, very small, so a person may see only a small part of it.
+        mask 1.0 A grown woman arrives wearing cloth on her lower legs, and this cloth has a rod located low behind the foot; the rod is very, very small, and a person may try just a little with them.
+        gloss 1.0 An adult woman comes wearing cloth on her foot, and this cloth has a stick at the back of the foot; the stick is very, very small, and a person can only see them when they are small.
+        gloss 1.0 A great woman comes and uses cloth on her lower foot; this cloth has a stick at the back of the lower foot, this stick is very small in many ways, and a person can see them only a little.
+        gloss 1.0 A future great woman uses a cloth from the bottom of her foot; this cloth holds a stick at the lower back of the foot; this stick is very small and very numerous; a person can see only the small ones among them.
+        gloss 1.0 A grown woman came using cloth from the bottom of her foot; this cloth has a stick at the bottom of the back of the foot, and this stick is very small, many of them, and a person can see only a little of them.
+        gloss 1.0 A large woman comes, using cloth from her lower foot, and this cloth has a stick at the bottom of the back foot that is very, very small, so a person can see it only when it is small.
+21. -0.20 (tp 1.20, mask 1.00, gloss 1.00, rev 1.80) Meanwhile, three great terrible forces were coagulating and crystallizing.
+     tp: lon tenpo sama la wawa ike tu wan li lon. wawa ni li suli mute. ona li sama kon li kama ko. ona li kama kiwen.
+        mask 1.0 At a similar moment, one strong and one harmful thing exist together; this strength is very great, and they resemble a spirit that comes as a paste, and they arrive as stone.
+        mask 1.0 At the same time, one of two strong and bad forces exists, and this strong one is very large; it is like air that turns into paste, and it then becomes hard stone.
+        mask 1.0 At the same time, a powerful danger of the twenty-first kind exists; it is very large, and it is like a gas that turns into a paste and then into stone.
+        mask 1.0 At the same time, a single split exists between strength and evil; that strength is very great, and it turns from air into a paste, and they harden into stone.
+        gloss 1.0 At the same time, in that context, a strong bad two-one is there; this strong thing is very big, and they, the same spirit, come as paste, and they come as stone.
+        gloss 1.0 At the same time, a strong, bad divided one exists; this strong one is very big, and they are like air and come as paste, then come as stone.
+        gloss 1.0 At the same time, in context, a strong bad pair exists; this strength is very big; they are the same air, which comes as paste, and they come as stone.
+        gloss 1.0 At the same time there are two strong bad ones; these strong ones are big and many, and they share the same spirit, which is coming as paste, and they are coming to stone.
+        gloss 1.0 At the same time, strong and bad, two and one, both exist, and this strength is very great, and they are the same spirit that comes as paste and comes as stone.
+14. -0.20 (tp 2.20, mask 2.00, gloss 1.60, rev 0.60) Both composers turn up on new imports from France.
+     tp: jan tu li mama pi kalama musi. kalama musi pi jan tu ale ni li lon lipu kalama sin. lipu ni li kama tan ma France.
+        mask 1.5 Two people are the creators of a sound game, and all the sound games of these two are recorded in a new document that comes from the land of France.
+        mask 2.0 Two people are the parents of music, and all the music of these two is in a new sound recording, a document that comes from France.
+        mask 2.5 Two people who are the creators of music have music, and the music of both of them is on a new record that comes from France.
+        mask 2.0 Two people are the makers of music, and all the music of these two people exists as a new music book that comes from France.
+        gloss 1.0 Person two is the parent of sound fun, and all this sound fun of person two is in the new paper sound, and this paper comes from the land of France.
+        gloss 2.0 Two people are the parents of a fun sound, and all of this fun sound of these two people exists in a new sound paper that comes from the land of France.
+        gloss 1.0 A second person is a parent of fun sounds; the fun sounds of the second person are all in a new paper sound; and this paper comes from France.
+        gloss 2.0 Two people are the parents of fun sounds, and all the fun sounds of these two people are in a new paper recording that comes from France.
+        gloss 2.0 Two people are the parents of fun sounds, and the fun sound of these two people is now in a new record that comes from France.
+37. -0.23 (tp 2.10, mask 1.88, gloss 1.30, rev 0.50) From the point of view of word formation real might be expected to have two syllables.
+     tp: sina lukin e nasin pi pali nimi la, jan li ken pilin e ni: nimi Real pi toki Inli li jo e wan kalama tu.
+        mask 2.0 When you look at how words are made, a person can feel that the word Real, from the speech of Inli, has two sounds.
+        mask 2.0 You see how words are made, and a person can feel this: the word "Real" in the Inli language carries a sound divided in two.
+        mask 1.5 If you look at how a name is made, a person may feel this: the name "Real", in the language Inli, has one sound and then two.
+        mask 2.0 If you are trying to make words, a person may feel that the word Real in the language Inli has one break in its sound.
+        gloss 1.0 You see the way words are made in context, and a person can feel this: the word Real of the Inli language has one sound, two.
+        gloss 2.0 You see the way words are made, and a person can feel this: the word Real in the language Inli has one sound divided in two.
+        gloss 1.0 You see how words are made in context, and a person can feel this: the word Real, of the language Inli, has one sound and two.
+        gloss 1.0 You see how a word is made, and in that context a person can feel this: the word Real, from the speech of Inli, has one sound and then two.
+        gloss 1.5 You see the way words are made in context, where a person can feel this: the word Real, from the Inli language, has one sound and two.
+49. -0.23 (tp 2.10, mask 1.88, gloss 2.00, rev 1.70) He let go of the shirt, and Jess slumped to the floor.
+     tp: tenpo pini la jan mije li jo e len pi sijelo sewi kepeken luka. jan mije li weka e luka ona tan len ni. jan Jess li kama anpa lon supa anpa, sama ijo pi wawa ala.
+        mask 2.0 In the past a man held cloth over his upper body with one hand and removed his hand from it, while Jess came low and lay on the low table, resembling something weak.
+        mask 2.0 In the past, a man held cloth up to his body with his hand, then removed his hand from the cloth; Jess came down to the base of the table, like something weak.
+        mask 2.0 Once, a man carried cloth on his upper body with his hands, and the man removed his hand from that cloth, and Jess came to lie under a table, like something without strength.
+        mask 1.5 When time has passed, a man wears a cloth over his upper body, using his hand, and removes his hand from this cloth, while Jess becomes low, lying on a low bed like an object without strength.
+        gloss 2.0 In the past a man held cloth over his body with his hand, then took his hand away from the cloth, while Jess came down to a lower table, just the same as something not strong.
+        gloss 2.0 In the past a man had cloth for his upper body and used his hands, then removed his hands from this cloth, while Jess comes down to the lower table, which is the same thing but not strong.
+        gloss 2.0 In the past, a man had a cloth of the upper body, used by hand; a man took the hand away from this cloth; a person named Jess came down to the low table, the same as a lack of strength.
+        gloss 2.0 In the past a man had clothing for his upper body and used his hand, and a man removed their hand from this cloth, and Jess came down to the lower table, the same thing, and not strong.
+        gloss 2.0 In the past, a man had cloth on his upper body and used his hand, and a man removed his hand from this cloth, while Jess came down to a low table in a way that was the same, though not strong.
+13. -0.25 (tp 2.00, mask 1.75, gloss 2.00, rev 1.40) Had a funny experience at Newport yesterday afternoon.
+     tp: tenpo suno pini poka la, mi lon ma Newport. suno li kama anpa la, ijo musi nasa li kama tawa mi.
+        mask 1.0 When the sun has finished setting nearby, I am in the land of Newport; as the sun sinks low, a strange game comes toward me.
+        mask 2.0 In the past, beside the side of the sun, I was in Newport; as the sun went down, a strange game thing came toward me.
+        mask 2.0 When the sun was almost gone, I was in Newport, and when the sun went down, strange games came my way.
+        mask 2.0 At sunset I am in Newport, and as the sun sinks low, a strange and playful thing comes toward me.
+        gloss 2.0 In the past, when the sun was at its side, I was in the land of Newport, and as the sun came down, a fun, strange thing came to me.
+        gloss 2.0 At sunset I am in Newport, and when the sun goes down, something strange and fun comes to me.
+        gloss 2.0 In the time when the sun finishes beside the context, I am in the land of Newport; in the context of the sun coming down, a fun, strange thing comes to me.
+        gloss 2.0 At the time the sun set, beside it, I was in the land of Newport, and as the sun came down, a fun, strange thing came to me.
+        gloss 2.0 In the past, as the sun set nearby, I was in Newport, and when the sun came down, a strange and fun thing came to me.
+29. -0.25 (tp 2.00, mask 1.75, gloss 1.40, rev 1.10) In combat, helping your CO make a fool of himself might mean getting yourself killed.
+     tp: utala la jan lawa sina li ken pali nasa. sina pana e pona tawa pali nasa ni la, ken la sina kama moli.
+        mask 1.5 In a fight, when someone's mind leads you to act recklessly, you can do foolish things, and if you give good effort to such recklessness, you may come to die.
+        mask 2.0 In a fight, if your leader can do strange things, you give good for doing this strange act, and you may die because of it.
+        mask 1.5 In a fight, your mind may do something crazy, and if you give a simple solution to this crazy act, you may die.
+        mask 2.0 In a fight, when a person controls you, you may do something strange, and by giving good toward this strange act you may come to die.
+        gloss 1.0 In a fight, you as a person of authority can make things strange; you give good to make this strange situation, and in some contexts you may come to die.
+        gloss 1.5 In a fight you can drive a person's mind crazy, and you can offer good to this strange situation, in which you may die.
+        gloss 1.0 In a fight, you as a leader can make things strange; you give good to make this strange situation, and where possible, you may come to die.
+        gloss 1.5 In a fight, you as the leader can act strangely; you give good things to make this strange situation, and in that context you may come to die.
+        gloss 2.0 In a fight, the person leading you can make things strange, and when you give good to make this strange, in that context you could end up dead.
+40. -0.25 (tp 1.00, mask 0.75, gloss 0.40, rev 1.00) During the summers, Towsley often needed the assistance of a company operator.
+     tp: lon tenpo seli pi sike mute la jan Towsley li wile mute e ni: jan pi pali ilo pi kulupu esun li pona e pali ona.
+        mask 1.0 In many hot years, Towsley wants much of this: a person who makes tools for a market group is good at making them.
+        mask 0.0 In a time of many fire-cycles, Towsley strongly needed to say: "A machine-maker for the market has a good way of making them."
+        mask 1.0 Many years ago, Towsley greatly needed this: a person who makes tools for the community market does good work for it.
+        mask 1.0 During many hot years, Towsley strongly wants this: a person who makes tools for the community market should make them well.
+        gloss 0.5 At the time of many fire circles, Towsley wants many of this: a person from the market group who makes tools is good at making them.
+        gloss 0.5 For many warm years, Towsley wanted this: a person who makes tools for the market group and is good at making them.
+        gloss 0.5 At the time of fire, in the circle of many contexts, a person named Towsley wanted many of this: a person who makes tools for the market group is good at making them.
+        gloss 0.5 At a time of many years of fire, Towsley wanted many of this: a person who makes the market group's tools is good at making them.
+        gloss 0.0 In a time of many years of fire, Towsley wants many of this: a person who makes tools for a market group is good at making them.
+52. -0.25 (tp 1.50, mask 1.25, gloss 1.10, rev 1.40) Yet long before the scheduled time for return, Donovan would be watching for every speck in the sky.
+     tp: jan li lawa e tenpo pi kama sin. taso tenpo ni li weka mute la jan Donovan li open lukin e sewi. ona li alasa lukin e ijo lili lili ale lon sewi, tan ni: ken la ijo lili li jan pi kama sin.
+        mask 1.5 A person leads toward a new time to come, but that time is far away, so Donovan begins to look high, hunting for the few small things up there, and from this he suggests that perhaps one of those few things is the mark of the new person to come.
+        mask 1.0 A person controls the coming of a new time, but this time has removed much, so Donovan began looking upward, searching for small things everywhere above, since small things may belong to the new age.
+        mask 1.5 A person has a mind for the new future, but at this time, far from many, Donovan begins to look up, hunting to see the small things above, because in that case a small thing can be a newcomer to a person.
+        mask 1.0 A person controls a new future time, but that time is very far off, as Donovan begins to look upward and tries to hunt for every small thing that exists above; because of this, the small things may be a new future person.
+        gloss 1.0 A person leads the new time that is coming, but this time is far off, and in that context Donovan begins to look upward; they hunt to see every small thing up there, and because of this, a small thing may become a newly arriving person.
+        gloss 1.0 A person leads the time of new arrivals, but this time is far away, and in that context Donovan begins to look upward; they hunt to see small things everywhere above, because of this, a small thing may be a person of the new coming.
+        gloss 1.0 A person leads a new time to come; but this time is far away, in a context where a person named Donovan begins to see upward; they hunt to see all the small small things at the top, and because of this, where possible, the small thing becomes a new person of the future.
+        gloss 1.5 A person leads the time of the new arrival, but this time is far away, and in that context Donovan begins to see upward; they hunt and see the smallest things all up above, and because of this it is possible that the small thing is a newcomer.
+        gloss 1.0 A person leads the coming new age, but this time is far off, and for a person named Donovan the sacred begins to be seen, so they seek the smallest things in the sacred, from which a small thing can become a new person's coming.
+43. -0.28 (tp 0.90, mask 0.62, gloss 0.70, rev 1.20) They were going to follow it for part of their journey.
+     tp: tenpo pini la kulupu ni li wile tawa monsi ijo ni. kulupu ni li wile pali e ni lon wan pi tawa ona. lon tawa ante ona la kulupu ni li wile ala pali e ni.
+        mask 1.0 In the past, this group needed to go behind this thing and to do one thing for them, but in dealing with other people, this group needed not to do it.
+        mask 0.0 In the past, this society had to move beyond this thing and become one with them, though, being different from them, it had to avoid doing this.
+        mask 0.5 Once that is over, this community must return to this thing, and it must make one thing that goes to it, while for the other, this community does not need to make this.
+        mask 1.0 When that time has passed, this community wants to return to this thing, and it wants to make it so that it exists as one thing for them, but if they exist toward something else, this community does not want to make it.
+        gloss 1.0 In the past this group wanted to go back to this thing and wanted to make it at one of their destinations, but in a different place this group no longer wanted to make it.
+        gloss 0.5 In the past, this group wanted to go back to this thing and to unite with them, but when they are different, this group does not want to make this.
+        gloss 0.0 In the past, this group wanted to go back to this thing; this group wanted to make this for one of them, but in the context of a different one of them, this group did not want to make this.
+        gloss 1.0 In the past this group wanted to back this thing, and this group wanted to make this one of their things; toward other people, this group did not want to make this.
+        gloss 1.0 In the past, this group wanted to return to this thing and to make it one of their own, though in a different context for them, this group did not want to make it.
+42. -0.30 (tp 2.30, mask 2.00, gloss 1.60, rev 1.40) All of these considerations are of critical importance in considering defense and medical management.
+     tp: jan li wile sona e nasin pi awen tan utala la, ijo ni ale li suli mute. jan li wile sona e nasin lawa pi pona sijelo la, ijo ni ale li suli mute.
+        mask 2.0 A person who wants to know how to stay out of a fight, or how to lead a healthy body, finds that all such things matter greatly.
+        mask 2.0 A person needs knowledge of how to hold on in a fight, and all these things matter a great deal; a person needs knowledge of how to lead with a healthy body, and all these things matter a great deal.
+        mask 2.0 A person needs to know the way to stay out of a fight, and all these things matter very much, and a person needs to know the main method for good physical health, and all these things matter very much.
+        mask 2.0 A person wants to know how to survive a fight, and all such things are very important, and a person wants to know how to keep a healthy body under control, and all these things are very important.
+        gloss 1.5 A person who wants to know how to stay out of a fight, when this whole matter is very big, also wants to know how to control a healthy body, and this whole matter is very big.
+        gloss 2.0 A person wants to know how to stay away from fighting and wants to know how a good body is led; in both cases, all these things are very important.
+        gloss 1.0 A person wants to know the way to stay away from a fight context, and this whole thing is very big; a person wants to know how a good leader governs the body in context, and this whole thing is very big too.
+        gloss 1.5 A person wants to know the way of staying out of the fight, and in that context all these things are very big; a person wants to know the way of a good, leading body, and in that context all these things are very big.
+        gloss 2.0 A person wants to know the way of staying away from fighting, and a person wants to know the way of a good body's head; in either context, all these things are very big.
+54. -0.30 (tp 1.30, mask 1.00, gloss 0.90, rev 0.90) I must say the figure was well made up.
+     tp: mi wile toki e ni: jan li kule li len pona mute e sijelo ni.
+        mask 1.0 I want to say this: a person's colour is a good cloth that covers this body well.
+        mask 1.0 I need to say this: a person with colours has very good clothing for this body.
+        mask 1.0 I want to say this: a person's colour, in clothing, suits this body very well.
+        mask 1.0 I want to say this: a person of colour dresses very well for this body.
+        gloss 1.0 I want to say this: a person who is colourful is dressed in very good cloth over this body.
+        gloss 1.0 I want to say this: a person is a colour, a very good cloth covering this body.
+        gloss 0.5 I want to speak of this: a person is a colour, a good cloth that covers much of this body.
+        gloss 1.5 I want to say this: a person is colourful, wearing many good clothes on this body.
+        gloss 0.5 I want to say this: a person is a colour and a cloth, very good for this body.
+17. -0.33 (tp 2.70, mask 2.38, gloss 2.20, rev 1.90) NBC had gathered a lot of historical material which it was eager to share.
+     tp: tenpo pini la, kulupu NBC li kama jo e lipu mute, e sitelen mute pi tenpo pini. kulupu ni li wile mute pana e ijo ni tawa jan.
+        mask 3.0 In the past, the group NBC came to possess many documents and many images of that past, and this group wants to give many of these things to people.
+        mask 2.0 In the past, the NBC society came to have many documents and many images of the past, and this society must give many things to people.
+        mask 2.5 In the past, the NBC community came to hold many documents and many images of the past, and this community needs to give many of these things to people.
+        mask 2.0 After that time, NBC will have many books and many images of the time that has passed, and this community wants to give many things to people.
+        gloss 2.5 In the past the group NBC came to have many papers and many images from the past, and this group wants to give many of these things to a person.
+        gloss 2.0 In the past, the NBC group came to have many documents and many images of the past, and this group now wants to give many of these things to people.
+        gloss 2.0 In the past, group NBC came to have many papers and many images of past times; this group wants to give many of these things to a person.
+        gloss 2.0 In the past NBC came to own many papers and many images from the finished era, and this group wants many to give these things to people.
+        gloss 2.5 In the past, the NBC group came to have many papers and many images of the past, and this group now wants to give many such things to people.
+35. -0.35 (tp 2.10, mask 1.75, gloss 1.20, rev 1.60) Each failed catastrophically in an invasion of Russia and each brought ruin on the country that worshipped him.
+     tp: mije ni ale li tawa utala insa ma Russia, li anpa ike mute. mije wan wan li pana e pakala suli tawa ma ona. ma ni li olin mute e mije ni sama jan sewi.
+        mask 1.5 All these men go to fight within Russia, where the lower ground suffers much; one man gives great harm to the land, a land this man, like a noble person, loves dearly.
+        mask 1.5 This man, in the middle of the fight in Russia, has suffered many bad losses; one man gave a big breakdown toward their land, and this land has much love toward this man, like a sacred person.
+        mask 2.0 All these men go to fight inside Russia, and things are very bad below, and one man gives great harm to its land, and this land loves this man as if he were a holy person.
+        mask 2.0 This man, as a whole, goes into battle inside Russia and becomes very humbled and bad, and one man gives great harm to their land, which loves this man very much as though he were a higher being.
+        gloss 1.0 All these men go to fight inside the land of Russia, where things are very bad below; one man gives a big break to their land, and this land loves many men, this same divine person.
+        gloss 1.0 All these men are going to fight inside Russia and are very bad, and one man gives great damage to their land, yet this land loves many of these men as the same leader above.
+        gloss 1.0 All these men are to fight within Russia, and are very bad below; one man gives a big break to their land; this land loves many of these men, the same as the person above.
+        gloss 1.0 All these men are going to fight inside Russia, and many are badly down; one man gives a big break to their land, and this land loves many of these men, the same as its leading person.
+        gloss 2.0 All these men are going to fight inside Russia, very low and very bad, and one single man gives a great blow to their land, which loves that same high-ranking man very much.
+10. -0.38 (tp 2.00, mask 1.62, gloss 1.00, rev 1.80) To have refused would have been political suicide.
+     tp: tenpo pini la, ona li toki e ni: "mi wile ala", la ni li moli e pali lawa ona. jan li pana ala e wawa lawa tawa ona.
+        mask 1.5 In the past, they said, "I want nothing," and in that context this meant death to their own leadership, since a person gave their leader no strength.
+        mask 1.5 In the past, they said, "I do not need it," and this ended their leadership, since a person gave them no strong authority.
+        mask 1.5 In the past, it said: "I need nothing," and in doing so it killed its own ability to lead, so a person gave it no strong leadership.
+        mask 2.0 Later, they say this: "I do not want it," and in that context this kills their own control, since a person gives no strength of control to them.
+        gloss 1.0 In the past they said, "I do not want," and in that situation this drove them out of their mind, so a person did not give a strong head to them.
+        gloss 1.0 In the past they said, "I do not want," and in that context this deadened their mind, since a person does not give them a strong leader.
+        gloss 1.0 In the past, they said this, "I do not want", and in this context this is dead to making their head; a person does not give strong head to them.
+        gloss 1.0 In the past they said, "I do not want it," and in that context this deadened their minds, and a person does not give strong minds to them.
+        gloss 1.0 In the past, they said, "I do not want it," and in that context this killed their mind, so a person does not give a strong mind to them.
+36. -0.38 (tp 2.00, mask 1.62, gloss 1.50, rev 1.40) The discoid shapes of sun and moon were also felt to indicate the shape of celestial things.
+     tp: suno en mun li sike, li sama lipu sike. tan ni la jan li pilin sin e ni: ijo sewi ale li jo e selo sama.
+        mask 2.0 The sun and the moon are circles, much like a round document, so a person newly feels that all high things have an outer skin like theirs.
+        mask 1.5 The sun and the moon have cycles, and document-cycles like them; because of this, a person has a new feeling about this: all things above have an outer layer like theirs.
+        mask 2.0 The sun and the moon are circles, like round discs, so a person newly feels that all high things have a similar outer shell.
+        mask 1.0 The sun and the moon are a cycle, like the cycle of a book, and because of this a person newly feels that everything above has an outer layer, much like this.
+        gloss 1.0 The sun and moon go around in circles, the same as a paper circle, so a person newly feels this: the thing above all has the same skin.
+        gloss 2.0 The sun and moon are circles, like a paper circle, and from this a person feels something new: everything above has the same skin.
+        gloss 1.5 The sun and the moon are circles, the same as a paper circle; from this context, a person feels this new thing: everything above has the same skin.
+        gloss 1.5 The sun and the moon are circles, the same paper circle; from this a person newly feels this: everything above has the same skin.
+        gloss 1.5 The sun and the moon are circles, the same paper circle, so from this, a person newly feels that all the high things have the same skin.
+5. -0.40 (tp 2.40, mask 2.00, gloss 2.00, rev 1.60) To accomplish this would necessitate some changes in methods, he said.
+     tp: ona li toki e ni: jan li wile pini e pali ni la, jan li wile ante e nasin pali.
+        mask 2.0 They say: a person needs to finish doing this, and a person needs a different way of doing it.
+        mask 2.0 They said: "When doing this, one must finish, and one must use a different method."
+        mask 2.0 He said this: "In doing this, a person must finish, and a person must use a different method."
+        mask 2.0 He says this: if a person wants to finish making this, that person wants a different way of making it.
+        gloss 2.0 They say this: a person wants to finish making this in this context, and a person wants a different way to make it.
+        gloss 2.0 They say this: a person wants to finish making this, and in this context a person wants a different way to make it.
+        gloss 2.0 They speak this: a person wants to finish making this; in this context a person wants a different way of making.
+        gloss 2.0 They say this: a person wants to finish making this, and a person wants a different way of making it.
+        gloss 2.0 They speak this: a person wants to finish making this in context, and a person wants a different way of making.
+60. -0.40 (tp 1.40, mask 1.00, gloss 1.60, rev 1.90) Tommy Momoyama was one of these fortunate occasions.
+     tp: tenpo pini la ijo pona li kama tan nasa pi sona ala, lon tenpo pi mute lili. jan Tommy Momoyama li wan pi ijo pona ni.
+        mask 1.0 In the past, a good thing came out of a strange ignorance that lasted only a short time, and Tommy Momoyama had one of these good things.
+        mask 1.0 In the past, a good thing came out of a strange ignorance, at a time when few had it; Tommy Momoyama has one good thing of this kind.
+        mask 1.0 In the past, something good came from a crazy lack of knowledge in the early days, and Tommy Momoyama is one of the people behind this good thing.
+        mask 1.0 When time has passed, a good thing comes from a strange lack of knowledge, present only for a short while, and Tommy Momoyama is one of these good things.
+        gloss 1.5 In the past a good thing came from something strange we did not know, in a time of many small things, and the person Tommy Momoyama is one of these good things.
+        gloss 1.0 In the past a good thing came from strange, unknown knowledge at a time of many small things, and Tommy Momoyama is one of this good thing.
+        gloss 2.0 In the past, a good thing comes from the strange knowledge not known, at a time of many small things; a person named Tommy Momoyama is one of these good things.
+        gloss 1.5 In the past a good thing came out of a strange ignorance, at a time of many small things, and Tommy Momoyama is one of these good things.
+        gloss 2.0 In the past, a good thing came from strange things we did not know, at a time of many small events, and Tommy Momoyama is one of these good things.
+45. -0.45 (tp 1.70, mask 1.25, gloss 1.10, rev 2.20) It was a relief to shift in his mind to technical problems.
+     tp: tenpo pini la jan mije li ante e toki insa ona. ona li kama toki insa e pakala ilo. ni li pona tawa ona, li weka e pilin ike ona.
+        mask 0.5 In the past, a man was different in his inner speech, and that inner speech came to break a tool, which is good for him because it removes his bad feelings.
+        mask 1.5 In the past, a man spoke differently inside them; they came to inner speech about breaking machines; this is good for them, and it removed their bad feelings.
+        mask 1.5 Once, a man had a different inner voice, which came to speak inwardly to a broken device, and this is good for him and removes his bad feelings.
+        mask 1.5 When time has passed, a man speaks to them from within in a different way, and they come to speak inwardly through broken tools, which is good for them because it removes their bad feelings.
+        gloss 1.0 In the past a man spoke differently inside them, and they came speaking inside, breaking a tool; this was good for them and took away their bad feelings.
+        gloss 0.5 In the past a man spoke to them differently in private, and they came to speak inwardly and break a tool, which was good for them, removing their bad feelings.
+        gloss 1.5 In the past, a man was different in the speech inside them; they come to speak inside a broken tool; this is good for them, and it takes away their bad feelings.
+        gloss 1.5 In the past a man was different in speaking inside himself, and they came to speak inside a broken tool; this is good for them, and it takes away their bad feeling.
+        gloss 1.0 In the past, a man spoke differently inside them, and they came to speak inside a broken tool, and this is good for them, since it takes away their bad feeling.
+9. -0.45 (tp 2.70, mask 2.25, gloss 2.40, rev 3.00) He wants me to do everything for him.
+     tp: ona li wile e ni: mi pali e ale tawa ona.
+        mask 2.5 They need this: I will do everything for them.
+        mask 2.5 They need this: I do everything for them.
+        mask 2.0 It needs this: I make everything for it.
+        mask 2.0 They want this: I make everything for them.
+        gloss 3.0 They want this: I make everything for them.
+        gloss 2.5 They want this: I make everything for them.
+        gloss 2.5 They want this: I make everything for them.
+        gloss 2.0 They want this: I make everything for them.
+        gloss 2.0 They want this: I make everything for them.
+34. -0.48 (tp 2.60, mask 2.12, gloss 2.00, rev 2.40) Then the wind died and the rain squall held steady.
+     tp: ni pini la kon tawa li kama lili li pini. taso telo wawa tan sewi li awen kama, li ante ala.
+        mask 2.0 Once this was finished, the spirit that approached it had grown few and was itself finished, but strong water from above kept coming and did not change at all.
+        mask 2.0 This is over: a little air has come toward it and ended; but the strength of the water above keeps coming, and it is not different.
+        mask 2.0 When this is over, the spirit that comes to it is small, and it is finished, but heavy rain keeps coming from above, and nothing is different.
+        mask 2.5 When this is over, the air that goes toward it becomes small and finished, but strong water from above keeps coming and never changes.
+        gloss 2.0 In the past, this air came toward us small and then was finished, but the strong water from above keeps coming and is not different.
+        gloss 2.0 This air moving in the past came small and ended, but strong water from above stays and comes, and is not different.
+        gloss 2.0 In the past, this air-to came small and finished; but strong water from above stays and comes, and it is not different.
+        gloss 2.0 This is finished: the small air that was coming has ended, but strong water from above keeps coming and is not different.
+        gloss 2.0 In the past, this air came to be small and then ended, but strong water from above stays and comes, and it is not different.
+47. -0.50 (tp 2.00, mask 1.50, gloss 1.50, rev 1.40) It was nothing, though his heart was thumping wildly.
+     tp: tenpo pini la ni li suli ala, li ijo ala. taso ijo insa pi telo loje pi jan mije li tawa wawa mute, li kalama.
+        mask 1.5 In the past this was not large, and there was nothing; only something inside the red water of a man grew very strong and made a sound.
+        mask 1.0 In the past, this was not big and not a thing, but something inside a man's red blood has great strength and makes a sound.
+        mask 1.5 Once this is over, it is neither big nor a thing, but the red liquid inside a man is very strong and makes a sound.
+        mask 2.0 When that time is over, this is not great and nothing is there, but the inner thing of a man's blood is very strong and makes a noise.
+        gloss 1.5 In the past this was not big, and it was not a thing; but the thing inside a man's blood becomes very strong and starts to make a sound.
+        gloss 2.0 In the past this was neither big nor a thing, but the red thing inside a man's water grows very strong and makes a sound.
+        gloss 1.5 In the past, this was not big, and not a thing; but the thing inside the red water of the man is very strong toward many, and it sounds.
+        gloss 1.5 In the past this was not big and was not a thing, but something inside a man's red water is moving toward many strong things, and it makes a sound.
+        gloss 1.0 In the past, this was not big and was not a thing, but a red thing inside a man's blood is very strong and makes a sound.
+16. -0.52 (tp 1.90, mask 1.38, gloss 1.50, rev 1.60) Two noted troupes from overseas will get the fall dance season off to a sparkling start.
+     tp: tenpo kama la, kulupu tu pi tawa musi li kama tan ma weka. jan mute li sona e kulupu tu ni. tenpo pi lipu kasi anpa la, ona li open e tenpo pi tawa musi kepeken musi suli pona.
+        mask 1.0 When the time comes, two groups bound for the game arrive from a distant land; many people know these two groups, and when the low plant document arrives, they begin playing a big, good game.
+        mask 0.5 In the coming age, two societies linked to play will arise because the land has been cleared away; many people know these two societies, and in the time when the plant records lie below, they begin a great and good game.
+        mask 2.0 In the future, two play communities will come from a faraway land, and many people know these two communities, and in autumn, when the plants go down, it begins a time for big, good games.
+        mask 2.0 When the time comes, two play communities come from a distant land, and many people know these two communities, and when the season of the low plant book arrives, they begin a stretch of good, big play.
+        gloss 1.5 In the coming time, the second group of fun-goers will come from a faraway land, and many people will know this group; at the time when the paper plant goes down, they will begin the time of going to fun, using big and good fun.
+        gloss 1.5 In the future a pair of fun groups will come from a far-away land, many people know this pair, and in the low season of the paper plant they begin a time of fun, using big and good fun.
+        gloss 1.0 In the future, the second fun group comes from a faraway land; many people know this second group; in the time of the paper plants below, they begin the time of fun, using big, good fun.
+        gloss 1.5 In the future, two play groups will come from a faraway land, and many people will know these two groups; later, in the age of paper, they will begin an age of play that makes great, good fun.
+        gloss 2.0 When the time comes, two groups of fun people come from a faraway land, and many people know these two groups, and in the time of the paper plant below, they begin a time of fun, using great and good fun.
+48. -0.55 (tp 2.30, mask 1.75, gloss 1.20, rev 1.00) They stopped expecting her to die the next minute, but only in the next day or two.
+     tp: tenpo pini la kulupu li pilin e ni: jan meli li moli lon tenpo lili kama. tenpo kama la kulupu li pini pilin e ni. kulupu li kama pilin e ni taso: jan meli li moli lon tenpo suno wan anu tu kama.
+        mask 2.5 In the past the group felt that a woman would die when a few moments came, and as that time approached the group ceased feeling this, coming to feel only that a woman would die within a day or two.
+        mask 1.0 In the past, the society felt that a woman would soon die; then, in the coming time, the society stopped feeling this, yet still felt that a woman had died at sunrise or sunset.
+        mask 1.5 In the past, the community felt this: a woman died in a short time, and in the future, the community will have finished feeling this, but the community will come to feel this: a woman dies within a day or two.
+        mask 2.0 When the time is over, the community feels this: a woman will die soon in a short time, and when that coming time arrives, the community finishes feeling this, but only this: a woman will die within a day or two.
+        gloss 1.0 In the past a group felt that a woman had died at a brief moment; when the time comes, the group will finish feeling this, and it comes to feel only that a woman died one or two suns later.
+        gloss 1.5 In the past the group felt that a woman would die soon; in the future the group will stop feeling this, but then it will come to feel that a woman will die in a day or two.
+        gloss 1.0 In the past the group felt this: a woman was dead for a short time to come; in the future the group will have finished feeling this, but the group will feel this: a woman will be dead within a day or two.
+        gloss 1.5 In the past the group felt this: a woman was going to die at a small future time; in that future the group finished feeling this, and the group will come to feel this, but a woman will die in a day or two.
+        gloss 1.0 In the past, a group felt that a woman died at a small time that came, and when that time came the group finished feeling it, yet the group came to feel it again, though a woman died when one or two days had come.
+50. -0.55 (tp 2.30, mask 1.75, gloss 1.10, rev 0.70) Complying methodically, Pat pulled pocket after pocket inside out without finding a thing.
+     tp: jan Pat li kute e wile pi jan ante, li pali kepeken nasin pona. len ona li jo e poki lili mute. jan Pat li kama e insa pi poki lili tawa selo, wan poki la wan poki. taso ona li kama jo e ijo ala.
+        mask 2.0 Pat listens to what another person wants and works in a good way, and though they own many small containers of cloth, Pat comes to the inside of one such container, which sits within another, yet in the end ends up with nothing.
+        mask 2.0 Pat listens to another person's needs and does good work by a good method; their clothing holds many small containers, and Pat goes inside the small containers toward the outer layer, one container within a container, but they end up holding nothing.
+        mask 2.0 Pat listens to what another person needs and uses a good method, and its cloth has many small containers, and Pat comes inside a small container toward the outer shell, one container within one container, but it ends up holding nothing.
+        mask 1.0 Pat listens to another person's wish and acts in a good way, and their clothing holds many small containers, so Pat goes inside the small containers toward the outside, where one container is just one container, though they end up having nothing.
+        gloss 1.0 Pat hears another person's wish and makes good use of it; their cloth has many small containers, and Pat comes inside one small container up to the skin, one container in the context of another, but they come to have nothing.
+        gloss 1.0 Pat hears the wish of a different person and makes good use of the way, and their cloth has many small containers; Pat brings the inside of a small container to the skin, with one container inside another, but they come to have nothing.
+        gloss 1.0 Pat hears the wish of another person and makes a good way; the cloth they have holds many small containers; Pat comes inside a small container up to the skin, one container within another; but they will come to have nothing.
+        gloss 1.5 Pat listens to the wishes of another person and makes good use of the way, and the cloth they have holds many small containers, and Pat comes into the inside of a small container, one nested in another, but they end up with nothing.
+        gloss 1.0 Pat hears the wish of a different person and makes good use of it, and they have many small containers of cloth, and Pat comes inside a small container close to the skin, one container in one context, but they come to have nothing.
+39. -0.55 (tp 1.80, mask 1.25, gloss 1.30, rev 0.30) So far as I can see, there is only one way out for the positivist.
+     tp: jan li lon: ona li pilin e ni: sona lon li kama tan lukin taso. jan ni li lon insa pakala. mi pilin e ni: nasin weka wan taso li lon tawa jan ni.
+        mask 1.5 Someone exists who feels that knowledge comes only from seeing, though this person is broken inside, and I feel that only one way out leads toward them.
+        mask 1.5 A person is there, and they feel that knowledge comes from seeing, yet this person is inside a breakdown; I feel that a method for removing one thing still applies to this person.
+        mask 1.0 There is a person who feels this: knowledge comes from seeing, but this person is broken inside, and I feel that one method is missing, though it belongs to this person.
+        mask 1.0 A person exists, and he feels this: knowledge exists and comes only from trying, and this person is inside a broken thing, and I feel that the only way of removing exists toward that person.
+        gloss 1.0 A person is present, and they feel that knowledge comes only from seeing; this person is inside and broken, and I feel that the one way out is toward this person.
+        gloss 1.5 A person is present, and they feel that knowledge exists only from seeing; this person is inside and broken, and I feel that there is only one way away, which is there for this person.
+        gloss 1.5 A person is there: they feel this: knowledge is there, coming only from seeing; this person is inside a break; I feel this: the only way away is there for this person.
+        gloss 1.5 A person is there, and they feel this: knowledge is coming from seeing, but; this person is inside a break, and I feel this: one path away, but still directed at this person.
+        gloss 1.0 A person exists, and they feel this: knowledge exists and comes only from seeing, this person is inside a break, and I feel this: the only way away leads to this person.
+59. -0.55 (tp 1.80, mask 1.25, gloss 1.00, rev 0.60) Actually, all a man in uniform has to do is to get by.
+     tp: lon la jan mije pi len sama pi kulupu utala li wile pali e ijo wan taso: ona li awen lon kepeken pali lili. ona li wile ala pali pona mute.
+        mask 1.0 In the context of a man's clothing, which resembles that of a fighting group that wants to make just one thing, they stay busy doing little and do not want to make much that is good.
+        mask 2.0 A man in the same clothes as the fighting society must do one thing, but they remain there, doing little, and they need not do many good things.
+        mask 1.0 There is a man dressed like a fighting group who needs to make one thing, but he stays put and makes small things, and he does not need to do much good work.
+        mask 1.0 A man dressed like a community fighter wants to make one thing, but he stays in place making little, and he does not want to make things very well.
+        gloss 1.0 In the setting of a man of the same cloth as a fighting group, who wants to make one thing but keeps making it small, they do not want to make many good things.
+        gloss 1.0 In that situation, a man of the same cloth as the fighting group wants to make one thing, but they stay busy making something small; they do not want to make many good things.
+        gloss 1.0 In that context, a man of the same cloth from the fighting group wants to make one thing, but they stay in use and make only small things; they do not want to make many good ones.
+        gloss 1.0 In this context a man of the same uniform as the group wants to fight and make one thing, but they stay in use, making small things, and they do not want to make many good things.
+        gloss 1.0 In the case of a man in the same uniform as a fighting group, who wants to make one thing, they keep using it to make things small, and they do not want to make many good things.
+2. -0.60 (tp 2.10, mask 1.50, gloss 1.00, rev 1.00) President Kennedy, in signing the relief measure into law, stressed he regarded it as an exception.
+     tp: jan lawa suli Kennedy li sitelen e nimi ona lon lipu, la lipu li kama lawa. lawa sin ni li pana e pona tawa jan pi jo lili. ona li toki wawa e ni: ni li ante tan nasin mi. mi pali e ni lon tenpo wan taso.
+        mask 1.5 The great leader Kennedy wrote their name into documents, where the document becomes a leader; this new leader gives good to the few people who have it, and they strongly say that this is different from my way, so I do this only once.
+        mask 1.5 The leader Kennedy has an image of their words in a document, where the document has become a guide for leaders; this new leader gives good things to people who carry little, and they strongly say: "This is different because of my method; I do this only once."
+        mask 2.0 The great leader Kennedy had his name in a document, and that document became an authority, and this new authority gives good things to people who carry little, and he strongly said: "This is different from my way; I do this only once."
+        mask 1.0 The great leader Kennedy writes their word into a book, where the book becomes a form of control, and this new control gives something good to the person who has little; they strongly say this is different because of my way, and I make it happen only once.
+        gloss 1.0 The big leader Kennedy shows the words they have on paper, and in that context the paper comes to the front; this new leader gives good things to people who have little, and they speak strongly of this, saying it is different from my way, which I make only once.
+        gloss 1.0 A great leader named Kennedy illustrates the word they wrote on paper, and in that context the paper becomes a headline; this new headline gives good to people who have little; they strongly say that this is different from my way, though I make this only once.
+        gloss 1.0 Great leader Kennedy images the word they have on paper; in the paper context, the paper comes to be the head; this new head gives good to a person who has little; they speak strongly this: this is different from my way; I make this only once.
+        gloss 1.0 The big leader Kennedy is the image of the word they wrote on paper, and in that context the paper is coming to a head; this new leader gives good to the people with little, and they strongly say, "This is different from my way," and I only did this once.
+        gloss 1.0 The big leader Kennedy pictures the words they have on paper, and in that context the paper comes to lead, so this new leader gives good to people with little, and they speak strongly about this: this is different from my way, which I make once, only.
+6. -0.60 (tp 1.60, mask 1.00, gloss 0.60, rev 0.60) The missiles were to be armed with an underwater bomb.
+     tp: tenpo pini la, jan li wile e ni: palisa utala pi tawa sewi li jo e ilo pakala pi anpa telo.
+        mask 1.0 In the past, someone wanted this: the fighting rod that rises high was to have a broken machine at the bottom of the water.
+        mask 1.0 In the past, a person needed this: a stick battle reaching upward, carrying a device that breaks the water below.
+        mask 1.0 In the past, a person wanted this: a stick fight reaching upward, carrying a tool that breaks the bottom of the water.
+        mask 1.0 When the time is over, a person wants this: a stick fight above has a tool that causes harm in the low water.
+        gloss 1.0 In the past a person wanted a stick fight that goes upward, in which someone had a broken tool from the low water.
+        gloss 0.5 In the past, a person wanted this: a stick fight aimed upward, which has a tool broken by the water below.
+        gloss 0.5 In the past, a person wanted this: a stick fight heading upward had a broken tool from the low water.
+        gloss 0.5 In the past a person wanted this: a stick fight rising upward, with a tool broken by the low water.
+        gloss 0.5 In the past, a person wanted a stick fight that went upward, and it had a broken tool from the low water.
+38. -0.62 (tp 2.00, mask 1.38, gloss 1.70, rev 2.00) No general installation should be made until a model installation has been proved and its maximum capability determined.
+     tp: jan o pana ala e ilo ni lon ma ale. nanpa wan la jan o pana e ilo wan taso tawa sona. o lukin e ni: ilo wan ni li pali pona. o sona e ni: ilo li ken pali mute seme. ni li pini la jan li ken pana e ilo mute.
+        mask 1.0 The command says this machine works well and can make a great deal of something, so in this finished context a person may give many things to it, though they give nothing to the machine everywhere else.
+        mask 2.0 A command was given not to give any machine anywhere, but first to give just one machine for knowledge; the command sees that this one machine works well, and asks what a machine can do much of, which is why many machines may be given.
+        mask 1.0 Command: give no tool here, in any land; first, a command gives one tool, but only to one who understands, saying "This one tool is made well," and knowing "Which tool can make many things?"; once this is finished, a person may give many tools.
+        mask 1.5 A commander sends no device located everywhere, though in the first case one device is sent, only to gain knowledge; the commander tries to say this one device works well and knows to say what many devices can do, so once this is finished, a person may send many devices.
+        gloss 2.0 No person gives command over this tool across all the land; in the first instance a person commands giving only one tool, to be known, and the command sees that this one tool makes good things, knows the tool can make many, but which, and once finished, a person can give many tools.
+        gloss 2.0 Do not give this tool to anyone in the world; in the first case a person gives one tool only to learn, so see that this one tool makes good things, know that the tool can make many what, and when this is finished a person can give many tools.
+        gloss 1.0 Listen: a person does not give this tool anywhere on the land; in the first context, a person gives only one tool, but to know; listen: this one tool makes good things; listen: the tool can make many what; this is finished in context, and a person can give many tools.
+        gloss 1.5 Person, do not give this tool to the whole land; first give one tool, but only to those who know; look at this one tool, which makes good things; know that this tool can make many of what; and once this is finished, a person can give many tools.
+        gloss 2.0 A person does not give this tool to the whole land, and though a person who commands gives one tool only to learn it, this one tool makes good things, so we must know what the tool can make in large numbers, which is finished once a person can give many tools.
+11. -0.70 (tp 1.70, mask 1.00, gloss 1.00, rev 1.30) The very rules and regulations in every city are the primary case of slum conditions.
+     tp: lipu lawa mute pi ma tomo ale li mama nanpa wan tawa ni: kulupu tomo li kama jaki, li pakala. jan pi mani lili li lon tomo jaki ni.
+        mask 1.0 Many leading documents about all the houses of the land come from the first creators of this: a group's house becomes dirty and breaks, and a person with little money lives in that dirty house.
+        mask 1.0 Many leading documents of every land-house have a first parent toward this: a society's house has become dirty and broken; a person with little money lives in this dirty house.
+        mask 1.0 The chief document of all the houses in the land was written by its first creator, and it says that the community's houses are becoming dirty and broken, and a poor person is in one of these dirty houses.
+        mask 1.0 Many control documents across the land, for every house, are the first guardians of this: a community's house becomes toxic and breaks down, and a person with a little money lives in this toxic house.
+        gloss 1.0 Many paper leaders of the land, all of the houses, are the first parent of this: the group house comes dirty and breaks, and a person of little money is at this dirty house.
+        gloss 1.0 Many newspaper headlines about the land say that every house is the first parent of this: a group's house becomes dirty and breaks, and a person with little money is at this dirty house.
+        gloss 1.0 Many paper leaders of all the land-houses are the first parent to this: the house group comes dirty and breaks; a small person of money is at this dirty house.
+        gloss 1.0 The editors of many papers across the whole country are the main cause of this, in that a community's house becomes dirty and breaks, and a poor person is in this dirty house.
+        gloss 1.0 Many publishers across the land, in every house, are the first parents of this: a group's house becomes dirty and breaks, and a small-scale money person is at this dirty house.
+7. -0.77 (tp 1.90, mask 1.12, gloss 1.00, rev 1.00) Yet this basic condition of outlawry and anarchy is not the work of Katanga.
+     tp: taso lawa li lon ala. jan li kute ala e lipu lawa, li pakala. ike suli ni li tan ala ma Katanga. ma Katanga li pali ala e ona.
+        mask 1.0 Only a leader is nothing: a person who hears nothing from the leader's documents is broken, and the great evil comes from the emptiness of the land of Katanga, which does nothing for them.
+        mask 1.5 But the leader is absent; a person did not heed the leader's document and broke it, and this great evil stems from the absence of rule in Katanga, which does nothing for them.
+        mask 1.0 But the leader is absent; a person does not listen to the main document, and things break, and this great trouble comes from nothing in Katanga, which does nothing about it.
+        mask 1.0 But control does not exist: a person does not hear the control document, and so it is broken, and this great evil comes from nothing in the land of Katanga, which does nothing to them.
+        gloss 1.0 But the leader is not present; a person does not hear the paper head, which breaks, and this big bad thing does not come from the land of Katanga, which does not make them.
+        gloss 1.0 But the leader is absent: a person does not hear the headline, which breaks, and this great evil does not come from the land of Katanga, which does not make them.
+        gloss 1.0 But the head is not there; a person does not hear the paper head, and breaks; this big bad thing is not from the land of Katanga; the land of Katanga does not make them.
+        gloss 1.0 But the leader is not here; a person does not listen to the paper head, who is broken, and this big, bad thing is not from the land of Katanga, which does not make them.
+        gloss 1.0 But the leader is not there, and a person does not hear the newspaper's head, so it breaks, and this great evil does not come from the land of Katanga, which does not make them.
+58. -0.77 (tp 2.40, mask 1.62, gloss 1.60, rev 1.80) Yet even then we did nothing much but talk, and maybe neck a little.
+     tp: taso lon tenpo pini ni a, mi mute li pali ala e ijo suli. mi mute li toki taso. ken la mi mute li pana lili e uta tawa uta, li jo e jan olin kepeken luka.
+        mask 2.0 At the end of that time, I, with great emphasis, did nothing of importance and only spoke; perhaps in that situation I gave a little from my mouth to another's mouth, and someone who loves held them with a hand.
+        mask 1.0 But in that past, I really made nothing big; I did speak, but perhaps I gave a little from mouth to mouth, carrying a person's love in my hand.
+        mask 1.5 But after this is finished, out of emotion, I often do not do big things; I only speak, and I can give a small kiss on the lips, which carries a person's love through the hand.
+        mask 2.0 But this time is emphatic, and I say I do nothing to big things, I only talk a lot, and it may be that I give a little mouth to mouth, which holds a person's love expressed with the hand.
+        gloss 2.0 But at this past moment, emphatically, we many do not make a big thing; we only speak, and we can pass small things mouth to mouth, and have a loving person use a hand.
+        gloss 1.5 But in the past, indeed, many of us did not make big things; we many only speak, though perhaps we many give small words mouth to mouth, and have a loving person who uses hands.
+        gloss 1.5 But in truth that was in the past: we many did not make big things; we only speak; where possible, we give small things mouth to mouth and hold a person's love by hand.
+        gloss 1.0 But right now, indeed, many of us are not making a big thing and only speak; it is possible that many of us give a small word of mouth and have a hands-on person who loves to work.
+        gloss 2.0 But at that past time, I emphatically say that I do not make many big things, and I only speak, and perhaps I can pass small words from mouth to mouth and have a person's love, using my hand.
+55. -0.83 (tp 2.20, mask 1.38, gloss 1.40, rev 1.00) She was holding on to his rock with one hand.
+     tp: tenpo pini la jan meli li jo wawa e kiwen suli kepeken luka wan, tan ni: ona li wile ala anpa. kiwen suli ni li pi jan mije.
+        mask 1.0 In the past, a woman had the strength to lift a big stone with one hand, and for this reason she needed no support below, since this big stone belonged to a man.
+        mask 2.0 In the past, a woman held a big stone firmly in one hand, so she did not need to bend down; this big stone belonged to a man.
+        mask 1.0 Once, a woman strongly carried a big stone with one hand, because of this: it needs nothing below, and this big stone belongs to a man.
+        mask 1.5 When the time is over, a woman holds a strong, big, hard object in one hand and, for this reason, does not want to be humble; the big hard object belongs to a man.
+        gloss 1.5 In the past a woman held a big strong stone in one hand, and because of this they did not want to go down; this big stone belongs to a man.
+        gloss 1.5 In the past a woman had a strong, big stone that she used with one hand, and from this she did not want to fall down, since this big stone belongs to a man.
+        gloss 1.0 In the past, a woman had a strong, big stone that one hand used; because of this, they did not want to be humble; this big stone belonged to a man.
+        gloss 2.0 In the past a woman had a strong, big stone that she used with one hand, and because of this they did not want to lower themselves, and this big stone belonged to a man.
+        gloss 1.0 In the past, a woman had a big strong stone that she used with one hand, so from this they do not want it down, and this big stone belongs to a man.
+33. -0.95 (tp 2.20, mask 1.25, gloss 1.40, rev 1.70) Mr. Rosenberg suggested that they go out and find one.
+     tp: tenpo pini la jan Rosenberg li toki e ni: pona la jan ante ni li tawa weka li alasa e ijo wan.
+        mask 1.5 In the past, Rosenberg said that what is good for this other person means going away to hunt for one thing.
+        mask 1.0 In the past, Rosenberg said: "In a good case, another person of this kind has moved away and hunted for one thing."
+        mask 1.5 In the past, Rosenberg said this: "It is good that this other person has gone far away to hunt one thing."
+        mask 1.0 When time has passed, Rosenberg says that for another person the good lies in removing and hunting for one thing.
+        gloss 2.0 In the past Rosenberg said this: in good circumstances, this different person goes away to hunt one thing.
+        gloss 1.0 In the past Rosenberg said this: in good times a different person goes away to hunt one thing.
+        gloss 1.0 In the past, a person named Rosenberg spoke this: in a good context, this different person went away and hunted one thing.
+        gloss 1.0 In the past Rosenberg said this: it is good, in that this other person has gone away and is hunting one thing.
+        gloss 2.0 In the past, Rosenberg said that it is good, for this different person, to go away and hunt one thing.
+1. -1.07 (tp 1.70, mask 0.62, gloss 0.40, rev 1.00) The Skipjack became the fastest submarine ever built.
+     tp: tomo tawa Skipjack li tawa lon anpa telo. jan li pali e tomo tawa mute pi anpa telo. tomo tawa Skipjack li kama nanpa wan pi tawa wawa. tomo ante ale pi anpa telo li tawa wawa lili.
+        mask 1.0 The Skipjack house sits low in the water, where a person builds many houses, and it has become the first and strongest of them, while all the other houses there are only slightly sturdy.
+        mask 1.0 The Skipjack house sits by the water; people have built many waterfront houses, and the Skipjack house became the first among the strong ones, while all other waterfront houses have little strength.
+        mask 0.5 The Skipjack house is underwater, and a person builds many houses underwater; the Skipjack house is the strongest of them, and all other houses underwater are only a little strong.
+        mask 0.0 The Skipjack building lies low by the water, and a person builds many buildings facing the low water; the Skipjack building becomes the first one facing strength, while all other buildings on the low water face strength only a little.
+        gloss 0.0 The house toward Skipjack goes to the low water, a person makes many houses toward the low water, the first house toward Skipjack comes to be strong, and every different house by the low water grows strong, though small.
+        gloss 1.0 A ship named Skipjack is heading to the sea, and a person builds many ships for the sea; Skipjack becomes the first of the strong ones, and all the other sea ships are rather strong but small.
+        gloss 1.0 A house for Skipjack is at the bottom of the water; a person builds many houses for the lower water; the house for Skipjack becomes the first of the strong ones; and every different house of the lower water is meant to be strong and small.
+        gloss 0.0 The Skipjack house is headed for the lowland water, and a person builds many houses along the low water; the Skipjack house comes first among the strong ones, and all the other houses by the low water are moving toward being small and strong.
+        gloss 0.0 The house of Skipjack is to be by the low water, and a person builds a house for many by the low water, and the house of Skipjack comes first and is strong, while all the different houses down by the water are small and strong.
+22. -1.15 (tp 1.90, mask 0.75, gloss 1.10, rev 1.30) Instead of motels, for the boatman there are marinas.
+     tp: jan pi tomo tawa telo li kepeken ala tomo lape pi jan pi tomo tawa. ona li kepeken ma awen pi tomo tawa telo.
+        mask 1.0 A person in a house by the water does not use the bedroom of someone from the nearby house, and instead uses the land where the waterside house stays.
+        mask 1.0 A resident of a waterfront house does not use a bedroom belonging to another waterfront resident, but they use the land that stays by the waterfront house.
+        mask 0.5 The people of the waterside house do not use the house for sleep, and they use the land to stay by the waterside house.
+        mask 0.5 A person of the water-side house does not use the rest-house of another person of that house, and they use the land where they stay, the house by the water.
+        gloss 0.5 The person of the house by the water does not use the sleeping house of the person of that house, and they use the land that remains of the house by the water.
+        gloss 2.0 A sailor does not use the sleeping quarters of another sailor, and they use land as a place for ships to stay.
+        gloss 1.5 A person of the water house does not use the sleeping house of the person of that house; they use the land where a water house stays.
+        gloss 0.5 A person of the house by the water does not use the sleeping house of a person of that house, and they use the land where the house by the water stays.
+        gloss 1.0 A person of the house by the water does not use the house where another person of that house sleeps, and they use the land that stays with the house by the water.
+24. -1.15 (tp 2.40, mask 1.25, gloss 1.40, rev 1.00) That way he can truck his parts right indoors and unload them under the roof.
+     tp: nasin ni la ona li ken tawa e ijo pi ilo ona kepeken tomo tawa suli. tomo tawa li ken kama lon insa tomo. ona li ken weka e ijo tan tomo tawa lon anpa pi sewi tomo.
+        mask 1.0 In this way, they can move toward things with their machines, using a large house, and that house can come to be inside another house; they can also remove things from the house that stands below the high house.
+        mask 1.5 By this method they can reach a thing using their big machine that faces the building; the facing structure can be inside the house, and they can remove something from the structure located below the upper house.
+        mask 1.5 This is the method: one may move an object with a tool into a large room, a room may sit inside another room, and one may remove an object from a room that is below the top of a room.
+        mask 1.0 In this way he can take the things of his tools and use them toward the big house; the house can come to exist inside the house, and he can remove things from the house located below the upper house.
+        gloss 1.5 In this way they can go toward a thing made with the tools they use for a big house, they can come inside the house, and they can take things away from the house down to the lower part of the upper house.
+        gloss 1.5 In this way they can reach what the tools they use make for a big ship, a ship can come inside a building, and they can remove things from a ship at the bottom of an upper building.
+        gloss 1.0 In this way, they can do the work of the tool they use for a big house; a house-tool can come to be inside a house; and they can take things away from the house to the bottom of the upper house.
+        gloss 2.0 In this way they can take the device they use to a big house, and it can come into the inside of the house, and they can remove the thing from the house to a place below the upper house.
+        gloss 1.0 In this way, they can go to the thing of a tool they use, a big house, and the house can come to exist inside the house, and they can take the thing away from the house at the bottom of the upper house.
+57. -1.27 (tp 2.40, mask 1.12, gloss 1.00, rev 0.80) I had always thought she was so beautiful.
+     tp: tenpo ale pini la mi pilin e ni: ona meli li pona lukin mute.
+        mask 3.0 Throughout all of past time, I feel that she is very pleasant to look at.
+        mask 1.0 In all of the past, I feel that women have very good sight.
+        mask 0.5 When everything is over, I feel this: she is a good woman who tries very hard.
+        mask 0.0 In the end, I feel that their woman sees very well.
+        gloss 1.0 All through the past I have felt this: she is very good at seeing many things.
+        gloss 1.0 Throughout all the past, I have felt this: she is very good at seeing many things.
+        gloss 1.0 In all past times, I felt this: she is good at seeing many.
+        gloss 1.5 Throughout the past I have felt this: they, the women, look very good to many.
+        gloss 0.5 Throughout the past, I have felt this: this woman is very good at seeing many things.
+4. -1.45 (tp 1.70, mask 0.25, gloss 0.40, rev 0.50) It is very chic to drive foreign cars.
+     tp: jan li lawa e tomo tawa pi ma ante la, jan ante li lukin e ona, li toki e ni: jan ni li pona lukin mute, li kepeken nasin sin pona.
+        mask 0.5 When a person leads a house toward a different land, another person sees them and says: this person looks very good and uses a new, good method.
+        mask 0.0 A person who controls a house facing other land, and a different person who has looked at them, says this: "This person has very good sight and uses a new, good method."
+        mask 0.5 When a person leads a house in another country, another person sees him and says: "This person tries very hard and well, and uses a new, good method."
+        mask 0.0 A person who controls a house facing another land is looked at by another person, who says that this person sees very well and uses a new, good method.
+        gloss 0.5 A person leads a house toward a different land, and in that context a different person sees them and says that this person is very good at seeing many things and uses a new, good way.
+        gloss 0.5 A person leads a house to a different land, and there a different person sees them and says that this person is good at seeing many things and uses a new, good way.
+        gloss 0.0 A person leads a house-for-the-land in a different context, where a different person sees them and says this: this person is good at seeing many and uses a new, good way.
+        gloss 0.5 A person leads the household of a different land, and another person sees them and says this: this person looks good to many and uses a new, good way.
+        gloss 0.5 A person leads a house toward a different land, and a different person sees them and says that this person is good at seeing much and uses a new, good way.
