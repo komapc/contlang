@@ -47,3 +47,7 @@ the 0.50 of hold1. Whether people find the longer text easier. Model readers kno
 The arms come from separate reviser runs, 3 per arm, so a difference between revisers is part of the noise.
 
 **Claude's forecast:** rev 1.25, short 1.4, tp 1.85 (short − rev +0.15, short − tp −0.45).
+
+**Notes added after the codes, before the readings (2026-12-22).** No agent was stopped. No invalid codes. The instruction was followed: 2.13 clauses in short
+against 1.38 in rev before the fix below. One reviser of short had quoted two common English words, "tsunami" and "chop suey", which the spec forbids and the
+script does not detect; both lines went back once and are now written with roots. "real" stays quoted in all arms (the sentence is about that word), and so does the variable "i".

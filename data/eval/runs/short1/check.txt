@@ -1,0 +1,6 @@
+problems left in the codes:
+
+per sentence:
+  rev: words 7.5, roots 13.1, clauses 1.4
+  short: words 9.2, roots 15.6, clauses 2.1
+  tp: words 30.9 (particles included), sentences 3.2
