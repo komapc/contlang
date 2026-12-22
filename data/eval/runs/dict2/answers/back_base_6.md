@@ -1,0 +1,10 @@
+1. men / governed / inside / men / played a game / game rulebook / calmly => Two men governed from within, and two men calmly played the game by its rulebook.
+2. we / entered / a land / we / rushed to change / harshly / loudly => We entered a land; we hurried into change, harshly and loudly.
+3. a man / fought / the vehicle / cursed => When a man fought the vehicle, Lord cursed.
+4. a stranger / hurried away / the clothing / a man / felt / a brief warmth / in / the head => A stranger hurried away from the clothing, and a man felt a brief warmth in the head.
+5. eyes / a woman / blind / long / curious and changing / the woman / walked / sang beautifully => A woman's eyes were blind, long, and curious; the woman who walked sang beautifully.
+6. went / me / nearer / a school / boys / started / studied => Rachel led me nearer to a school for boys, where I started to study the Torah.
+7. a man / looked down / inside / men's clothing / whispered / some / in writing => A man looked down inside men's clothing and quietly wrote some of it in Yiddish.
+8. just now / a man / felt / a feeling / a thief / sharp and aware => Just now a man felt a feeling like a thief's, sharp and aware.
+9. some / were slightly hostile / women's speech / I / overlooked / them => Some were slightly hostile in women's speech; I overlooked them.
+10. I / was very hostile / I / was very bad => I was very hostile to Tolley; I was very bad.

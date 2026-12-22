@@ -1,0 +1,10 @@
+1. "2" { SOMEONE SEX(=+5) | o N+3 } { SEE CARE(=+5) RULE(=+4) | i T-2 } { INSIDE(=+5) | e } ; { SOMEONE(=-5) | o N+3 } { FIGHT(=-5) | i T-2 } E { FIGHT(=-5) | o } FROM { TEXT BIG(=-3) | o N+3 } { FEEL(=-5) | e }
+2. { SOMEONE(=+5) | o N+3 } PI { LAND(=+5) THING(=0) | o D-3 } { MOVE CHANGE SIDE | i T-2 } { BIG(=-4) | e } AND { SAY(=+5) | e }
+3. LA [ "Lord" { FIGHT | i T-2 } E { MOVE CHANGE | o tool D+3 } PI { MOVE DO | o tool D+3 } ] { SOMEONE SEX(=+5) | o } { SAY GRAIN(=-5) | i T-2 } { ART(=+5) SAY | e M-5 }
+4. { FIGHT(=+5) THING(=-5) BIG(=-4) | o D-3 } { SAME(=-5) | a } { MOVE TOUCH BIG(=-4) | i T-2 } E { LONG(=-5) | o D+3 } FOR { BODY LONG DO | o } PI { SOMEONE SEX(=+5) | o } ; { SOMEONE SEX(=+5) | o } { FEEL | i T-2 } E { FEEL HEAT(=+5) GOOD(=-3) | o D-3 } { TIME BIG(=-4) | a } PI { PART(=-2) ABOVE(=+5) | o D+3 } PI { BODY LONG DO | o } PI { SOMEONE SEX(=+5) | o }
+5. { BODY SEE | o N+3 } PI { SOMEONE SEX(=-5) | o } { SAME(=+4) | i T-2 } E { GRAIN(=-3) TEXT | o } ; { BODY SEE | o N+3 D+3 } { LONG | i T-2 } AND { ABOVE(=+3) | i T-2 I-2 } { WANT KNOW | e } ; { MOVE | o } PI { SOMEONE SEX(=-5) | o D+3 } { SAME(=+4) | i T-2 } E { ART(=+5) SAY | o }
+6. "Rachel" { MOVE DO | i T-2 } E { SOMEONE(=+5) | o } { SIDE(=+5) NEAR | e } { KNOW(=+5) PLACE | o D-3 } FOR { SOMEONE SEX(=+5) BIG(=-3) | o N+3 } [ { SOMEONE(=-5) | o N+3 } { KNOW CONSUME | i A-5 } E "Torah" ]
+7. { SOMEONE SEX(=+5) | o } { SEE | i T-2 I-2 } { ABOVE(=-5) INSIDE(=+5) | e } E { LONG(=-5) THING(=+4) SEX(=+5) | o D+3 } PI { SOMEONE SEX(=+5) | o } ; { SOMEONE SEX(=+5) | o } { SAY(=-4) | i T-2 } E { SAY | o result D-3 } PI "Yiddish"
+8. { TIME BIG(=-4) | e } { SOMEONE SEX(=+5) | o } { FEEL | i T-2 } [ { SOMEONE SEX(=+5) | o } { SAME(=+4) | i T-2 } E { GIVE(=-5) | o agent D-3 } { SEE KNOW | a V-4 } ]
+9. LA [ { SAY FEEL | o D+3 } PI { SOMEONE SEX(=-5) | o } { NEAR(=+4) | e } { SAY FRIEND(=-5) | i T-2 } ] { SOMEONE(=+5) | o } { THINK CARE | i T-2 M-5 V+4 } E { SAY FEEL | o D+3 }
+10. { SOMEONE(=+5) | o } { FRIEND(=-5) | i T-2 I+4 } E "Tolley" ; { SOMEONE(=+5) | o } { GIVE SAME(=+5) | i T-2 M-5 I+4 }

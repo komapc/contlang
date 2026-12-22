@@ -1,0 +1,9 @@
+1. written rule / level of technical knowledge / is the same / standard procedure / decide / difficult event / special, unusual / seldom => A written rule is found in the level of technical knowledge, and it is seldom the same as the standard procedure made for deciding an unusual, difficult event.
+2. causes / many / combine / the opposite => Many causes bring the opposites together.
+3. the same ones / unite as a whole / request / the technician / provision, service / the technician / prepare / publish widely / technical texts => The same ones unite as a whole in a request for technicians and a service for technicians, if technicians prepare and widely publish technical texts.
+4. standard product / all / is identical / a bargain / very good => Every standard product is found in "2" and is identical to a very good bargain.
+5. woman / ate / the poor grain food / the same thing / happened / they / deteriorated / quickly => A woman ate the poor grain food, and when the same thing happened, they quickly deteriorated.
+6. person / all / had taken in and learned / the policymaker / person / had resented / a careful organizer => All people had learned about the policymakers of "America", and someone had resented a careful organizer.
+7. you / might want / join / the calm good time / your / ordinary / you / receive / an equal => You might want to join your ordinary, calm, good time, if you receive an equal in return.
+9. differently / the events / same / were unusual / long ago => The same events were unusual long ago, though in a different way.
+10. technical images / woman / periods of time / more attractive / was placed / the hard walls => Technical images look like a woman and were more attractive in certain periods, and they once placed the hard walls.

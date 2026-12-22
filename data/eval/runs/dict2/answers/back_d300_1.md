@@ -1,0 +1,10 @@
+1. family / nearby friends / will come here / others / will not come => The family and 12 close friends will come, while the others will not.
+2. later / will come / different / countries / following / times / others add / union => Later, 9 different countries will come, following the times when others joined the union.
+3. job / woman / involve / some / day / actions / typical / all / social / activist => A woman's job involves some daily actions that are typical for all social activists.
+4. spark / sent / connector / front part / car / evaporated / up / top / house => The spark sent the connector to the front part of the car, where the gas evaporated up to the top of the house.
+5. man / was sure / person / insists / demand / identical opinions / nations / declarations / especially / will be impossible => The man Kennedy was sure that, if a person keeps insisting on demands, identical opinions among nations and their declarations would especially be impossible.
+6. identical opinion / male authorities / family / government / parties / will easily change / act / others / negotiators / announced => An identical opinion among the male authorities of a family, meant for a government made of parties, will easily change into the act of others; the negotiators announced it.
+7. close / plans / emphasizes / request / calm, friendly / schools / people / teams => Nearby plans emphasize the calm, friendly requests for schools for people in two teams.
+8. words / cannot express / careful look / whole / comfort / service / others / gave / me => I cannot express in words the whole careful look and the comfort of the service that others gave me.
+9. lowlands / currents / trees / cover / sides / land / will be kept => Lowlands of currents, where big trees cover the sides of the land, will be kept.
+10. person / leaves / service / thing / may have appeared / perhaps / thing / may appear / later / years => After a person leaves service, the thing may have appeared, and perhaps it may appear again years later.

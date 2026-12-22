@@ -44,3 +44,6 @@ A safety classifier stopped two writers before they wrote anything (base, senten
 called the first two a technical failure, because the processes reported the stop in their own words; the script now recognises this. By the rule nothing is run again: sentences 11–20 and 31–40 are
 dropped from all arms. Of the third writer only sentence 28 is dropped, since its other nine codes are complete. **39 of 60 sentences remain;** the decision rule is unchanged, the intervals get wider.
 If a reader stopped in this way leaves out lines, the lines are missing values.
+
+Also before any reading: the network failed during the revision. Two revisers (base and d300, sentences 1–10) had written nothing and were started again, as the rule allows; a third (d1000, 1–10) had
+written all ten codes before the failure and was kept.

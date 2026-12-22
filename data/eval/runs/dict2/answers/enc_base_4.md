@@ -1,0 +1,10 @@
+1. { DO RULE(=+3) | o N+3 D+3 } FOR { PLACE KNOW(=+5) | o } PI { SOMEONE(=-4) SEX(=+5) | o } { CHANGE | i T-2 R-3 I-3 } { SEE CAN(=+4) | e } E { TEXT | o tool D+3 } { DO MANY(=+4) | a } PI { SOMEONE(=-4) SEX(=+5) | o }
+2. LA [ { TIME | o D+3 } { GRAIN(=-3) TOUCH(=-3) | i T-2 I-2 } ] "Christmas" FOR { SOMEONE(=+5) | o } PI { TIME HEAT CHANGE | o D+3 } { TIME(=-2) | a } { MOOD(=+4) | i T-2 } { SAME(=-5) | e }
+3. { THINK(=+5) CAN(=+5) | e } { TEXT BIG | o N+3 } [ { SOMEONE | o } { CAN(=-5) | i T-2 } E [ { SAY GOOD(=+3) | i I-5 } E { SOMEONE(=-4) THING(=-5) | o N+3 } ] ] { HAPPEN | i T-2 }
+4. { JOIN SAY | o D+3 } FOR { TEXT HAPPEN TIME(=0) | o agent N+3 } { CHANGE | i T-2 } E { PLACE SEE | o D-3 } [ { SEE GIVE CARE(=-3) | i T-2 } E { MOVE SIDE(=+3) | o D+3 } PI { THINK | o } { RULE(=-5) | a } PI { SOMEONE(=-4) SEX(=+5) | o } ] ; { PLACE SEE | o D+3 } { SEE GIVE | i T-2 M-5 } E { THINK(=+5) | o N+3 D+3 } PI { SOMEONE(=-4) SEX(=+5) | o }
+5. { SAY FIGHT(=0) | o } PI { PLACE FIGHT | o D+3 } FOR { RULE LAND | o } { GIVE DO | i M-3 } E { GOOD(=+3) | o }
+6. LA [ { SOMEONE(=-5) | o } { DO CAN(=-5) | i T-2 } ] { CAN(=-3) | i } [ { SOMEONE | o } { SAY CARE(=-5) | i M-5 } { MANY(=+4) | e } E { SOMEONE RULE(=+5) | o D+3 } PI "Catholic Church" ]
+7. { SAY SAME(=-3) | e } LA [ { RULE(=+5) | o D+3 } PI { LAND RULE(=+4) | o D+3 } { SAY | i T-2 } ] { DO RULE(=+4) | o D+3 } FOR { SAY WANT RULE(=+5) | o } { JOIN | i T-2 } { SEE CAN(=+5) | e } E { SAY WANT RULE(=+5) | o agent D+3 }
+8. { JOIN | e } { DO KNOW | o N+1 } FOR { DO GRAIN(=-3) CARE(=+3) | o } PI { PLACE KNOW ART(=-5) | o } [ { MANY(=+3) SOMEONE | o } { DO | i } E { SOMEONE(=-4) THING(=-5) | o N+3 } ] { GIVE | i V-4 }
+9. { NEAR(=+5) | o quality D+3 } PI { BODY MOVE GRAIN(=-3) | o D-3 } FOR { BODY LONG GRAIN(=-5) | o } [ { MOVE SIDE(=-4) | i } { NEAR(=+4) | e } E { BODY MOVE GRAIN(=-3) | o D+3 } FOR { BODY GRAIN(=-5) | o } ] { HAPPEN | i T-2 } { MANY(=+4) | e } E { THING(=-5) | o D+3 }
+10. { SAME(=-4) | o quality N+3 } PI { DO CAN | o } { MEASURE | a V-4 } FOR { LONG INSIDE(=+4) | o tool D+3 } { DO KNOW ART(=-5) | a } { TEXT PART(=+5) | i T+2 V-4 }

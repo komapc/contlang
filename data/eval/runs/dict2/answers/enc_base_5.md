@@ -1,0 +1,10 @@
+1. { JOIN(=+4) | e } { INSIDE(=0) | o D+3 } { INSIDE(=+4) | a } PI { CARE(=+4) FIGHT | o tool D+3 } FROM "carbon" { JOIN INSIDE(=-3) | i T-2 V-4 } [ { JOIN | e } { LONG(=-5) BIG(=-4) | o } FROM "aluminium" ] ; { DO | o result D+3 } { WANT | i T-2 } [ { CHANGE BIG(=-3) | i } E { MOVE HEAT CONSUME(=-5) | o } ]
+2. { THINK(=+5) | e } { SOMEONE(=+5) | o N+3 } { MOVE | i V-4 K+5 } { NEAR(=-4) | e C+3 I+4 }
+3. "Winston" { SAY CARE(=-4) MOOD(=-3) | i T-2 } ; "Winston" { MOVE(=+4) | e } { CHANGE GOOD(=+3) | i T-2 } E { LONG(=-5) BODY ABOVE(=+5) | o D+3 }
+4. LA [ { SOMEONE(=-3) SEX(=+5) | o } { SAY WANT VALUE(=+5) | i T-2 } AND { THINK FEEL(=-5) } { TIME(=0) LIVE(=-2) | e } ] { GRAIN(=-3) SEE BODY | o N+3 } [ { PLACE SIDE(=-5) | o } PI { BODY SEE | o N+3 } PI { SOMEONE(=-3) SEX(=+5) | o } ] { HEAT(=+5) | i T-2 }
+5. { HAPPEN | o } { FIGHT(=+4) BIG(=+4) | i T-2 R-3 } ; { FIGHT(=+5) SOMEONE | o N+3 D+3 } PI "Confederacy" { FIGHT BEGIN(=+5) GOOD(=+4) | i T-2 R-3 }
+6. { PLACE LIVE | o D+3 } { GIVE(=-4) | i T-2 } E "10" { TIME HEAT CHANGE | o N+3 } PI { LIVE | o quality } PI { SOMEONE(=-3) SEX(=+5) | o } ; { SOMEONE(=-3) SEX(=+5) | o } { DO | i T-2 K+0 } E { SOMEONE(=-3) SAME(=+5) | o }
+7. { TIME(=+1) | e } { SEE SOMEONE | o N+5 D+3 } { SEE | i T-2 } E [ { BODY SOMEONE | o D-3 } [ { BIG(=-3) | a } AND { SEE CAN(=-3) } ] { SEE BEGIN(=-5) | i } [ { PLACE INSIDE(=0) | o D+3 } PI { PLACE SEE PART(=-2) | o D+3 } FOR { SOMEONE RULE(=+4) ABOVE(=+5) | o } ] ]
+8. { SOMEONE(=-3) SEX(=+5) | o } { SEE CARE(=+4) CAN(=-3) | i T-2 R-3 } E { LAND(=+5) ABOVE(=+3) FIGHT | o D+3 } [ { INSIDE(=+3) | e } { SEE CAN(=-4) | o quality D+3 } ]
+9. { TIME(=+1) BIG(=-5) | e } { SAY TOUCH(=+4) | o D+3 } { NEAR(=-4) | a } PI { FIGHT LONG(=0) | o tool D-3 } { SAY | i T-2 R-3 }
+10. { SOMEONE(=-3) SEX(=+5) | o } { SEE | i T-2 } E { SOMEONE(=-5) | o N+3 } ; { SOMEONE(=-5) | o N+3 } { PART(=-5) | i T-2 } [ { SEE | e } { ABOVE(=+5) GRAIN(=-5) MOOD(=-3) | o D+3 } ] ; { SAME(=-4) | e } { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=+4) | i T-2 } { MOVE(=+5) | e }

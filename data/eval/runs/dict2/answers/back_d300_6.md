@@ -1,0 +1,10 @@
+1. men / worked / indoors / the others / played / game / cards / the others / felt calm => Two men worked indoors while the others played card games of pinochle and felt calm.
+2. we / entered / a field (farmland) / we / entered / a bend (turn) / the bend / became very small / the bend / shouted upward => We entered a field and entered a bend, where the bend grew very small and shouted loudly upward.
+3. exhaled (speak up, gas) / not eloquently / the man / struggled / steering wheel / car => The Lord breathed out, not eloquently, when a man struggled with the steering wheel of a car.
+4. a different object / forced to move slightly / sleeve (limb-cloth) / for clothing / of the man / the man / felt / a burning feeling / the burning feeling / lasted briefly / upper part / clothing / of the man => A different object was forced to move slightly, and the man felt a burning heat, which lasted briefly, on the upper sleeve of the man's clothing.
+5. glasses / of the woman / showed utterly different / glasses / long / rose / curiously / walk / of the woman / described poetically => The woman's glasses looked utterly different; they were long and rose curiously, and the woman's walk was described poetically.
+6. led / me / come / school / boys / the boys / began / studied => Rachel led me to come to a school for boys, where the boys began to study the Torah.
+7. man / saw / briefly / below / inside / beard / face / man / whispered / a few words => The man glanced briefly down inside the beard on his face, and he whispered a few words of Yiddish.
+8. moment / the man / felt / the man / was ordinary / thief / people / found / the thief => For a moment the man felt that he was just an ordinary thief, whom people had already found.
+9. event / voice / woman / nearly / snapped / contrarily / me / did not consider carefully / the event => A woman's voice nearly snapped at me in a contrary quarrel, and I did not carefully consider the event.
+10. I / was very hostile / I / was not very good => I was very hostile to Tolley, and I was not very good to Tolley.
