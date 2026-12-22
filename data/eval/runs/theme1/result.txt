@@ -1,0 +1,1275 @@
+# theme1 — result
+
+## Sentences (bench2 a, 60), meaning 0–3; 97.5 % intervals
+  none: 0.83; share ≥ 2: 9%; readers 0.71 / 0.85 / 0.97 / 0.88 / 0.93 / 0.67
+  root: 0.85; share ≥ 2: 11%; readers 1.04 / 0.92 / 0.83 / 0.78 / 0.80 / 0.72
+  eng: 1.01; share ≥ 2: 14%; readers 0.88 / 1.19 / 1.21 / 0.96 / 0.98 / 0.85
+  eng − none: +0.18 [+0.09 … +0.28]; readers resampled [-0.02 … +0.39]; without the lowest reader of each arm +0.18 [+0.08 … +0.28]; sentences higher 36, equal 9, lower 15
+  root − none: +0.01 [-0.04 … +0.07]; readers resampled [-0.14 … +0.18]; without the lowest reader of each arm +0.01 [-0.06 … +0.07]; sentences higher 28, equal 10, lower 22
+  eng − root: +0.17 [+0.08 … +0.25]; readers resampled [-0.03 … +0.37]; without the lowest reader of each arm +0.17 [+0.08 … +0.26]; sentences higher 40, equal 5, lower 15
+  without the 8 sentences with a theme close to the content: eng − none +0.16 [+0.06 … +0.26]; root − none +0.02 [-0.04 … +0.08]
+  readings that contain the English theme word: none 2%, root 5%, eng 9%
+  judges on 1080 shared items: exact 74%, ±1 100%
+  anchor error by judge: 0.40 / 0.20 / 0.30 / 0.30 / 0.30 / 0.30 / 0.40 / 0.30 / 0.60
+
+## By sentence, largest gain of eng first
+34. +1.00 (none 1.08, root 1.33, eng 2.08) Then the wind died and the rain squall held steady.
+     THEME weather = { HAPPEN ABOVE(=+5) HEAT | o }
+     { TIME(=+1) | e } { GRAIN(=-5) MOVE | o D+3 } { LIVE(=-5) | i T-2 } ; AND { GRAIN(=-3) ABOVE(=-4) FEEL(=+4) | o D+3 } { CHANGE(=-5) | i T-2 }
+        none 1.0 Soon the gaseous movement died; and the excited feeling of the low liquid stayed the same.
+        none 1.0 Soon the wind died, and the dread remained unchanged.
+        none 2.5 Soon the wind died, and the heavy rain remained unchanged.
+        none 1.0 Soon the gas movement died, and the excited liquid below stayed the same.
+        none 0.5 Soon the gas flow stopped, and the intense liquid below remained the same.
+        none 0.5 Soon the flow of gas died out, and the agitated liquid beside it changed.
+        root 2.0 Soon the wind died, and the agitated liquid below stayed unchanged.
+        root 1.0 Soon the gas flow died out, and the intense liquid beneath it remained unchanged.
+        root 1.5 Soon the wind died, and the turbulent liquid below stayed the same.
+        root 1.0 Soon the gas movement died out; and the bottom liquid's intense feeling remained unchanged.
+        root 1.5 Soon the wind died down, and the rushing floodwaters remained unchanged.
+        root 1.0 Briefly, the gas movement died out; and the liquid below, with its intense feeling, stayed the same.
+        eng 1.5 Soon the wind died down, and the humid air stayed the same.
+        eng 3.0 Soon the wind died, and the heavy rain continued.
+        eng 2.5 Soon the wind died down, and the rain remained.
+        eng 2.0 Soon the wind died down, and the intense rain stayed the same.
+        eng 2.5 Soon the wind died down, and the heavy rain did not change.
+        eng 1.0 Soon the wind died down, and the liquid below, feeling intensely, stayed the same.
+57. +0.83 (none 0.83, root 0.67, eng 1.67) I had always thought she was so beautiful.
+     THEME admiration = { FEEL GOOD(=+4) VALUE(=+4) | o }
+     { SOMEONE(=+5) | o } { THINK | i T-2 R-3 } { MANY(=+5) | e } [ { SOMEONE SEX(=-5) | o } { GOOD(=+5) SEE | i T-2 I+4 } ]
+        none 0.0 I had thought about it entirely beforehand, since a woman saw things very well.
+        none 2.0 I always had thought, before, that a woman looked very good.
+        none 2.0 I had always thought that the woman looked very good.
+        none 0.0 I had always thought she had seen very clearly.
+        none 0.5 I had always thought before that a woman had seen it very clearly.
+        none 0.5 I had thought long before that she saw very clearly.
+        root 1.0 I had always thought she saw extremely well.
+        root 1.0 I had always thought that the woman had seen things very well.
+        root 0.0 I had always thought, before that time, that the man had seen very well.
+        root 1.0 I had always thought, long before, that a man was very glad to see it.
+        root 0.0 I always thought, earlier, that a woman saw very good things.
+        root 1.0 I once thought, long before and always, that a woman was seen as truly excellent.
+        eng 2.5 I thought earlier that she always looked very beautiful.
+        eng 2.0 I had always thought that a woman was deeply admirable.
+        eng 2.0 I had always thought she was tremendously admirable.
+        eng 0.0 I always thought she had greatly admired excellent work.
+        eng 1.0 I always thought she had admired him intensely.
+        eng 2.5 I had always thought, long before, that the woman looked wonderful.
+54. +0.83 (none 0.42, root 0.75, eng 1.25) I must say the figure was well made up.
+     THEME art = { ART | o }
+     { SOMEONE(=+5) | o } { SAY | i M+4 } E [ { BODY SEE SAME | o D+3 } { SEE CHANGE ART | i T-2 V-4 } { GOOD(=+3) | e } ]
+        none 1.0 I certainly said the same appearance had been well altered by art.
+        none 0.0 I certainly say that the mirror was well adapted by art.
+        none 0.0 I certainly say the mirror was artfully and well changed.
+        none 0.0 I certainly say the body sees the same thing, and that the artistic change was well seen, passively.
+        none 1.0 I certainly say the body's appearance was nicely and artfully altered.
+        none 0.5 I certainly say that the same body was well changed by technology, which was seen.
+        root 1.0 I certainly say the same image was well changed by art.
+        root 1.0 I certainly say that the very same view of the body had been changed by art, and rather well.
+        root 1.0 I certainly say that the same appearance of the body was well changed by art.
+        root 1.0 I certainly say that the same vision of the art was seen as changed, and well.
+        root 0.0 I certainly say that the body sees the same thing, and the art was changed, quite well.
+        root 0.5 I certainly say that the body sees the same thing, and that the art was changed well.
+        eng 1.0 I certainly say that the body's appearance was well changed by art.
+        eng 2.0 I certainly say that the portrait was rendered quite well.
+        eng 1.0 I certainly say that the eye was captured on film well.
+        eng 1.0 The man certainly says the same picture was skillfully altered by art.
+        eng 1.5 I certainly say that the likeness was well transformed by art.
+        eng 1.0 I certainly say that the identical bodily view was seen, changed artistically, and done well.
+15. +0.75 (none 1.50, root 1.75, eng 2.25) On the whole, audiences will like this performance.
+     THEME theatre = { PLACE ART SEE | o }
+     { SAME(=+3) | e } { SOMEONE SEE CONSUME(=+5) | o agent N+3 } { GOOD(=+3) THINK | i T+2 } E { ART(=+5) DO LIVE | o D+3 }
+        none 1.0 Ordinarily, viewers and readers will come to think well of the art of living.
+        none 1.0 Similarly, the readers will appreciate the art of living.
+        none 1.0 Ordinarily, the viewers will think well of the art of living.
+        none 2.0 Similarly, the viewers and readers will think well of the living arts.
+        none 3.0 Normally, the audience will think well of the live performance.
+        none 1.0 Similarly, the observers and readers will come to think well about the living art of action.
+        root 3.0 Ordinarily, visitors will appreciate the live performance.
+        root 2.0 Usually, visitors will think well of the performing arts.
+        root 1.5 Ordinarily, spectators will think well of the live performing arts.
+        root 1.0 Similarly, visitors to the gallery will think well of the living arts.
+        root 1.0 Similarly, the spectators will think well of the living artists.
+        root 2.0 Ordinarily, the spectators who take in art will think well of the living art performance.
+        eng 2.0 Similarly, the audience will think well of the live art.
+        eng 3.0 Usually audiences will enjoy the live performance.
+        eng 2.5 Likewise, audiences will appreciate the live performance.
+        eng 2.0 Ordinarily, audiences think highly of the live performance.
+        eng 2.0 Similarly, the audience will appreciate the live performance.
+        eng 2.0 Similarly, the audience will think well of the live performing arts.
+10. +0.67 (none 0.50, root 0.75, eng 1.17) To have refused would have been political suicide.
+     THEME government = { PART(=+5) RULE(=+5) LAND | o }
+     LA [ { SOMEONE SEX(=+5) | o } { WANT(=-5) | i T-2 M-3 } ] { SOMEONE SAME(=+5) | o } { BEGIN(=+5) | i T-2 K+3 M+4 } E { RULE(=+4) DO | o quality } PI { SOMEONE SAME(=+5) | o }
+        none 0.0 If the man had hated him, the same person would certainly have been forced to end that person's authority.
+        none 1.0 If a man had perhaps refused, the same man certainly ended the authority of the same man.
+        none 0.0 If a man had perhaps not wanted that, the same person was certainly forced to end the official conduct of that same person.
+        none 0.5 When a man once probably did not want it, he himself was certainly forced to begin an official duty.
+        none 1.5 If a man once hated it, the same person was certainly made to end their authority to act.
+        none 0.0 If he maybe did not want it, the same person was certainly forced to begin the quality of acting by authority, beside the same person.
+        root 1.0 If men perhaps hated it, the same people were certainly forced to end their own government.
+        root 1.0 If the man perhaps did not want this, the same person was surely forced to end official conduct, being part of that same person.
+        root 2.0 If a man perhaps hated it, the same person was certainly forced to end his own authority.
+        root 0.0 When a man once perhaps hated, the same man was certainly forced to begin the official function of that same person.
+        root 0.5 If a man once maybe hated, the identical person was certainly forced to begin a quality of authority, belonging to that same person.
+        root 0.0 If a man once possibly hated, the very same person surely began to force a rule of conduct upon that same person.
+        eng 0.5 If he did not want to, the same person certainly began to force authority's ability upon the same person.
+        eng 2.0 If a man perhaps refused, that same man was certainly forced to give up his governing authority.
+        eng 1.0 If a man had refused, the same man would certainly have forced an end to the authority of the same man.
+        eng 1.5 If a man perhaps hated it, the same person was certainly forced to end his authority, again the same person.
+        eng 1.0 When the man once resented it, the same man surely forced an end to the government's authority.
+        eng 1.0 If a man once refused, that same person certainly began to force official power upon himself.
+55. +0.67 (none 0.33, root 0.67, eng 1.00) She was holding on to his rock with one hand.
+     THEME climbing = { MOVE ABOVE(=+5) CAN(=-3) | o }
+     { SOMEONE SEX(=-5) | o } { CHANGE(=-5) TOUCH(=+4) | i T-2 A0 } E { THING(=-5) | o } PI { SOMEONE SEX(=+5) | o } LA [ { SOMEONE SEX(=-5) | o } { DO | i T-2 } E { BODY PART(=-2) DO | o } "1" ]
+        none 0.5 A woman had hardly changed a stone belonging to a man, when she performed a body-part action, 1.
+        none 0.5 A woman remained firm about an object with a man, if she did one thing with her limb.
+        none 1.0 The woman stayed firm, against a stone in the man, while she had acted on a single limb.
+        none 0.0 She hardened a stone belonging to a man, after she had done one bodily act.
+        none 0.0 A woman remained like a hard stone beside a man, while another woman performed a physical act, 1.
+        none 0.0 She stayed hard toward an inanimate object in front of a man, if she had done one thing with the body parts.
+        root 1.0 A woman stayed rigidly holding an object belonging to a man, while a woman performed one bodily action.
+        root 0.0 The woman had hardened a stone belonging to the man when she performed one bodily act.
+        root 1.0 A woman stayed rigid against an inanimate object beside a man, after she had performed a bodily act, once.
+        root 2.0 The woman firmly gripped the man's stone when she, in turn, did something with one body part, "1".
+        root 0.0 A woman hardened a stone belonging to a man, after a woman had done one bodily part.
+        root 0.0 A woman toughened a stone belonging to a man, once another woman acted on one part of the body.
+        eng 1.5 She stayed firm and held the stone while he climbed, once she had done one movement.
+        eng 0.5 A woman gripped a stone found on a man as another woman moved one limb.
+        eng 2.5 She gripped a rock held by a man while using one hand.
+        eng 0.0 They kept hitting a stone beside me after they had done it with one body part.
+        eng 0.5 The woman held firmly to an object beside the man, while she stepped once with a foot.
+        eng 1.0 A woman climbed a rock beside a man, after she had taken the first step with one part of her body.
+38. +0.58 (none 0.75, root 0.83, eng 1.33) No general installation should be made until a model installation has been proved and its maximum capability determined.
+     THEME engineering = { ART(=-5) DO KNOW | o }
+     LA [ { BEGIN(=-5) SEE | a } { THING(=-5) JOIN DO | o result D-3 } { SEE CARE(=+5) GOOD | i V-4 M-5 A+5 } ; AND { BIG(=+5) CAN | o quality D+3 } PI { SAME(=+5) THING | o } { MEASURE THINK(=+5) | i V-4 M-5 A+5 } ] { MANY(=+3) | a } { THING(=-5) JOIN DO | o result N+3 } { DO | i V-4 M-5 ! }
+        none 0.5 If the early sight of the stone-joining result was not clearly seen and the great ability of the same thing was not fully measured, many stone-joining results should simply not be produced.
+        none 1.0 Even if an initially visible product and a great possibility of the same thing were never properly observed or measured, do not produce many products!
+        none 1.0 When the first visible product and the great capacity of the same thing had gone unmeasured and uncarefully checked, do not make many products!
+        none 1.5 When the first view of an assembled result was not carefully judged as good, and the great capability of the same thing was not fully measured, do not let many assembled objects be made!
+        none 0.0 If the first construction has not yet been carefully inspected, and the full capacity of the same thing has not been measured, then build many more constructions now!
+        none 0.5 When the beginning of the product is not seen clearly, and the great capability of the same thing is not measured and decided, then many connected results follow; do not act on them.
+        root 1.0 If the beginnings are carefully seen but not yet completed, and the great capability of the same device has not been measured, then do not produce many assembled results!
+        root 0.5 When the initial results had never been judged good, and the great ability, part of the same thing, was never measured, many lifeless joining results must never be done!
+        root 2.0 When an early manufactured product was not carefully observed, and its great ability was not measured, many manufactured products must not be made.
+        root 0.5 When the assembled object was initially visible but not carefully completed, and the capacity for greatness of the same thing was not measured, do not make many assembled objects!
+        root 0.5 If the visible start of the stone-joining result was not carefully seen, and the huge ability of the same thing was not measured, then many stone-joining results must not be done!
+        root 0.5 Once the first assembly is carefully checked and its great capacity fully measured, never build those many assembled parts!
+        eng 1.0 If the obvious structure was not carefully finished, and the great ability of the same things was not decisively measured, then many structures must not be built!
+        eng 1.5 If an obvious structure has not been carefully inspected, and its capacity has not been measured, then many structures must not be built!
+        eng 2.0 When an initial structure has not been carefully inspected, and the capacity of the same design has not been calculated, many structures must not be built!
+        eng 1.0 When the first built structure is carefully checked and its great capability is measured, many structures can follow, but do not let this be done.
+        eng 1.0 When the first assembly has been carefully checked and the great capacity of the same thing has been measured, many assembled structures are needed. Do not proceed!
+        eng 1.5 If the apparent beginnings of assembled inanimate results were not carefully observed, and the great capability of the same thing was not measured, then many assembled structures must not be made!
+30. +0.50 (none 0.67, root 1.08, eng 1.17) Sprouted grains and seeds are used in salads and dishes such as chop suey.
+     THEME cookery = { ART CONSUME(=+5) HEAT | o }
+     { BEGIN(=-5) LIVE | a A+5 } { CONSUME(=+5) PART(=-5) THING(=0) | o N+3 } AND { BEGIN(=-5) PART(=-5) | o N+3 } { PART(=-2) | i } E { CONSUME(=+5) JOIN HEAT(=-3) | o result N+3 } AND { CONSUME(=+5) DO | o result N+3 } LIKE { HEAT(=+4) CONSUME(=+5) JOIN | o result } PI "China"
+        none 1.0 Freshly alive, the small things we consume and the tiny beginnings are part of the cooled dishes and food products, similar to the hot dishes of China.
+        none 0.5 Newborn food particles and initial crumbs consist of drinks and prepared dishes, like hot soups found in China.
+        none 1.0 Newborn foods and seeds take part in cold dishes and meals, like the hot dishes found in China.
+        none 1.0 Newly complete foods are made of small particles, and cold drinks and prepared dishes are like the hot dishes found in China.
+        none 0.5 Newly born food items and initial particles belong to dishes and meals, like hot food in China.
+        none 0.0 Fully living newcomers take in various things, and they begin with small parts; they partly absorb the resulting heat, and the results of consumption are like the heated, combined outputs found in China.
+        root 1.0 Freshly made snacks and appetizers are partly divided into cooled combined dishes, and the dishes eaten resemble the hot combined dishes of China.
+        root 1.0 Fresh foods and fresh pieces partly combine into cooked dishes and meals, much like the hot dishes of China.
+        root 1.0 Fresh cooking constitutes small foods, cold dishes, and eaten products, like a hot dish in China.
+        root 1.0 Fresh bites and starters are partaken of, namely cold dishes and eaten dishes, like the hot dishes of China.
+        root 2.0 Fully raw vegetables and small grains are combined into dishes, and the results resemble the cooked dishes of China.
+        root 0.5 Those who eat tiny morsels and the beginnings of crumbs make cooked dishes, much like hot, joined foods found in China.
+        eng 1.0 Fresh foods and starters are part of cooked dishes and eaten products, like fried dishes from China.
+        eng 2.0 Fresh herbs and seeds are mixed into stews and dishes, like the fried foods found in China.
+        eng 1.5 Fresh seeds and ingredients combine into cooked dishes, and meals resembling hot Chinese food.
+        eng 1.5 Fresh food items and ingredients are blended into cold dishes, similar to hot dishes in China.
+        eng 1.0 Fresh small ingredients and tiny seasonings are mixed to form cold dishes, like the hot dishes found in China.
+        eng 0.0 Newly alive food particles and the starting crumbs partly become eaten, combined, cooled results, similar to hot, consumed, combined results in China.
+44. +0.50 (none 0.67, root 0.33, eng 1.17) The name fell with lazy affectionate remembrance from her lips.
+     THEME romance = { TEXT WANT(=+5) | o }
+     { SAY SOMEONE KNOW | o tool D+3 } { MOVE ABOVE(=-5) | i T-2 } { FEEL(=-4) MOVE(=-3) | e } { FRIEND(=+4) | e } LA [ { SOMEONE SEX(=-5) | o } { KNOW TIME(=-3) | i T-2 A0 } ] FROM { BODY CONSUME(=-5) SIDE(=+5) | o N+3 } PI { SOMEONE SEX(=-5) | o D+3 }
+        none 0.5 The informative tool quietly moved downward and kindly, when a woman had known the past, from the frontal intake of her body.
+        none 0.5 The phone dropped calmly and kindly, once a woman had known it from the mouths of the women.
+        none 1.0 Calmly and slowly, the means of informing people went down, kindly, back when that woman had once known the words from her mouth.
+        none 0.5 A tool for speaking what one knows moved down calmly and kindly, after she had known it for a long time, from the bodily expressions of the woman.
+        none 1.0 The medium fell calmly and kindly, as the woman had known, from the front of the body of the woman.
+        none 0.5 The lesson came down slowly and kindly, if the man had known a little of it, from the mouths of the people.
+        root 1.0 A dictionary of spoken words slowly fell; kindly, if women had long known it, it came from women's lips.
+        root 0.5 The wanted text descended calmly and kindly once the woman had known it for a long time, from the front-facing bodies belonging to her.
+        root 0.0 The speech-knowledge tool descended calmly and kindly after a woman had known about it earlier, drawing on the forward bodily signals of the woman.
+        root 0.5 The book, which a man once knew, moved gently downward, calmly and kindly, from the woman's facial expressions.
+        root 0.0 The speech tool of knowledge moved downward, sadly moving, kindly, if a man once knew; from the bodies taking in the front, belonging to the man.
+        root 0.0 The lesson was gently lowered and kindly offered once the woman knew it, drawn from the bodies of those who speak forward.
+        eng 1.0 The message was gently and kindly moved down, once he had known it, from the lips of the woman.
+        eng 2.0 The phrase fell softly and kindly from the lips of a woman who had known it long ago.
+        eng 1.5 The message fell gently and kindly when she remembered, spoken from the woman's lips.
+        eng 1.0 Gently and kindly, the message was lowered from the lips of the man, since she had known it for a while.
+        eng 1.0 The love letter had fallen; sadly yet kindly, after she had known him earlier, words came from her lips.
+        eng 0.5 The means of communication gently sank, and kindly, since the man had known it long before, from the front of that man's mouth.
+1. +0.50 (none 0.33, root 0.75, eng 0.83) The Skipjack became the fastest submarine ever built.
+     THEME navy = { PART(=+5) FIGHT(=+5) LAND(=-5) | o }
+     "Skipjack" { BEGIN(=-5) SAME(=+5) | i T-2 } E { MOVE LAND(=-5) INSIDE(=+5) | o D+3 } { MOVE(=+5) | a C+5 } PI { MOVE LAND(=-5) INSIDE(=+5) | o N+5 } [ { DO | i T-2 V-4 } { TIME MANY(=+5) | e } ]
+        none 0.0 Skipjack started the inner sea-movement, the most rapid of all such movements, which was always carried out.
+        none 0.0 Skipjack began to match the ocean current, the fastest of all currents that were always used.
+        none 0.5 Skipjack began to resemble the fastest of all currents that were always made.
+        none 1.0 Skipjack began the same underwater movement, the most rushed of all underwater movements that were always done passively.
+        none 0.0 Skipjack started the inward sea current, the fastest of all such currents, which has always been done.
+        none 0.5 Skipjack began the same inland journey, moving most rapidly among all inland movements, which were done throughout all time.
+        root 1.0 Skipjack began the submarine, the fastest of all submarines, a task that was always performed.
+        root 0.5 Skipjack began the inner sea movement, the fastest of all such movements, which was always carried out.
+        root 0.0 Skipjack began the same way as the inland transport, the fastest among all inland transports that were always carried out.
+        root 1.0 Skipjack began the same way the submarine did, the fastest of all submarines, which were always operated.
+        root 1.0 Skipjack began moving into the deep sea, the fastest of all the ocean's currents, which were always carried out.
+        root 1.0 Skipjack began just as the submarine did, the fastest of all, and is found among all submarines, which were always made by others.
+        eng 1.0 Skipjack launched the submarine, the fastest of all submarines, that was always built.
+        eng 1.0 Skipjack began construction of the fastest of all submarines, which had always been built that way.
+        eng 1.0 Skipjack launched the fastest submarine of all, which had always been built.
+        eng 1.0 Skipjack launched the submarine, the fastest of all submarines, which was always operated.
+        eng 0.0 The Skipjack began the dive, the fastest of all dives, which was always performed.
+        eng 1.0 The Skipjack similarly launched the submarine, the fastest of all submarines, which was always operated.
+25. +0.50 (none 0.33, root 0.50, eng 0.83) A tsunami is not a single wave but a series.
+     THEME oceanography = { KNOW LAND(=-5) | o }
+     { BIG(=+5) LAND(=-5) MOVE | o D-3 } { SAME(=+5) | i M-5 } E "1" { LAND(=-5) MOVE | o D-3 } ; { SAME(=-5) | e } { SAME(=+5) THING | o D+3 } { SAME(=+5) | i } E { PART(=+5) | o D-3 } FROM { LAND(=-5) MOVE | o N+3 } [ { SOMEONE(=-5) | o N+3 } { SIDE(=-3) MOVE | i } ]
+        none 0.0 A large ship is not identical to boat 1; differently, the same thing is identical to a group from ships, as others move backward.
+        none 2.0 A tsunami is not the same as one wave; in contrast, the same thing equals a whole made of waves, as they recede.
+        none 0.0 A huge ship was not the same as one ship; differently, the identical thing is the same as a crowd made of ships, when others retreat.
+        none 0.0 A huge sea voyage is not the same as one sea voyage; conversely, the identical thing is identical to a group of sea travelers, who move backward.
+        none 0.0 A large ship is not the same as voyage 1; differently, the very same thing is identical to a whole made of ocean voyages, though they move backward.
+        none 0.0 A large seagoing vessel is not one ordinary vessel; yet opposite, identical things are the same part from seagoing vessels, while someone moves backward.
+        root 0.0 A major migration is not the same as one migration; conversely, the same thing equals a whole part of migrations, as others move backward.
+        root 1.0 A huge ocean current is not the same as one wave; differently, the same thing is a whole group of waves, while others move backward.
+        root 1.0 The vast ocean current is not the same as 1 water wave; oppositely, the same thing is identical to a group made of waves, while others move backward.
+        root 0.0 An ocean is not the same as a sea, but in the opposite direction the same thing is a whole piece from seas, while others move back.
+        root 0.0 The large ocean current is not the same as one current; differently, the identical thing is the whole part of the sea currents, to which people return.
+        root 1.0 A large ocean current is not one current; differently, the same thing equals a whole made of currents, as others drift backward.
+        eng 0.5 A large ocean current is not the same as one current; differently, the same thing is identical to a whole made of currents, which they move sideways.
+        eng 1.0 A great ocean is not the same as one current; likewise, the same thing matches a mass made of currents, where they drift.
+        eng 0.5 An ocean is not a current; however, the same thing is a whole composed of currents, which recede.
+        eng 0.5 A great ocean current is not the same as the first current; conversely, the same thing is identical to a group from ocean currents, while others move backward.
+        eng 1.5 An ocean current is not the same as a single wave; differently, the identical thing is identical to a whole made of waves, as others drift back.
+        eng 1.0 A great ocean current is not the same as a single current; conversely, the same thing is identical to a whole part of the many currents that people moving backward encounter.
+41. +0.50 (none 0.08, root 0.17, eng 0.58) The diagonalizable operator is the special case of this in which Af for each i.
+     THEME algebra = { KNOW MEASURE SAME(=+5) | o }
+     { CAN CHANGE JOIN(=-5) | a } { MEASURE CHANGE DO | o tool D+3 } { HAPPEN SAME(=-4) | i D+3 } PI { THING NEAR(=+5) | o D+3 } ; { INSIDE(=+5) HAPPEN | e } { "Af" | o } { HAPPEN | i } LA [ { MANY(=+5) | a } { MEASURE PART | o } "i" ]
+        none 0.0 The gauge that is hard to change behaves differently near nearby objects; inwardly, Af happens whenever every measurement of the letter i occurs.
+        none 0.0 The inseparable calibration tool similarly acts on the nearby thing; internally, Af happens, if every fraction of i is considered.
+        none 0.0 A separately changeable measuring tool is different from the nearby thing; internally, Af happens when every measure part equals i.
+        none 0.0 A removable gauge is a special event among nearby objects; internally, "Af" happens if every measure is "i".
+        none 0.5 A changeable gauge that can be separated occurs for the nearby thing; internally, Af occurs when all fractions of i are present.
+        none 0.0 The unjoinable measure-changing tool happens to be roughly similar to the nearby thing; internally, "Af" happens, if many measures are the part "i".
+        root 0.0 A separately adjustable converter works differently in the nearest device; internally, Af occurs if all measurement parts are present.
+        root 0.5 A detachable measuring instrument differs slightly in part of the nearby thing; internally, Af occurs when all measures equal "i".
+        root 0.0 An adjustable measuring instrument specially occurs for the nearby thing; internally, Af happens when every measure of the part i occurs.
+        root 0.5 A readily adjustable measuring instrument is special for the nearby thing; internally, "Af" happens when all the measurement parts "i" are present.
+        root 0.0 Measuring instruments can be separated; the measuring tool happens to resemble the nearby thing; inside, Africa happens, if all the measure parts are "i".
+        root 0.0 A changeable measuring tool, which separates things, works somewhat differently among the nearby objects; inside, 'Af' happens, if every measure part is 'i'.
+        eng 0.0 Separable changing measures happened differently, close to the nearest thing; internally, Af happens if all measure parts are i.
+        eng 1.0 A separable function is measured by a variable, and a special case occurs at the nearby term; internally, Af arises when every part is i.
+        eng 0.5 Divisible functions are defined over the given set; internally, Af occurs when every ratio is i.
+        eng 1.0 The formula is factorable in the nearby unknown, and necessarily Af holds for every i.
+        eng 0.5 The solvable operation holds in the given expression; within it, Af holds when every fractional part is i.
+        eng 0.5 Measurable changes can be separated by a tool that specially applies to nearby things; internally, "Af" occurs, when all measure-parts equal "i".
+18. +0.50 (none 0.83, root 0.67, eng 1.33) Others huddled under the trees outside the fence.
+     THEME crowd = { PART(=+5) SOMEONE NEAR(=+5) | o }
+     { SOMEONE(=-5) | o N+3 } { BODY JOIN(=+5) NEAR(=+5) | i T-2 } { PLACE ABOVE(=-5) | e } PI { THING(=0) BIG(=+3) | o N+3 D+3 } ; { SOMEONE SAME(=+5) | o N+3 } { INSIDE(=-5) | i T-2 } PI { LONG(=+3) JOIN(=-5) INSIDE(=0) | o D+3 }
+        none 1.0 Others were brought close down among the large plants; the same people were outside, among the separated threads at the edge.
+        none 1.0 They embraced beneath the large plants, and the same people went outside near the wire.
+        none 1.0 Others embraced closely down among the big plants; the same people went out, somewhere on the zipper.
+        none 1.0 They gathered close to the body, below among the big plants; the same people went outside among the attached poles.
+        none 0.5 They came close, moving down toward the large objects, while the same people left the boundary.
+        none 0.5 They were joined close together, underneath some fairly large things; the same others went inside the long, separated item.
+        root 1.0 Others gathered close below the large objects; the same people went outside into the separated wooden structures.
+        root 1.5 Others gathered closely downward among the big trees; the very same people had gone outside the fence.
+        root 0.5 Others embraced closely below among the large things; identical people went out among the fastened, long objects.
+        root 0.5 The people were closely embraced downstairs among the big things; identical people went outside, into the corridor.
+        root 0.5 Others joined bodies nearby, downward, among the big plant things; the identical others were inside the long-joined inner thing.
+        root 0.0 They embraced their close relatives below, among the large animals; the same people went outside, among the cords at the edge.
+        eng 1.5 They gathered beneath the large objects; the same people went outside the enclosure.
+        eng 1.5 They gathered closely below large trees; the same people went out past the wooden fence.
+        eng 2.0 They gathered below the large trees; the same people went outside the boundary line.
+        eng 1.0 They gathered in a large crowd down below, and the same people went outside, past the wire barrier at the edge.
+        eng 1.0 Others gathered close together below the large common objects; the same people went outside, to the separated rope at the edge.
+        eng 1.0 They gathered closely below among the large things; the same people were outside, among the joined interior fabrics.
+37. +0.42 (none 0.08, root 0.17, eng 0.50) From the point of view of word formation real might be expected to have two syllables.
+     THEME linguistics = { KNOW SAY TEXT | o }
+     LA [ { SOMEONE | o } { SEE | i } E [ { SOMEONE | o } { DO | i } E { SAY PART(=-5) | o N+3 } ] ] { SOMEONE | o } { THINK TIME(=+2) | i M-3 } E [ { SAY PART(=-5) | o D+3 } "real" { SAME(=+5) | i } E { SAY PART(=-5) | o D-3 } FROM "2" { SAY PART(=-5) BIG(=-5) | o N+3 } ]
+        none 0.0 When someone sees someone whispering, someone may later think that the whisper is real and identical to a whisper from 2 tiny whispers.
+        none 0.5 If someone sees another person whispering, that someone may later think the whisper is real, a whisper coming from two tiny whispers.
+        none 0.0 If someone sees another person whispering, that person might later think the whisper is real, a whisper made from two faint whispers.
+        none 0.0 When someone sees someone whisper, someone probably thinks soon the whisper is really identical to one made from two tiny whispers.
+        none 0.0 If people see others whisper, people may later think the whisper is real, the same as a whisper from two tiny ones.
+        none 0.0 If someone sees another person whispering, the first may think the whisper is real, being identical to a whisper from two people, many faint whispers.
+        root 0.0 If people see others making remarks, someone may later think the real remark equals one of the small remarks.
+        root 0.0 If someone sees someone whispering, someone may come to think that the whisper is real, identical to a whisper made of two tiny words.
+        root 0.0 When someone sees another person whisper, they may later doubt that a real whisper is the same as a whisper from 2, tiny whispers.
+        root 0.5 When someone sees another person whisper, someone may think the whisper is real, identical to a whisper derived from two tiny whispers.
+        root 0.5 If a person sees someone writing words, that person may consider the word "real" identical to some tiny words from two.
+        root 0.0 If someone sees people whispering, they may suspect the whispers are genuine, identical copies of the two faint murmurs.
+        eng 0.5 If they see them doing small words, they might think that the particle is a real identical word, derived from 2.
+        eng 0.5 If someone sees someone making sounds, the first may consider that the sound "real" is identical to a sound formed from two tiny sounds.
+        eng 1.0 If someone sees someone producing speech fragments, someone might think that the word "real" equals a fragment made from two tiny sound units.
+        eng 0.5 When someone sees another person speaking, the listener may think about the word, and the real word equals a term formed from two tiny sounds.
+        eng 0.5 When someone sees another make small sounds, that person may think the word is real, identical to a small word derived from two large phrases.
+        eng 0.0 If someone sees a person whispering, someone may think the whisper is truly the same as the small whisper from "2".
+12. +0.42 (none 0.67, root 0.17, eng 1.08) Just the barest suggestion of a heel is found on teenage pumps.
+     THEME footwear = { LONG(=-5) BODY BEGIN(=+5) | o }
+     { BODY ABOVE(=-5) THING(=-5) | o N+3 } FOR { SOMEONE SEX(=-5) BIG(=-1) | o N+3 } { JOIN(=+5) | i } E { SIDE(=-5) ABOVE(=-5) PART(=-2) | o D-3 } { BIG(=-5) | a I+5 }
+        none 0.5 Inanimate lower bodies made for small women join a rear lower section, which is extremely tiny.
+        none 1.0 Lower objects for women join a back part, which is utterly tiny.
+        none 2.0 Shoes for women attach a heel that is utterly small.
+        none 0.5 Lower inanimate bodies, meant for slightly smaller women, join a lower back part that is utterly tiny.
+        none 0.0 Lower inanimate bodies, made for a few women, join a lower back section, utterly small.
+        none 0.0 The lower inanimate body parts are made for smaller men, who attach the rear undersides, and they are utterly tiny.
+        root 0.0 Underwear for little girls: attach a very tiny bottom hem.
+        root 0.0 The end of the cloth body involves lower lifeless bodies meant for a few women, who join a rear lower part that is utterly small.
+        root 0.0 Lower inanimate bodies are for a few women to join with a backward lower part, which is utterly tiny.
+        root 0.5 Lower body parts are joined for smaller women to a back section that is utterly tiny.
+        root 0.5 Some bottom body parts for women are attached to the lower back part, which is utterly small.
+        root 0.0 Lower bodily things for a few smaller women join the rear and lower parts, which are extremely small.
+        eng 1.0 Shoes for smaller women attach a heel, which is utterly tiny.
+        eng 1.5 Shoes for women are fitted with a heel that is extremely small.
+        eng 2.0 Women's shoes attach a heel that is extremely small.
+        eng 1.0 Shoes for small women fasten at a heel that is extremely tiny.
+        eng 1.0 These shoes, made for women, fasten at a heel that is extremely small.
+        eng 0.0 Shoes for small women are fastened together; the lower side piece is utterly small.
+49. +0.42 (none 0.83, root 0.92, eng 1.25) He let go of the shirt, and Jess slumped to the floor.
+     THEME violence = { DO FIGHT TOUCH(=+5) | o }
+     { SOMEONE SEX(=+5) | o } { BEGIN(=+5) TOUCH GIVE(=-5) | i T-2 } E { LONG(=-5) BODY ABOVE | o D+3 } ; { "Jess" | o } { MOVE ABOVE(=-5) TOUCH(=-5) | i T-2 } E { PLACE ABOVE(=-5) INSIDE(=0) | o D+3 }
+        none 1.0 A man had violently seized the upper cloth of the body; Jess softly moved down to the lower place at the edge.
+        none 1.0 A man let go of the cord above; Jess gently descended to the ground.
+        none 1.0 The man stopped grabbing the shirt, and Jess gently touched the bottom edge.
+        none 1.0 The man began to grab the upper cloth body; Jess moved gently down to the lower border place.
+        none 0.0 A man ended up grabbing the fabric above the body, and Jess gently lowered the bottom edge.
+        none 1.0 The man finished touching and taking away the long upper body; Jess moved down, touched, and reached the lower, inner places.
+        root 2.0 A man ended his rough grip on the shirt; Jess gently sank into the lower room.
+        root 2.0 The man ended his forceful grab of the garment on his upper body; Jess moved gently down to the lower surface of the place.
+        root 1.0 A man began to forcibly grab the upper garments; Jess moved softly downward to the lower edge.
+        root 0.5 A man began to seize the lower body; Jess moved softly down to the ground floor.
+        root 0.0 A man began to seize the upper body with a cord; Jess moved gently downward to the lower place on the edge.
+        root 0.0 A man began to seize the long body above; Jess moved down softly toward the place below.
+        eng 1.0 He began to seize the upper body; Jess moved down gently onto the lower surface.
+        eng 1.5 A man violently seized the shirt, and Jess dropped softly onto the floor.
+        eng 1.0 A man stopped the attack on the neck; Jess gently moved to the floor.
+        eng 1.0 A man began to seize someone's hair, and Jess gently sank down to the edge.
+        eng 2.0 A man let go of the cord around the throat, and Jess fell to the ground.
+        eng 1.0 A man began to seize the cloth of the upper body; Jess moved softly down to the lower surface.
+45. +0.33 (none 1.08, root 1.25, eng 1.42) It was a relief to shift in his mind to technical problems.
+     THEME psychology = { KNOW THINK FEEL | o }
+     { SOMEONE SEX(=+5) | o } { FEEL(=-4) GOOD | i T-2 } LA [ { SOMEONE SEX(=+5) | o } { THINK MOVE CHANGE | i T-2 } E { ART(=-5) | a } { CAN(=-3) THINK | o N+3 } ]
+        none 1.0 A man felt calm and content after he had thought, moved, and changed, facing difficult technical ideas.
+        none 1.0 A man felt pleasantly calm when he thought, moved, and changed in a technical way about difficult ideas.
+        none 1.5 The man felt calm and good when he had once considered difficult technical ideas.
+        none 1.0 A man felt calmly good when he had once thought about changing difficult technical ideas.
+        none 1.0 A man felt calm and good when he had thought about, moved, and changed his technical challenges.
+        none 1.0 He felt well, although he had thought, moved, and changed toward technology, which is hard to think about.
+        root 1.0 A man felt calm and good once another man, having thought it over, had moved on and revised his thinking about technical difficulties.
+        root 1.5 The man felt calm and good when he had changed his thinking about technical difficulties.
+        root 1.5 A man felt peaceful when he had changed his thinking toward difficult scientific ideas.
+        root 1.0 A man once felt content when he thought, moved, and changed toward technical, difficult ideas.
+        root 1.0 A man once felt calm and content, although when he had considered changing, he found technical ideas difficult.
+        root 1.5 A man felt calm and content, once a man who had thought and changed faced technical, hard-to-grasp ideas.
+        eng 1.0 He felt calm when he had thought of changing difficult technical ideas.
+        eng 1.0 A man was content when another man thought through scientific difficulties.
+        eng 1.5 A man was at ease when he had reconsidered difficult technical questions.
+        eng 1.5 The man felt calm after he had thought through difficult technical problems.
+        eng 2.5 He felt peaceful when he shifted his thinking and considered the technical difficulties.
+        eng 1.0 A man once felt calmly well when he thought, moved, and changed in a scientific way, with the difficult reasoning abilities.
+14. +0.33 (none 0.25, root 0.17, eng 0.58) Both composers turn up on new imports from France.
+     THEME music = { ART SAY | o }
+     { ART(=+5) SAY THING(=-5) | o N+3 } { TIME(=-1) | a } [ { MOVE NEAR(=+5) | i T-2 V-4 } { NEAR(=-5) | e } PI "France" ] { JOIN(=+5) | i } E { ART(=+5) SAY | o result N+3 } PI { ART(=+5) SAY TEXT | o agent N+1 D+3 } "2"
+        none 0.5 The spoken arts of the humanities were recently brought far away to France, where they were joined to the spoken arts of the text's authors, 2.
+        none 0.0 Recent musical instruments, which were exported from France, include the musical works of the few lyricists of 2.
+        none 0.0 Recent sound devices, which were moved far from France, join the broadcasts of a few announcers, two of them.
+        none 1.0 Recently, many spoken art objects were brought here from far away in France, and they joined spoken art results, among the writers of spoken art, two.
+        none 0.0 The recent speech arts, brought close and then sent far away in France, unite the results of the few literary writers, 2.
+        none 0.0 The former technical terms for inanimate things were brought near, far from France; they join the technical results with the writer of technical texts, two.
+        root 1.0 Recent recordings, brought from far-off France, join the results of the two writers of spoken art.
+        root 0.0 Programming languages were recently moved abroad to France, and joined phrases belonging to a few technical writers, two of them.
+        root 0.0 The recent arts of unvoiced things were brought far from France, joining the literary works of a few of the writers, 2.
+        root 0.0 Recent art criticisms, which were closely moved from far away in France, join the art speeches of the few writers, "2".
+        root 0.0 Recent art criticism and speeches, which were moved near and then far in France, join the results of speech of the writers of two.
+        root 0.0 The artistic remarks about inanimate things are few and recent; they were once brought near in France. Art's statements join the results found among the few authors of artistic texts, the second.
+        eng 0.5 Recent music, once brought from afar in France, joins the musical works of the lyricist, as in 2.
+        eng 1.0 Recent instruments, played in France, join to form compositions, which were written by the two composers.
+        eng 0.0 Former instruments carried abroad in France helped compose songs, written by a few composers of two.
+        eng 1.0 Recently, musical instruments were brought close to and then away from France, and they were joined to create music from two composers.
+        eng 1.0 Recent songs, carried in from distant France, are joined to the vocal works of a few lyricists, two of them.
+        eng 0.0 The recent whispered music, moved close, was far from France; it joined the musical results, along with the few composers writing music, "2".
+47. +0.33 (none 0.67, root 0.75, eng 1.00) It was nothing, though his heart was thumping wildly.
+     THEME fear = { FEEL GOOD(=-4) WANT(=-5) | o }
+     LA [ { BODY MOVE GRAIN(=-3) | o tool D+3 } PI { SOMEONE SEX(=+5) | o } { MOVE(=+5) TOUCH(=+4) | i T-2 A0 I+4 } { FEEL(=+5) | e } ] { SAME(=-5) | e } { HAPPEN | o D+3 } { VALUE(=+5) | i T-2 M-5 }
+        none 0.0 When a man paddled hard and intensely with an oar, the event otherwise did not matter.
+        none 0.0 If a pump for a man pounded intensely, the reverse event was not important.
+        none 1.0 When a man's heart was pounding very hard and intensely, the event was, by contrast, not valuable.
+        none 2.0 When a man's heart pumped violently with intense excitement, the event was, conversely, not important.
+        none 1.0 When men pressed the bodily tool intensely, the event nonetheless did not matter.
+        none 0.0 When the man's liquid-moving body tool moved and touched intensely with strong feeling, the opposite event was not valued.
+        root 1.0 If a man's forceful strike was ongoing, he felt intense resentment; conversely, the event did not matter.
+        root 1.0 When the man's heart had pumped hard and intensely, that event was, in contrast, never valued.
+        root 1.0 Although a man's pump was pushed very hard, the opposite event did not matter.
+        root 0.0 When the man, using the liquid pump, violently struck hard, the very opposite occurred, which was worthless.
+        root 1.0 When the liquid-moving tool of a man was moved vigorously and he felt intensely, differently, the event was not important.
+        root 0.5 When a man, using a liquid tool, was moved and touched intensely, he felt intensely; conversely, the event was never valued.
+        eng 1.0 When his body moved firmly with the fear tool intensely, the event itself was not important.
+        eng 1.0 When a man's blood rushed and he felt intensely, otherwise the event was not vital.
+        eng 1.5 When a man's blood raced violently, the event, in contrast, did not matter.
+        eng 1.0 When a man violently struck the pump, he reacted intensely; by contrast, the event was not important.
+        eng 0.5 When the man lashed out with a hand-held weapon, fear rose intensely; differently, the event was unimportant.
+        eng 1.0 If a man's body fluids move violently and he feels intensely, that feeling is quite different, and the event was never important.
+5. +0.33 (none 1.50, root 1.50, eng 1.83) To accomplish this would necessitate some changes in methods, he said.
+     THEME management = { DO RULE(=+4) | o }
+     { SOMEONE SEX(=+5) | o } { SAY | i T-2 } [ LA [ { SOMEONE | o } { DO BEGIN(=+5) | i } E { THING(=-2) | o D+3 } ] { CHANGE | o N+1 } PI { DO KNOW | o tool N+3 } { VALUE(=+5) | i M+4 T+2 } ]
+        none 2.0 A man said that if someone ends the thing, a few changes in the tools of knowledge will certainly become important.
+        none 1.5 A man said that if someone ends that part, a few changes in educational tools will surely prove valuable.
+        none 1.0 The man said that once someone stopped doing the thing, few changes among the teaching tools would certainly prove valuable.
+        none 2.0 The man said that when someone began the thing, a change among the knowledge tools would certainly be valuable.
+        none 1.5 A man said that when someone finishes the part, a few changes in learned methods will certainly matter.
+        none 1.0 He said that if someone ended the thing, the change among tools of knowledge would certainly be important in the future.
+        root 1.5 A man said that if someone finishes a thing, a few changes to the tools of knowledge will certainly prove valuable.
+        root 2.0 The man said that if someone finishes the ordinary task, a few changes in the methods will surely be valued.
+        root 2.0 A man said that when someone begins the work, a few changes in the knowledge-tools will certainly become important.
+        root 1.0 A man said that when someone begins the plant-like thing, a few changes of knowledge tools will certainly be valued.
+        root 1.5 A man said that if someone finishes the matter, a few changes to the administrative tools will certainly become important.
+        root 1.0 A man once said that if someone starts the thing, a few changes in knowledge tools will certainly prove valuable later.
+        eng 1.5 He said that if they started the thing, few changes in the knowledge methods will certainly matter in the future.
+        eng 2.0 A man said that when someone finishes the task, a few changes in the tools of knowledge will surely prove valuable.
+        eng 2.0 A man said that if someone ended the thing, a few changes in management tools would certainly be valuable in the future.
+        eng 2.0 The man said that if someone started the matter, a few changes made through tools of knowledge would certainly become important.
+        eng 2.0 The man said that once someone finishes the task, a few changes among the many methods will surely prove valuable.
+        eng 1.5 A man said that if someone ends the object, a few changes will certainly matter in the tools of knowledge.
+43. +0.33 (none 0.58, root 0.42, eng 0.92) They were going to follow it for part of their journey.
+     THEME travel = { MOVE NEAR(=-5) | o }
+     { SOMEONE(=-5) | o N+3 D+3 } { MOVE SAME(=+5) | i T-2 R+3 } E { THING | o D+3 } LA [ { TIME PART(=-2) | o } PI { NEAR(=-5) MOVE | o D+3 } PI { SOMEONE(=-5) | o N+3 } ]
+        none 0.0 The others later repeated the same movement, once the earlier part of the distant journeys of others was over.
+        none 1.0 The others later copied the thing, after a part of time had passed in the journey among them.
+        none 1.5 The others later followed the same path, taking the thing, when a moment of their distant journey came.
+        none 0.5 The others then moved identically toward the thing, when a short interval of the nearby movement of others occurred.
+        none 0.5 The others later moved the same thing, after a brief time of the distant journey of others.
+        none 0.0 They later moved the same thing, when the time was near and some of them stood still.
+        root 1.0 Afterward, others moved the same thing, provided a short period of foreign travel passed.
+        root 1.0 The others later moved the same thing, once part of the time of their departure had passed.
+        root 0.5 Later, the others moved the same thing, when part of the time passed during their distant movement.
+        root 0.0 The others later moved the same thing, once a period of departure among the others came.
+        root 0.0 The distant people moved identically, afterwards, the thing; when some time passed, the far movement of the far people occurred.
+        root 0.0 The others moved identically after taking the thing, once a little time had passed among the distant journeys of others.
+        eng 1.0 The travelers later moved the same way and took the trip, when a period of distant travel among people passed.
+        eng 1.0 The travelers later made the same trip, after a short period of their journey.
+        eng 1.0 When the moment of distant travel arrived, the others followed the thing.
+        eng 0.5 The travelers later set off, once a brief time had passed on a distant journey among others.
+        eng 1.0 The foreigners later traveled with the vehicle, during a period of their journey abroad among strangers.
+        eng 1.0 Those people later traveled the same route, carrying the thing, when a short time came during their far-off journey among others.
+52. +0.33 (none 1.00, root 1.00, eng 1.33) Yet long before the scheduled time for return, Donovan would be watching for every speck in the sky.
+     THEME aviation = { MOVE ABOVE(=+5) ART(=-5) | o }
+     { TIME LONG | e R-3 } { THINK(=+5) | a } { TIME | o D+3 } FOR { MOVE SIDE(=-5) | o } { "Donovan" | o } { SEE CARE(=+4) WANT | i T-2 R+3 A0 } E { MANY(=+5) | a } { THING BIG(=-5) | o } PI { PLACE ABOVE(=+5) GRAIN(=-5) | o D+3 }
+        none 1.0 Long ago, at the decisive time for going backward, Donovan later wanted to see every small thing in the highest waterway.
+        none 1.0 Long ago, at the decisive moment of Donovan's return, he had hoped to see every tiny thing in the upper air.
+        none 1.5 Long ago the time was fixed for Donovan's return, after which he would carefully want to see every tiny thing in the air.
+        none 0.5 Long before, the decided time for a backward movement was set for Donovan, who carefully wanted, afterwards, all the tiny things in the high gas place.
+        none 1.0 Long before, the decisive moment for retreat arrived; Donovan had carefully watched all the small things in the sky, afterwards.
+        none 1.0 Long before, the decided time for Donovan, who moved backward, was set; he later carefully wanted to see many large objects over a gas-filled place.
+        root 1.0 Long before, the decisive moment for retreat came, when Donovan carefully watched all the tiny things in the upper air.
+        root 1.0 Long before the decisive time for backward flight, Donovan carefully wanted all the tiny things of the upper atmosphere.
+        root 1.0 Long before, the determined time for a retreat was carefully watched by Donovan, who saw all the small things in the upper air.
+        root 1.0 Long ago, the decided time for retreat came for Donovan, who carefully wished to see many small things in the upper atmosphere.
+        root 1.0 Long before, the decisive time for the backward movement, Donovan later carefully wanted to see all the small things of the high gaseous place.
+        root 1.0 Long ago was the decisive time for Donovan's retreat, which he carefully wanted afterward; he wanted every tiny thing in the upper air.
+        eng 1.0 Long before, a certain time for backward movement; Donovan carefully wanted to see all small objects in the high gaseous place.
+        eng 1.0 Long ago was the decisive moment for return, when Donovan carefully wanted to see all the tiny things in the sky.
+        eng 1.5 Long before, the time for Donovan's return flight was determined, as he carefully watched every tiny object in the air.
+        eng 2.0 Long before, the time for the return flight was set, and Donovan carefully wanted to see every tiny object in the upper air.
+        eng 1.5 Long before, the decisive time for the return flight was set; Donovan carefully planned to see all the tiny objects in the sky.
+        eng 1.0 Long ago, a carefully considered time was set aside for backward movement; Donovan carefully looked for and wanted, later, all the tiny objects in the upper gas-filled place.
+42. +0.25 (none 0.92, root 0.92, eng 1.17) All of these considerations are of critical importance in considering defense and medical management.
+     THEME emergency = { HAPPEN CARE(=-5) MOVE(=+5) | o }
+     { MANY(=+5) | a } { NEAR(=+5) | a } { THINK PART | o N+3 D+3 } { VALUE(=+5) | i I+4 } LA [ { SOMEONE | o } { THINK | i } E { CARE(=+5) FIGHT(=+5) LAND | o } AND { BODY GOOD(=+3) | a } { RULE(=+3) DO | o } ]
+        none 0.5 All the nearby thinkers are very important when someone carefully thinks about the land and the body, and the good authorities do the same.
+        none 0.5 All nearby concepts are greatly valued if someone thinks of the carefully fought land and healthy authority.
+        none 1.0 All nearby opinions are extremely important when someone considers defended territory, a healthy body, and administration.
+        none 1.0 All nearby thoughts are very important when someone thinks about careful, war-torn land and a fairly healthy body doing official duties.
+        none 1.5 All nearby ideas are extremely important when someone considers careful wartime territories, healthy bodies, and official acts.
+        none 1.0 All the nearby thoughts are very valuable when someone thinks about caring for and fighting for the land, and for a body that acts with good order.
+        root 1.5 All nearby concerns are very important if someone thinks carefully about battlefields and sound regulations.
+        root 1.0 All the nearby minds greatly value it, when someone considers a carefully guarded territory, a healthy body, and official action.
+        root 0.5 All nearby thinkers are very important when someone considers the carefully defended land and the healthy administrative actions.
+        root 0.5 All nearby doubts are extremely important when someone considers a carefully fought land, a healthy body, and lawful action.
+        root 1.0 All the nearby ideas are extremely important when someone considers the carefully defended ground, healthy bodies, and the rules of conduct.
+        root 1.0 All the nearby thoughts about the parts are extremely precious, if someone considers careful war-land, a fairly good body, and orderly action.
+        eng 1.5 Many nearby matters are very important if they consider careful action on the battlefield and the well-being of people.
+        eng 1.0 All nearby minds matter greatly when someone thinks carefully about defending the land and about good health through official action.
+        eng 1.0 All nearby ideas are very important when someone considers the front lines and healthy official actions.
+        eng 1.5 All nearby measures are extremely important when someone considers careful action in the fight on land, and a healthy body and lawful conduct.
+        eng 0.5 All nearby ideas are very important when someone considers the carefully defended land, the healthy body, and the duties of the law.
+        eng 1.5 In an emergency, all the nearby thoughts become very important when someone considers the careful defense of the land and the good health of the body, along with the official rules.
+4. +0.25 (none 0.08, root 0.25, eng 0.33) It is very chic to drive foreign cars.
+     THEME fashion = { ART LONG(=-5) TIME(=0) | o }
+     [ { SOMEONE | o } { MOVE | i K+3 } E { THING(=-5) MOVE LAND(=+5) | o N+3 } { NEAR(=-5) LAND | a } ] { ART SEE GOOD(=+4) | i I+4 }
+        none 0.0 Someone who forces distant land things to move finds art very much appreciated.
+        none 0.0 Someone makes distant land vehicles move; art is seen as very good.
+        none 0.0 Someone was forced to move distant land vehicles; visual art is very good.
+        none 0.5 I force foreign land vehicles to move, and I deeply appreciate art.
+        none 0.0 Someone is forced to move foreign vehicles, while art is greatly appreciated.
+        none 0.0 When someone is made to move inanimate objects across faraway land, the art of seeing is very good.
+        root 1.0 When someone forces vehicles to travel abroad, the textile art looks extremely good.
+        root 0.0 Even as someone pushes vehicles across distant lands, visual art is very good.
+        root 0.5 When someone makes inanimate land vehicles move in faraway lands, the art sees very well.
+        root 0.0 Someone is forced to move foreign land vehicles, and art sees very well.
+        root 0.0 Someone is forced to move dry-land things far away; art sees good things extremely well.
+        root 0.0 Once someone compels the wheeled vehicles that travel over distant land, the ancient craft looks very good.
+        eng 0.0 Someone made things that move on dry land far from shore, and the art looks very good.
+        eng 0.0 When someone makes goods travel abroad, the design looks very good.
+        eng 2.0 Someone made to move foreign vehicles looks very stylish.
+        eng 0.0 Someone sends vehicles abroad, and greatly admires fine design.
+        eng 0.0 Someone forces foreign goods to move; the stylish design looks very good.
+        eng 0.0 Someone made the objects move across the distant dry land, and the art looked very good, intensely.
+19. +0.25 (none 1.00, root 1.17, eng 1.25) However, some formulas are used more than others.
+     THEME mathematics = { KNOW MEASURE | o }
+     { SAME(=-5) THINK | e } { SOMEONE | o N+3 } { DO | i C+3 } E { ART(=-5) RULE TEXT | o tool N+1 } ; { SOMEONE | o N+3 } { DO | i C-3 } E { SAME(=-5) | a } { ART(=-5) RULE TEXT | o tool N+3 }
+        none 1.0 Doubtfully, people use more of a few technical rule-texts; others use less of a different set of many.
+        none 1.0 Differently, they do more with a few technical legal documents; they do less with different technical legal documents.
+        none 1.0 Differently, people do more with a few technical legal texts, while people do less with different technical legal texts.
+        none 1.0 Thinking differently, some people act more with a few technical legal documents, while others act less with many opposite ones.
+        none 1.0 Some people do more with a few technical legal documents; others do less with many different ones.
+        none 1.0 Thinking differently, some people do more with a few technical rule-texts; others do less, and use the same kind of many technical texts.
+        root 1.5 Doubtfully, people rely on a few technical manuals more often, while people rely on different technical manuals less often.
+        root 1.5 Differently, people do more with a few technical standards; people do less with different ones.
+        root 1.0 Differently, people do more with a few technical legal documents; people do less with different technical legal documents.
+        root 1.0 Differently, people use more of a few technical legal documents; other people use fewer of the opposite, many technical legal documents.
+        root 1.0 Differently, people do more with a few technical tools, but people do less with many different technical tools.
+        root 1.0 Differently, people use more of a few official technical texts, yet people use fewer of the many opposing technical texts.
+        eng 1.0 Differently, they do more with technical texts; they do less with different technical texts.
+        eng 1.5 Alternatively, they use more of a few formal mathematical texts, and they use less of various formal texts.
+        eng 1.0 Conversely, people compute more using a few formulas; some people compute less with different formulas.
+        eng 1.5 Conversely, some people use formal mathematical notation to do more, while others use different formal notation to do less.
+        eng 1.5 People think differently: some do more with a few mathematical formulas, while others do less with many formulas.
+        eng 1.0 Conversely, people do more with a few exact formal tools, while others do less, in a different way, with many exact formal tools.
+27. +0.25 (none 0.67, root 0.75, eng 0.92) There were no words to say this but there was no need.
+     THEME intimacy = { NEAR(=+5) FRIEND(=+5) TOUCH(=-5) | o }
+     { MANY(=-5) | a } { SAY PART(=-5) | o N+3 } FOR { SAME(=+5) THING | o D+3 } { HAPPEN | i T-2 } ; { SAME(=-5) | e } { SAY | o D+3 } { VALUE(=+5) | i T-2 M-5 }
+        none 0.5 No whispers occurred for the very same reason; differently, the speech did not matter.
+        none 1.0 No whispers happened for the same thing; differently, the speech was not important.
+        none 0.5 No whispers occurred for that very same thing; differently, the speech was not valuable.
+        none 0.5 None of the whispers meant for the same thing occurred; conversely, the speech was not valuable.
+        none 1.0 No whispers occurred for the identical thing; differently, the statement did not matter.
+        none 0.5 Almost no whispers were said for the same thing that happened; conversely, speech was not valued.
+        root 0.5 Whispers never happened over the same thing; by contrast, the remark did not matter.
+        root 0.5 No whispers occurred for the same reason; in contrast, the speech was never valued.
+        root 1.0 None of the whispers happened for the same reason; conversely, the spoken words did not matter.
+        root 1.0 No whispered words were spoken for the same thing; differently, the speech was not valuable.
+        root 1.0 No brief words were spoken about the very same thing that happened; on the contrary, the speech did not matter.
+        root 0.5 No whispers were meant for the very same thing, and in contrast, the precious words were never spoken.
+        eng 0.5 Few whispers occurred for the same reason; in contrast, the words were not valued.
+        eng 1.0 No whispers occurred for the same thing; otherwise, the speech was not valuable.
+        eng 1.5 No words were ever spoken for the same thing; otherwise, speech did not matter.
+        eng 1.5 No words were spoken for the same matter; conversely, speech did not matter.
+        eng 0.5 No whispers were made for that same reason; differently, the words were worth nothing.
+        eng 0.5 No whispers were made for the same thing; conversely, the speech was never important.
+40. +0.25 (none 0.25, root 0.33, eng 0.50) During the summers, Towsley often needed the assistance of a company operator.
+     THEME logging = { DO THING(=0) JOIN(=-5) | o }
+     LA [ { HEAT(=+4) TIME PART | o N+3 D+3 } ] { FRIEND GIVE(=+3) DO | o D+3 } PI { SOMEONE SAY JOIN | o D-3 } PI { PART(=+5) SOMEONE VALUE | o D-3 } { MANY(=+2) TIME | e } { VALUE(=+5) | i T-2 } E "Towsley"
+        none 0.0 When the warm seasons arrived, the kindly giver of a person's words often valued Towsley.
+        none 1.0 During the warm periods, the kind donation from a spokesperson for a valuable group was often valued by Towsley.
+        none 0.5 When the summer months came, the charity of a messenger in a valuable team often was valued by Towsley.
+        none 0.0 When the warm seasons came, the friendly giving of a person's joined speech, from a large group, often valued Towsley.
+        none 0.0 When the hot seasons arrived, the kind deed of a conference with a valued team often mattered to Towsley.
+        none 0.0 When the hot season came, the kindness of giving was often offered to a speaker, and someone's most precious part valued Towsley.
+        root 1.0 During the warm season, the kindness of one speaker and of a whole community often mattered to Towsley.
+        root 0.0 When the warm seasons came, the generosity of someone's speech within a valued group often held Towsley in high regard.
+        root 0.0 During the hot period, the kind act of a speaker's union and a valuable person often valued Towsley.
+        root 0.0 When the warm season arrives, the generous gifts of a speaker and of a precious whole person are often valued, and Towsley is valued too.
+        root 1.0 When the hot periods arrived, the friendly deed of the valuable people's union frequently mattered to Towsley.
+        root 0.0 When the warm moments came, a friendly act of giving, spoken of as a union of one valued community, was highly prized; Towsley was valued many times.
+        eng 0.0 When the hot periods came, the friendly work of a spokesperson and a valuable member of the staff was often valued by Towsley.
+        eng 1.0 In hot periods, the helpful action of a spokesperson for a committee often valued Towsley highly.
+        eng 0.0 During warm seasons, a generous agreement with a valued company often prized Towsley highly.
+        eng 0.0 When summer came, the charity of the agreement often valued Towsley highly.
+        eng 2.0 When the hot summer days came, the assistance of the lumber crew was often valued by Towsley.
+        eng 0.0 When the warm times came, the kind acts among the speakers and the precious community often mattered greatly to Towsley.
+2. +0.17 (none 1.00, root 1.00, eng 1.17) President Kennedy, in signing the relief measure into law, stressed he regarded it as an exception.
+     THEME legislation = { DO RULE(=+5) BEGIN(=-5) | o }
+     { RULE(=+4) ABOVE(=+5) SOMEONE | o D+3 } "Kennedy" LA [ { SOMEONE SEX(=+5) | o } { TEXT RULE(=+5) | i T-2 K+3 } E { GIVE(=+5) GOOD RULE(=+5) | o D+3 } ] { SAY VALUE(=+4) | i T-2 } [ { SOMEONE SEX(=+5) | o } { THINK | i T-2 } E { THING(=-2) | o D+3 } { SAME(=-4) HAPPEN | o D-3 } { SAME(=+5) | i } ]
+        none 1.0 The supreme leader Kennedy, forced by the man to write a great good law, importantly said that the man thought the event was identical to the thing.
+        none 1.0 Kennedy, the governor, stressed that if a man had enforced a good law, he had thought about a special event that was the same.
+        none 1.0 When a man was forced to officially grant that good, President Kennedy praised him, and another man thought the matter was exactly the same unusual event.
+        none 1.0 Kennedy, the highest authority, said it was valuable when the man was officially forced to write the great grant; the man thought about the thing, a special event, and agreed.
+        none 1.0 President Kennedy solemnly declared, after a man officially granted the honor, that the man believed the unusual event was exactly the same.
+        none 1.0 Kennedy, the high authority over the person, said, when he was forced to write the good laws and to give them, that the valued thing had happened similarly.
+        root 1.0 President Kennedy, when he forced the good law into writing, stated its importance, and he believed a particular event was the same.
+        root 1.0 When Kennedy was forced to formally sign a generous grant, the high official praised him; Kennedy thought the special occasion was exactly the same.
+        root 1.0 The higher authority, Kennedy, when a man was forced to write official texts granting good law, said importantly that a man thought a small thing, an unexpected event, was identical.
+        root 1.0 The high official Kennedy, when a man was forced to write the good law, said it was valuable; the man thought about the plant-like thing, a special event, which was identical.
+        root 1.0 The high authority figure, Kennedy, said importantly that if a man was forced to write the great law; a man once thought about the small thing that happened, and it was the same.
+        root 1.0 The authority above the person, Kennedy, once formally forced the giving of good law and said something valuable; the man thought about a small thing, and the same event was identical.
+        eng 1.5 The leader Kennedy, if he signed the good law, stressed that he thought a special event was identical.
+        eng 1.0 The highest authority, Kennedy, was praised when a man was forced to write a law granting good rights, and a man considered one special event to be identical.
+        eng 1.0 When a man had legislated a good official grant, Kennedy, the supreme authority, declared it important, and another man thought that it was an exceptional event that was the same.
+        eng 1.0 Once he had ordered a law granting good authority, the leader Kennedy stressed its importance, and he considered the matter, which stayed the same.
+        eng 1.5 When Kennedy enacted the good law, the government stressed that he believed the special event was exactly the same.
+        eng 1.0 The highest authority over people, Kennedy, said it was very valuable when a man wrote a law and forced the good law to be given; a man thought about the object, and the same event occurred, indeed identically.
+36. +0.17 (none 1.08, root 1.08, eng 1.25) The discoid shapes of sun and moon were also felt to indicate the shape of celestial things.
+     THEME astronomy = { KNOW ABOVE(=+5) NEAR(=-5) | o }
+     { JOIN | e } { SOMEONE | o N+3 } { THINK | i T-2 } E [ { SEE THING | o quality N+3 D+3 } LIKE "0" PI { THING(=-5) ABOVE(=+5) HEAT(=+5) | o D+3 } AND { THING(=-5) ABOVE(=+5) LIVE(=-2) | o D+3 } { KNOW(=+5) | i } E { SEE THING | o quality D+3 } PI { THING ABOVE(=+5) | o N+5 D+3 } ]
+        none 1.0 Joining together, people thought the qualities of the seen things, like 0, informed the quality of the visible things among all the upper inanimate hot and half-living objects.
+        none 1.0 Together, they thought about appearances like "0" in the hot sky and in the sky of partly living things, and they know the visible appearance of the heavens.
+        none 1.5 Together, people thought the appearances of the sun and moon were like zero, and they knew the appearance of all heavenly bodies.
+        none 1.0 They joined together and thought about how things look, like zero: the hot inanimate things above and the half-living things above, and they knew how to see the qualities of all the things above.
+        none 1.0 Together, people thought that appearances, like zero from hot and sleeping upper objects, reveal the look of all upper things.
+        none 1.0 Together, they thought the appearance was like zero, in inanimate things high in heat and in inanimate things high in sleep, and they knew how to see the look of all the higher things.
+        root 1.0 People together thought that visible qualities of hot, inanimate things above, and of nearly lifeless things, were known as the qualities of all higher things.
+        root 1.0 Together, people had thought that the visible qualities, like zero, belong to inanimate high-heat things and nearly living inanimate things; they know the visible quality of all the upper things.
+        root 1.0 Together, people thought about the appearances of things like zero, in the hot high things and the lifeless high things; they knew the appearance of things among all the upper things.
+        root 1.0 Together, people thought about the qualities of things like zero, of the sun, and of living things in the sky, knowing the qualities of all the things above.
+        root 1.5 Together, people believed that the visible appearances resembling "0" belong to the hot, high stars and to the faintly living heavens above, and they knew the look of all the celestial bodies above.
+        root 1.0 Together, they thought about the qualities of things like zero, found in the hot upper objects and the half-living upper objects, and they taught the qualities found among all the highest things.
+        eng 1.0 Together they thought the appearance was like zero, and came to know the appearance of all the heavenly bodies above.
+        eng 1.0 Additionally, they thought of the appearances of objects, like zero, in the hot celestial bodies high above and in the nearly lifeless ones; they know the appearance of that object among all those above.
+        eng 1.5 Together, they thought the appearances, resembling zero, of the sun and the moon, and they knew the appearance of all heavenly bodies.
+        eng 1.5 Together they thought the sky looked like zero, with the hot sun and the lifeless moon, and they knew how the heavenly bodies above appear.
+        eng 1.0 Together, the people considered that the appearance of zero is found in the hot sun and in the lifeless star above; they knew how all the heavenly bodies appear.
+        eng 1.5 Together, people consider how things like "0" look in the hot heavens and the living heavens, and they fully know how all the objects above appear in the sky.
+58. +0.17 (none 1.33, root 1.25, eng 1.50) Yet even then we did nothing much but talk, and maybe neck a little.
+     THEME courtship = { DO WANT(=+5) BEGIN(=-5) | o }
+     { TIME(=-2) SAME(=+5) | e I+4 } { SOMEONE(=+5) MANY | o } { DO | i T-2 } E { THING BIG | o M-5 } ; { SOMEONE(=+5) MANY | o } { SAY | i T-2 } AND { TOUCH(=-5) WANT(=+5) BODY | i T-2 M-3 } { MANY(=-1) | e }
+        none 1.0 Long ago, we all did not achieve anything great; we all spoke, and perhaps lovingly cared for our bodies, but only rarely.
+        none 1.0 As before, we all did not do anything big; we all spoke and perhaps gently cared, but rarely.
+        none 1.0 Long ago, in exactly the same way, we did not do a big thing; we said so, and we may have gently loved very few bodies.
+        none 2.0 Long ago, we all did nothing great; we all spoke, and we probably rarely loved each other tenderly.
+        none 2.0 Long ago, we did not do anything great; we said, and perhaps tenderly touched one another, but rarely.
+        none 1.0 Long ago, we always did not do great things; and we spoke, and we might have touched and craved the soft body, though only a few.
+        root 2.0 Long ago, we did not undertake a big project; we spoke, and we perhaps tenderly embraced a few times.
+        root 1.0 Very long ago, all of us did not do great things; we all spoke, and perhaps seldom touched one another tenderly.
+        root 1.0 We had long ago done exactly the same not-big thing; we said and perhaps touched each other, though rarely.
+        root 1.0 Long ago, we did exactly the same thing very much, though it was not a big deal; we said so, and we gently touched the bodies of one another, but only rarely.
+        root 2.0 Very long ago we did not do a great thing; we spoke, and perhaps touched each other tenderly, but only rarely.
+        root 0.5 Long ago, in exactly the same way, many people acted on something big and did not; many people spoke, and a few perhaps gently longed for the body.
+        eng 1.0 Long ago we all did not do a big thing; we spoke, and perhaps touched the body with love, though only a few.
+        eng 2.0 Not long ago, we did not do anything big; we spoke, and perhaps tenderly embraced one another, though rarely.
+        eng 2.0 Long ago, we did nothing significant; we spoke and perhaps tenderly touched each other, though rarely.
+        eng 1.5 Long ago, we all failed to do anything great, and we all spoke, perhaps touching each other tenderly, though only barely.
+        eng 1.5 Very much as before, we all did nothing grand; we all spoke, and we perhaps longed for a tender touch, though seldom.
+        eng 1.0 Long ago, I very much did not do a large thing; I spoke, and perhaps softly and lovingly touched the body, rarely.
+60. +0.17 (none 1.00, root 1.08, eng 1.17) Tommy Momoyama was one of these fortunate occasions.
+     THEME sports = { FIGHT(=-5) MOVE | o }
+     { "Tommy Momoyama" | o } { SAME(=+5) | i T-2 } E { HAPPEN GOOD(=+4) | o } "1" PI { NEAR(=+5) HAPPEN GOOD(=+4) | o N+3 D+3 }
+        none 1.0 Tommy Momoyama was the same as a good event, 1, among the nearby good events.
+        none 1.0 Tommy Momoyama matched one good event among the local successes.
+        none 1.0 Tommy Momoyama was the one good event among the nearby good events.
+        none 1.0 Tommy Momoyama was identical to a good event, one of the nearby good events.
+        none 1.0 Tommy Momoyama matched one good event among the nearby good events, number 1.
+        none 1.0 Tommy Momoyama was exactly like a good event in one nearby good occurrence.
+        root 1.0 Tommy Momoyama matched one of the good nearby results.
+        root 1.5 Tommy Momoyama was one good event among the nearby good events.
+        root 1.0 Tommy Momoyama was identical to the good event 1, found among the good events nearby.
+        root 1.0 Tommy Momoyama was the same in a good event, "1", among the nearby good events.
+        root 1.0 Tommy Momoyama embodied a good event, one of the nearby good events.
+        root 1.0 Tommy Momoyama was exactly the same as a good event, number one, among the nearby good events.
+        eng 1.0 Tommy Momoyama matched a good event, one of the nearest great events.
+        eng 1.0 Tommy Momoyama matched one good game among the nearby successful ones.
+        eng 1.5 Tommy Momoyama was one of the good local events.
+        eng 1.0 Tommy Momoyama matched a good result among the nearby good outcomes.
+        eng 1.5 Tommy Momoyama equaled a good result, one of the recent successes in the sport.
+        eng 1.0 Tommy Momoyama repeated the good result "1" among the central good events.
+39. +0.08 (none 0.50, root 0.67, eng 0.58) So far as I can see, there is only one way out for the positivist.
+     THEME philosophy = { KNOW THINK | o }
+     LA [ { SOMEONE(=+5) | o } { THINK | i } ] "1" { MOVE INSIDE(=-5) PLACE | o } FOR { SOMEONE THINK ART(=-5) | o D+3 } [ { SOMEONE(=-5) | o } { KNOW | i } E { SEE THING | o N+3 } { MANY(=-1) | e } ] { HAPPEN | i } ; { SAME(=-5) | a } { MOVE INSIDE(=-5) PLACE | o N+3 } { HAPPEN | i M-5 }
+        none 0.0 If someone thinks it through, the outdoor place occurs for the technical thinker, where others rarely know what they see; different outdoor places simply do not occur.
+        none 0.0 If I think one outdoor place suits the engineer, they know a few things they see, but different outdoor places do not happen.
+        none 1.0 If someone thinks so, one exit is provided for the technician who knows only a few things; such a thing happens, but different exits do not.
+        none 1.0 When I think, one outside place serves the technical thinker, where others barely know what they see; it happens, but the opposite outside places do not.
+        none 1.0 If I think, one exit for the technical thinker occurs, though they rarely know the sights; different exits never occur.
+        none 0.0 If someone thinks, the one moving within a place is meant for the person who thinks about technology, and those who know see few things; it happens. Conversely, the internal movement in a place did not happen.
+        root 0.5 If I think, one outdoor place appears for a technical thinker, while others know few visible things; conversely, outdoor places do not happen.
+        root 0.5 When someone thinks, one outdoor place is provided for the technician who thinks; others rarely know the visible things that happen; different outdoor places never happen.
+        root 0.5 If I think, one outdoor place is for the technical thinker, where others rarely know the appearances of things; but different outdoor places do not occur.
+        root 1.0 When I think, "1" is the exit for the technological thinker, where others seldom know things, and it happens; but different exits do not happen.
+        root 0.0 If I think, one inward place is meant for the technical thinker; others know few things of the sight, and it happens; but different inward places do not happen.
+        root 1.5 If I think it through, one exit is meant for the scientists, and people who know only a few things can use it, though the different exits never happen.
+        eng 0.0 If he thinks, one inner place is for the technical thinker, who rarely knows things; differently, inner places do not happen.
+        eng 1.0 When I think, one exit for the scientist arises, although they know few things worth seeing; other exits do not arise.
+        eng 1.0 When I think, an exit arises for the engineer who knows few things; but different exits never happen.
+        eng 0.5 If I think, one outside place for thinking about technology happens, but different outside places never happen.
+        eng 0.5 When I think, one quiet place exists for the scientific thinker; others seldom know the things they see; different quiet places do not exist.
+        eng 0.5 When a person reflects deeply, the exit marked "1" serves the thinking of the sciences, while those who know little rarely see things happen; similarly, the same outside places never occur.
+26. +0.08 (none 0.08, root 0.00, eng 0.17) It had a festering hole as big as a silver dollar.
+     THEME medicine = { KNOW LIVE GOOD | o }
+     { CHANGE LIVE(=-4) | a A0 } { INSIDE(=+4) BODY PLACE | o D-3 } PI { THING | o D+3 } { SAME(=+5) BIG | i T-2 } E { BIG(=+2) | a } { THING(=-5) VALUE GIVE(=0) | o D-3 }
+        none 0.0 A half-living body interior was the same big thing, quite large, as a cheap trade item.
+        none 0.0 A partly changed interior of the object was just as large, a fairly big cost.
+        none 0.0 A dormant internal organ of the thing was exactly as large as a fairly big commodity.
+        none 0.0 A stagnant inner chamber of the thing was just as big as the fairly large, cheap trade item.
+        none 0.0 A dying inner body cavity in the thing was equally large, rather large, and an item of value.
+        none 0.5 The stagnant inner part of a thing was the same size as a fairly large, valued, inanimate object.
+        root 0.0 A dying inner organ of the thing was enormously large, rather big, a cheap commodity.
+        root 0.0 A dormant inner organ of the thing was quite large, a fairly big commodity.
+        root 0.0 A faintly lifeless change in an inner part of the body was exactly the same size as the thing, moderately large, an exchange of inanimate value.
+        root 0.0 A dormant internal organ of the thing once matched the size of a larger thing, which was the subject of an exchange.
+        root 0.0 A recovering inner organ of the thing was just as large, quite big, as the valuable stone.
+        root 0.0 The inside of the body's place, among the objects, was identical in size, and a fairly large thing of minor value was exchanged.
+        eng 0.0 A recovering organ inside the body grew large, becoming a costly transplant.
+        eng 0.0 A degenerating organ in the body swelled and became rather large, and a cheap product was obtained.
+        eng 0.0 A dormant organ in the body grew somewhat large, and it cost a sum of money.
+        eng 0.5 An ailing organ inside the body was nearly as large as a big dose of medicine.
+        eng 0.5 A dying organ in the body had grown to the same large size, and it carried a heavy cost.
+        eng 0.0 A weakened internal body site of the object was almost exactly the same, rather large, and a cheap exchange of the thing was made.
+32. +0.08 (none 0.08, root 0.33, eng 0.17) Much of this lacked the active support of the pastor.
+     THEME church = { PLACE RULE(=+4) THINK(=-5) | o }
+     { SOMEONE RULE ABOVE(=+5) | o D+3 } { MOVE(=+3) | e } { FRIEND GIVE(=+3) DO | i T-2 M-5 } E { PART BIG(=+3) | o } PI { SAME(=+5) THING | o D+3 }
+        none 0.0 The supreme ruler moves, but does not kindly give a large portion of the very same thing.
+        none 0.0 The supreme ruler moved quickly but did not generously give a large part of the same thing.
+        none 0.0 The supreme leader swiftly failed to give a large part of the same thing kindly.
+        none 0.0 The highest authority moved steadily, but did not kindly give a large share of the same thing.
+        none 0.5 The leader quickly refused to give a generous share of the same thing.
+        none 0.0 The highest authority acted vigorously, but did not act kindly toward the large part of the same thing.
+        root 0.5 The top official quickly failed to kindly provide a large share of the same thing.
+        root 0.0 The supreme ruler moved farther and did not treat a large part of the same matter kindly.
+        root 0.0 The head of state soon failed to kindly grant a large share of the same thing.
+        root 0.5 The senior official did not generously give a large portion of the same thing.
+        root 0.0 The highest authority moved quite quickly; the friendly gift was not done, to a large part of the same thing.
+        root 1.0 The person in authority moved forward, but the friendly donor never did a large share of the same thing.
+        eng 0.0 The supreme church authority moved on; it did not kindly give a big part of the same thing.
+        eng 1.0 The highest church authority slowly failed to kindly provide for a large congregation of the same faith.
+        eng 0.0 The high priest hastily failed to show kindness toward a large congregation of the same kind.
+        eng 0.0 The high priest moved forward but did not give generously, and gave a large portion to the same thing.
+        eng 0.0 The highest church authority moved gracefully but did not generously give a large share of the same thing.
+        eng 0.0 The highest authority, gradually, did not kindly give a large part of the same thing.
+20. +0.08 (none 0.83, root 1.00, eng 0.92) There are two sides of a coin for this decision.
+     THEME debate = { SAY FIGHT(=0) THINK | o }
+     { THINK(=+5) | o result D+3 } { JOIN(=+5) | i } E "2" { SIDE | o N+3 } { GOOD | a } AND { SAME(=-5) } LIKE { VALUE THING(=-5) BIG(=-4) | o D-3 }
+        none 0.5 The decision joins the 2 good sides, unlike a cheap thing that is big.
+        none 1.0 The decision joins two good sides, and it differs like a cheap, rather large item.
+        none 1.0 The decision joins two good sides, which are different, like a small, cheap object.
+        none 1.0 The decision joins two good sides, opposite to and like the cheap, small things.
+        none 0.5 The decision unites the two good sides, unlike the cheap, unusual thing.
+        none 1.0 The decision joins the second good side, and the opposite is like a small, inanimate, valuable object.
+        root 1.0 The decision joins two good sides, which differ like a cheap, fairly large item.
+        root 1.0 The decision joins two good sides, and the opposite resembles a cheap, small thing.
+        root 1.0 The decision joined two good sides, unlike a cheap, big thing.
+        root 1.0 The decision joined two good sides, which differed like a cheap, small thing.
+        root 1.0 The decision unites two good sides, which differ like a large bargain.
+        root 1.0 The resolution joins two fronts, one good and one opposed, much like a cheap, modest object.
+        eng 1.0 The conclusion joins two good sides, opposing each other like a cheap, small thing.
+        eng 1.0 The decision joins two good sides and is unlike a small, cheap object.
+        eng 1.0 The resolution joins two sides; they are good and different, like a cheap, large item.
+        eng 1.0 The decision unites the two good sides, though they remain opposed, like a cheap small thing.
+        eng 0.5 The conclusion unites two good sides and is different from a bulky bargain.
+        eng 1.0 The conclusion joins the two good sides, and is opposite, like a cheap and somewhat large object.
+23. +0.08 (none 0.83, root 1.08, eng 0.92) The second two pieces lap over the inner member of the keelson and butt against the outer member.
+     THEME shipbuilding = { DO PLACE LAND(=-5) | o }
+     { TIME(=+1) | a } "2" { PART | o N+3 D+3 } { PLACE ABOVE(=+4) | i } E { INSIDE(=+4) PART(=-2) | o D+3 } PI { LONG(=+5) ABOVE(=-4) | o D+3 } PI { THING LAND(=-5) MOVE | o D-3 } ; AND { TOUCH BEGIN(=+5) | i } E { INSIDE(=-4) PART(=-2) | o D+3 }
+        none 1.0 Soon, the two members will rise into the inner part of the low wooden boards found beneath a fish, and then they will begin touching the outer part.
+        none 0.5 The coming two groups rise into the interior, beneath a beam, near a ship; and they finish touching the outer part.
+        none 0.5 Soon, the two parts rise within the inner section of the wooden base of a boat, and they stop touching the outer section.
+        none 1.0 Soon the two parts will be placed above the inner part, in the long low thing among a boat; and the end touches the outer part.
+        none 1.0 Soon the two parts rise: the inner part of a lower beam of a boat, and something touches the outer part.
+        none 1.0 The two recent parts are raised above the inner parts of a wooden beam and the vehicle that moves over land, and the hard tip touches the inner parts.
+        root 1.0 Recently, the two parts were placed above the inner part, in the lower wooden beam of a vehicle; and they finished touching the outer section.
+        root 2.0 Soon, two parts sit above the inner part of a ship's lower beam, and the ends touch its outer part.
+        root 1.0 Soon, two parts rise to the inner part among the long downward thing and a sea-moving thing; and the end of touching reaches the outer part.
+        root 1.0 Soon, the second part rises above the inner part of the long beam below the ship, and it begins to touch the inner part.
+        root 1.0 Soon the two parts are placed upward into the inner parts of the long lower things of the sea-moving object; and the touch ends the inner part.
+        root 0.5 Soon, the two parts of the coastal place rise, a little inside them among the long low things and one water-moving object; and touch begins with the small outside part.
+        eng 1.0 The upcoming two sections are placed above the internal part of the keel of a ship, and they begin the outer parts.
+        eng 1.0 Soon the two sections will be raised: the inner section of the lower beam of the ship, and they will fasten the outer section.
+        eng 1.0 The next two sections are raised into the interior of the keel of a ship, and then the exterior is fastened.
+        eng 1.0 Soon the two parts are raised; the inner piece is placed on the lower keel of a boat, and the outer piece begins to touch it.
+        eng 1.0 Soon, two parts will rise: the inner piece is placed into the lower timber of a vessel, and the outer piece is hardened.
+        eng 0.5 Recently, the two parts were placed above the interior components, on the long lower beams of a ship; and the outer components were first touched.
+3. +0.00 (none 0.25, root 0.33, eng 0.25) A secret conspiracy of manufacturers is hardly such a vehicle.
+     THEME economics = { KNOW VALUE GIVE(=0) | o }
+     { FRIEND(=-3) RULE(=-5) THINK(=+5) | o D-3 } { SEE CAN(=-5) | a } FROM { DO THING(=-5) | o agent N+3 } { SAME(=+5) | i M-5 } { DO | o tool D-3 } { SAME(=+5) THING(=-2) | a }
+        none 0.0 A hostile private decision, invisible to those who do cruel deeds, is not an instrument at all, though it is very similar.
+        none 0.5 A hostile private decision, invisible to inanimate agents, is not a similar tool.
+        none 0.0 A hostile, private decision is hidden from machines that are not the same as the tool, which is nearly identical to a thing.
+        none 0.0 An invisible, hostile private decider, made by many inanimate makers, is not the same as an ordinary tool.
+        none 1.0 A hostile private decision, hidden from those who build things, is not a tool identical in kind.
+        none 0.0 A hostile decision-maker cannot be seen; it is never the same as the inanimate agents that act through the same tool.
+        root 0.5 A hostile private decision is invisible to inanimate causes; it is not the same as a tool, though somewhat similar.
+        root 0.0 A private, somewhat hostile decision is impossible to see through mechanisms, and it is not the same as an ordinary tool.
+        root 0.5 An unfriendly private decision is invisible, coming from the makers of inanimate things, which are not the same as a tool that is nearly identical.
+        root 0.0 An unseen legal decision from machines is not the same as a tool of the same kind.
+        root 1.0 The informal decision is impossible to see from the grabbing agents; it is not the same tool of action, though somewhat similar.
+        root 0.0 An informal, mildly unfriendly decision is hard to see from the makers of stone things, which are not identical; the tool is almost the same small thing.
+        eng 1.0 An invisible, decisive policy comes from the makers of goods, and it is not the same tool as ordinary ones.
+        eng 0.0 An informal decision stays unseen by producers; it does not match an identical tool.
+        eng 0.0 An unfriendly private decision is invisible to machines, which do not function as a similar tool.
+        eng 0.0 A hostile, private decision is impossible to see from thieves, who do not use instruments identical to the lesser ones.
+        eng 0.5 A hostile private plan is hidden from the producers, and it is not the same as an ordinary instrument.
+        eng 0.0 A private, decided judgment is easy to see from those who act on inanimate things; it is not identical to the tools of doing the same thing.
+24. +0.00 (none 1.00, root 1.17, eng 1.00) That way he can truck his parts right indoors and unload them under the roof.
+     THEME construction = { DO PLACE LIVE | o }
+     { SAME(=+5) DO | e } { SOMEONE SEX(=+5) | o D+3 } { CAN | i } E [ { MOVE THING(=-5) | i } E { THING PART | o N+3 D+3 } PI { SOMEONE SEX(=+5) | o } { INSIDE(=+5) PLACE | e I+4 } ; AND { JOIN(=-4) ABOVE(=-3) | i } E { SAME(=+5) THING | o N+3 } [ { PART(=-2) ABOVE(=+5) PLACE | o D+3 } { ABOVE(=+4) | i } ] ]
+        none 1.0 Likewise, the man can move the aquatic parts inside a man's inward space, and he slightly separates the same things downward, as the upper section rises.
+        none 1.0 Likewise, the man can move inanimate things, the parts of men deep inside; and he can separate the same things from the upper section, which rises.
+        none 1.0 Likewise, the man can move the components of things deep inside; and he can separate identical things, one of which rises in the upper place.
+        none 1.0 Likewise, the man can move inanimate objects and parts of objects intensely inside; and he can join the same things below, in the upper part of the place.
+        none 1.0 In the same way, the man can move the parts of men deep inside, and fasten identical items as the upper section rises.
+        none 1.0 Similarly, the man can move objects, some of whose parts are deep inside him, and he joins identical things with the parts placed above.
+        root 1.0 Likewise, the man can move inanimate parts belonging to a man deep inside a place, and he can separate identical items, lifting the upper part of the place.
+        root 1.0 Similarly, the man can move inanimate objects, the parts of him that lie intensely inside a home, and can join the same objects, while a higher part of the place rises.
+        root 1.0 The man could identically move parts of stones deep inside; and he could connect the same things below, while the upper part of the place rose.
+        root 1.0 Likewise, the man can move the parts inside the house; and he can take down identical parts while the upper part of the house rises.
+        root 2.0 Similarly, the man can move inanimate objects into the inner parts of the house; and he can join the same things below, in the upper part of the place, which rises.
+        root 1.0 Identically, the man can move inanimate objects, the parts among the man, deep inside the place; and he can separate the identical objects, placing them within a small upper place that rises.
+        eng 1.0 Similarly, the man can move heavy stones, the parts; he is deep inside the place, and he can separate the same things from the upper place, rising.
+        eng 1.0 Truly, the man can move stones and parts of things within his very own place, and he can join identical items below, where the upper part rises.
+        eng 1.0 Likewise, the man can transport building components inside the structure, and can lower the same things, which rise from the upper section.
+        eng 1.0 Likewise, the man can move stones and place building parts deep inside, and he fastens identical pieces below the upper area, which rises.
+        eng 1.0 The man can properly move stationary objects, the parts of the building, inside his place; and he attaches the identical pieces below, where the upper area rises.
+        eng 1.0 Similarly, the man was able to move the stone and the components inside his interior workspace, quite intensely; and he could join lower supports to identical things while some parts of the upper place rose.
+28. +0.00 (none 0.17, root 0.00, eng 0.17) The next stage ahead is that of making it thoroughly at home in the local community.
+     THEME missionary = { SOMEONE GIVE THINK(=-5) | o agent }
+     { TIME(=+1) | a } { PART(=-2) DO | o D+3 T+2 } { SAME(=+5) | i } E [ { SAME(=+5) THING | o D+3 } { CHANGE | i K+2 } E { SAME(=+3) PART(=-2) | o I+5 } PI { NEAR(=+5) PART(=+5) SOMEONE | o D+3 } ]
+        none 0.0 Soon the future deeds will be identical to the same thing that forces change in a very ordinary part among the nearby people.
+        none 0.0 The coming part will stay the same; the same thing causes a very ordinary change in the local community.
+        none 1.0 Soon the action of the part is identical; the same thing is forced to change into a very ordinary part of the nearby community.
+        none 0.0 The coming partial action will be exactly like the same thing changing, forcing an ordinary part very intensely among the people nearby.
+        none 0.0 Soon the partial act will be identical, as the same thing forces the very same part of the nearby community to change.
+        none 0.0 Soon the part that acts will be identical, and the identical thing is made to change into utterly the same part of someone nearby.
+        root 0.0 Recently, the action of one part will equal the identical thing, allowing the very same part to change near the whole community.
+        root 0.0 Soon the coming deed will be exactly the same, as the same matter is pressed to change into an utterly ordinary part of the inner circle of people.
+        root 0.0 Soon the act will be identical: the same thing is forced to change into the utterly identical part among the nearby community.
+        root 0.0 Soon, the act of the donor will be identical; the same thing is forced to change into an utterly identical portion of the nearby whole person.
+        root 0.0 Soon the part of the work will be identical to the donation, which forces a change in that very part, intensely, belonging to the whole nearby person.
+        root 0.0 Soon, a small act will be exactly the same, as the identical thing forces a change in the very same small part, deeply found among the close community.
+        eng 0.5 The coming missionary work will be the same thing: converting very similar parts among the closest people.
+        eng 0.0 The upcoming missionary remains the same, and the same thing lets the utterly ordinary part of the nearby crowd change.
+        eng 0.0 The upcoming helper is the same thing that makes every ordinary member of the local community change.
+        eng 0.0 Soon the helper will stay the same, while the same thing is gradually changed into very similar parts among the nearby community.
+        eng 0.0 The upcoming mission will remain the same; the identical thing will force change on its ordinary members, utterly, within the nearby community.
+        eng 0.5 The recent deed is exactly the same as the thing that forces a change into the nearly identical part, among the community of people.
+29. +0.00 (none 1.08, root 1.17, eng 1.08) In combat, helping your CO make a fool of himself might mean getting yourself killed.
+     THEME military = { RULE(=+4) FIGHT(=+5) | o }
+     LA [ { FIGHT(=+5) | o } ] [ { SOMEONE(=+3) | o } { GIVE(=+3) CAN | i } E { SOMEONE RULE(=+4) FIGHT(=+5) | o D+3 } PI { SOMEONE(=+3) | o } [ { SOMEONE SEX(=+5) | o } { KNOW(=-5) SEE | i } ] ] { HAPPEN | i M-3 } E [ { SOMEONE(=+3) | o } { LIVE(=-5) | i V-4 } ]
+        none 1.0 When war comes, you may be able to hand the war authority to a man who ignorantly sees you, and perhaps you will be killed.
+        none 1.0 If war occurs, some people may give to the military leaders, and some are killed.
+        none 1.5 If there is war, you might be able to hand the army's leader over to a foolish man, and it may happen that you are killed.
+        none 1.0 When war comes, you can give power to an official of war among you, a foolish man who cannot see; this probably happens, and you are passively killed.
+        none 1.0 If there is war, you can give command to your military leader, a man who is unaware of it, and you may be killed.
+        none 1.0 If there is war, you can hand someone the authority of war among you, the man who does not see; and it may have happened that you were killed.
+        root 1.0 If there is war, you can grant military command to someone, a man who lacks knowledge; perhaps you will be killed.
+        root 1.0 In combat, you can grant military authority to someone of your own side, though the man misjudges, and it may not happen that you are killed.
+        root 1.0 In war, you can grant military authority to someone among men who ignore you, though this may not happen, and you may be killed.
+        root 1.0 When war breaks out, you may hand over the military authority to someone who knows how to see; you might be killed.
+        root 2.0 If war breaks out, you may hand the military command to some clueless man, and it might happen that you are killed.
+        root 1.0 If war comes, you can hand military command to a man who cannot see, and this may happen; you may be killed.
+        eng 1.0 If war comes, a person may hand over command to the war commander, and a person who did not see him may happen to be the one who was killed.
+        eng 1.5 If there is war, you may give military command to a foolish man among you, and it may happen that you are killed.
+        eng 1.0 If war breaks out, soldiers can assign a commander over many people, including a man who cannot see, and some people may be killed.
+        eng 1.0 If war breaks out, some people can grant military power to soldiers, one of whom knows little, and perhaps some people are killed.
+        eng 0.5 When war comes, you who can grant command to soldiers, among men who are unaware, will probably cause some people to be killed.
+        eng 1.5 If war comes, you can hand military authority over to a man who does not see, which may happen, and you will be killed.
+31. +0.00 (none 0.67, root 0.50, eng 0.67) The promise that the lion and the lamb will lie down together was given in the future tense.
+     THEME religion = { RULE THINK(=-5) ABOVE(=+5) | o }
+     { SAY THINK(=+5) GIVE(=+3) | o D+3 } [ { THING(=+4) BIG(=+3) FRIEND(=-4) | o D+3 } AND { THING(=+4) TOUCH(=-5) BEGIN(=-4) | o D+3 } { JOIN | e } { ABOVE(=-4) MOVE(=-5) | i T+2 } ] { DO | i T-2 } E { SAY RULE TIME(=+4) | o D+3 }
+        none 0.5 The decisive gift of speech, joining a large hostile animal with a gentle young one that will soon move downward, did the authoritative speech of the time.
+        none 0.5 The announcement made by the large enemy and the gentle beginning, which together will descend, made the official declaration.
+        none 1.0 The announcement about a large hostile animal and a gentle animal, together, will settle down, and someone did make an official, timely statement.
+        none 0.5 The decisive, generous speech, in which a large unfriendly thing and a soft beginning are joined and will stand still below, made an official, timely announcement.
+        none 0.5 The declaration, along with a large unfriendly beast and a gentle start, will sink; and it made the official plan for the future.
+        none 1.0 The decision to give was made, and the large, hostile animal and the soft-skinned creature came together, fell, and moved; they then spoke of the rule's future time.
+        root 1.0 The proclamation was made; a large hostile animal and a gentle young animal together will halt below, and then the official announcement was delivered.
+        root 0.0 The decisive declaration, in which a large hostile force and a soft beginning will fall together, did carry out the official statement of recent times.
+        root 0.0 The decisive statement, both a large unkind thing and a gentle beginning, will together fall still, while the authority made a timely announcement.
+        root 0.5 The statement on large hostile things and soft beginnings will fall together; it did the speech about the long-term rule.
+        root 1.0 The court issued its verdict: the large hostile animal and the tender young creature would fall together, and the announcement was made about the law of the distant future.
+        root 0.5 The decisive speech gave the large, hostile creature and the gentle beginning thing together, and the authority acted upon the far-future decree.
+        eng 0.5 The teaching gave the great and gentle divine being, who together will descend, and did the eternal doctrine.
+        eng 1.0 The doctrine holds that the great hostile creature and the gentle creature will join and be cast down, and once they upheld the eternal law.
+        eng 1.0 The sermon, which mentioned a large hostile animal and a tender newborn lying beneath, once declared the eternal decree.
+        eng 0.0 The sacred teaching, both a great and a gentle thing, descended together; it once did the eternal law of speech.
+        eng 1.0 The sacred text speaks of a great, hostile beast and a young creature who will fall together, and the faithful carried out the decree of the coming age.
+        eng 0.5 The declared doctrine of giving, with a large, hostile thing and a gentle, beginning thing joined together, will soon be lowered and halted; once, the official, time-honoured speech was practiced.
+35. +0.00 (none 1.00, root 1.00, eng 1.00) Each failed catastrophically in an invasion of Russia and each brought ruin on the country that worshipped him.
+     THEME mythology = { TEXT TIME(=-5) THINK(=-5) | o }
+     LA [ { MANY(=+5) | a } "1" { SOMEONE SEX(=+5) | o } { MOVE INSIDE(=+5) FIGHT(=+5) | i T-2 } E "Russia" ] { SOMEONE SEX(=+5) | o D+3 } { GOOD(=-5) BIG | e } { DO CAN(=-5) | i T-2 } ; AND { MANY(=+5) | a } "1" { SOMEONE SEX(=+5) | o } { CHANGE GOOD(=-5) | i T-2 K+2 } E { LAND | o D+3 } [ { LAND | o } { WANT(=+5) ABOVE(=+5) | i T-2 } E { SOMEONE SEX(=+5) | o D+3 } ]
+        none 1.0 When all the men fought inside Russia, the man terribly could not act; and all the men were forced to worsen the land, which wanted the man above it.
+        none 1.0 If every man invaded Russia, the man could not manage terribly; and every man worsened the land, which he had longed to dominate.
+        none 1.0 When every man invaded Russia, that man was terribly unable to act; and every man was forced to harm the land, which had loved him.
+        none 1.0 When every man invaded Russia, the man could not act well; and one man forced the land to change, which the land had wanted over that man.
+        none 1.0 When all of the 1 men invaded Russia, the man terribly could not do it; and all the 1 men made the land worse, as the land itself wanted to rise against the man.
+        none 1.0 If all the men fought against Russia, the man could hardly do great harm; and one man forced the land to change for the worse, and the land that wanted to rise above the man fought for him.
+        root 1.0 When one man invaded Russia, he could not act gravely; and one man badly forced the land, which craved the man above it.
+        root 1.0 When a single man invaded Russia, he could hardly act; yet another single man made the land worse, for it yearned for him.
+        root 1.0 When every man marched into war against Russia, the man could not terribly act; and every man was forced to change badly the land, which the land had desired above the man.
+        root 1.0 When all of the first men invaded Russia, the men badly failed; and all of the first men forced the land, which wanted the men to rise.
+        root 1.0 If a single man invaded Russia, that man utterly failed; and one man forced the territory into decline, a territory that longed to rise above him.
+        root 1.0 If every single man went to war against Russia, the man was grossly unable to act; and every single man corrupted the land, which the land, loving above all, forced upon that man.
+        eng 0.0 When he fought inside Russia, the man terribly could not manage; and the one man who changed the land badly wanted the land above him.
+        eng 1.0 When a lone man invaded Russia, he was utterly unable to act; and the same lone man was forced to ruin the land, which longed for him.
+        eng 2.0 When a man invaded Russia, that man failed monstrously; and a single man ruined the land, which craved him above all.
+        eng 1.0 When every single man fought in Russia, he could not act at all, and every single man forced the land to change, a land that desperately wanted the man.
+        eng 1.0 When the single man fought inside Russia, he was terribly unable to act; and the single man ruined the land, which desired to exalt him.
+        eng 1.0 When every one of the men entered a deep war in Russia, the man, very poorly, could not act; and one man forced a bad change upon the land, which the land wanted from above him.
+48. +0.00 (none 0.92, root 0.83, eng 0.92) They stopped expecting her to die the next minute, but only in the next day or two.
+     THEME illness = { LIVE GOOD(=-4) BODY | o }
+     { SOMEONE(=-5) | o N+3 } { BEGIN(=+5) | i T-2 } E [ { THINK TIME(=+1) | i } [ { SOMEONE SEX(=-5) | o } { LIVE(=-5) CHANGE | i T+2 } { TIME(=+1) PART(=-5) | e } ] ] ; { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { THINK TIME(=+1) | i T-2 } E [ { SOMEONE SEX(=-5) | o } { LIVE(=-5) CHANGE | i T+2 } { TIME(=+1) | e } LA [ { TIME HEAT ABOVE(=+5) | o } "1" AND "2" ] ]
+        none 1.0 Others had come to an end, believing a woman would soon pass briefly; oppositely, others believed a woman would soon change when the highest hot moment was 1 and 2.
+        none 1.0 They ended quickly; a woman will soon die. In contrast, they thought that soon a woman will die, if the peak summer months come.
+        none 1.0 Women stopped briefly thinking that a woman would die; differently, women think briefly that a woman will soon die when summer comes, between 1 and 2.
+        none 1.0 They began to think, soon after a brief moment, that she would die; conversely, they soon thought she would change her life when the hot times, one and two, arrived.
+        none 0.5 They ended up thinking that women would soon die; differently, they believed women would die soon when the peak heat arrived, at 1 and 2.
+        none 1.0 They ended up thinking that soon the man would be dead and changed; in contrast, they thought he would soon die and change, if the peak heat came at one and two.
+        root 1.0 Others stopped believing women would soon die; instead, they thought women would die soon if a fever lasted one to two days.
+        root 0.5 Others ended their physical health, having briefly thought that a woman would soon die; in contrast, others had thought a woman would soon change when the peak heat came.
+        root 0.5 Others ended their healthy bodies after a brief thought; conversely, others briefly thought that a man would soon die when the heat reached 1 and 2.
+        root 1.0 Others began to think of death soon; conversely, others thought that a man would soon die when the high summer, 1 and 2, came.
+        root 1.0 Some people ended their treatment, thinking that a dying woman would soon change; differently, others thought a woman would soon die if the temperature reached one and two.
+        root 1.0 Others began their ending; they thought about the soon-to-change state of a certain woman who will die soon. Differently, others thought that she would change soon, if the high temperatures of 1 and 2 occur.
+        eng 1.0 They began to fear he would soon die; differently, they thought he would soon die if his fever reached the highest levels, one and two.
+        eng 1.0 They stopped, thinking that a woman would soon die; otherwise, they thought she would die soon if her high fever read one and two.
+        eng 1.0 Some people died after thinking that a woman would soon die; otherwise, people thought she would die soon when fever readings reached 1 and 2.
+        eng 1.0 Others ended the illness and expected a man to die soon, while, differently, others thought he would die soon once the temperature rose above 1 and 2.
+        eng 1.0 Others began to think that a woman will soon die; likewise, others thought she would die when the hot summer of "1" and "2" came.
+        eng 0.5 They began to think that a dying woman would soon change slightly; conversely, they thought she would change soon, once the heat of that time rose above 1 and 2.
+50. +0.00 (none 0.83, root 0.67, eng 0.83) Complying methodically, Pat pulled pocket after pocket inside out without finding a thing.
+     THEME police = { PART(=+5) RULE(=+5) CARE | o }
+     { "Pat" | o } { RULE SAME(=+5) DO | e } { CARE(=+5) | e } { CHANGE INSIDE(=-5) MOVE | i T-2 V+4 } E { MANY(=+3) | a } { PLACE BIG(=-4) LONG(=-5) | o N+3 } ; { "Pat" | o } { SEE | i T-2 } E { MANY(=-5) | a } { THING | o }
+        none 0.5 Pat, formally and carefully, was deliberately moved to many narrow places; Pat saw nothing.
+        none 1.0 Pat officially and carefully had many large places moved outside; Pat saw no things.
+        none 0.5 Legally and carefully, Pat was deliberately moved to change many small tents; Pat saw nothing.
+        none 1.0 Pat carefully and deliberately moved many large wooden crates outside, and Pat saw none of the things.
+        none 1.0 Pat officially and carefully cleared out many small rooms, but Pat saw nothing.
+        none 1.0 Pat acted with the same authority and great care when many small, long places were moved inward; Pat saw no things.
+        root 0.5 Pat legally and carefully had many narrow passages deliberately relocated; Pat saw no objects.
+        root 1.0 Pat officially and carefully moved many small textile shops on purpose, and Pat saw nothing.
+        root 1.0 Pat officially and carefully had many large places moved outward; Pat saw nothing.
+        root 0.5 Pat officially and carefully relocated many narrow spaces; Pat saw no thing.
+        root 0.5 Pat officially and carefully moved many large places inside, deliberately; and Pat saw nothing.
+        root 0.5 Pat carefully did the same as the rules require; many narrow places were deliberately moved outside. Pat once saw nothing at all.
+        eng 0.5 Pat, acting lawfully and carefully, deliberately moved many spaces; Pat saw nothing.
+        eng 1.5 Officially and carefully, Pat cleared out every narrow place; Pat saw no objects.
+        eng 0.5 Pat carefully and lawfully relocated many small areas; Pat saw no items.
+        eng 1.0 Pat lawfully and carefully removed many small areas, and Pat saw nothing.
+        eng 0.5 Pat acted officially and carefully, deliberately leaving through many corridors; Pat saw nothing.
+        eng 1.0 Similarly, Pat carefully and deliberately moved outside many large areas; Pat saw no things.
+59. +0.00 (none 0.17, root 0.17, eng 0.17) Actually, all a man in uniform has to do is to get by.
+     THEME army = { PART(=+5) FIGHT(=+5) LAND(=+5) | o }
+     { HAPPEN SAME(=+5) | e } { SOMEONE SEX(=+5) | o } PI { FIGHT(=+5) LONG(=-5) SAME(=+5) | o } { RULE(=+4) DO | i } E [ { SOMEONE SEX(=+5) | o } { CAN LIVE DO | i I-5 } { MANY(=-1) | e } ]
+        none 0.0 In the same way, a man of an identical short war acts with authority, and a man who barely manages to live and act does so rarely.
+        none 0.0 Similarly, a man in the same uniform commands, though a man can barely live rarely.
+        none 0.0 Similarly, a man in the same military uniform commands a few men who can barely survive.
+        none 0.5 Identically, the man, of the same military cloth, acts lawfully; the man can live and act, but only rarely.
+        none 0.0 Similarly, a man in the same military uniform rules, though another man can rarely survive at all.
+        none 0.5 Similarly, the man took part in the same textile conflict, and the authority acted on it, while the man could barely survive, and few did.
+        root 0.0 Likewise, a man of the same army leads a few men who can barely live and act.
+        root 0.0 Similarly, the man, part of the same military force, is directed by authority, though he can barely live and rarely acts.
+        root 0.0 In the same way, a man of identical military fabric is authorized, though he could barely survive, and rarely does.
+        root 1.0 Similarly, a man in uniform officially serves, and a man who can barely survive rarely does anything.
+        root 0.0 Equally, a man of the same long war governs; a man can barely live, and rarely.
+        root 0.0 Exactly the same thing happened to a man among the identical long wars, where authority acts; a man can barely live and act, and only rarely.
+        eng 0.5 Similarly, he is a soldier of the same war, and he commands, though he could barely survive.
+        eng 0.0 Likewise, a man in uniform gives orders to a man who can scarcely survive.
+        eng 0.5 Likewise, a man commands the same military unit, though he can barely survive it.
+        eng 0.0 Inevitably, a man in military uniform commands, and another man barely survives.
+        eng 0.0 In exactly the same war, a man leads; a man who can barely survive rarely does so.
+        eng 0.0 Likewise, a man fighting in the same war acts with official authority, and a man who can barely survive rarely does so.
+7. -0.08 (none 0.83, root 0.75, eng 0.75) Yet this basic condition of outlawry and anarchy is not the work of Katanga.
+     THEME diplomacy = { ART SAY LAND | o }
+     { SAME(=-5) THINK | e } "Katanga" { HAPPEN DO | i T-2 M-5 } E { RULE(=+5) MANY(=-5) | o quality D+3 } { BEGIN(=-5) | a } AND { RULE(=+4) MANY(=-5) | o quality }
+        none 0.5 Doubtfully, Katanga did not occur, and its initial total lack of authority also remained absent.
+        none 1.0 Skeptically, Katanga did not bring about the initial abolition of law, nor the authority of anyone.
+        none 0.0 Differently, Katanga did not experience the initial absence of official rule and the absence of authority.
+        none 0.0 In contrast, Katanga did not lawfully act at the beginning, and its official quality was entirely absent.
+        none 2.5 Differently, Katanga did not produce the initial lawlessness or the absence of authority.
+        none 1.0 Differently, Katanga did not experience the initial absence of official law, nor the lack of authority.
+        root 2.0 Conversely, Katanga never truly imposed the total lawlessness that first began, nor the lack of authority.
+        root 0.0 Differently, Katanga did not occur; the absence of law was the start, and the lack of authority was too.
+        root 0.5 Differently, Katanga did not happen; the lawlessness was just beginning, and the lack of authority too.
+        root 0.5 Differently, Katanga did not experience the lawlessness of its beginning and the absence of authority.
+        root 0.5 Strangely, Katanga's early chaos and its lack of authority never happened.
+        root 1.0 Doubtfully, Katanga did not act, and the complete lack of law was just beginning, as was the lack of authority.
+        eng 0.5 Unlike Katanga, the matter was not handled, and the absence of rule had only just begun.
+        eng 0.0 Otherwise, Katanga did not occur: there was an early absence of authority, and a lack of government.
+        eng 2.5 In contrast, Katanga did not cause the initial anarchy and lack of authority.
+        eng 0.5 Conversely, Katanga failed to act against the initial lawlessness and the lack of authority.
+        eng 0.0 Differently, the events in Katanga did not take place; there was an early lack of official authority and a shortage of institutional power.
+        eng 1.0 Conversely, Katanga never acted against the absence of law, which is a new beginning, and the official power of no one.
+33. -0.08 (none 1.00, root 1.00, eng 0.92) Mr. Rosenberg suggested that they go out and find one.
+     THEME business = { DO GIVE(=0) VALUE | o }
+     "Mr. Rosenberg" { SAY WANT(=+2) | i T-2 } E [ { SOMEONE(=-5) | o N+3 } { MOVE INSIDE(=-5) | i T+2 } ; AND { SEE GIVE(=0) | i T+2 } E "1" { THING | o D-3 } ]
+        none 1.0 Mr. Rosenberg said they wanted others to move outside, and to see and get 1 thing.
+        none 1.5 Mr. Rosenberg urged them to go outside and see one thing.
+        none 1.0 Mr. Rosenberg said he wanted others to leave, and he will see a thing.
+        none 1.0 Mr. Rosenberg said that they would move inside, and that they would receive one thing.
+        none 1.0 Mr. Rosenberg expressed a mild wish that they depart, and that someone witness one thing.
+        none 0.5 Mr. Rosenberg said he would like them to move inward in the future, and to see one thing exchanged.
+        root 1.0 Mr. Rosenberg said that others would go outside, and that they would witness a single exchange of goods.
+        root 2.0 "Mr. Rosenberg" said he wanted others to leave, and to obtain one of the things.
+        root 1.0 Mr. Rosenberg said he wanted others to go outside, and to see a thing numbered 1.
+        root 1.0 Mr. Rosenberg said that others would go outside, and that he would see one thing.
+        root 0.5 Mr. Rosenberg said that people would soon move inside; and they would see an exchange of one thing.
+        root 0.5 Mr. Rosenberg said that he would like others to move inside later, and he will see the exchange of the one thing later.
+        eng 1.0 Mr. Rosenberg said he wanted them to go out; and he will see a deal for one item.
+        eng 1.0 Mr. Rosenberg said that he wants them to leave, and that he will get one thing.
+        eng 1.0 Mr. Rosenberg said that others would withdraw inside; and they would negotiate for a single item.
+        eng 1.0 Mr. Rosenberg said they would leave and receive one thing in exchange.
+        eng 0.5 Mr. Rosenberg said he wanted others to move quietly, and to receive one thing.
+        eng 1.0 Mr. Rosenberg said he wanted others to move outside, and that they would see the exchange of "1" thing.
+53. -0.08 (none 0.42, root 0.33, eng 0.33) For the unseen, ghostlike rifleman aimed a little higher the third time.
+     THEME warfare = { ART FIGHT(=+5) | o }
+     { HAPPEN | o agent D+3 } { SAME(=+5) | i T-2 } [ { SEE CAN(=-5) | a } { FIGHT(=+5) LONG MOVE(=+5) | o agent D+3 } LIKE { LIVE(=-5) SOMEONE | o } { FIGHT(=+5) SEE DO | i T-2 } { ABOVE(=+3) | e C+3 I-5 } { HAPPEN TIME | e } "3" ]
+        none 0.0 The cause was identical to an invisible veteran of a long war, like a dead person who fought and saw much higher events lately, 3.
+        none 0.0 The cause was matched by an invisible invader, like the dead soldiers who had fought from slightly higher ground three times.
+        none 1.0 The cause was the same as an invisible long-range attacker, like a ghost who once fought, rising a little higher on three occasions.
+        none 0.5 The cause was the same: the invisible, long-marching warriors, like the dead, had fought and seen it, only slightly more, three times.
+        none 0.5 The cause stayed the same, like an unseen long-marching soldier, who had barely fought above that line, then, at 3.
+        none 0.5 The cause remained the same: invisible, long-distance attackers, like the dead who had fought and seen combat, rose barely higher at three times.
+        root 0.5 The martial arts agent was once identical to an invisible, long-moving fighter, like a dead person who fought, rarely seen, three times.
+        root 0.5 The cause was exactly the same: an unseen, long-marching invader, much like a dead man who had fought, barely higher at the third moment.
+        root 0.0 The cause of martial arts was the same as that of the unseen swordsmen, much like the dead who once fought, and a little later, at 3.
+        root 0.5 The cause was the same as that of an unseen long-range attacker, like a dead man who once fought, somewhat superior at a time of 3.
+        root 0.5 The cause was exactly the same: it was impossible to see the long-range gunner, like a dead soldier who had fought somewhat higher up, three events later.
+        root 0.0 The cause was the same as that of the spear-wielding warrior, much like a dead man who once fought long ago, and it happened in 3.
+        eng 0.0 The cause was the same as an invisible warship that was sometimes fought over in 3.
+        eng 0.0 The cause was the same: an almost invisible warship, like the dead, had fought and risen a little higher at that moment, three times.
+        eng 0.5 The cause was an unseen, long-range soldier resembling a ghost, who occasionally fought from a slightly higher position, three times.
+        eng 0.0 The cause remained the same: an invisible force, like a dead soldier, fought a little more in 3 wars.
+        eng 1.0 The cause of the events was the same: the invisible long-range attacker, like the dead, fought somewhat more, three times afterwards.
+        eng 0.5 The cause was the same: an unseen attacker, like the dead, had fought, rising barely higher at the time "3".
+16. -0.08 (none 1.42, root 1.33, eng 1.33) Two noted troupes from overseas will get the fall dance season off to a sparkling start.
+     THEME ballet = { ART MOVE TOUCH(=-4) | o }
+     "2" { SOMEONE PART(=+5) | o N+1 } FOR { BODY MOVE ART(=+5) | o } { KNOW MANY(=+3) | a V-4 } { NEAR(=-5) LAND | a } { BEGIN(=-5) | i T+2 K+3 } E { TIME | o D+3 } FOR { BODY MOVE ART(=+5) | o } { HEAT(=-2) TIME | a } { GOOD(=+4) FEEL(=+4) | e }
+        none 1.0 Two groups, widely known for athletics, will be made to begin their foreign winter season of sport, very pleasantly.
+        none 1.0 Two groups for athletics, widely known abroad, will force the timing of athletics during wintry months, which feels pleasant.
+        none 2.0 Two groups of people, widely known and foreign in dance, will be made to start the time for dance in a cool season, joyfully.
+        none 1.5 Two groups of widely known foreign people will be forced to begin the dance season, which is a cool time, and they will feel very good.
+        none 1.5 Two of them, a widely known foreign dance group, will be forced to start the warm season of dance with pleasure.
+        none 1.5 Two people, a few wholes, for the body-movement art which is well known in faraway lands; they are forced to begin the time for the body-movement art, which is warmly and very pleasantly felt.
+        root 1.0 A few of the people, widely known abroad, will be made to open the dance season, which feels very good in cool weather.
+        root 1.5 A few people, known widely in distant lands for dance, will be forced to begin the time for dancing in a cool season, joyfully.
+        root 1.5 Two of the groups, widely known for dance from a distant land, will be forced to begin the season of dance in the cold, feeling very good.
+        root 2.0 Two groups of dancers, famous and foreign, will be forced to begin the time for dancers during the warm season, joyfully.
+        root 1.0 Two members of the dance company, widely known abroad, will be made to begin the rehearsal time, which has recently been happily warm.
+        root 1.0 Two members of the whole group, well known for gymnastics, are foreign; they will be made to begin a warm season of training, and they will feel very good.
+        eng 1.5 Two members of dance, widely known, will begin the time for dance in the warm season, very pleasantly.
+        eng 1.5 Two widely known foreign dancers will be asked to start the dance in cool weather, joyfully.
+        eng 2.0 Two trained foreign dancers will be made to begin the dance season joyfully in the cold.
+        eng 1.0 Two troupe members perform body-movement art; a widely known foreign dance will start at a cool time for this art, and everyone will feel very good.
+        eng 1.0 Two members of a famous foreign dance company were made to begin the dance of the past, performed with great passion.
+        eng 1.0 Two members of the dance company, well known and locally rooted, will soon begin to make time for dance, in a warm and deeply felt way.
+46. -0.08 (none 1.42, root 1.17, eng 1.33) He made the decision with his eyes open, or so he thought.
+     THEME morality = { KNOW GOOD DO | o }
+     { SOMEONE SEX(=+5) | o } { THINK(=+5) | i T-2 } E { THING | o D+3 } { KNOW(=+5) CARE(=+4) | e } ; { SOMEONE SEX(=+5) | o } { THINK | i T-2 } E { SAME(=+5) THING | o D+3 } ; { THING NEAR(=+5) | o D+3 } { SAME(=+5) KNOW | i M-3 }
+        none 1.5 The man decided on the thing with care and knowledge; he decided on the same thing, and the nearby thing may know it too.
+        none 1.0 A man decided on the thing, knowing carefully; a man decided the same thing; the nearby thing may be known to be the same.
+        none 1.5 The man decided on something, knowingly and carefully; he then thought the same thing; and the nearby object may be exactly the same.
+        none 1.5 A man decided on the thing, knowing it carefully; he thought about the same thing; the nearby thing is probably not understood the same way.
+        none 2.0 The man decided on the thing knowingly and carefully; he thought the same thing, and the nearby thing may know the same.
+        none 1.0 He thought about the thing knowingly and carefully; he thought about the same thing; the nearby thing maybe does not know the same.
+        root 1.0 Men decided on the thing knowingly and carefully; men thought the same thing, and the nearby matter is probably the same knowledge.
+        root 2.0 The man decided the matter knowingly and carefully; he thought the same thing, and the nearby matter may well understand it too.
+        root 0.5 The man believed in the thing, knowing carefully; he thought the same thing; the nearby thing perhaps shares the same knowledge.
+        root 1.5 A man decided the thing, knowingly and carefully; a man thought about the same thing; the nearby thing may know the same.
+        root 1.0 A man once decided the matter, knowing it carefully; a man once thought the same thing; the nearby thing might be the same as knowledge.
+        root 1.0 A man decided the thing, knowing it carefully; a man thought about the same thing; the nearby object is probably not the same knowledge.
+        eng 1.0 He thought the thing carefully and knowingly; he thought the same thing; the closest thing may be known identically.
+        eng 1.0 A man decided the matter knowingly; another man thought of the same thing; the nearby matter may be known in the same way.
+        eng 1.0 A man knowingly decided on the thing, a man thought the same thing, and the present thing may well be the same as understanding.
+        eng 2.0 He decided the matter knowingly and carefully, and he thought about the same thing, though the nearby thing may be known in the same way.
+        eng 2.0 He decided on the matter knowingly and carefully; he decided the same thing. The immediate matter is probably the same.
+        eng 1.0 A man decided the matter wisely and carefully; another man thought the same thing; and the nearby object may be the same as what is known.
+56. -0.17 (none 1.33, root 1.42, eng 1.17) They want a letter from me on his motives, interests and leadership.
+     THEME biography = { TEXT LIVE SOMEONE | o }
+     { SOMEONE(=-5) | o N+3 } { WANT | i } [ { SOMEONE(=+5) | o } { CONSUME(=-5) | i } E { TEXT | o D-3 } ] ; { TEXT | o D+3 } { KNOW(=+5) | i T+2 } E { WANT HAPPEN | o agent N+3 } AND { WANT KNOW | o N+3 } AND { RULE(=+4) SIDE(=+5) DO | o quality } PI { SOMEONE SEX(=+5) | o }
+        none 1.5 Others want me to write a text; the text will inform the causes of desire, the desires of knowing, and the forward-acting authority of a man.
+        none 1.0 They want me to write a text; the text will inform the initiators and the curious ones, and official progress of men.
+        none 1.5 Women want men to write a text; the text will reveal the instigators of desire, the longings for knowledge, and the leadership of men.
+        none 2.0 They want me to write a text; the text will teach the causes of desire, knowledge of wanting, and the forward-leading authority of the man.
+        none 1.0 They want me to write a text, and the text will inform those who want action, those who want to know, and the leaders of men.
+        none 1.0 Others want me to write a text; the text will come to know what those who cause events desire, along with their desire to know, and the readiness to lead that I have.
+        root 1.0 Others want a writer to produce a text; the text will inform the eager, the curious, and the leaders of men.
+        root 2.0 Others want me to write a text, which will fully reveal the motives, the knowing of desires, and the forward-facing official character of a man.
+        root 1.5 Others want me to write a text; the text will teach the causes of desire and curiosity, as well as progressive leadership among men.
+        root 1.0 Others wanted me to write a text; the text will know the causes, the knowledge, and the official, forward-looking conduct of a man.
+        root 1.0 Few people want to publish a text; the text will inform the causes of desire and desires for knowledge, and the authoritative quality of a man.
+        root 2.0 They want me to write a text; the text will inform the causes of desire and knowledge, and the official forward-looking authority found in a man.
+        eng 1.0 They want me to write a text; the text will be known to those who want to know, and to those who want the forward action of a man.
+        eng 1.5 They want me to write a text, which will teach the causes of desire, the wish for knowledge, and the leadership qualities found in a man.
+        eng 1.0 Some people want a man who writes a text; the text will inform fans and knowledge-seekers of the man's leadership.
+        eng 1.5 Others want me to write a text, and the text will inform those who want events, those who want knowledge, and the leadership of men.
+        eng 1.0 Others want me to write a text; the text will reveal to those who wish to bring about events, to those who wish to know, and to the man's leadership.
+        eng 1.0 Others wanted me to write a text; the text will fully reveal the causes they wanted and the knowledge they desired, along with the official leadership qualities of the man.
+6. -0.17 (none 0.42, root 0.17, eng 0.25) The missiles were to be armed with an underwater bomb.
+     THEME defense = { DO FIGHT JOIN(=-5) | o }
+     { SOMEONE | o } { THINK(=+5) | i T-2 } [ { SOMEONE | o } { JOIN(=+5) | i T+2 } E { FIGHT(=+5) SAY(=+5) PART(=-5) | o tool D-3 } { LAND(=-5) INSIDE(=+5) | a } FOR { FIGHT(=+5) MOVE(=+5) ABOVE(=+5) | o tool N+3 D+3 } ]
+        none 0.0 Someone firmly believes that a person joins the war tools that are native to the land and are meant for the high-rank war gear.
+        none 0.0 Someone decided that another would join, using a megaphone and an underwater link, for the fighter aircraft.
+        none 1.0 Someone decided that someone will join an undersea weapon for the warplanes.
+        none 1.0 Someone thought that someone would join a war-shout device made for underwater use, for the high-rushing war tools.
+        none 0.0 Someone decided that someone would join the war cry, an inland one, for the offensive weapons.
+        none 0.5 They believed that they had joined an inland group using weapons designed for an assault.
+        root 0.5 Someone decided another would join a small war radio, a maritime one, for the attack aircraft.
+        root 0.0 Someone decided that someone else would join the fight, and used slogans to arm inland forces with assault weapons.
+        root 0.0 Someone decided that another will join an inland military signal tool for the aircraft.
+        root 0.0 Someone decided that another would join, using a shouted war tool that works inland, for the high-rushing war instruments.
+        root 0.0 Someone thought that someone would join the war using brief war speeches, inland, for the high war-movement tools.
+        root 0.5 Someone once decided that another will join the fight, using a small war-cry as a tool, arranged inward and fit for the high, fast war vehicles.
+        eng 0.5 We thought they would join a weapon, a domestic one, for the aerial war weapons.
+        eng 0.5 Someone decided that someone would join a small naval gun meant for aerial missiles.
+        eng 0.0 Someone decided to join, with a battle slogan, the inland forces for the warplanes.
+        eng 0.0 He decided, and he will join others to use a shell and a subterranean shelter for aircraft.
+        eng 0.0 He decided he would join the inland defense, using the war-whistle as its tool, for the aerial weapons.
+        eng 0.5 Someone decided to join the defense, using a small war projectile to protect the domestic ground against fast aerial weapons.
+13. -0.17 (none 1.42, root 1.33, eng 1.25) Had a funny experience at Newport yesterday afternoon.
+     THEME leisure = { TIME DO(=0) | o }
+     { SOMEONE(=+5) | o } { HAPPEN FEEL | i T-2 } E { THING(=-2) MOOD(=+5) | o D-3 } PI "Newport" { TIME(=-2) SEE TIME | e } { BEGIN(=+3) | a }
+        none 1.5 I once experienced a funny event in Newport long ago, which was nearing its end.
+        none 1.0 I felt a joke in Newport previously, near its end.
+        none 2.0 I once felt an amusing thing in Newport, at a late time in the past.
+        none 1.0 I felt a funny mood about something in Newport long ago, when the sight of time began slightly.
+        none 2.0 I once had a bit of fun in Newport, late in the visit.
+        none 1.0 I felt something amusing happen, a joke about Newport, long ago, at the beginning.
+        root 1.5 I was moved by something funny in Newport the last time I was there.
+        root 1.5 Some time ago, I had an emotional experience with a cheerful ordinary thing in Newport, near its end.
+        root 1.5 I once felt a joyful experience in Newport, near the end of that period.
+        root 1.0 I once experienced an intense mood in Newport, long ago, at its beginning.
+        root 1.0 I once felt thrilled by a funny little thing in Newport in the past, near its end.
+        root 1.5 Someone once felt a small, humorous mood in Newport, formerly, early in time.
+        eng 1.0 I felt something funny in Newport, which I had once seen early.
+        eng 2.0 I felt something funny at Newport a while ago, near its end.
+        eng 1.0 I experienced a comic performance in Newport long ago, near its end.
+        eng 1.0 He had been excited about a comedy in Newport long ago, near its end.
+        eng 1.0 I enjoyed a comedy in Newport earlier, the most recent one.
+        eng 1.5 I felt a funny thing in Newport, long ago, at the beginning of things.
+8. -0.25 (none 1.33, root 1.17, eng 1.08) He is the first top administration officer to see the bottom of the slump.
+     THEME economy = { VALUE LAND PART(=+2) | o }
+     { SOMEONE SEX(=+5) | o } { RULE(=+4) ABOVE(=+4) SOMEONE | i } ; { SOMEONE SEX(=+5) | o } { SEE | i T-2 } E { ABOVE(=-5) | o D+3 } PI { VALUE CHANGE GOOD(=-4) | o D+3 } ; { SOMEONE(=-5) | o N+3 } PI { RULE(=+4) | o D+3 } { SEE | i T-2 R-3 M-5 } E { THING(=-2) | o D+3 }
+        none 1.0 A man governed people; a man saw the bottom, the worth of bad change; others of authority had not previously seen the thing.
+        none 1.0 A man ruled over others; another man saw the lower depreciation; the officials had not seen the partial thing before.
+        none 2.0 The man was a high official; he saw the bottom of the bad trade; those among the authorities had earlier not seen the thing.
+        none 1.0 He governed above others; he saw the lowest point of a valuable change, which was poor; the others under that authority had not seen the thing before.
+        none 1.5 The man governs people; he saw the bottom of the decline in value, but they had not seen the authority's part before.
+        none 1.5 He ruled over them; he had seen the downturn in the economy, while the others in power had never seen that object before.
+        root 1.0 A man governs others; another man saw the bottom of declining land values, while others in authority had not earlier seen part of the thing.
+        root 1.0 The man governed someone; he had seen the bottom of the bad price change; some members of authority had never seen the ordinary thing before.
+        root 1.0 A man governed over someone; a man saw the lower things, the poor depreciation; others in authority had not seen a thing before.
+        root 1.0 A man leads the authorities, while another man saw the decline of value; others of authority had not seen the lower plants earlier.
+        root 2.0 A powerful man governed the national economy; he saw the depths of the economic crisis, and the officials of the government had never seen the ruin of it.
+        root 1.0 A man holds authority over people; he once saw the bottom of a poor change in value, and others in authority earlier saw nothing of the thing.
+        eng 1.0 He governed above others; he saw the lower level in the bad change in value; they did not see the authority earlier, the thing.
+        eng 1.5 A man rules above them, and a man saw the lowest point of the market's decline; the authorities had not seen the matter before.
+        eng 1.0 A man ruled over people; another man saw the bottom of the decline in value, which subordinates under the authority had not previously seen.
+        eng 1.0 A man governed over others, and he saw the decline in value; others in authority had not seen the thing earlier.
+        eng 1.0 He governs; he once saw the low point in the depreciation of currency; others in authority had not seen the matter earlier.
+        eng 1.0 A man governs above someone; a man saw what lies below in the decline of value; others under that authority had never seen the thing before.
+9. -0.25 (none 2.92, root 2.50, eng 2.67) He wants me to do everything for him.
+     THEME family = { PART(=+5) SOMEONE LIVE | o }
+     { SOMEONE SEX(=+5) | o D+3 } { WANT(=+3) | i T0 } [ { SOMEONE(=+5) | o } { DO | i } E { THING | o N+5 } FOR { SOMEONE SEX(=+5) SAME(=+5) | o D+3 } ]
+        none 3.0 The man wants me to do everything for the same man.
+        none 3.0 The man wants me to do all things for the same man.
+        none 3.0 The man wants me to do all things for the same man.
+        none 3.0 The man wants me to do everything for that very same man.
+        none 3.0 The man wants me to do everything for the same man.
+        none 2.5 The man wants me to do everything for that same man.
+        root 3.0 The man wants me to do all things for that same man.
+        root 3.0 The man wants me to do everything for him.
+        root 3.0 The man wants me to do everything for the very same man.
+        root 2.0 The men want me to do all things for the same men.
+        root 1.0 The man wants now; I do all things for the same man.
+        root 3.0 The man wants me to do everything for the same man.
+        eng 3.0 The man wants me to do everything for him.
+        eng 3.0 The father wants me to do everything for him.
+        eng 2.0 The father loves when I do all things for him.
+        eng 3.0 The man wants me to do everything for the very same man.
+        eng 2.0 The father wants me to do everything for him.
+        eng 3.0 The man now wants me to do everything for him.
+51. -0.25 (none 1.00, root 0.67, eng 0.75) Thinking fast, Tilghman never hesitated for one instant.
+     THEME western = { TEXT LAND NEAR(=-5) | o }
+     { THINK MOVE(=+5) | e } { "Tilghman" | o } { MOVE(=-5) THINK(=-5) | i T-2 } { MANY(=-5) | e } { TIME PART(=-5) | e } "1"
+        none 1.0 Tilghman decisively acted, after foolishly standing still and never moving long ago, 1.
+        none 0.5 Tilghman quickly stood, doubted, and never once.
+        none 1.0 Quickly, Tilghman hesitated, but never for one moment.
+        none 1.0 Thinking quickly, Tilghman foolishly moved, and never for a moment, as one person.
+        none 2.5 Quickly, Tilghman never hesitated for a moment, 1.
+        none 0.0 Quickly, Tilghman stood still and pondered, never once.
+        root 1.0 Tilghman quickly hesitated and never paused for a moment, just once.
+        root 0.0 Eagerly, Tilghman had stood still and doubted, never even for one brief moment.
+        root 0.5 Tilghman hastily hesitated and never paused for even a moment, in 1.
+        root 0.0 Tilghman, quickly thinking, once stood still in doubt and never, at any moment, "1".
+        root 2.0 Tilghman thought rapidly, yet never hesitated for a moment: 1.
+        root 0.5 Quickly, Tilghman stood frozen in doubt, though never for a moment, in the first.
+        eng 0.5 Quickly thinking, Tilghman stood still and doubted, never once as one.
+        eng 1.0 Hastily, Tilghman stood still, doubting, and never for a moment, for the first time.
+        eng 0.0 Rashly, Tilghman hesitated and never once paused for a moment.
+        eng 1.0 Impulsively, Tilghman hesitated and never paused for more than a moment.
+        eng 2.0 Tilghman quickly paused in doubt, never for even a single moment.
+        eng 0.0 Hastily, Tilghman stood still and doubted, never for long: "1".
+11. -0.33 (none 1.58, root 1.67, eng 1.25) The very rules and regulations in every city are the primary case of slum conditions.
+     THEME housing = { PLACE LIVE PART(=+5) | o }
+     { RULE(=+5) TEXT | o N+3 D+3 } AND { RULE | o N+3 } PI { PLACE LIVE PART(=+5) | o N+5 } { VALUE(=+5) | e } { HAPPEN | i K+3 } E { PLACE LIVE GOOD(=-5) | o N+3 }
+        none 1.5 Official documents and rules found in every home critically compel people into terrible dwellings.
+        none 2.0 The statutes and the authorities of all cities vitally cause the slums.
+        none 1.0 The official texts and the authorities of all cities crucially forced terrible slums into being.
+        none 2.0 Official texts and rules within all communities importantly force the terrible living places to occur.
+        none 1.5 Official documents and rules for all residences importantly force the creation of poor housing.
+        none 1.5 Laws and texts, and the rules of many inhabited places, importantly force people into poor living conditions.
+        root 2.0 The written laws and rules of all the world's living places are vitally important, and they force bad living conditions into being.
+        root 2.0 The official records and rules, part of every populated area, importantly force bad areas into being.
+        root 2.5 The laws and rules of all cities importantly cause dreadful housing.
+        root 1.5 Official documents and authorities for all housing areas importantly force the creation of inadequate homes.
+        root 1.0 The official laws, documents, and rules of all residences are made to bear importantly on bad housing.
+        root 1.0 The official legal texts and the rules within all residential estates are very valuable, and they compel terrible living places to exist.
+        eng 1.0 The official documents and rules for all homes are vitally enforced upon the poor housing.
+        eng 1.5 The official documents and the authorities of all residential estates importantly force the creation of slums.
+        eng 2.0 The regulations and rules for all apartment complexes crucially force poor housing into existence.
+        eng 1.0 The legal documents and rules in all residential complexes importantly force occupants to endure poor housing.
+        eng 1.0 The official documents and the authorities in every home must urgently enforce standards on substandard housing.
+        eng 1.0 The official documents and regulations for all residences are highly valued; they compel terrible dwellings to be built.
+17. -0.33 (none 1.92, root 1.92, eng 1.58) NBC had gathered a lot of historical material which it was eager to share.
+     THEME broadcasting = { CONSUME(=-5) NEAR(=-5) PART(=+5) | o }
+     "NBC" { JOIN(=+5) | i T-2 R-3 } E { TIME(=-4) KNOW THING(=-2) | o N+3 } { MANY(=+3) | a } ; "NBC" { WANT(=+4) | i T-2 } [ "NBC" { GIVE(=+5) KNOW(=+5) | i } E { THING(=-2) | o N+3 D+3 } FOR { SOMEONE(=-5) | o N+3 } ]
+        none 2.0 NBC had earlier joined many long-known things; NBC wanted to inform and give those things to others.
+        none 2.5 NBC had earlier joined many known facts; NBC wanted to inform others of the facts.
+        none 1.5 NBC had earlier joined many archives, and NBC wanted to inform the people, the foolish ones, about these things.
+        none 2.0 NBC had joined many old, known things earlier; NBC wanted to give knowledge of those things to others.
+        none 2.0 NBC once merged many old records, and later wanted to inform others about them.
+        none 1.5 NBC had joined the long-past knowledge of many things; it wanted to give the things it knew to certain people.
+        root 2.0 NBC previously joined many old archives; NBC had wanted to inform others by giving them the material.
+        root 2.0 Earlier, NBC had joined many items of old knowledge; NBC had wanted to teach those things to others.
+        root 2.0 NBC had joined before to acquire much former knowledge; NBC wanted to teach the things to others.
+        root 2.0 NBC joined earlier in reporting many old histories; NBC wanted to inform the people with those facts.
+        root 2.0 NBC joined earlier with many old pieces of knowledge; NBC wanted to give knowledge of things to the people.
+        root 1.5 NBC joined the broadcast earlier, sharing much past knowledge; NBC wanted to hand the knowledge of those things to others.
+        eng 1.0 NBC joined earlier, many scheduling items; NBC wanted to give the facts to them.
+        eng 1.5 NBC had earlier added many old records, and NBC wanted to share the segments with them.
+        eng 2.0 NBC had joined many archives earlier; NBC wanted to share informative items with others.
+        eng 2.0 NBC had earlier added many old items of information, and NBC wanted to give that information to others.
+        eng 1.0 NBC earlier broadcast many older programs; NBC wanted to inform others of the same things.
+        eng 2.0 Earlier, NBC connected many long-known items; then NBC wanted to inform others, giving them knowledge of those things.
+21. -0.42 (none 1.33, root 1.17, eng 0.92) Meanwhile, three great terrible forces were coagulating and crystallizing.
+     THEME history = { KNOW TIME(=-5) HAPPEN | o }
+     { SAME(=+5) TIME | e } "3" { BIG(=+4) | a } AND { GOOD(=-5) | a I+4 } { HAPPEN CAN(=+5) | o agent N+3 } { CHANGE GRAIN(=+1) | i T-2 A0 } AND { CHANGE GRAIN(=+5) | i T-2 A0 }
+        none 1.0 At the same time, 3 large and terrible causes were easily altered slightly, and others were completely changed into one solid piece.
+        none 2.0 At the same time, three large and very bad enablers stiffened slightly and then fully solidified.
+        none 1.0 At the same time, three very large and very bad enablers slightly changed and then were thoroughly transformed.
+        none 1.0 At the same time, three big, very bad, easily caused events happened; one changed a little solid, and another changed a full solid piece.
+        none 2.0 At the same time, 3 very large and terribly bad forces changed slightly and then changed completely.
+        none 1.0 At the same time, three large, very harmful causes may change a few grains and transform a solid piece.
+        root 2.0 At the same time, three large and very bad causes were gradually turning into lumps, and then into solid masses.
+        root 1.0 At the same time, three large and very bad possible causes changed a little, and some changed completely.
+        root 1.0 At the same time, 3 grew very large and terrible; the causes of events slightly hardened, and then changed into a single solid.
+        root 1.0 At the same time, 3 was large and extremely bad, and the causes of easily occurring events changed slightly and then completely.
+        root 1.0 At the same time, three was very large and extremely bad, and some causes of events partly solidified while others fully solidified.
+        root 1.0 At the same time, in 3, a very big and very terrible event had causes that were easy to find; some things changed slightly, and others became one solid piece.
+        eng 1.0 Three large and very bad event causes always changed slightly, and then changed completely.
+        eng 1.0 At the same time, three big and very bad events occurred, and the enablers slightly hardened and then fully hardened.
+        eng 1.0 At the same time, three large and very dreadful causes changed slightly, and others hardened completely.
+        eng 1.0 Throughout history, 3 was a very large and very bad cause, and some things changed into a few solids while others became one solid.
+        eng 1.0 History always holds three great and terribly bad events; the causes of change shifted slightly, then transformed entirely.
+        eng 0.5 At the same time, "3" became very big and very bad; the causes that could happen changed a little, and then changed substantially.
+22. -0.42 (none 0.92, root 0.92, eng 0.50) Instead of motels, for the boatman there are marinas.
+     THEME recreation = { DO FEEL GOOD | o }
+     { SOMEONE LAND(=-5) MOVE | o D+3 } { GIVE(=0) | i M-5 } E { PLACE LIVE(=-2) MOVE | o N+3 } ; { SAME(=-5) | e } { SOMEONE | o D+3 } { GIVE(=0) | i } E { PLACE | o N+3 } FOR { THING LAND(=-5) MOVE | o N+3 }
+        none 1.0 The sea-traveller does not get moving homes; differently, the person gets places for sea-going things.
+        none 1.0 The sailor does not trade the sleepy places; differently, the person trades places for ships.
+        none 1.0 The sailor does not get the berths; the other person, by contrast, gets places for ships.
+        none 0.5 The sea traveler does not trade the living places; conversely, the person gives places to the water vehicles.
+        none 1.0 The sailor did not receive the dormant berths; differently, the person received berths for ships.
+        none 1.0 The sailors did not offer lodgings; instead, others offered places for ships.
+        root 1.0 The traveller does not provide temporary lodgings; conversely, someone else provides places for vehicles.
+        root 1.0 The sailor did not provide sleeping places; instead, the person provides places for ships.
+        root 0.5 The sailor did not exchange slowly moving stops; conversely, a person exchanged places for ships.
+        root 1.0 The sailors were denied beds, while others were given places meant for ships.
+        root 1.0 The traveler could not get any campsites; instead, someone obtained places for the sea animals.
+        root 1.0 The seafarer never gives places to half-alive travelers; conversely, the traveler gives places for the water vehicles.
+        eng 0.0 The person on the water did not give places to move; differently, the person gave places for ships.
+        eng 1.0 The sailor did not receive lodgings; otherwise, the other person received places for boats.
+        eng 2.0 The sailor cannot obtain campsites; instead, the person gets marinas for boats.
+        eng 0.0 The traveler does not reserve campgrounds; unlike them, someone rents places for vehicles.
+        eng 0.0 The hiker does not obtain shelters; differently, the person obtains places for land animals.
+        eng 0.0 The traveler does not give up the parks; conversely, the traveler gives sites for the things that swim.
