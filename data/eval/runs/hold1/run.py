@@ -264,6 +264,8 @@ def score(sc):
     h = np.array([has_word_root(x) for x in (SENTS[i] for i in KEEP)])
     for a, b in (("rev", "one"), ("conc", "rev"), ("conc", "tp"), ("conc", "one")):
         out.append(f"  {a} − {b}: {boot(per[a] - per[b])}; with readers resampled {boot2(by, a, b)}" + (" (for information)" if (a, b) == ("conc", "one") else ""))
+    rest = [r for r in READERS if READERS[r] == "one" and r != "r10"]  # r10 reported unfinished lines (dec.md)
+    out.append(f"  rev − one without reader r10: {boot(per['rev'] - np.mean([by[r] for r in rest], axis=0))} (for information)")
     out.append(f"  conc − rev, English has a word root (n={h.sum()}): {boot(e[h])}")
     out.append(f"  conc − rev, English has none (n={(~h).sum()}): {boot(e[~h])}")
     codes = json.load(open(D / "codes.json"))
@@ -283,7 +285,7 @@ def score(sc):
     for j in JS:
         put(D / "judge", {f"s{j}_{f}": (sc / f"judge/s{j}/{f}").read_text() for f in ("items.md", "scores.md")})
     (D / "result.txt").write_text("\n".join(out) + "\n")
-    print("\n".join(out[:20]))
+    print("\n".join(out[:21]))
 
 
 if __name__ == "__main__":

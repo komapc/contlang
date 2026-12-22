@@ -45,3 +45,6 @@ conc − rev now includes a separate encoder run, so it is noisier than in write
 **Notes added after the codes, before the readings (2026-12-22).** No agent was stopped. Two revisers fixed form errors once: conc 1 had written the
 placeholder `LINK` literally in 13 codes, rev 3 had one misplaced mark. The dictionary check in `run.py` missed the word `a`; corrected
 (it only reports, no code depends on it). Rules and thresholds are unchanged.
+
+**Notes added after the readings, before judging (2026-12-22).** All 16 readers finished. Reader r10 (arm one) reported that five of its lines (41, 42, 43, 58, 60)
+are unfinished fragments. It is kept, because no rule for this was set in advance; rev − one is also reported without it, for information.
