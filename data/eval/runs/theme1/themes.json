@@ -1,0 +1,242 @@
+{
+"0": {
+"eng": "navy",
+"root": "{ PART(=+5) FIGHT(=+5) LAND(=-5) | o }"
+},
+"1": {
+"eng": "legislation",
+"root": "{ DO RULE(=+5) BEGIN(=-5) | o }"
+},
+"2": {
+"eng": "economics",
+"root": "{ KNOW VALUE GIVE(=0) | o }"
+},
+"3": {
+"eng": "fashion",
+"root": "{ ART LONG(=-5) TIME(=0) | o }"
+},
+"4": {
+"eng": "management",
+"root": "{ DO RULE(=+4) | o }"
+},
+"5": {
+"eng": "defense",
+"root": "{ DO FIGHT JOIN(=-5) | o }"
+},
+"6": {
+"eng": "diplomacy",
+"root": "{ ART SAY LAND | o }"
+},
+"7": {
+"eng": "economy",
+"root": "{ VALUE LAND PART(=+2) | o }"
+},
+"8": {
+"eng": "family",
+"root": "{ PART(=+5) SOMEONE LIVE | o }"
+},
+"9": {
+"eng": "government",
+"root": "{ PART(=+5) RULE(=+5) LAND | o }"
+},
+"10": {
+"eng": "housing",
+"root": "{ PLACE LIVE PART(=+5) | o }"
+},
+"11": {
+"eng": "footwear",
+"root": "{ LONG(=-5) BODY BEGIN(=+5) | o }"
+},
+"12": {
+"eng": "leisure",
+"root": "{ TIME DO(=0) | o }"
+},
+"13": {
+"eng": "music",
+"root": "{ ART SAY | o }"
+},
+"14": {
+"eng": "theatre",
+"root": "{ PLACE ART SEE | o }"
+},
+"15": {
+"eng": "ballet",
+"root": "{ ART MOVE TOUCH(=-4) | o }"
+},
+"16": {
+"eng": "broadcasting",
+"root": "{ CONSUME(=-5) NEAR(=-5) PART(=+5) | o }"
+},
+"17": {
+"eng": "crowd",
+"root": "{ PART(=+5) SOMEONE NEAR(=+5) | o }"
+},
+"18": {
+"eng": "mathematics",
+"root": "{ KNOW MEASURE | o }"
+},
+"19": {
+"eng": "debate",
+"root": "{ SAY FIGHT(=0) THINK | o }"
+},
+"20": {
+"eng": "history",
+"root": "{ KNOW TIME(=-5) HAPPEN | o }"
+},
+"21": {
+"eng": "recreation",
+"root": "{ DO FEEL GOOD | o }"
+},
+"22": {
+"eng": "shipbuilding",
+"root": "{ DO PLACE LAND(=-5) | o }"
+},
+"23": {
+"eng": "construction",
+"root": "{ DO PLACE LIVE | o }"
+},
+"24": {
+"eng": "oceanography",
+"root": "{ KNOW LAND(=-5) | o }"
+},
+"25": {
+"eng": "medicine",
+"root": "{ KNOW LIVE GOOD | o }"
+},
+"26": {
+"eng": "intimacy",
+"root": "{ NEAR(=+5) FRIEND(=+5) TOUCH(=-5) | o }"
+},
+"27": {
+"eng": "missionary",
+"root": "{ SOMEONE GIVE THINK(=-5) | o agent }"
+},
+"28": {
+"eng": "military",
+"root": "{ RULE(=+4) FIGHT(=+5) | o }"
+},
+"29": {
+"eng": "cookery",
+"root": "{ ART CONSUME(=+5) HEAT | o }"
+},
+"30": {
+"eng": "religion",
+"root": "{ RULE THINK(=-5) ABOVE(=+5) | o }"
+},
+"31": {
+"eng": "church",
+"root": "{ PLACE RULE(=+4) THINK(=-5) | o }"
+},
+"32": {
+"eng": "business",
+"root": "{ DO GIVE(=0) VALUE | o }"
+},
+"33": {
+"eng": "weather",
+"root": "{ HAPPEN ABOVE(=+5) HEAT | o }"
+},
+"34": {
+"eng": "mythology",
+"root": "{ TEXT TIME(=-5) THINK(=-5) | o }"
+},
+"35": {
+"eng": "astronomy",
+"root": "{ KNOW ABOVE(=+5) NEAR(=-5) | o }"
+},
+"36": {
+"eng": "linguistics",
+"root": "{ KNOW SAY TEXT | o }"
+},
+"37": {
+"eng": "engineering",
+"root": "{ ART(=-5) DO KNOW | o }"
+},
+"38": {
+"eng": "philosophy",
+"root": "{ KNOW THINK | o }"
+},
+"39": {
+"eng": "logging",
+"root": "{ DO THING(=0) JOIN(=-5) | o }"
+},
+"40": {
+"eng": "algebra",
+"root": "{ KNOW MEASURE SAME(=+5) | o }"
+},
+"41": {
+"eng": "emergency",
+"root": "{ HAPPEN CARE(=-5) MOVE(=+5) | o }"
+},
+"42": {
+"eng": "travel",
+"root": "{ MOVE NEAR(=-5) | o }"
+},
+"43": {
+"eng": "romance",
+"root": "{ TEXT WANT(=+5) | o }"
+},
+"44": {
+"eng": "psychology",
+"root": "{ KNOW THINK FEEL | o }"
+},
+"45": {
+"eng": "morality",
+"root": "{ KNOW GOOD DO | o }"
+},
+"46": {
+"eng": "fear",
+"root": "{ FEEL GOOD(=-4) WANT(=-5) | o }"
+},
+"47": {
+"eng": "illness",
+"root": "{ LIVE GOOD(=-4) BODY | o }"
+},
+"48": {
+"eng": "violence",
+"root": "{ DO FIGHT TOUCH(=+5) | o }"
+},
+"49": {
+"eng": "police",
+"root": "{ PART(=+5) RULE(=+5) CARE | o }"
+},
+"50": {
+"eng": "western",
+"root": "{ TEXT LAND NEAR(=-5) | o }"
+},
+"51": {
+"eng": "aviation",
+"root": "{ MOVE ABOVE(=+5) ART(=-5) | o }"
+},
+"52": {
+"eng": "warfare",
+"root": "{ ART FIGHT(=+5) | o }"
+},
+"53": {
+"eng": "art",
+"root": "{ ART | o }"
+},
+"54": {
+"eng": "climbing",
+"root": "{ MOVE ABOVE(=+5) CAN(=-3) | o }"
+},
+"55": {
+"eng": "biography",
+"root": "{ TEXT LIVE SOMEONE | o }"
+},
+"56": {
+"eng": "admiration",
+"root": "{ FEEL GOOD(=+4) VALUE(=+4) | o }"
+},
+"57": {
+"eng": "courtship",
+"root": "{ DO WANT(=+5) BEGIN(=-5) | o }"
+},
+"58": {
+"eng": "army",
+"root": "{ PART(=+5) FIGHT(=+5) LAND(=+5) | o }"
+},
+"59": {
+"eng": "sports",
+"root": "{ FIGHT(=-5) MOVE | o }"
+}
+}
