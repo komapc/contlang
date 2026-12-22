@@ -1,0 +1,93 @@
+# learn1 — result
+
+## Sentences (dev, 60), meaning 0–3; 97.5 % intervals
+  mc: 0.69; share ≥ 2: 7%; readers 0.66 / 0.70 / 0.70
+  name: 0.76; share ≥ 2: 9%; readers 0.71 / 0.76 / 0.80
+  prac: 0.74; share ≥ 2: 9%; readers 0.70 / 0.82 / 0.69
+  prac − mc: +0.05 [-0.02 … +0.13]
+  name − mc: +0.07 [-0.02 … +0.16]
+  judges on 540 shared items: exact 66%, ±1 100%
+  anchors (expected → judges): 3→3/3/3; 3→3/3/3; 2→3/2/2; 2→3/2/3; 2→3/3/3; 1→0/0/0; 1→0/0/1; 1→1/1/1; 0→0/0/0; 0→0/0/0
+  anchor error by judge: 0.50 / 0.30 / 0.30
+
+## By sentence, largest gain of prac first
+44. +0.67 (mc 0.00, name 0.50, prac 0.67) That would have made things so much easier.
+     code: { SOMEONE(=-5) THING(=-5) | o N+3 } { CAN(=+5) | i C+3 I+4 T-2 V+4 } { HAPPEN | i R-3 }
+     mc: Others and things could deliberately and very easily have happened earlier.
+     mc: Inanimate things were deliberately made far more able, which had happened earlier.
+     mc: Inanimate things were much more able, deliberately, to happen earlier.
+     name: Objects were far more capable, and it had happened earlier.
+     name: Objects could be deliberately moved far more easily, as had happened before.
+     name: Those things were made far easier, as had happened earlier.
+     prac: Those things could very easily have happened before.
+     prac: They were much more easily made to occur earlier.
+     prac: Those things could easily have happened earlier.
+53. +0.67 (mc 0.83, name 1.33, prac 1.50) He walked straight up to the man sitting on the ground and bent over to look at him.
+     code: { MOVE SIDE(=+5) | i T-2 } { SAME | e } E { SOMEONE | o D+3 } { MOVE(=-5) LAND(=+5) | a } ; { SEE | i T-2 } E { SOMEONE | o }
+     mc: They advanced likewise toward the person standing on the ground; they saw someone.
+     mc: They moved forward, and likewise the landlocked person saw someone.
+     mc: Someone moved forward in the same way and settled on dry land; then they saw a person.
+     name: Similarly, he approached the person who was standing still on dry land, and he saw someone.
+     name: They advanced likewise toward the still person; they saw someone.
+     name: They advanced identically toward the stationary person; then they saw someone.
+     prac: He moved forward in the same way toward the man standing on dry land; he saw someone.
+     prac: He likewise stepped forward toward the person, who stood firm on the ground; he saw the person.
+     prac: They moved forward equally toward the person, who was slow on land; they saw someone.
+41. +0.50 (mc 0.67, name 0.67, prac 1.17) Its value was Af from the above data.
+23. +0.50 (mc 1.33, name 1.33, prac 1.83) Straight vertical edges, such as those at the back seam of a sock, can be woven together invisibly.
+26. +0.50 (mc 0.50, name 0.67, prac 1.00) This viewpoint has now been translated into action by the majority of people in this country.
+35. +0.50 (mc 0.17, name 0.67, prac 0.67) We are not now afraid of atomic bombs in the same way that people once feared comets.
+3. +0.33 (mc 0.50, name 1.00, prac 0.83) The juror said the masked men had advised him to be lenient.
+21. +0.33 (mc 0.17, name 0.50, prac 0.50) Neither are beds, thanks to air mattresses and sleeping bags.
+58. +0.33 (mc 0.50, name 0.67, prac 0.83) She was finally at rest in truth, of her own proud free choice.
+45. +0.33 (mc 0.00, name 0.17, prac 0.33) His mother was nudging him, but he was still falling.
+50. +0.33 (mc 0.00, name 0.00, prac 0.33) They tracked mud on the oaken floor, on the carpet.
+2. +0.33 (mc 1.00, name 1.00, prac 1.33) The answer is that it was a combination of circumstances.
+8. +0.33 (mc 1.17, name 1.50, prac 1.50) The harder the choice, the more willing the league is to wade in.
+7. +0.17 (mc 1.00, name 1.17, prac 1.17) The planners in Taiwan struck me as realistic men.
+28. +0.17 (mc 0.67, name 1.17, prac 0.83) A farm provides a wholesome and healthful environment for children.
+37. +0.17 (mc 1.00, name 0.17, prac 1.17) Additional entries must be made from time to time.
+39. +0.17 (mc 0.67, name 0.17, prac 0.83) For more explicit expositions, one must distinguish different types of analyses.
+10. +0.17 (mc 0.33, name 0.33, prac 0.50) Jesus not only taught forgiveness, He gave us an example of it on the cross.
+27. +0.17 (mc 0.33, name 0.17, prac 0.50) The businessmen and racketeers also have a story.
+51. +0.17 (mc 0.33, name 0.50, prac 0.50) They cringed under sodden covers, listening to the waves slop against the bottom.
+59. +0.17 (mc 0.33, name 0.33, prac 0.50) Dr. Fortman says swimming would help your leg.
+1. +0.17 (mc 0.17, name 0.17, prac 0.33) The bank installed a magnetic tape electronic data processing system to handle things.
+24. +0.17 (mc 0.17, name 0.50, prac 0.33) So that his customers should not soil their hands, Feuchtwanger issued white gloves.
+14. +0.17 (mc 0.83, name 0.67, prac 1.00) He wore the clothes of a laborer, and she was wondrously seductive in a yellow and orange dress.
+4. +0.00 (mc 2.00, name 2.00, prac 2.00) Then he attacked the two officers again and was again restrained, Slate related.
+6. +0.00 (mc 0.00, name 0.17, prac 0.00) And there has been no effort since the election to pull it back together.
+9. +0.00 (mc 0.33, name 0.17, prac 0.33) At the left is a pair of dressy straw pumps in a light, but crisp texture.
+12. +0.00 (mc 1.00, name 1.00, prac 1.00) He was obsessed by disease and poverty, by the melancholy of old age and the tyranny of lust.
+13. +0.00 (mc 0.00, name 0.00, prac 0.00) And to an industry that prides itself on authenticity, he urged greater realism.
+18. +0.00 (mc 1.00, name 1.17, prac 1.00) One of those parts is that of evil, evil Barnaba, the spy.
+20. +0.00 (mc 0.83, name 0.67, prac 0.83) Improves growth rate and feed efficiency of fattening beef animals.
+25. +0.00 (mc 0.00, name 0.33, prac 0.00) Norton and Rochford fired wildly at the sounds of the motors.
+30. +0.00 (mc 2.00, name 2.00, prac 2.00) Ruthlessness at this time can be a very severe shock to the bride, both physically and psychologically.
+31. +0.00 (mc 1.00, name 1.00, prac 1.00) Its drafters discussed this vital point but left it out of their Constitution.
+32. +0.00 (mc 1.00, name 1.00, prac 1.00) Looking at the diagram, we see that Af connection lines come in to each member.
+34. +0.00 (mc 0.50, name 0.33, prac 0.50) All chance of fulfilling my destiny is over.
+38. +0.00 (mc 1.00, name 1.17, prac 1.00) The possibilities are few, and the total number of rules may be considerably greater.
+43. +0.00 (mc 1.00, name 1.00, prac 1.00) I remember standing in a corner, watching Jessica act the hostess, serving soft drinks to her guests.
+49. +0.00 (mc 1.00, name 0.67, prac 1.00) In my sights I watched him looming bigger and bigger.
+55. +0.00 (mc 0.00, name 0.00, prac 0.00) Suddenly I understood why she had the umbrella.
+56. +0.00 (mc 1.00, name 1.00, prac 1.00) I chuckled aloud, and the mouthpiece fell out.
+57. +0.00 (mc 0.50, name 0.50, prac 0.50) Mike caught the ball just as the catcher slid into the bag.
+11. -0.17 (mc 1.00, name 1.17, prac 0.83) Except for the odd uptown sex maniac or an overeager Greek sailor, the people watch in calm absorption.
+29. -0.17 (mc 1.00, name 0.33, prac 0.83) He felt nothing further need be said about the servant girl.
+36. -0.17 (mc 0.67, name 0.83, prac 0.50) It appeals to those who were frustrated in the outcome of the Hungarian situation.
+47. -0.17 (mc 0.67, name 0.83, prac 0.50) I hated you when I first came in.
+16. -0.17 (mc 0.33, name 0.50, prac 0.17) All these records have close, attractive sound and the performances by a variety of instrumentalists is characteristic.
+33. -0.17 (mc 0.33, name 0.33, prac 0.17) His eccentricity begins as a defense against boredom.
+46. -0.17 (mc 0.33, name 0.17, prac 0.17) A strange wood creature came floating up from a patch of berry bushes.
+15. -0.17 (mc 0.50, name 1.00, prac 0.33) In that function, he helps to rebut another legend about the Comedie.
+52. -0.17 (mc 0.50, name 1.00, prac 0.33) He knew now what he was up against.
+17. -0.17 (mc 0.83, name 1.00, prac 0.67) So I started making some calls of my own.
+19. -0.17 (mc 0.83, name 1.00, prac 0.67) It has multiple implications and possible headaches for your marketing program.
+54. -0.33 (mc 1.83, name 2.00, prac 1.50) Greg went up tight against the ceiling and led them back to their pass to home.
+60. -0.33 (mc 1.33, name 2.00, prac 1.00) He must have thought I was a tourist.
+22. -0.33 (mc 0.33, name 0.00, prac 0.00) Promotion is too often based on longevity and time in salary grade instead of merit.
+40. -0.33 (mc 0.33, name 0.83, prac 0.00) This added a personal zest to class discussions and participation.
+42. -0.33 (mc 0.67, name 0.33, prac 0.33) And in the economy of the book it is not peripheral but central.
+5. -0.50 (mc 0.83, name 0.83, prac 0.33) Reputedly it could outrun, underwater, the fastest destroyers.
+48. -0.50 (mc 2.00, name 1.67, prac 1.50) He clattered down the stairs and out of the door.
