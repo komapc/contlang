@@ -1,5 +1,7 @@
 # Answers to "Did the language remind you of one you already knew? Which one, and what gave it away?" (shortened)
 
+**Void as evidence:** a commit title in the readers' context named the language (README).
+
 - m1: loosely, Toki Pona: small dictionary, modifiers after the head, short function markers; also "the min-co notes in memory".
 - m2: stopped by a safeguard, not asked.
 - m3: Toki Pona: closed vocabulary, head-first modifiers, few particles.

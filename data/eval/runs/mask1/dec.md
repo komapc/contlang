@@ -49,3 +49,5 @@ older than those of mask and gloss (same day, model and prompt), and their score
 Reader m1 mentioned "the min-co notes in memory": the readers get Claude's project notes, which name Toki Pona and its lead (not the sentences). This makes
 recognition easier here and applies to every arm and probably to earlier runs as well. Found during the readings, before judging.
 All other 9 readings are complete; the rule for unfinished lines returned nothing.
+
+**Note added after scoring (2026-12-22).** The logs show more than the note above says: every reader also saw the commit title of this pre-registration, which names Toki Pona. The recognition check is void; see README.
