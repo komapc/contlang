@@ -1,0 +1,8 @@
+531 words, 409 are entries (77%); different entries used 250 of 966
+  entries 1–100: 21% of all words
+  entries 1–200: 38% of all words
+  entries 1–300: 47% of all words
+  entries 1–500: 58% of all words
+  entries 1–700: 69% of all words
+  entries 1–966: 77% of all words
+meaning of the entry stands (about) literally in the original: 35% of the entries used
