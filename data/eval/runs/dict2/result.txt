@@ -1,0 +1,1339 @@
+# dict2 — result
+
+## Unused sentences (bench2 b, 39), meaning 0–3; sentences and readers resampled
+  base: 1.01; share ≥ 2: 15%; words per code 7.9, entries 0%; readers 1.31 / 0.94 / 1.06 / 1.10 / 0.90 / 1.08 / 0.82 / 0.92 / 0.95 / 1.00
+  d300: 1.50; share ≥ 2: 39%; words per code 8.7, entries 52%; readers 1.60 / 1.60 / 1.56 / 1.63 / 1.72 / 1.47 / 1.24 / 1.36 / 1.35 / 1.49
+  d1000: 2.04; share ≥ 2: 69%; words per code 8.7, entries 75%; readers 2.24 / 2.00 / 2.14 / 1.63 / 2.12 / 2.22 / 1.83 / 2.15 / 2.14 / 1.90
+  d1000 − base +1.03 [+0.73 … +1.33] (97.5 %)  ← decides
+  d300 − base +0.49 [+0.24 … +0.76] (97.5 %)  ← decides
+  d1000 − d300 +0.53 [+0.29 … +0.78] (95 %)
+  part of the gain of all entries that the first 300 give: 48% [29% … 69%]
+  judges: exact 73%, ±1 100%; anchor error 0.20–0.50
+
+## By sentence, largest gain of d1000 first
+3. +2.50 Her position covers a number of daily tasks common to any social director.
+   base 0.35: { DO VALUE GIVE(=0) | o D+3 } PI { SOMEONE(=-3) SEX(=-5) | o } { PART(=+2) INSIDE(=+5) | i } E { DO PART(=-2) | o N+3 } { MANY(=+2) | a } { TIME HEAT ABOVE | a } { MANY(=+5) | a } [ { RULE DO | o agent } { MANY(=+5) | a } FOR { PART(=+5) FRIEND MOOD(=+4) | o N+3 } { SAME(=+3) | e } { DO | i } ]
+        1.0 Her trade includes many small tasks, many growing ones, which all officials ordinarily carry out for cheerful communities.
+        0.0 The price of a woman includes several small acts of summer, and all the official doers likewise act for the cheerful friends.
+        0.5 The economic work of certain women is part of several summer tasks, and all official agents normally act for cheerful, friendly groups.
+        0.5 Commerce involving a woman is included in several modern activities; all officials ordinarily act for groups of happy friends.
+        0.0 A transaction in a woman joined the whole; several small acts, all hot and high, were carried out similarly by all officials for groups of cheerful friends.
+        0.5 A woman's transaction entered into partial acts, several of them current, while all the officials acted similarly for friendly, cheerful groups.
+        0.0 The exchange of value of a girl entered whole; several small acts, hot-timed, and many rule-doers for happy groups of friends similarly act.
+        1.0 Trade in women's work involves many urgent tasks, which all the officials of the community handle for the friendly groups as usual.
+        0.0 Commerce found among women includes many activities, and every rising, heated official similarly acts for many cheerful, friendly groups.
+        0.0 The trade of a woman is included in several small summer acts, and all officials who act for cheerful friends act normally.
+   d300 1.15: { DO VALUE PART(=-2) | o D+3 }<job> PI { SOMEONE(=-5) SEX(=-5) | o } { JOIN INSIDE(=+4) | i }<include, involve> E { MANY(=0) | a } { TIME SEE | a }<day> { DO WANT RULE | o N+3 } [ { SAME(=+3) | i } FOR { MANY(=+5) | a } { SOMEONE PART(=+5) | a }<social> { RULE SIDE(=+5) MOVE | o agent } FOR { FIGHT(=-5) HAPPEN | o N+3 } ]
+        1.5 The job of women involves some daily policies, the same as those for all social advocates of sporting events.
+        1.0 Women's jobs include some daily rights, equal for all social activists, for sporting events.
+        1.0 A woman's job involves some daily rules that are standard for all social activists working for peace.
+        2.0 The job of women involves some daily duties, which are the same for all social leaders at sporting events.
+        1.0 The women's job involves some daily rights, which is usual for most social activists, for contests.
+        1.0 The job includes some daily regulations, which are the same for many social activists for conflicts.
+        1.0 A woman's job includes some days of rights, the same for every social activist working on events.
+        1.0 The job for women includes some days with rules that are similar for all social leaders, for sports events.
+        1.0 The job involves daily programs, which are the same for every social agent working against violence.
+        1.0 Jobs involve some women, and daily rights are the same for all social activists against events.
+   d1000 2.85: { DO VALUE PART(=-2) | o D+3 }<job> PI { SOMEONE SEX(=-5) | o D+3 }<woman> { JOIN INSIDE(=+4) | i }<include, involve> E { MANY(=0) | a } { TIME SEE MANY(=+5) | a }<daily> { DO WANT RULE | o N+3 }<duty> [ { SAME(=+3) MANY(=+3) | i }<common> FOR { MANY(=+5) | a } { SOMEONE PART(=+5) | a }<social> { RULE ABOVE(=+3) | o agent }<director> ]
+        3.0 The woman's job includes some daily duties common to all social directors.
+        2.5 The job of women includes some daily duties that are common to all social directors.
+        2.0 The job of women includes some daily duties, which are common to all social directors.
+        3.0 The job of a woman involves some daily duties, which are common for all social directors.
+        3.0 The woman's job includes some daily duties, common to all social directors.
+        3.0 The job of the woman involves some daily duties, common for all social directors.
+        3.0 A woman's job involves some daily duties, which are common for a social director.
+        3.0 The woman's job includes some daily duties common to all social directors.
+        3.0 The woman's job involves some daily duties that are common to all social directors.
+        3.0 A woman's job includes some daily duties common to all social directors.
+21. +2.40 A mathematical formula is nothing more than a pattern for solving a specific problem.
+   base 0.35: { TEXT RULE | o D-3 } PI { KNOW MEASURE(=-5) | o } { SAME | i } E { SAME DO RULE | o D-3 } FOR [ { BEGIN(=+5) THINK | i } E { THINK CAN(=-3) | o D-3 } { THINK(=+5) | a } ] ; { SAME | o D+3 } { VALUE(=+5) | i M-5 C+3 }
+        1.0 A written rule about limited knowledge is the same as a standard procedure for reaching difficult conclusions; that sameness is no more valuable.
+        0.5 A legal text on quantities is identical to a law, for concluding a difficult, decisive opinion; the same does not become more valuable.
+        0.5 A legal text in arithmetic is equivalent to the same regulation, for ending a difficult, decisive thought; the same is not more valuable.
+        0.5 A basic-knowledge document remains identical to a procedure for concluding a difficult decision, and the same thing is no longer important.
+        0.0 An official document, in an amount of knowledge, equalled the similar official act, for those who ended their thinking about a doubtful decisive thing; the same is not more valuable.
+        0.0 A legal document about information equals a rule for a decisive judgment; the same is not valued more.
+        0.0 A legal text on a foolish measure is identical to a similar rule for ending a difficult, firm decision; the same is no more important.
+        0.5 A legal text on arithmetic is the same as the rule for those who conclude a difficult, decisive thought; and the same is not worth more.
+        0.5 A legal statute in arithmetic is the same rule, for concluding a difficult, decisive thought; the same is no more valuable.
+        0.0 A legal text on the knowledge of measure matches a rule of the same kind for starting a difficult decision; the same thing is valued no more.
+   d300 1.00: { TEXT DO ART | o D-3 } PI { KNOW MEASURE(=-5) ART(=-5) | o } { MANY(=+3) | e C+3 M-5 } { SAME(=+5) | i } E { BODY SEE DO | o tool D-3 } FOR { SEE GIVE(=0) | o }<find> E { SAY SIDE(=-5) | o D+3 }<answer> FOR { SAME(=-4) | a }<special> { HAPPEN CAN(=-3) | o D-3 }<problem>
+        1.0 A technical text on measurement science is largely the same as a tool for finding the answer to a special problem.
+        1.0 A piece of writing about mathematics is no longer the same as a tool to find the answer to a special problem.
+        1.0 A text on science is not more precise than a tool for finding the answer to a special problem.
+        1.0 A mathematical program is not more often identical to a tool for finding the answer to a special problem.
+        1.0 Scientific writing is no longer the same as an instrument for finding answers to a special problem.
+        1.0 A technical document on exact science is rarely the same; a tool for finding an answer to a special problem is needed.
+        1.0 The art of writing and of mathematics is no longer the same; a tool is used to find the answer to a special problem.
+        1.0 A technical text on scientific measurement shows that many more are identical; an instrument for finding an answer is used for a special, hard problem.
+        1.5 Writing and mathematics are not much more than the same: an instrument for finding answers to special problems.
+        0.5 Not many more technical texts are the same; a body-scanning instrument is used to find the answer to a special problem.
+   d1000 2.75: { TEXT RULE | o D-3 } FROM { TEXT MEASURE(=-5) | o N+3 }<number> { BIG(=-4) MANY(=-1) | e }<merely> { SEE SAME(=+5) MANY(=+3) | i D-3 }<pattern> FOR [ { SEE GIVE(=0) | i }<find> E { SAY SIDE(=-5) | o }<answer> FOR { SAME(=-4) THINK(=+5) | a }<specific> { HAPPEN CAN(=-3) | o D-3 }<problem> ]
+        2.5 A regulation made of numbers is merely a pattern for finding an answer to a specific problem.
+        3.0 A rule made of numbers is merely a pattern for finding answers to a specific problem.
+        3.0 A rule made of numbers is merely a pattern for finding an answer to a specific problem.
+        3.0 A rule from numbers merely shows a pattern for finding an answer to a specific problem.
+        3.0 A rule built from numbers is merely a pattern for finding an answer to a specific, difficult problem.
+        2.5 A text rule derived from numbers is only a pattern for finding an answer to a particular problem.
+        2.0 A formal document drawn from numbers merely shows a pattern for finding answers to specific problems.
+        2.5 A formal document from numbers merely shows a pattern for finding an answer to a specific problem.
+        3.0 A written rule of mere numbers forms a pattern for finding the answer to a specific problem.
+        3.0 The formula, made from numbers, is merely a pattern for finding an answer to a specific problem.
+27. +1.90 You may want to include your own regular vacation period if you have one.
+   base 0.00: { SOMEONE(=+3) | o } { WANT | i M-3 } E [ { JOIN INSIDE(=+5) | i } E { TIME FIGHT(=-5) | o D+3 } { SOMEONE(=+3) | a } AND { SAME(=+5) TIME | a } FOR [ { SOMEONE(=+3) | o } { DO VALUE | i M-5 } ] ] LA [ { SAME | o D-3 } { SOMEONE(=+3) | a } { HAPPEN | i } ]
+        0.0 You may want to enter the game at the same time, though your concerns do not matter, if something similar happens to you.
+        0.0 You might want to enter the ancient war at the same time, so that you do not trade, if the same happens to you.
+        0.0 You may want to enter the game at the same time as yourself, so that you do not add value, if the same thing happens to you.
+        0.0 You might want to enter your lasting peace, made so you need not bargain, whenever a similar event happens to you.
+        0.0 You might want to join the ancient game played at the same time, for you not to create value, if something similar happens to you.
+        0.0 If the same happens to you, you may not want to join the match at the same time, and you should not do business for yourself.
+        0.0 You may not want to join the game in your own time, for you do not matter, if something similar happens to you.
+        0.0 You may want to enter the truce, and you alike at once, since you do not trade, if the same thing happens to you.
+        0.0 You may want to enter the ancient game, your own and eternal, for those who do not matter, if the same happens to you.
+        0.0 You may want to embrace your peace and your eternity, though you do not value them when the same thing happens to you.
+   d300 1.20: LA [ { SOMEONE(=+3) | o } { JOIN BODY DO | i }<hold> E { TIME PART(=-2) | o D-3 }<period (of time)> [ { SOMEONE(=+3) | o } { DO VALUE | i M-5 }<work> ] ] { SOMEONE(=+3) | o } { WANT(=+3) | i M-3 }<want> E [ { JOIN INSIDE(=+4) | i }<include, involve> E { SOMEONE(=+3) | a } { RULE(=-5) SOMEONE | a }<own (one's own)> { HAPPEN SAME(=+5) | a }<again> { TIME PART(=-2) | o D+3 }<period (of time)> [ { SOMEONE(=+3) | o } { DO VALUE | i M-5 }<work> ] ]
+        1.0 If you take a break from work, you may not want to take your own break again.
+        1.0 If you take a break from work, you may want to include another break of your own.
+        1.0 If you spend a period of work, you may want to include your own period of work again.
+        1.0 If we spend a period of time not working, we may want to include our own period of not working again.
+        1.0 When someone is in a period of not working, they may want to return to their own period of not working.
+        1.5 If you have a period of time when you do not work, you will likely want to include, again, your own period of time when you do not work.
+        1.0 While someone holds a job for a period of time and works, someone wants to include their own work period again.
+        1.5 When people take time off from work, they may want to include their own time off again, a period of not working.
+        1.0 When you hold a work period, you may want to include your own work period again.
+        2.0 If you hold a period of time when you do not work, you may want to include your own period, again, when you do not work.
+   d1000 1.90: LA [ { SOMEONE(=+3) | o } { JOIN BODY DO | i }<hold> E { TIME PART(=-2) | o D-3 }<period (of time)> [ { SOMEONE(=+3) | o } { DO VALUE | i M-5 }<work> ] ] { SOMEONE(=+3) | o } { WANT(=+3) | i M-3 }<want> E [ { JOIN INSIDE(=+4) | i }<include, involve> E { RULE(=-5) SOMEONE | a }<own (one's own)> { SAME(=+3) | a }<normal, usual> { TIME PART(=-2) | o D+3 }<period (of time)> ]
+        2.5 When you keep a period of time free of work, you may want to include your own usual period of time.
+        2.0 While you hold a period of time when you don't work, you might want to include your usual period of time.
+        2.5 If you hold a period when you do not work, you may want to include your own usual period.
+        1.0 If you work for a period of time, you may want to include your own normal period.
+        2.0 If you hold a period in which you do not work, you might want to include your own usual period of time.
+        2.5 When you hold a break during which you do not work, you may want to include your own usual break period.
+        1.0 If you hold a period of time while you work, you want to include your own usual period.
+        2.5 If you take a break from work, you might want to include your own usual period of time.
+        2.0 If you take a period when you are not working, you may want to include your own usual period.
+        1.0 When you hold a period of time, you do not work; you may want to include your own usual period of time.
+23. +1.85 These include encouragement of, and assistance to, the engineer in preparation and publication of technical papers.
+   base 0.75: { DO | o N+3 D+3 } { JOIN INSIDE(=+5) | i } E { GIVE WANT FEEL(=+3) | o } AND { CAN(=+5) GIVE DO | o } FOR { ART(=-5) THINK DO | o agent D+3 } [ { SAME | o D+3 } { SIDE(=+5) DO | i } AND { TEXT GIVE MANY | i } E { TEXT ART(=-5) | o N+3 } ]
+        1.0 Deeds enter generosity and help for engineers, who lead the work and produce many technical documents.
+        1.0 The deeds include the generosity and the ability to give, for the engineer, who advances and publishes many technical documents.
+        1.0 The actions join the joy of giving and the ease of generosity for engineers, while the same act forward and many documents deliver technical writings.
+        1.0 Actions that enter pleased generosity and easy giving are made for the engineer, while the same thing is ready to act and to publish many technical texts.
+        0.5 The actions entered a joyful gift and an easy act of giving for the technician; the same one stepped forward, and many wrote technical texts.
+        0.5 The actions join a warm and easy gift for the engineer, while the same people step forward and many issue technical texts.
+        1.0 The combined actions, loving and heartfelt gifts with easy giving, are for the engineer; the same advances, and many technical texts are given.
+        0.5 Entering into affection and generosity is for the scientists, and the same ones step forward and publish many scientific texts.
+        1.0 The actions enter joyful love and generosity for the engineer, who advances the same and publishes many technical texts.
+        0.0 Engineers embrace the deeds with longing and generosity, and the same ones step forward while many publish technical texts.
+   d300 1.30: LA [ { ART(=-5) DO | o agent D+3 } { DO SIDE(=+5) | i } AND { GIVE(=+5) TEXT SOMEONE(=-5) | i } E { ART(=-5) | a } { TEXT | o result N+3 } ] { THING | o N+3 D+3 }<thing> { JOIN INSIDE(=+4) | i }<include, involve> E { DO FRIEND(=+4) ABOVE(=+3) | o }<support> AND { DO CAN(=+4) FRIEND(=+4) | o }<help> FOR { ART(=-5) DO | o agent D+3 }
+        1.5 When engineers develop and publish technical documents, the duties include supporting and helping the engineers.
+        1.0 When scientists advance and publish technical documents, these matters involve support and help for scientists.
+        1.5 If technicians act and share technical documents, the matters include support and help for them.
+        1.0 If the engineer acts forward and distributes technical documents to others, the things include supporting and helping the engineer.
+        2.0 When engineers develop and provide technical documents to others, the things include support and help for the engineers.
+        1.5 If the engineer returns and publishes technical documents, the things include support and help for the engineer.
+        1.0 When technicians act and provide technical documents, the things include support and help for technicians.
+        1.5 When technicians lead and give technical documents to others, the things include support and help for the technicians.
+        1.0 When the technicians proceed and give precise written results, the things include support and help for the technicians.
+        1.0 When the engineers advance and deliver technical documents to them, the things they include involve support and help for the engineers.
+   d1000 2.60: { NEAR(=+5) | a } { PART(=-2) THING | o N+3 D+3 }<item> { JOIN INSIDE(=+4) | i }<include, involve> E { GIVE(=+4) WANT(=+3) DO | o }<encourage> AND { DO CAN(=+4) FRIEND(=+4) | o }<help> FOR { ART(=-5) DO | o agent D+3 }<engineer> FOR [ { DO SIDE(=+5) | i }<prepare> AND { TEXT GIVE(=+4) MANY(=+5) | i }<publish> E { ART(=-5) | a }<technical> { LONG(=-5) TEXT | o N+3 }<paper> ]
+        2.0 Nearby items include encouragement and help for engineers preparing and publishing technical papers.
+        3.0 The present items include encouragement and help for engineers in preparing and publishing a technical paper.
+        2.5 The close items include encouragement and help for engineers to prepare and publish technical papers.
+        2.5 This item includes encouraging and helping an engineer to prepare and publish a technical paper.
+        3.0 The current items include encouragement and help for engineers, for preparing and publishing technical papers.
+        3.0 These items include encouragement and help for the engineers to prepare and publish technical papers.
+        3.0 This item includes encouraging and helping an engineer prepare and publish a technical paper.
+        2.5 The nearby items include encouraging and helping the engineer to prepare and publish technical papers.
+        2.5 The close items include encouragement and help for the engineer, for preparing and publishing technical papers.
+        2.0 Nearby items include encouragement and help for engineers, for preparing and publishing technical papers.
+30. +1.85 Pictures of her in more glamorous days were on the walls.
+   base 0.55: { ART SEE | o result N+3 } LIKE { SOMEONE SEX(=-5) | o D+3 } [ { SOMEONE SEX(=-5) | o D+3 } { SEE GOOD WANT | i T-2 C+3 } PI { TIME PART | o N+3 } ] { INSIDE(=0) PLACE | i T-2 } PI { PLACE JOIN(=-5) TOUCH(=+4) | o N+3 D+3 }
+        0.5 Pictures like the woman, who was more admired in those times, were held in prisons.
+        1.0 Pictures like the woman, whom she admired more at certain times, were located among the barriers.
+        1.0 Images resembling the woman, who was more attractive among the eras, stood among the barriers.
+        1.0 Diagrams resembling a woman's, which she had viewed more keenly over time, were placed among the hard divisions.
+        0.5 Artworks resemble the woman who once sought more good views in periods, and were placed at the edge in the hard places of separation.
+        0.0 Artworks, like the woman who wished for more moments, stood at the barriers.
+        0.5 Artworks, like the woman who more often saw good desire among the times, were located in the hard, separated places.
+        0.0 The visual results resemble a woman who had clearly seen what she wanted among the periods; she stood at the border in the places of separation.
+        0.5 Visual art, like the woman who had more appreciated good periods, was situated in distinct, harsh places.
+        0.5 Artworks, like the woman who had seen more good desire in parts of time, were placed in sharp divisions.
+   d300 2.25: { ART SEE | o result N+3 D+3 }<picture> [ LA [ { SOMEONE SEX(=-5) | o D+3 }<woman> { GOOD SEE FEEL(=+4) | i T-2 C+3 } ] { GIVE(=+5) SEE | i T-2 }<show> E { SOMEONE SEX(=-5) | o D+3 }<woman> ] { PLACE INSIDE(=0) | i T-2 } E { PLACE INSIDE(=0) TOUCH(=+4) | o N+3 D+3 } PI { PLACE INSIDE(=+5) PART(=-2) | o }<room (in a house)>
+        3.0 The pictures, when the woman looked more attractive, showed her, and they were on the walls of a room.
+        2.0 The picture, when the woman appeared more beautiful, showed her; it hung on the walls of a room.
+        3.0 The pictures, showing the woman as more attractive, hung on the walls of the room.
+        2.0 If the woman looked more beautiful, the pictures showed her; they hung on the walls of a room in a house.
+        3.0 Paintings showed the woman when she looked more beautiful; they hung on the walls of the room.
+        1.5 The pictures, when the woman looked especially pleasant, showed the woman. She was at the edge of the hard-surfaced room in the house.
+        1.5 A picture showed a woman when she looked more pleased; it was in the walls of a room in a house.
+        2.0 The pictures showed the woman looking more beautiful; the place was on the edge, touching the pictures in the room.
+        2.5 The picture showing a woman, when she looked more beautiful, hung in the room.
+        2.0 A picture that, when the woman looked more excited, showed the woman, was placed on the walls of the room.
+   d1000 2.40: { ART SEE | o result N+3 D+3 }<picture> [ { GIVE(=+5) SEE | i T-2 }<show> E { SOMEONE SEX(=-5) | o D+3 }<woman> LA [ { SOMEONE SEX(=-5) | o D+3 }<woman> { GOOD(=+4) SEE | i C+3 T-2 }<beautiful> ] ] { JOIN ABOVE(=+4) LONG(=-4) | i T-2 }<hang> E { PLACE JOIN(=-4) TOUCH(=+5) | o N+3 D+3 }<wall>
+        3.0 The pictures, which showed the woman when she was more beautiful, hung on the walls.
+        2.0 A picture showing a woman, if she was beautiful, was hung on the wall.
+        3.0 Pictures showing the woman, who was more beautiful, hung on the walls.
+        1.5 A picture showing a woman, who is beautiful, hangs on the wall.
+        2.5 The pictures that showed the woman, who was beautiful, were hung on the walls.
+        3.0 Pictures showing the woman, when she was more beautiful, hung on the walls.
+        2.0 A picture showing a woman, who is beautiful, hangs on the wall.
+        2.5 Pictures showing the woman, who was more beautiful, hung on the walls.
+        3.0 Pictures showing the woman when she was more beautiful hung on the walls.
+        1.5 A picture showing a woman, as a woman became more beautiful, hung on the wall.
+45. +1.80 It had been a big battle, and the Confederate forces had won.
+   base 1.20: { HAPPEN | o D+3 } { FIGHT(=+5) HAPPEN BIG(=+4) | i T-2 R-3 } ; { FIGHT(=+5) SOMEONE | o N+3 D+3 } PI "Confederacy" { FIGHT ABOVE(=+5) | i T-2 R-3 }
+        1.0 The great war had happened earlier, and the soldiers of the Confederacy had gone to war.
+        1.0 The great war occurred earlier; the Confederacy's soldiers had fought before.
+        1.0 The great war had happened; the soldiers of the Confederacy had risen up before.
+        1.0 The great war had happened; the soldiers of the Confederacy had attacked earlier.
+        1.0 The event happened: the great war had occurred earlier, and the soldiers of the Confederacy had fought earlier.
+        2.0 The event had been a huge war; the soldiers of the Confederacy had fought in it.
+        1.5 The great Civil War happened; the soldiers of the Confederacy fought.
+        1.0 The event was a major war, and the soldiers of the Confederacy had fought earlier.
+        1.0 The event had been a great war; the soldiers of the Confederacy had escalated before.
+        1.5 The event took place: a major war had happened earlier, and Confederate soldiers had fought fiercely before.
+   d300 1.80: { HAPPEN | o D+3 }<happen, occur> { FIGHT(=+5) HAPPEN BIG(=+3) | i T-2 R-3 } ; { SOMEONE PART(=+5) FIGHT(=+5) | o N+3 D+3 } PI "Confederacy" { GIVE(=0) | i T-2 R-3 }<get, receive, obtain> E { BEGIN(=+5) FIGHT GOOD(=+5) | o D+3 }
+        2.5 The war broke out earlier; the Confederate troops had received victory.
+        2.0 The event occurred; earlier a large war had happened, and the soldiers of the Confederacy had obtained the victory.
+        2.0 The event occurred, a great war had happened earlier, and the Confederate troops had received the end of a good battle.
+        1.5 The big war happened earlier; some Confederate soldiers received a good end to the war.
+        2.0 The event happened; the Confederate armies had obtained a good end to the war.
+        2.0 The event had occurred during a great war; members of the Confederacy had received a good ending to the war.
+        1.5 The war had happened earlier; many of the Confederacy's forces got the end of a good war.
+        1.0 The event occurred; a great war had happened earlier; the armies of the Confederacy had received the good start of the war.
+        1.5 Earlier a major war occurred; many in the Confederacy obtained the end of a good war.
+        2.0 The war happened earlier; the soldiers of the Confederacy received the good end of the war.
+   d1000 3.00: { HAPPEN | o D+3 }<event> { BIG(=+3) | a }<big> { FIGHT(=+5) HAPPEN | i T-2 R-3 D-3 }<battle> ; { PART(=+5) FIGHT(=+5) | o N+3 D+3 }<army> PI "Confederacy" { FIGHT GOOD(=+4) | i T-2 R-3 }<win>
+        3.0 A big event, the battle, had occurred; the armies of the Confederacy had won.
+        3.0 The big event was a battle; the army of the Confederacy had won earlier.
+        3.0 The big event was a battle; earlier, the Confederacy's armies had won.
+        3.0 The big battle took place; the army of the Confederacy won.
+        3.0 The major event was a battle; the armies of the Confederacy had won.
+        3.0 The big event, a battle, had taken place earlier; the army of the Confederacy had won.
+        3.0 A big battle took place; the army of the Confederacy won.
+        3.0 The big event was a battle that had happened earlier; the Confederacy's armies had won.
+        3.0 The big event was a battle, fought earlier; the armies of the "Confederacy" had won.
+        3.0 It was a big event: a battle happened, and the army of the Confederacy had won.
+1. +1.65 Only the families and a dozen close friends will be present.
+   base 1.25: { PART(=+5) SOMEONE | o N+3 D+3 } FROM { SAME(=+4) BODY | o } AND { FRIEND(=+5) WANT(=+4) | o N+3 } "12" { NEAR(=+5) MOVE(=-5) | i T+2 } ; { SOMEONE(=-5) | o N+3 } { NEAR(=+5) MOVE(=-5) | i T+2 M-5 }
+        2.0 The whole people from one stock, and twelve loving friends, will stay here; others will not stay.
+        1.0 The entire population from the same family and the loved ones: twelve will stay here; others will not stay here.
+        1.5 The group of people from the ordinary body and twelve loving friends will remain nearby; others will not.
+        1.5 The crowd of people from the same body and twelve loving friends will remain here; others will not remain.
+        1.5 The people of the same body and the friends, 12 in number, will stay here; others will not.
+        2.0 The many people from the same body, and beloved friends, twelve in all, will stay here; others will not stay here.
+        1.0 Most people, one body and loving friends of the "12", will settle here; others will not settle here.
+        0.5 All people of like bodies and friendly affections, "12" of them, will stay nearby; they will not stay close.
+        0.0 All people of the same body, and loved ones, will stay near twelve; they will not remain nearby.
+        1.5 The whole people, made of the same bodies and loving friends, will number twelve and gather close; others will not come near.
+   d300 2.25: { PART(=+5) SOMEONE BODY | o N+3 D+3 }<family> AND "12" { SOMEONE FRIEND(=+5) | o N+3 I+4 }<friend> { NEAR(=+5) | i T+2 } ; { SOMEONE SAME(=-5) MANY(=-5) | o } { NEAR(=+5) | i T+2 }
+        2.5 The families and twelve very close friends will be nearby; no one different will be nearby.
+        2.0 Families and twelve close friends will be nearby; no one will be nearby.
+        3.0 The family and twelve close friends will be nearby, and no one else will be near.
+        2.5 Families and twelve very close friends will come; nobody else will come near.
+        2.5 The family and 12 friends will be here; no one else will be here.
+        3.0 The families and 12 friends will come; no one else will come.
+        1.0 Family and 12 close friends will come near; no one will be near.
+        2.5 The families and 12 close friends will be here; no other people will be here.
+        2.5 The family and twelve close friends will be nearby; no one else will come close.
+        1.0 The family and twelve very close friends will be near; the others, none alike, will be near too.
+   d1000 2.90: { BIG(=-4) MANY(=-1) | e }<merely> { PART(=+5) SOMEONE BODY | o N+3 D+3 }<family> AND "12" { SOMEONE FRIEND(=+5) | o N+3 I+4 }<friend> { NEAR(=+5) HAPPEN | i T+2 }<attend (event)>
+        3.0 Merely the families and 12 close friends will attend.
+        3.0 Only the family and twelve friends will attend the event.
+        3.0 Only the family and 12 very close friends will attend.
+        2.0 Only the family and 12 friends attended.
+        3.0 Only the families and twelve close friends will attend the event.
+        3.0 Only the family and 12 very close friends will attend.
+        3.0 Only family and 12 friends will attend the event.
+        3.0 Only the family and twelve close friends will attend.
+        3.0 Only the families and 12 very close friends will attend.
+        3.0 Only family and 12 close friends will attend.
+6. +1.60 An agreement among the Princes on a coalition government would ease their task, diplomats conceded.
+   base 0.20: { SAY GIVE(=0) RULE | o agent N+3 } FOR { LAND NEAR(=-5) | o N+3 } { SAY SAME(=+5) WANT(=-4) | i T-2 } E [ LA [ { RULE SEX(=+5) BODY | o agent N+3 D+3 } { SAY SAME(=+5) | i } E { RULE LAND JOIN(=+5) | o agent D-3 } ] { DO | o D+3 } PI { SOMEONE(=-4) | o N+3 } { CAN(=+4) | i T+2 C+3 } ]
+        0.0 Official spokesmen denied distant nations; if male soldiers declare a citizen, others will be even more able to act.
+        1.0 Officials for distant countries had reluctantly spoken; if male military officers agreed with a union agent, the deed among others would become more possible.
+        0.5 Negotiators for distant countries refused to agree; if the male officials agreed to a national alliance, others' actions will be more capable.
+        0.0 Spokespersons for distant lands were reluctant to repeat the same words; when male officials repeated them to a federal official, people's actions would become more capable.
+        0.0 Officials for distant countries repeatedly refused, saying that if the male officials repeated a union of land agents, the act among others would be more possible.
+        0.0 Officials speak for foreign countries and have repeatedly refused, and if the male leaders say the same to a member state, the actions of others will be even more possible.
+        0.0 The official speakers for the distant lands had spoken identically but refused. If the male officials said the same to a national unifier, others would be able to do more.
+        0.0 The official spokespeople for distant countries declared the same refusal; if the male authorities told a national agent the same, others would be far more able to act.
+        0.0 When male leaders say what a unifying ruler says, the officials speaking for distant lands will be far more able.
+        0.5 The officials of foreign lands repeated the same claim: when male authorities said the same thing to a unifying agent, others could act far more easily.
+   d300 0.70: { THINK SAME(=+5) | o D-3 } PI { SOMEONE SEX(=+5) | o N+3 D+3 }<man> PI { PART(=+5) SOMEONE BODY | o }<family> PI { SOMEONE RULE(=+4) ABOVE(=+5) | o D+3 } FOR { PART(=+5) RULE(=+4) LAND | o D-3 }<government> FROM { PART(=+5) RULE(=+4) FIGHT(=0) | o N+3 }<party (political)> { CAN(=+4) | i T+2 M-3 K+3 C+3 } E { DO VALUE PART(=-2) | o D+3 }<job> PI { SOMEONE(=-5) | o N+3 } ; { SAY LAND RULE(=+4) | o agent N+3 } { SAY KNOW(=+5) | i T-2 }<tell> { WANT(=-2) | e }
+        1.0 A shared view among the men of the family, the leader of the government from the political party, will likely be forced to take on others' jobs; government spokesmen reluctantly told us.
+        0.5 A decision of the men, of the family of the higher authorities of a government from a political party, may be a job for others; officials hopefully told them so.
+        0.0 A man's family and the highest government and party authorities might be more able to take over others' jobs, and official spokesmen told us only a little.
+        1.0 A man's decision, in a family within a government of a political party, may make the job of others easier, the spokesmen reluctantly told.
+        1.0 A decision among the men in the family of the highest government authority in the political party may make it more able to force others out of jobs; government spokesmen reluctantly said so.
+        1.0 An idea shared by men in a family and high officials of a government from a political party may force more people to take on others' jobs; spokespersons will reluctantly say so.
+        0.0 The idea of men, families, and a ruling party's government may force more jobs on people; the government spokesman reluctantly tells so.
+        1.0 The same idea among the men of the highest family in the government of the political party may make others more likely to do the job; government officials mildly said so.
+        0.5 A man of the same identity in a family of rulers, working for the party's government, will be able to force jobs upon someone; a ruler of the nation would reluctantly tell.
+        1.0 Like-minded men of the family in government, from the political party, may enable more jobs for others; the politicians told them so, to a degree.
+   d1000 1.80: { SAY GIVE(=0) | o agent N+3 } FOR { LAND RULE(=+4) | o N+3 }<state (country), country> { SAY CARE(=-4) | i T-2 }<admit (confess)> [ LA [ { SOMEONE BODY SEX(=+5) | o result N+3 D+3 }<son> PI { PART(=+5) SOMEONE BODY | o N+3 }<family> FOR { RULE(=+4) ABOVE(=+5) | o } { THINK SAME(=+5) | i }<agree> [ { DO THING BEGIN(=-5) | i }<create> E { PART(=+5) RULE(=+4) LAND | o D-3 }<government> FROM { PART(=+5) RULE(=+4) FIGHT(=0) | o N+3 }<party (political)> ] ] { DO VALUE | o D+3 }<business> { RULE(=-5) SOMEONE | a }<own (one's own)> { CAN(=+5) | i T+2 C+3 }<easy> ]
+        2.0 Spokespeople for countries admitted that when the family's sons agreed to create a government from a political party, their own business would be easier.
+        1.0 Spokesmen for countries admitted that if a family's son agreed with the higher authority to form a government out of a political party, running one's own business would be easier.
+        2.5 The representatives for the state admitted: if the sons of the family agree to create a government from the parties, their own business will become much easier.
+        1.5 Spokespeople for the state admitted that if a family's son agrees to form a government from a party, running one's own business will be much easier.
+        2.0 Spokespeople for the country admitted that if the sons of the family agree with the leadership to form a government from the political party, their own business will be easier.
+        2.5 A spokesman for the states admitted that, if the family's sons agreed to form a government from the party, their own business would be even easier.
+        1.0 A spokesman for the country admits that, if a family's son agrees to create a government from the party, his own business will be easy.
+        2.0 Spokesmen for states admitted that when a son of a family, among leaders, agreed to create a government from a political party, their own business would be easier.
+        1.5 Spokespersons for the government admitted that if the sons of families agreeing on leadership create a government from political parties, running their own business would become easier.
+        2.0 Negotiators for the states admitted that if a family's son agreed with authority to create a government from a party, the business of their own would be easier.
+41. +1.60 In addition, the inner surface of the carbon shield was covered with aluminum foil to reduce radiation.
+   base 1.05: { SAY JOIN(=+5) | e } { INSIDE(=0) | o D+3 } { INSIDE(=+4) | a } PI { FIGHT CARE(=+5) GRAIN(=+5) | o tool D+3 } FROM "carbon" { JOIN ABOVE(=+4) INSIDE(=0) | i T-2 V-4 } [ { JOIN | e } { LONG(=-5) GRAIN(=+5) BIG(=-5) | o } FROM "aluminium" ] [ { WANT | e } { CHANGE BIG(=-3) | i } E { MOVE HEAT CONSUME(=-5) | o } ]
+        2.0 Together, the inner surface of carbon armour was bonded, and thin aluminium strips were joined to it to reduce heat emission.
+        1.0 Additionally, the inner edge: a careful solid tool made of carbon was attached, together with a tiny solid fiber made of aluminium, eagerly changing somewhat the heat-emission.
+        1.0 Additionally, the interior surface of the armour, made of carbon, was joined with an aluminium wire, wanting slightly to change the combustion.
+        1.0 Additionally, the inner surface of the carbon armor plate, attached above, is joined to a fine aluminium wire that wants to shrink in order to reduce heat output.
+        1.0 Speaking together, the inner edge of the carbon armor was attached above, with a thin aluminium piece, while wishing to slightly change the heat-emitting movement.
+        1.0 Clearly, the inner surface of the carbon armor was attached, and a tiny solid thread of aluminium was joined to it; it wanted to reduce heat emission.
+        1.0 Inner carbon armor was joined, and [joining a tiny solid aluminium fiber] someone wanted to slightly reduce the heat emission.
+        0.5 Properly joined, the inner edge of a carbon steel tool, with a thin aluminium piece, is desired to change slightly in heat output.
+        1.0 Loudly joined, the inner surface of the carbon armor was bonded, with a thin aluminum foil; one wants to change its heat output slightly.
+        1.0 Expressly, the surface of the armor, made of carbon, was firmly bonded to a thin aluminium piece, and one wants a slight change in heat release.
+   d300 1.35: { JOIN(=+5) SAY | e } { GRAIN(=+5) BIG(=-4) | o } FROM "aluminum" { JOIN ABOVE(=+5) INSIDE(=0) | i T-2 }<cover> E { PART(=-2) INSIDE(=0) | o D+3 }<side (of object)> { INSIDE(=+4) | a } PI { FIGHT JOIN(=-5) | o tool D+3 } FROM "carbon" { BEGIN(=+5) WANT | e }<purpose> [ { CHANGE MANY(=-3) | i } E { SEE GIVE(=+5) | o N+3 }<light (brightness)> { SEE CAN(=-5) | a } ]
+        1.0 A small aluminum piece firmly covers the inner side of a carbon blade, deliberately, and it changes some and gives out light that is invisible.
+        2.0 A small solid piece of aluminum loudly covered the inner side of a carbon shield, for the purpose of reducing the light.
+        2.5 Additionally, a thin aluminum sheet covered the inner side of a carbon shield for the purpose of reducing glare.
+        1.5 Loudly, a small piece of aluminum foil covered the inner side of a carbon cutter, for the purpose of reducing visible light.
+        1.5 A small aluminum piece loudly covered the inner side of a carbon tool, for the purpose of reducing light that cannot be seen.
+        1.0 A small piece of aluminum covers the inner side of a carbon tool, for the purpose of ... when many things change, the light is barely visible.
+        1.0 A small aluminum sheet covered the inner side of a carbon fastener, for a purpose: to change many invisible lights.
+        1.0 A small solid piece of aluminum was loudly fastened, covering the inner side with a carbon tool, for the purpose of changing little light that cannot be seen.
+        1.0 Loudly, a small solid piece of aluminum covered the inner side of the object, with a separating tool of carbon; the aim was to change a few visible lights.
+        1.0 Loudly, a small solid piece made of aluminum covers the inner side of a carbon cutting tool; its purpose is to change a few lights that are hard to see.
+   d1000 2.65: { MANY JOIN(=+5) | e }<additional> { BIG(=-3) BODY | a }<thin> { PART INSIDE(=0) | o }<surface> FROM "aluminum" { JOIN ABOVE(=+5) INSIDE(=0) | i T-2 }<cover> E { INSIDE(=+5) | a }<inside> { PART INSIDE(=0) | o D+3 }<surface> PI { FIGHT CARE(=+5) | o tool D+3 } FROM "carbon" { BEGIN(=+5) WANT | e }<purpose> [ { CHANGE MANY(=-2) | i }<reduce> E { CONSUME(=-5) HEAT GOOD(=-3) | o }<radiation> ]
+        3.0 Additionally, a thin aluminum layer covered the inside surface, made of carbon, in order to reduce radiation.
+        3.0 Additionally, a thin aluminum surface covers the inner surface of a carbon shield, with the purpose of reducing radiation.
+        3.0 Additionally, a thin surface of aluminum covers the inside surface of the carbon armor, for the purpose of reducing radiation.
+        2.5 An additional thin surface of aluminum covers the inside surface of a carbon tool; the purpose is to reduce radiation.
+        3.0 Additionally, a thin surface made of aluminum covers the inner surface of carbon armor, ultimately to reduce radiation.
+        2.5 Additionally, a thin aluminum surface covered the inside surface with a protective carbon layer, for the purpose of reducing radiation.
+        1.5 An additional thin aluminum surface covers the inside; a carbon shield on the surface serves to reduce radiation.
+        3.0 An additional thin aluminum surface covered the inside surface of the carbon shield, for the purpose of reducing radiation.
+        2.5 In addition, a thin aluminum surface covered with an inner protective layer made of carbon was intentionally used to reduce radiation.
+        2.5 Additionally, a thin aluminum surface covered the inside surface of a carbon tool, for the purpose of reducing radiation.
+29. +1.55 But such cases were, in the past, unusual.
+   base 0.65: { SAY SAME(=-5) | e } { HAPPEN | o N+3 D+3 } LIKE { SAME | o D+3 } { SAME(=-4) | i T-2 } { TIME(=-3) | e }
+        0.5 Conversely, the events were like the same thing, which had differed earlier.
+        0.0 Differently, the events resembled the same thing, which had been different earlier.
+        0.5 Conversely, the events, like the same thing, had been special long ago.
+        1.5 Conversely, the events, much like the same thing, were unusual earlier.
+        1.0 Differently, the events resembled the same thing; they differed long ago.
+        0.5 Differently, the events resembled the same thing and were special earlier.
+        0.5 Differently, the events were special earlier, like the same one.
+        1.0 Conversely, those events once differed from the same ones.
+        0.5 Those events, much like the same ones, were once special, told in a rather different whisper.
+        0.5 Long ago the events differed, much like the same things.
+   d300 1.40: { SAME(=-5) | e }<different> { TIME(=-3) | e }<ago> { NEAR(=+5) PART(=+5) SAME(=+4) | a } { HAPPEN PART(=-2) | o N+3 D+3 }<case (instance), instance> { SAME(=+3) | i T-2 M-5 }
+        0.5 Differently, some time ago, the very similar cases were not the same.
+        1.0 Long ago, very similar cases were different.
+        3.0 Such cases were uncommon long ago.
+        2.0 Long ago, nearly identical cases were unusual.
+        2.0 Unlike before, the very similar incidents were not ordinary.
+        1.5 Some time ago, nearly all the cases were not at all ordinary.
+        1.0 Some time ago, many similar cases were not the same.
+        1.0 Long ago, very similar cases were not the same.
+        1.0 A while ago, very similar events were not the same.
+        1.0 Long ago, different instances were very similar and not ordinary.
+   d1000 2.20: { SAME(=-5) | e }<different> { NEAR(=+5) SAME(=+4) | a } { HAPPEN PART(=-2) | o N+3 }<case (instance), instance> { TIME(=-3) | e }<ago> { SAME(=+3) | i T-2 M-5 }<normal, usual>
+        2.5 Differently, nearly identical instances long ago were not usual.
+        2.0 Differently, cases like this occurred long ago and were not normal.
+        1.5 Differently, very similar events happened a while ago, and were not usual.
+        1.5 A different but similar case long ago was not usual.
+        3.0 Differently, very similar cases in the past were not usual.
+        3.0 Differently, similar cases in the past were not usual.
+        2.5 Unlike the current instances, those of long ago were not usual.
+        2.0 Differently, similar cases happened long ago, but were not ordinary.
+        2.0 In a different way, very similar cases long ago were not normal.
+        2.0 Long ago, similar cases were different, and they were not normal.
+5. +1.55 Mr. Kennedy was convinced that insistence on the demand would make international agreements, or even negotiations, impossible.
+   base 1.25: { SEX(=+5) | a } "Kennedy" { THINK | i T-2 M+4 } E [ LA [ { SOMEONE | o } { SAY CHANGE(=-5) TOUCH(=+4) | i } E { WANT SAY TOUCH(=+3) | o result D+3 } ] { SAY SAME(=+5) RULE | o result N+3 } { LAND RULE MANY(=+3) | a } AND { SAY GIVE(=0) SAME(=+5) | o N+3 } { JOIN(=+5) | e } { CAN(=-5) | i T+2 } ]
+        1.0 Kennedy certainly thought that if someone insisted on a firm demand, the many governmental announcements and equal statements together would be impossible.
+        1.0 Kennedy certainly thought that if someone spoke harshly and demanded the official statements, national and identical messages would become impossible.
+        2.0 Kennedy certainly thought that if someone insisted on demands, identical national decrees and identical agreements together would be impossible.
+        2.0 Kennedy certainly thought that if someone insisted on a firm demand, official statements, many widespread state matters and identical talks would additionally become impossible.
+        1.0 Male Kennedy certainly thought: if someone speaks harshly, official statements, many of them national, and identical exchanges together would be impossible.
+        1.0 Kennedy certainly thought that if someone spoke harshly, the stern demand, along with many national and joint official statements, would be impossible.
+        1.0 Kennedy certainly thought that if someone harshly demanded identical national rules and many ordinary statements, uniting them would be impossible.
+        1.5 The male Kennedy certainly thought that if someone spoke of a firm demand, the same official statements, many of them national, and the same exchanges of speech would become impossible.
+        1.0 Kennedy, a man, certainly thought that if someone spoke harshly, many national identical official statements could not be joined.
+        1.0 Kennedy, the man, certainly thought that when someone made a harsh statement, the official national statements and identical exchanges would together become impossible.
+   d300 1.35: { SOMEONE SEX(=+5) | o }<man> "Kennedy" { THINK(=+5) | i T-2 }<sure> [ LA [ { SOMEONE | o }<person> { SAY TOUCH(=+4) CHANGE(=-5) | i } E { SAY WANT RULE | o D+3 } ] { TEXT THINK SAME(=+5) | o N+3 } PI { LAND SOMEONE RULE(=+4) | o N+3 }<nation> { CAN(=-5) | i R+3 } ; { SAME(=-4) JOIN(=+5) | e } { SAY GIVE(=0) | o N+3 }<talk> FOR { THINK SAME(=+5) | o } { CAN(=-5) | i R+3 } ]
+        2.0 The man Kennedy was sure that if a person firmly demanded it, the same national documents would be impossible later; and talks for the same agreement would also be impossible later.
+        1.5 Kennedy was sure: if someone harshly spoke a demand of authority, the same written decisions of the nation would be impossible later; together, talks for the same decision would be impossible later.
+        1.5 Kennedy was sure that if someone firmly voiced the demands, the nation's resolutions would be impossible later, and that talks for the same decision would be impossible later.
+        1.5 Kennedy was sure that if someone harshly demanded it, identical decisions could not be made among nations; likewise, talks for the same decision could not happen afterward.
+        2.0 The man Kennedy was sure: if someone sharply demanded an official statement, the agreement documents of the nation could not later be made; especially, talks for such an agreement would be impossible.
+        1.0 Kennedy was sure that if a person firmly stated a wanted rule, the same written ideas in the nation could not come afterward; likewise, a similar joint talk for the same idea could not come afterward.
+        1.0 Kennedy was certain: if anyone stops talking about rule, the same thinking across nations becomes impossible; especially, talks for the same goal cannot happen.
+        1.0 Kennedy was sure that when someone sharply makes an official demand, identical national documents cannot later be produced; in particular, talk for the same purpose will not be possible later.
+        1.0 Kennedy was sure that when someone spoke harshly about the law, the same documents in the nation would later be impossible; and especially, talks about the same decision would be impossible.
+        1.0 Kennedy was sure: if someone harshly voiced the policy wishes of the nation, identical ideas would later be impossible; together they gave talks for the same ideas, which could not later be made.
+   d1000 2.80: { SOMEONE SEX(=+5) | o }<man> "Kennedy" { THINK KNOW(=+5) | i T-2 I+4 }<believe> [ LA [ { SOMEONE | o }<person> { CHANGE(=-5) TOUCH(=+4) | i } E { SAY WANT TOUCH(=+4) | o D+3 }<demand> ] { LAND JOIN MANY(=+3) | a }<international> { THINK SAME(=+5) | o N+3 }<agreement> { CAN(=-5) | i T+2 } ; { SAY GIVE(=0) THINK | o N+3 }<discussion> FOR { THINK SAME(=+5) | o N+3 }<agreement> { SAME(=+5) | e } { CAN(=-5) | i T+2 } ]
+        3.0 Kennedy firmly believed that if a person insists on demands, international agreements will be impossible; discussions for agreements will be just as impossible.
+        3.0 Kennedy firmly believed that if someone insisted on that demand, international agreements would be impossible; discussion toward agreements would be utterly impossible.
+        2.5 Kennedy strongly believed that if people harshly demand, an international agreement will become impossible; a discussion for the agreement will likewise be impossible.
+        3.0 Kennedy believes that if someone insists on a demand, an international agreement will be impossible; a discussion for agreement will likewise be impossible.
+        3.0 Kennedy firmly believed that if someone insists on a demand, international agreements will be impossible; discussions for the same agreement will be equally impossible.
+        2.5 The man Kennedy believes that if a person stands firm and demands it, international agreements will be impossible; discussion of the same agreements will be just as impossible.
+        2.0 Kennedy believes that if a person demands an international agreement, it will be impossible, and a discussion for the same agreement will likewise be impossible.
+        3.0 Kennedy firmly believed that if someone pressed demands, international agreements would be impossible; and that discussions for agreement would be equally impossible.
+        3.0 Kennedy firmly believed that, if a person hardens a demand, international agreements would be impossible; discussions aimed at identical agreements would be equally impossible.
+        3.0 Kennedy believed strongly that if a person made a firm demand, an international agreement would be impossible; a discussion about the agreement would be equally impossible.
+7. +1.40 These programs emphasize the acceptance of biracial classrooms peacefully.
+   base 0.35: { DO RULE THINK | o result N+3 D+3 } { SEE NEAR(=+5) | a } { SAY VALUE(=+5) | i } E { GIVE(=0) WANT(=+3) | o D+3 } { FIGHT | a M-5 } PI { PLACE KNOW(=+5) INSIDE(=+5) | o N+3 } FOR { PART(=+5) BODY INSIDE(=0) | o N+3 } "2"
+        1.0 The visible policy decisions stress the nonviolent offer made in universities for the two communities.
+        0.5 The current legal decisions state the important desire, not violent, in schools of knowledge, for two inner organs.
+        1.0 The resulting decisions were plainly stressed as a peaceful request for the inner sanctuaries of the two border communities.
+        0.0 The institutional decisions were clearly stressed; the request, not hostile, was placed in research centers for two groups of members.
+        0.0 Official decisions nearby emphasized the wish, not a quarrel, within known places, for the two groups of bodies at the edge.
+        0.0 The results of legal thinking, plainly visible nearby, are stated clearly: the desire is not combative within universities, for two groups of members.
+        0.0 The decisions made under the rules are clearly visible; the requests are not contested, in centers of knowledge, for the organs "2".
+        0.0 Clear decisions announce an important request, uncontested in the universities, for two members of the community.
+        1.0 The conclusions of legal reasoning are close at hand; they express the important mutual wish, not warlike, in schools, for two groups of people.
+        0.0 The authorities' decisions are plainly announced as peaceful demands in schools, for the two organs of the body.
+   d300 0.75: { THINK DO TIME(=+3) | o N+3 D+3 }<plan> { SAY VALUE(=+5) | i } E { THINK SAME(=+5) GIVE(=0) | o D+3 } { FIGHT(=0) | e M-5 } PI { PLACE INSIDE(=+5) PART(=-2) | o N+3 }<room (in a house)> FOR { KNOW CONSUME(=+5) | o agent N+3 }<student> PI "2" { PART(=+5) SAME(=+4) | o N+3 }<kind (sort), sort> PI { BODY INSIDE(=0) | o }
+        1.0 The plans announced the decision, indisputably, on rooms for students in two common kinds of skin.
+        1.0 Plans are important: the decision, without any conflict, in rooms for students of two kinds of the body.
+        1.0 Plans for student rooms for two kinds of people are important, and the decision is not disputed.
+        0.5 The plans announce that the decision is not in dispute, with rooms for students in two kinds of groups.
+        1.0 Plans were announced for an agreement, without dispute, in rooms for students of two types of people.
+        0.0 The plan clearly states the identical decision for the room, for two kinds of students, inside the body.
+        0.5 Plans matter: the decision is not in dispute, and in the student rooms of a house there are two kinds of people inside.
+        1.5 The plans for the future are important: the agreement, peacefully, in the rooms for students, among two kinds of people.
+        0.0 The plan was announced: the decision is that no room for students will be made for the two kinds of people.
+        1.0 Plans are important; the same ideas are not disputed in the rooms for students of the 2 sorts inside a body.
+   d1000 1.75: { THINK DO TIME(=+3) | o N+3 D+3 }<plan> { SAY THINK(=+4) | i }<claim (assert)> [ [ { SOMEONE | o N+3 }<person> { GIVE(=0) WANT(=+3) | i }<accept> { FIGHT(=+5) SAME(=-5) | e }<peace> E { PLACE INSIDE(=+5) PART(=-2) | o N+3 }<room (in a house)> FOR { PART(=+5) KNOW(=+5) | o N+3 }<class (students)> [ { SEE HEAT(=-4) GRAIN(=0) | a }<white> AND { SEE ART MOOD(=-5) | a }<black> { KNOW CONSUME(=+5) | o agent N+3 }<student> { CONSUME(=+4) KNOW | i }<study> { JOIN(=+5) | e }<together> ] ] { VALUE(=+5) | i }<important> ]
+        1.5 People claim that future plans are important: people peacefully accept rooms for a class of white and black students who study together.
+        1.5 The plan claims that people accepting peace in a classroom for white and black students to study together is important.
+        2.0 The plans claim that people accept peace in rooms for classes of white and black students who study together, which is important.
+        1.5 The plan asserts that a person accepting peace is important: a room for a class of white and black students to study together.
+        2.0 The plan claims that people peacefully accept rooms for classes of white and black students who study together as important.
+        2.0 Plans assert it is important that people accept peace in classrooms where white and black students study together.
+        1.5 The plan claims that a person accepts peace in a room for a class where white and black students study together; this is important.
+        2.0 The plan says that people peacefully accepting classrooms where white and black students study together is important.
+        2.0 Future plans claim that accepting peace, with classrooms for white and black students studying together, is important.
+        1.5 The plan for the future claims that accepting peace, and a classroom where white and black students study together, is important.
+51. +1.40 Two men were on duty inside, playing pinochle, relaxed.
+   base 1.00: "2" { SOMEONE SEX(=+5) | o N+3 } { SEE CARE(=+5) RULE(=+4) | i T-2 } { INSIDE(=+5) | e } ; { SOMEONE(=-5) | o N+3 } { FIGHT(=-5) | i T-2 } E { FIGHT(=-5) | o } FROM { TEXT BIG(=-3) | o N+3 } { FEEL(=-5) | e }
+        1.0 The two men closely examined the interior, while others quietly played a game from notes.
+        1.0 Two men carefully supervised inside; others calmly played a board game made of short texts.
+        1.0 Two men were carefully watching from inside; others played a game made of notes, calmly.
+        1.0 Two men carefully inspected it from inside, while others calmly played a game drawn from brief texts.
+        1.0 Two men carefully watched the officials within; others played games made of small texts, calmly.
+        1.0 Two men watched closely from inside; they played a game with small texts calmly.
+        1.0 Two men carefully and inwardly observed the authority; others played games calmly from small texts.
+        1.0 Two men watched closely and firmly; others played a game from small texts, calmly.
+        1.0 Two men had carefully supervised it from within; they had played a game, made from small texts, calmly.
+        1.0 Two men carefully observed the authorities from within; others calmly played a game drawn from short texts.
+   d300 2.75: "2" { SOMEONE SEX(=+5) | o N+3 }<man> { DO VALUE | i T-2 }<work> { INSIDE(=+5) | e } ; { SOMEONE SEX(=+5) | o N+3 D+3 }<man> { FIGHT(=-5) | i T-2 A0 }<play (game)> E { FIGHT(=-5) | o }<play (game)> FROM { TEXT PART(=-2) | o N+3 } "pinochle" ; { SOMEONE SEX(=+5) | o N+3 D+3 }<man> { FEEL(=-5) | i T-2 }
+        3.0 Two men worked indoors; the men played pinochle, and they felt calm.
+        3.0 Two men worked inside; the men played a game of pinochle; the man felt calm.
+        2.5 Two men worked indoors, and the men played pinochle while feeling relaxed.
+        3.0 Two men worked inside; the men played a card game of pinochle, and they felt calm.
+        3.0 Two men worked inside; the men played pinochle, a card game; the man felt calm.
+        3.0 Two men worked inside; the men played a game of pinochle with cards; the men felt calm.
+        2.0 2 men work indoors; a man plays pinochle with cards, feeling calm.
+        3.0 Two men worked indoors; the men played pinochle with cards; the men felt calm.
+        2.0 Two men worked inside; a man played pinochle; a man felt calm.
+        3.0 Two men worked inside; the men played a game of pinochle; the men felt calm.
+   d1000 2.40: "2" { SOMEONE SEX(=+5) | o N+3 }<man> { DO WANT RULE | i T-2 }<duty> { INSIDE(=+5) | e }<inside> ; { SOMEONE SEX(=+5) | o N+3 D+3 }<man> { FIGHT(=-5) | i T-2 A0 }<play (game)> E { FIGHT(=-5) | o }<game> FROM { LONG(=-5) TEXT | o N+3 }<paper> "pinochle" ; { SOMEONE SEX(=+5) | o N+3 D+3 }<man> { FEEL(=-5) | i T-2 }
+        2.0 Two men had to stay inside; the men played a game of pinochle with paper cards; the men felt calm.
+        3.0 Two men had their duties inside; the men played the game of pinochle with paper cards, and felt calm.
+        3.0 Two men had a duty inside; the men played a game of pinochle with paper cards, and felt calm.
+        1.5 Two men have a duty inside; a man plays a game of pinochle from paper; a man feels.
+        2.0 Two men had to stay inside; the man played pinochle with paper cards; the man felt calm.
+        3.0 Two men were on duty inside; the men played a card game of pinochle; the men felt calm.
+        2.0 Two men were on duty inside; men played pinochle with paper cards; a man was calm.
+        2.5 Two men had to stay inside; the men played pinochle with paper cards; the men felt calm.
+        3.0 Two men had duties within; the two men played a paper-card game of pinochle; the men were calm.
+        2.0 Two men have a duty inside; a man plays the card game pinochle with paper; a man feels calm.
+57. +1.40 He glanced down into his beard and muttered something in Yiddish.
+   base 1.15: { SOMEONE SEX(=+5) | o } { SEE | i T-2 I-2 } { ABOVE(=-5) INSIDE(=+5) | e } E { LONG(=-5) THING(=+4) SEX(=+5) | o D+3 } PI { SOMEONE SEX(=+5) | o } ; { SOMEONE SEX(=+5) | o } { SAY(=-4) | i T-2 } E { SAY | o result D-3 } PI "Yiddish"
+        1.0 He barely glimpsed, deep down, the male snake in him; he whispered a Yiddish word.
+        2.0 He had glimpsed deeply the wool of a man; he whispered a word in Yiddish.
+        1.0 A man glimpsed the male silkworm of another man, down inside; a man whispered a word in Yiddish.
+        1.5 A man glimpsed, from below and within, the wool of a man, and another man murmured a remark in Yiddish.
+        1.0 A man glimpsed deep inside the male silkworm within a man; a man whispered a word in Yiddish.
+        1.0 A man caught a brief glimpse from below of the male animal's cord; a man whispered a remark in Yiddish.
+        1.0 A man slightly saw deep within the male animal's sinew of a man; a man whispered a statement in Yiddish.
+        1.0 A man glimpsed, deeply, the hide of a male animal, and a man whispered a remark in Yiddish.
+        1.0 He barely glimpsed the male silkworm beneath, within a man; he whispered a saying in Yiddish.
+        1.0 A man glimpsed from underneath the wool of a man; a man whispered a phrase in Yiddish.
+   d300 2.65: { SOMEONE SEX(=+5) | o D+3 }<man> { SEE CARE(=+3) | i T-2 }<look (at)> { TIME BIG(=-3) | e } { ABOVE(=-5) | e } { INSIDE(=+5) | e } E { BODY LONG(=-5) SEX(=+5) | o D+3 } PI { BODY SIDE(=+5) SEE | o }<face (of head)> PI { SOMEONE SEX(=+5) | o D+3 }<man> ; AND { SOMEONE SEX(=+5) | o D+3 }<man> { SAY(=-3) | i T-2 } E { TEXT SAY PART(=-3) | o N+1 D-3 }<word> PI "Yiddish"
+        3.0 The man briefly looked down at the hair of his face, and he spoke a few words in "Yiddish".
+        3.0 The man briefly looked down and inward at the beard of the man's face, and the man whispered a few words in Yiddish.
+        2.0 The man glanced briefly down and in at the man's face, and the man said a few words in Yiddish.
+        3.0 A man briefly glanced down, inward, at the beard on the face of a man; and a man whispered a few Yiddish words.
+        3.0 The man briefly looked carefully down into the beard of the man's face; and the man whispered a few words in Yiddish.
+        3.0 The man briefly looked down, inward, at the man's beard on the front of his face; and the man said a few words in Yiddish.
+        2.0 A man glanced briefly down into the beard on a man's face, and another man spoke a Yiddish word.
+        2.5 The man looked carefully, slightly downward, at the beard on the man's face; and the man spoke a few words in Yiddish.
+        2.0 A man looked briefly down at another man's beard, and a man whispered a word in Yiddish.
+        3.0 The man glanced briefly down at the beard on the face of the man; and the man said a few words in Yiddish.
+   d1000 2.55: { SOMEONE SEX(=+5) | o }<man> { SEE CARE(=+3) | i T-2 }<look (at)> { BIG(=-3) LONG | e }<short> { ABOVE(=-5) | e } E { BODY LONG(=-5) | o D+3 }<hair> PI { PART ABOVE(=-5) | o }<bottom> PI { BODY SIDE(=+5) SEE | o }<face (of head)> PI { SOMEONE SEX(=+5) | o }<man> ; { SOMEONE SEX(=+5) | o }<man> { SAY(=-3) | i T-2 } E { THING(=-5) | o D-3 }<object (thing)> PI { SAY LAND | o }<language> "Yiddish"
+        3.0 A man briefly looked down at the hair at the bottom of a man's face; the man whispered a thing in Yiddish.
+        2.5 A man briefly looked down at the hair at the bottom of a man's face; a man whispered something in Yiddish.
+        3.0 A man looked briefly down at the hair at the bottom of a man's face; the man whispered something in Yiddish.
+        2.0 A man looks at short hair at the bottom of a man's face; another man speaks something in Yiddish.
+        2.0 A man looks down at short hair on the lower part of a man's face; another man murmurs something in Yiddish.
+        2.0 A man briefly glanced down at the hair at the bottom of another man's face; the man muttered something in Yiddish.
+        2.0 A man glances at the short hair at the bottom of another man's face; a man whispers something in Yiddish.
+        3.0 A man briefly looked down at the hair on the bottom of a man's face; a man whispered something in Yiddish.
+        3.0 A man briefly looked down at the hair on the bottom of a man's face; a man whispered something in Yiddish.
+        3.0 A man glanced briefly down at the hair at the bottom of a man's face; a man said something in Yiddish.
+9. +1.35 Wooded stream valleys in the folds of earth would be saved.
+   base 0.90: { LAND ABOVE(=-4) | o N+3 } { THING(=0) LONG(=+5) MANY(=+3) | a } FOR { LAND(=-5) MOVE BIG(=-2) | o N+3 } [ { PLACE INSIDE(=+4) | i } E { INSIDE(=0) SIDE(=-5) | o result N+3 D+3 } PI { LAND(=+5) | o D+3 } ] { CHANGE(=-5) LIVE(=+5) | i T+2 V-4 }
+        1.0 The lowlands of many tall trees, which serve the currents, are where the land's rear surfaces will be preserved.
+        1.0 Many wooden lowlands for ships, which hold the borders of the land, will be kept alive.
+        1.0 Many wooden plants in the low lands, for small sea-boats located in the back areas of the land, will be preserved.
+        1.0 The lowlands contain many tall plants for streams that enter the rear edges of the land; they will be kept alive.
+        1.0 Low lands, many long plant-like ones, for small currents that enter the backward edges of the dry land, will be kept alive.
+        1.0 Lowlands with many long plants, serving the rivers that lie within what remains of the land, will be kept alive.
+        0.0 Lowlands with many long plants are for small coastal vessels, placed inside the back-border results of the land; they will be revived.
+        1.0 The lowlands hold many woody plants for tidal seas, which penetrate the rear edges of the land, and they will be kept alive.
+        1.0 Many wooded lowlands, for the rivers that enclose the edges of the dry land, will be kept alive.
+        1.0 The lowlands are heavily wooded, and the streams where people settle the interior of the land will be brought back to life.
+   d300 1.45: { LAND ABOVE(=-4) INSIDE(=+5) | o N+3 } PI { GRAIN(=-3) LAND(=-5) MOVE | o N+3 } { BIG(=-3) | a }<small, little> PI { LAND CHANGE SIDE | o N+3 D+3 } [ { THING(=0) BIG(=+3) | o N+3 } { JOIN ABOVE(=+5) INSIDE(=0) | i }<cover> ] { DO CHANGE(=-5) CARE(=+5) | i T+2 V-4 }
+        1.0 Lowland valleys along small rivers in the region, where trees cover the land, will be cultivated.
+        1.0 Caves, small rivers, and the shores, with large things covering them, will be protected.
+        2.0 Small river basins along the coast, covered by trees, will be protected.
+        2.5 Small streams in the valleys of the terrain, which trees cover, will be preserved.
+        2.0 The inland lowlands, the small rivers, and the hills covered by trees will be protected.
+        0.0 Underground lands in small wet soil, the lands on the other side, are covered by large things; they will be carefully altered.
+        2.0 Mountains, small rivers, and the valleys covered by trees will be carefully protected.
+        1.0 The small underwater caves on the shore, covered by large trees, will be protected.
+        2.0 A valley with a small stream at a bend, covered by something large, will be carefully preserved.
+        1.0 The lowland valleys, with rivers and small slopes, are covered by tall trees and will be carefully cultivated.
+   d1000 2.25: { LAND ABOVE(=-3) | o N+3 } FOR { BIG(=-3) | a }<small, little> { LAND(=-5) MOVE LONG(=-5) | o N+3 }<river> [ { PLACE INSIDE(=+5) | i }<contain> E { THING(=0) LONG(=+5) | o N+3 }<tree> ] PI { LAND ABOVE(=+2) | o N+3 D+3 }<hill> { GIVE LIVE(=+5) | i V-4 T+2 }<save (rescue)>
+        2.5 The lowlands of small rivers, which contain trees in the hills, will be saved.
+        2.0 Lowlands for small rivers that contain trees in the hills will be saved.
+        2.0 Small lowlands, rivers that contain trees, and the hills will be saved.
+        1.0 Land above is for a small river that contains trees, on the hill, saving life.
+        3.0 The valleys of small rivers, which contain trees, in the hills will be saved.
+        2.5 Lowlands for small rivers, containing trees, in the hills will be saved.
+        2.0 A small valley for a river that contains trees on the hill will be saved.
+        3.0 The valleys of small rivers containing trees, in the hills, will be preserved.
+        2.5 Lowlands for small rivers that contain trees in the hills will be saved.
+        2.0 Lowlands for a small river containing trees in the hills will be saved.
+2. +1.30 Then will come nine other states in the order of their admission to the union.
+   base 0.95: { TIME | e R+3 } { MOVE NEAR(=+5) | i T+2 } { LAND RULE | o N+3 } "9" { JOIN(=+4) SAME(=-5) | a } ; { LAND RULE | o D+3 } [ { BEGIN(=-5) | e } { JOIN(=+5) | i T-2 } E { PART(=+5) LAND RULE | o D+3 } ] { BEGIN(=-5) | e } { MOVE | i T+2 } ; { SOMEONE(=-5) | o N+3 } { SIDE(=-5) MOVE | i T+2 } { SAME(=+5) TIME | e }
+        1.0 Later, nine separate governments will approach; the government that originally joined the federation will also start moving, and others will retreat at the same time.
+        1.0 Later, nine distinct nations will approach; the country that first united the whole nation will go first, and others will retreat at the same time.
+        1.0 Later, nine different nations will approach; the nation which had joined the group of nations will initially move, while others will retreat at the same time.
+        1.0 Soon, nine distinct state lands will draw near; the government lands, initially joined as one whole, will move, and others will retreat at the same time.
+        1.5 Later, nine different states will arrive; the states that first joined the whole will move first, and others will return at the same time.
+        1.0 Later, nine different countries will join the Union; the country that first joined will begin to withdraw, and the others will withdraw at the same time.
+        1.0 Later, nations will come: nine nations, divided. The nation, having first joined the group of nations, will move first, and they will move back at the same time.
+        1.0 Later, the nine diverse nations will draw near; the state, having first joined all the nations, will move, and they will withdraw at the same time.
+        0.5 Later, nine countries will draw close, joined in a different way; the state, initially joined to the whole nation, will first move; and they will retreat at the same time.
+        0.5 Soon the nine distinct states will draw closer; the state that first joined the whole union will move, and others will always go back.
+   d300 1.40: { TIME(=+2) | e }<later> { MOVE NEAR(=+5) | i T+2 }<come> "9" { SAME(=-5) | a }<different> { LAND RULE(=+4) | o N+3 }<state (country), country> ; LA [ { LAND RULE(=+4) | o }<state (country), country> { JOIN(=+5) | i T-2 }<add> E { JOIN PART(=+2) | o D+3 }<unite> { BEGIN(=-4) TIME | e C+3 }<early> ] { SOMEONE(=-5) | o } { MOVE NEAR(=+5) | i T+2 }<come> { BEGIN(=-4) TIME | e C+3 }<early>
+        1.5 Later, 9 different countries will join; when a country joined the union earlier, others will come sooner.
+        1.5 Later, nine different states will come; when the states joined and united earlier, others will come early.
+        1.5 Later, nine different states will come, and if states had joined and united earlier, they would also come earlier.
+        2.0 Later, nine different countries will come; if a country joined the union earlier, they will come earlier.
+        1.5 Later, nine different countries will join; when a state had joined the union earlier, others will join earlier too.
+        1.5 Later nine different states will come; if a country joins the union early, others will come early too.
+        1.5 Later, nine different states will come near; when a state joins and unites early, someone will arrive early.
+        1.0 Later, 9 different states will join; when a state adds itself to the union, others will arrive earlier.
+        1.0 Later, nine different countries will come; when a country had joined and united, they will come early.
+        1.0 Later, 9 different countries will come; when the countries joined and united, others will come earlier.
+   d1000 2.25: { TIME(=+2) | e }<later> "9" { MANY JOIN(=+5) | a }<additional> { RULE(=+4) LAND JOIN | a }<federal> { LAND RULE(=+4) | o N+3 }<state (country), country> { MOVE NEAR(=+5) | i T+2 }<come> [ { MOVE SIDE(=-3) NEAR | i }<follow> E { TIME TEXT | o N+3 D+3 }<date (day)> [ { JOIN RULE(=+3) | o D+3 }<union (organization)> { GIVE(=0) WANT(=+3) | i T-2 }<accept> E { SOMEONE(=-5) | o N+3 } ] ]
+        2.5 Later, 9 additional federal states will come, following the dates on which the union accepted them.
+        1.0 Later, on the 9th, the additional federal state will come, following the date the union accepted them.
+        2.5 Later, nine additional federal states will come in, following the date on which the union accepted them.
+        1.0 Later, on the 9th, additional federal states will join; following the date, the union will accept them.
+        2.5 Later, nine additional federal states will come, following the date when the union accepted others.
+        3.0 Later, nine additional federal states will come in, following the dates on which the union accepted them.
+        2.5 Later, nine additional federal states will come, following the date on which the union accepts them.
+        2.5 Later, nine additional federal states will come, following the dates the union accepted for them.
+        3.0 Later, 9 additional federal states will join, following the dates on which the union accepted others.
+        2.0 Later, 9 additional federal states will come, following the date when the union accepted others.
+8. +1.25 Words cannot tell of the undivided attention and comfort their service gave to me.
+   base 1.00: { TEXT PART(=-2) | o N+3 } { SAY CAN(=-5) | i } E { CARE(=+5) SEE | o D+3 } { PART(=+2) | a } AND { FEEL(=-4) GOOD(=+3) | o } [ { DO GIVE(=+5) | o } PI { SOMEONE(=-4) | o N+3 } { GIVE(=+5) | i T-2 } FOR { SOMEONE(=+5) | o } ]
+        1.0 Excerpts cannot convey a complete careful view and contentment; the gift of others gave it to me.
+        0.5 Text fragments cannot be carefully seen as a whole with calm pleasure, and the giving to others was given to everyone.
+        1.0 The passages of text cannot be put into words, yet a careful look at the whole and a pleasant calm are among the gifts that others gave me.
+        1.0 Excerpts cannot be spoken aloud; a complete, careful view and a pleasant calm are present, and the donations of others were given to me.
+        1.0 Passages cannot express the complete attentive view and the contentment of giving among others, who gave for me.
+        1.5 Passages could not express the careful observation, complete and comforting, that others had given on my behalf.
+        1.0 Some texts cannot be spoken: the careful view is complete, and a calm, good feeling, a gift from others, was given to me.
+        1.0 Some passages cannot be stated: the careful view, complete contentment, and the giving of others, who gave for me.
+        1.0 Text fragments cannot convey the careful, entire view and the contentment of the gifts others gave me.
+        1.0 Excerpts cannot fully convey a careful reading and genuine pleasure, as the gift of others to me showed.
+   d300 1.40: { TEXT SAY PART(=-3) | o N+3 }<word> { SAY KNOW(=+5) CAN | i M-5 } E { SEE CARE(=+3) | o D+3 }<look (at)> { PART(=+2) | a }<whole, entire> AND { FEEL(=-5) GOOD(=+3) | o } [ { DO GIVE(=+5) SOMEONE(=-5) | o D+3 }<service> PI { SOMEONE(=-5) | o N+3 } { GIVE(=+5) | i T-2 }<give> FOR { SOMEONE(=+5) | o } ]
+        2.0 Words cannot fully express the careful look and the calm, and the service others gave me.
+        1.0 Words cannot express looking at the whole, and comfort: the service that others gave for me.
+        2.0 Words cannot express the whole sight and the calm pleasure of the service they gave me.
+        1.5 Words cannot express the whole view and the calm pleasure of the service others offered me.
+        2.0 Words cannot express the whole, careful look and the calm comfort of the service others gave me.
+        1.0 No words can fully describe this careful look at the whole and the calm, good feeling; the service of giving to others is given for you.
+        1.0 Words cannot express the whole of the calm contentment of serving someone who gives to others.
+        1.5 Words cannot express it. We look at the whole and feel a calm, good sense of the service others gave to me.
+        1.0 No word can say it; look carefully at the whole and feel calm and good while giving service to someone.
+        1.0 They could not understand the words; they looked at the whole and felt calm and content, given the service they had given for me.
+   d1000 2.25: { TEXT SAY PART(=-3) | o N+3 }<word> { SAY KNOW(=+5) CAN | i M-5 } E { PART(=+2) | a }<whole, entire> { SEE CARE(=+4) | o D+3 }<attention> AND { FEEL(=-4) GOOD(=+3) | o } [ { SOMEONE(=+5) | o } { GIVE(=0) | i T-2 }<get, receive, obtain> LA [ { SOMEONE(=-5) | o N+3 } { DO GIVE(=+5) | i T-2 }<serve> E { SOMEONE(=+5) | o } ] ]
+        3.0 Words cannot fully express the attention and comfort I received when they served me.
+        2.0 Words cannot fully express my attention and contentment; I received it when they served me.
+        2.0 No word can express the whole attention and pleasure; I received it when they served me.
+        1.0 One cannot fully say the word; attention and good feeling are whole; a person gets them when they serve another.
+        2.5 Words cannot express the full attention and calm contentment I received when they served me.
+        3.0 No words can express the full attention and pleasant calm I receive when they serve me.
+        2.5 Words cannot fully express the attention and the contented gratitude I felt when they served me.
+        2.5 Words cannot express the full attention and calm pleasure I received when they served me.
+        1.0 Words cannot express my full attention and pleasure; I received it when others served me.
+        3.0 Words cannot fully express the careful attention and the calm pleasure that I received when they served me.
+49. +1.25 A split second later, the distant crack of a rifle had sounded.
+   base 1.55: { TIME(=+1) BIG(=-5) | e R+3 } { HAPPEN SAY(=+5) MOVE(=+5) | o D+3 } { NEAR(=-4) | a } PI { FIGHT HEAT(=+5) LONG(=0) | o tool D-3 } { HAPPEN SAY | i T-2 }
+        2.0 Soon after, a loud commotion was heard from far off, where a rifle had sounded.
+        1.0 Shortly after, the loud rush happened, distant from a gun.
+        1.5 Shortly after, a commotion far off from a gun was reported.
+        2.0 Soon after, a loud rush of distant gunfire was reported.
+        1.0 Shortly afterwards, the loud rushing event, far from a long fiery weapon, was reported.
+        2.0 Shortly afterward, the loud rush of a distant gun was heard.
+        1.0 Soon after, the loud, swift event from a distance, of a fiery weapon, happened.
+        1.0 Shortly afterward, a sudden outburst occurred far away, amid fierce fighting.
+        1.0 Shortly afterward, a loud, rushing event had occurred, distant, found in a rocket.
+        3.0 Shortly afterward, a loud shot went off in the distance from a rifle.
+   d300 1.85: { TIME PART(=-5) | e }<moment> { BIG(=-4) | a } { TIME(=+2) | e }<later> { SAY HAPPEN | o D+3 }<sound (noise)> { NEAR(=-4) | a }<far> AND { TOUCH(=+4) } PI { FIGHT(=+5) HEAT(=+5) LONG(=0) | o tool D-3 } { SAY HAPPEN | i T-2 R-3 }<sound (noise)>
+        2.0 For a moment, a little later, the distant noise and sharp report of a gun had sounded before.
+        2.0 A moment later a loud sound came; a distant sound of a gun had sounded earlier.
+        3.0 A moment later a distant gunshot sounded, and a hard firearm had made the sound earlier.
+        1.0 Momentarily, a small sound came later, far away, and the hard part of a gun sounded earlier.
+        2.0 Briefly, later, a distant sound and a hard impact from a weapon had been heard.
+        1.0 Moments later a faint, distant sound; there was a firm touch with a fire-hot gun, and the sound had come before.
+        2.5 A moment later came a faint, distant sound, and the shot of a gun sounded.
+        1.0 A moment later the sound was small and far away, and the hard parts of a gun had sounded earlier.
+        2.0 A moment later came a small, distant sound: the sharp crack of a gunshot that had been heard earlier.
+        2.0 A moment later, a small distant sound and a hard crack from a gun had sounded.
+   d1000 2.80: { BIG(=-4) | a } { TIME PART(=-5) | o D-3 }<moment> { TIME(=+2) | e }<later> { NEAR(=-4) | a }<far> { SAY(=+4) HAPPEN TOUCH(=+4) | o D+3 } PI { BIG LONG | a }<long> { FIGHT(=+4) HEAT(=+4) | o tool D-3 }<gun> { SAY HAPPEN | i T-2 R-3 }<sound (noise)>
+        3.0 A split second later, the distant crack of a gun had sounded.
+        3.0 A brief moment later, far away, a sharp, loud noise of a long gun was heard.
+        3.0 A small moment later, the loud crack of a long gun, far away, had sounded.
+        2.0 A long moment later, far off, a loud noise from a long gun sounded.
+        3.0 A moment later, in the distance, the blast of a long gun sounded.
+        3.0 A short moment later, far away, the sound of a long gun was heard.
+        3.0 A brief moment later, the loud sound of a long gun was heard from far away.
+        3.0 A brief moment later, from far away, the crack of a rifle had sounded.
+        3.0 A brief moment later, the distant report of a rifle had sounded.
+        2.0 A while later, from far off, the sound of a long gun was heard.
+10. +1.10 It can manifest itself before discharge from service, or it can come out years later.
+   base 0.70: { HAPPEN | o D+3 } { SEE BEGIN(=-5) | i V-4 M-3 } { TIME | e R-3 } [ { SOMEONE | o } { BEGIN(=+5) | i } E { DO FIGHT(=+5) RULE | o D+3 } ] ; { JOIN(=+5) | e } { HAPPEN | o D+3 } { SEE BEGIN(=-5) | i V-4 M-3 } { TIME | e R+3 } { TIME HEAT(=-5) | o N+3 }
+        1.0 The event may have been first seen earlier, when someone ended the war; together, it may have been first seen later, in cold seasons.
+        1.0 The event was possibly started earlier; someone ended the military operation; the event was possibly started later, in the winters.
+        1.0 The event may have begun earlier, when someone started the official military action; additionally, the event may begin later, in winters.
+        0.5 The event may have been unseen earlier, when someone began the official war; additionally, the event may be unseen later, in cold seasons.
+        1.0 The event was perhaps first seen earlier, when someone ended the official war act; also the event was perhaps first seen later, in cold times.
+        1.0 The event may have been started earlier, when someone ended the official war; together, the event may have begun afterwards, in the cold seasons.
+        0.5 The event may have been started earlier, when someone ended the war rule; together, the event may be started later, in cold times.
+        1.0 The event may be seen as having started earlier, when someone began the military order; and it may fully begin later, in the cold times.
+        0.0 The event was earlier seen as a beginning, when someone started military rule; similarly, it may later be seen as a beginning in the winters.
+        0.0 The event may be seen as having begun earlier, when someone started the military action; likewise, it may seem to begin later, in the cold seasons.
+   d300 1.60: LA [ { SOMEONE | o }<person> { CHANGE(=-5) TIME(=0) | e }<still (even now)> { DO GIVE(=+5) SOMEONE(=-5) | i }<service> ] { THING | o }<thing> { BEGIN(=-5) SEE CAN | i M-3 }<appear> ; { SAME(=-5) HAPPEN | e } { THING | o }<thing> { BEGIN(=-5) SEE CAN | i M-3 }<appear> { TIME(=+2) | e }<later> { TIME HEAT PART(=+2) | o N+3 }<year>
+        2.0 If a person still serves, a thing may appear; otherwise, a thing may appear years later.
+        1.5 While a person still serves others, something may appear; differently, something may appear years later.
+        2.0 If a person still serves others, a thing may appear, and otherwise it may appear years later.
+        1.0 If a person still serves others, something may appear; otherwise, something may appear years later.
+        2.0 When a person still serves others, something may appear; otherwise, something may appear years later.
+        1.0 If a person still serves others, something may appear; otherwise, something may appear later, in years.
+        1.5 If a person still serves, something may appear; otherwise, something may appear years later.
+        1.5 While a person still serves, things may appear; differently, things will appear years later.
+        2.0 When a person still serves, things appear; otherwise, things will appear years later.
+        1.5 When a person still serves, a thing may appear; differently, another thing may appear later, for years.
+   d1000 1.80: LA [ { SOMEONE | o }<person> { CHANGE(=-5) TIME(=0) | e }<still (even now)> { CHANGE(=-5) PLACE | i }<stay> PI { FIGHT(=+5) RULE(=+4) | a }<military> { DO GIVE(=+5) SOMEONE(=-5) | o }<service> ] { THING | o D+3 }<thing> { BEGIN(=-5) SEE CAN | i M-3 }<appear> ; { TIME HEAT PART(=+2) | o N+3 }<year> { TIME(=+2) | e }<later> { THING | o D+3 }<thing> { BEGIN(=-5) SEE CAN | i M-3 }<appear>
+        2.5 While a person still remains in military service, the thing may appear; years later, the thing may appear.
+        2.0 If a person is still in military service, the thing might appear; years later, the thing might appear.
+        2.0 If a person still stays in military service, the thing may appear; a year later, the thing may appear.
+        2.0 When a person still stays in military service, things appear; a year later, things will appear.
+        2.0 If a person still remains in military service, the thing may appear; years later, the thing may appear.
+        1.5 If someone still remains in military service, the thing may appear; a year later the thing may appear again.
+        1.5 While a person is still in military service, a thing will appear; a year later, the thing will appear.
+        1.0 While a person still remains in military service, the thing may not appear; years later, the thing may still not appear.
+        1.5 If a person is still staying in military service, a thing may appear; a year later, the thing may appear again.
+        2.0 If a person still stays in military service, the thing may appear; a year later, the thing will appear.
+56. +1.05 Rachel steered me along toward a school for young boys beginning to study the Torah.
+   base 1.70: "Rachel" { MOVE DO | i T-2 } E { SOMEONE(=+5) | o } { SIDE(=+5) NEAR | e } { KNOW(=+5) PLACE | o D-3 } FOR { SOMEONE SEX(=+5) BIG(=-3) | o N+3 } [ { SOMEONE(=-5) | o N+3 } { KNOW CONSUME | i A-5 } E "Torah" ]
+        2.0 Rachel acted to bring me closer to a school for young boys, where others began to study the Torah.
+        1.0 Rachel did something for me nearby, at a school for boys; others began to study the Torah.
+        2.0 Rachel moved me close to a school for boys, where others began to study the Torah.
+        2.0 Rachel moved me forward to a school for boys, where others began studying the Torah.
+        1.5 Rachel acted: she brought me close to a known place for small men, while others had begun studying the Torah.
+        2.0 Rachel moved me forward to a school for young boys, where others began to learn the Torah.
+        2.0 Rachel went forward to me, toward a school for young boys, where others were beginning to study the Torah.
+        1.5 Rachel came close to me, to a school for boys, where others were beginning to study the Torah.
+        2.0 Rachel led me to a nearby school for boys, where they began studying the Torah.
+        1.0 Rachel recently visited me at a school for boys, where others had begun studying the Torah.
+   d300 2.40: "Rachel" { RULE SIDE(=+5) MOVE | i T-2 A0 }<lead (guide)> E { SOMEONE(=+5) | o } [ { SOMEONE(=+5) | o } { MOVE NEAR(=-3) | i }<go> E { PLACE KNOW(=+5) | o D-3 }<school> FOR { SOMEONE SEX(=+5) BEGIN(=-4) | o N+3 }<boy> { LIVE BEGIN(=-4) | a I+4 }<young> [ { SOMEONE SEX(=+5) BEGIN(=-4) | o N+3 D+3 }<boy> { BEGIN(=-5) | i T-2 A0 }<begin, start> [ { CONSUME(=+4) KNOW | i }<study> E "Torah" ] ] ]
+        2.5 Rachel led me to a school for very young boys, where the boys began to study the Torah.
+        3.0 Rachel led me to a school for very young boys, where the boys began to study Torah.
+        2.5 Rachel led me to a school for very young boys, where the boys began to study the Torah.
+        2.5 Rachel led me to a school for young boys, where the boys began to study the Torah.
+        2.5 Rachel led me as I went to a school for very young boys, where the boys began studying the Torah.
+        2.5 Rachel guided me to a school for very young boys, where the boys began to study the Torah.
+        2.0 Rachel guides me as I go to a school for very young boys, where a young boy begins to study the Torah.
+        2.5 Rachel led me, and I went to a school for very young boys, where the boys began to study the Torah.
+        2.0 Rachel led me; I went to a school for young boys, who began studying the Torah.
+        2.0 Rachel led me; I went to the school for the very young boys, who began to study the Torah.
+   d1000 2.75: "Rachel" { RULE SIDE(=+5) MOVE | i T-2 }<lead (guide)> E { SOMEONE(=+5) | o } { NEAR LONG(=0) | e }<along> [ { MOVE NEAR(=+4) | i }<approach> E { PLACE KNOW(=+5) | o D-3 }<school> FOR { SOMEONE SEX(=+5) BEGIN(=-4) | o N+3 }<boy> { LIVE BEGIN(=-4) | a }<young> [ { BEGIN(=-5) | i A-5 }<begin, start> E [ { CONSUME(=+4) KNOW | i }<study> E "Torah" ] ] ]
+        3.0 Rachel led me along to approach a school for young boys, where they began studying the Torah.
+        2.5 Rachel led me along as we approached a school for young boys who began to study the Torah.
+        2.5 Rachel led me along, approaching a school for young boys, who began studying the Torah.
+        2.0 Rachel guides them along, approaching a school for young boys who begin to study the Torah.
+        3.0 Rachel led me along, approaching a school for young boys who were just beginning to study the Torah.
+        3.0 Rachel led me along toward a school for young boys, who had just begun to study the Torah.
+        3.0 Rachel led me along toward the school for young boys who were beginning to study Torah.
+        2.5 Rachel led me along as we approached a school for young boys beginning to study the Torah.
+        3.0 Rachel led me along as we approached a school for young boys, who were just beginning to study the "Torah".
+        3.0 Rachel led me along, approaching a school for young boys who had just begun to study the Torah.
+25. +0.95 She was on the junk, and they slide fast when that happens.
+   base 0.90: { SOMEONE SEX(=-5) | o } { CONSUME(=+5) | i T-2 A0 } E { GRAIN(=0) WANT(=+5) GOOD(=-5) | o D+3 } ; AND LA [ { SAME | o D+3 } { HAPPEN | i } ] { SOMEONE(=-5) | o N+3 } { CHANGE GOOD(=-4) | i } { MOVE(=+5) | e }
+        2.0 She took the drug, and when the same thing happened, others quickly got worse.
+        1.5 A woman ate the harmful substance; and if the same happened, others quickly became worse.
+        0.0 A woman was reading the terrible love potion; and if the same happened, others would quickly deteriorate.
+        1.5 A woman took in the addictive powder, and when the same thing happened, others quickly deteriorated.
+        0.0 A woman ate the solid thing she craved, a terrible thing; and if the same happened, others quickly changed for the worse.
+        0.5 A woman ate the unhealthy food, and if the same happened, others would rapidly deteriorate.
+        0.0 A woman was reading the solid, intense bad thing; and if the same happens, they changed poorly and moved rapidly.
+        1.0 A woman ate the poison, and when the same happened, they quickly got worse.
+        1.5 A woman had consumed the poison; and when the same happened, they quickly deteriorated.
+        1.0 A woman ate the poison, and when the same thing happened, others quickly got worse.
+   d300 1.75: { SOMEONE SEX(=-5) | o D+3 }<woman> { CONSUME(=+5) | i T-2 } E "heroin" ; LA [ { THING | o D+3 }<thing> { HAPPEN | i }<happen, occur> ] { SOMEONE(=-5) | o N+3 } { MOVE(=+4) | e } { CHANGE GOOD(=-4) | i }
+        2.0 The woman took heroin; when something happened, the others quickly deteriorated.
+        2.0 The woman used heroin; when this happened, others quickly deteriorated.
+        1.0 The woman took heroin; if something happens, others quickly decline.
+        1.5 A woman took heroin; if something happens, others quickly get worse.
+        1.5 The woman took heroin. When this happened, many others quickly deteriorated.
+        2.0 The woman took heroin; when the thing happens, they quickly deteriorate.
+        1.5 A woman takes heroin; if something happens, people quickly get worse.
+        2.0 The woman took heroin; when something happens, others quickly get worse.
+        2.0 A woman took heroin; when something happened, she quickly got worse.
+        2.0 The woman took heroin; when the thing happened, they quickly got worse.
+   d1000 1.85: { SOMEONE SEX(=-5) | o D+3 }<woman> { CONSUME(=+5) | i T-2 } E "heroin" ; LA [ { SOMEONE(=-5) | o N+3 } { DO | i }<make> E { SAME(=+5) | o } ] { SOMEONE(=-5) | o N+3 } { CHANGE GOOD(=-4) | i } { MOVE(=+5) | e }
+        2.0 The woman took heroin; when they make copies, they deteriorate rapidly.
+        2.5 A woman took heroin; if others did the same, they would rapidly deteriorate.
+        2.0 The woman ate heroin; if they made the same thing, they quickly got worse.
+        1.0 A woman takes heroin; if they make the same, they quickly deteriorate.
+        1.5 The woman took heroin; if they make the same, they deteriorate quickly.
+        2.5 The woman used heroin; when they did the same, they quickly deteriorated.
+        1.5 A woman takes heroin; if they do the same, they quickly change for the worse.
+        2.0 The woman took heroin; when they did the same, they quickly got worse.
+        1.5 The woman took heroin; if others do the same, they decline rapidly.
+        2.0 A woman took heroin; when others did the same, they deteriorated rapidly.
+52. +0.90 We were in a field, in a tight, screeching turn.
+   base 0.20: { SOMEONE(=+5) | o N+3 } PI { LAND(=+5) THING(=0) | o D-3 } { MOVE CHANGE SIDE | i T-2 } { BIG(=-4) | e } AND { SAY(=+5) | e }
+        0.0 We are among land plants, which slightly retreated and shouted loudly.
+        0.5 We returned a little in a farm, and shouted loudly.
+        0.5 We, among the plants of dry land, retreated slightly and shouted loudly.
+        0.0 We, part of the land plants, advanced slightly and also spoke loudly.
+        0.5 We, in a land plant, turned back slightly and shouted.
+        0.5 We, in a garden, turned back slightly and shouted.
+        0.0 We, a dry land plant, moved backward slightly and spoke loudly.
+        0.0 We, the land-plant folk, slightly turned back and shouted.
+        0.0 We, in the fields, had retreated considerably and loudly.
+        0.0 We, in a country, moved back slightly and spoke out loudly.
+   d300 1.75: { SOMEONE(=+5) | o N+3 } PI { LAND THING(=0) DO | o D-3 }<field (farmland)> { CHANGE SIDE | i T-2 A0 I+4 }<turn (change direction)> ; { MOVE ART(=-5) LAND(=+5) | o tool D+3 }<car> { DO | i T-2 A0 }<make> E { SAY HAPPEN ABOVE(=+4) | o D-3 I+4 }
+        2.0 We turned in a field, and the car made a very loud noise.
+        1.5 We, from a farm, turned around; the car made a very loud noise.
+        1.5 We turned in a field, and a car made a loud noise.
+        2.5 We turned sharply in a field; the car made a very loud noise.
+        2.0 We turned sharply in a field; the car made a very loud noise.
+        2.0 We turned sharply in a field; the car made a very high sound.
+        1.0 We turned the field; a car made an extremely loud, high noise.
+        1.5 We turned in the field; the car made a very loud noise.
+        2.5 We turned sharply in the farm field; the car made a very high sound.
+        1.0 We turned in the field; the car made a very high-pitched sound.
+   d1000 1.10: { SOMEONE(=+5) | o } AND { SOMEONE(=-5) | o } { CHANGE SIDE | i T-2 A0 }<turn (change direction)> { LAND THING(=0) DO | e }<field (farmland)> { TOUCH(=+4) | e I+4 } { SAY(=+5) TOUCH(=+4) | e }
+        1.5 I and they turned around in the field, very hard and loudly.
+        1.0 I and they turned around the field, sharply and loudly.
+        1.0 I and they turned in the field, and I shouted harshly and very much.
+        1.0 You and they turned; the field was very rough, and loudly so.
+        1.0 We turned in the fields, very harshly and loudly.
+        1.0 I and they turned around in the fields, very harshly, shouting loudly.
+        1.5 We turned in the field, hard and loud.
+        1.0 I and they turned in the field, very firmly, shouting loudly.
+        1.0 I and others turned around in the field, very gently, shouting loudly.
+        1.0 I and he turned on the farmland, very firmly, shouting harshly.
+24. +0.90 Either model is a very good dollar value.
+   base 1.60: { SAME DO THING | o N+1 D+3 } { "2" | a } { MANY(=+5) | a } { VALUE(=-5) GOOD(=+3) | i I+4 }
+        3.0 Of these few items, both are a very good buy.
+        0.0 All of the few same animals, the two of them, are very cheap.
+        2.5 Both of the same things are very good bargains.
+        2.0 The few identical things, two of them in all, are very good bargains.
+        1.0 The few same things, all at 2, are a very good bargain.
+        2.0 The same few things, two of them, are all very good bargains.
+        2.0 The few identical things, two of them, are all very good value.
+        1.0 The few similar things, two of each, are all very good bargains.
+        1.0 These few identical acts, two in all, are very good bargains.
+        1.5 Few of the same things, two in all, are a very good bargain.
+   d300 1.40: { MANY(=+5) | a } "2" { DO PART(=+5) SAME | o N+3 D+3 } { VALUE(=-5) GOOD | i I+4 }
+        0.0 All two of the same deeds are very bad.
+        1.5 All the two identical items are a great bargain.
+        0.0 All the pairs of the same kind are very bad.
+        2.0 All two of the pairs are a great deal.
+        1.5 All of the two groups are a very good bargain.
+        1.5 Both of these similar actions are a very good bargain.
+        1.5 All of the same two deals are a very good bargain.
+        2.0 Both of them are a very good bargain.
+        1.5 All the two groups doing the same thing are an extremely good bargain.
+        2.5 All of the 2 are a very good bargain.
+   d1000 2.50: { MANY(=+5) | a } { "2" | a } { PART(=+5) SAME | o N+3 D+3 }<type (kind)> PI { DO VALUE(=-5) | o result }<product> { GOOD(=+3) VALUE(=-5) | i I+4 } FOR { VALUE | o tool D+3 }<money>
+        3.0 Both kinds of products offer very good value for the money.
+        3.0 Both types of product are very good value for the money.
+        2.0 Both kinds of products sell very well for money.
+        2.0 Many two types of products are very good value for money.
+        2.0 Both types of trade goods are very profitable.
+        3.0 All two types of product are very good bargains for the money.
+        2.0 Both types of products are very cheap for the money.
+        3.0 Both types of product are very good value for money.
+        3.0 Both types of products are great bargains for the money.
+        2.0 All 2 types of cheap products sell well for money.
+47. +0.85 Then the audience saw a small, dim figure appear at the edge of the Presidential box.
+   base 1.75: { TIME | e R+3 } { SEE SOMEONE | o N+5 D+3 } { SEE | i T-2 } E [ { SOMEONE BODY | o D-3 } [ { BIG(=-3) | a } AND { SEE CAN(=-3) } ] { SEE BEGIN(=-5) | i V-4 } [ { PLACE INSIDE(=0) | o D+3 } PI { PLACE SEE RULE(=-5) | o D+3 } FOR { SOMEONE RULE(=+5) LAND | o D+3 } ] ]
+        2.0 Later, one watched the whole spectacle, while a small person, hard to see, was first observed at the edge of a private viewing place for the state.
+        1.5 Later, all viewers saw the small body that was hard to see, at the border of the official observation point, for the state.
+        2.0 Later, all the spectators watched a body, small and maybe visible, begin to be seen at the edge of a private viewing place for the national authorities.
+        1.5 Later, the witnesses saw the body of a small, barely visible person hidden at the edge of a restricted zone on state land.
+        2.0 Later, all the viewers saw a small human body, hard to see, that was first seen at the edge of a private viewing place for the national territory.
+        1.5 Later, all the viewers watched a body, small and hard to see, which first came into view at the border of the informal station for the nation.
+        1.5 Later, they saw all the people; a small body, barely visible, was first seen at the edge of a private viewing area for a state official.
+        1.0 Later, all the spectators saw a small, observant person, seen at the start, at the edge of the observation place for the national authority.
+        2.5 Later, the whole crowd saw a person, small and hard to make out, who was first sighted at the border, at the lookout post for the nation's ruler.
+        2.0 Later, all the observers saw a body, small and hard to make out, begin to appear at the border of the official viewing place for the nation.
+   d300 2.60: { TIME(=+2) | e }<later> { PART(=+5) SEE | o agent D+3 } { SEE | i T-2 }<see> E [ { SOMEONE | o D-3 }<person> { BIG(=-3) | a }<small, little> AND { SEE CAN(=-3) | a } { BEGIN(=-5) SEE CAN | i }<appear> { PLACE INSIDE(=0) | e } PI { PLACE SEE PART(=-2) | o D+3 } FOR { RULE(=+4) ABOVE(=+5) LAND | o agent }<president> ]
+        3.0 Later, the observer saw a small person, barely visible, appear at the edge of the viewing area for the president.
+        3.0 Later the viewers saw a small person appear at the edge of the viewing place for the president.
+        2.5 Later, the audience saw a small figure appear in the president's viewing area.
+        2.0 Later, the viewers saw a small person faintly appear there on the presidential display.
+        2.0 Later the viewers saw a small person, visible, appear at the edge of the president's screen.
+        3.0 Later the observers saw a small and barely visible person appear at the edge of the viewing place for the president.
+        2.0 Later, the observer will see a small person who seems to be in a place for the president.
+        3.0 Later, the observer saw a small person appear at the edge of the president's viewing place.
+        2.5 Later, the viewer saw a small person, barely visible, appear at the place reserved for the president.
+        3.0 Later the audience saw a small, barely visible person appear at the edge of the viewing place reserved for the president.
+   d1000 2.60: { TIME(=+2) | e }<later> { PART(=+5) SEE CONSUME(=+4) | o D+3 }<audience> { SEE | i T-2 }<see> E [ { BIG(=-3) | a }<small, little> AND { SEE CAN(=-3) | a }<dark> { BODY SEE | o D-3 }<form (shape)> { BEGIN(=-5) SEE CAN | i }<appear> { PLACE INSIDE(=0) | e }<edge> PI { PLACE SEE PART(=-2) | o D+3 } FOR { RULE(=+4) ABOVE(=+5) LAND | o agent }<president> ]
+        3.0 Later, the audience saw a small, dark shape appear at the edge of the presidential viewing area.
+        3.0 Later the audience saw a small, dark form appear at the edge of the presidential platform.
+        3.0 Later, the audience saw a small, dark shape appear at the edge of the place for the president.
+        2.0 Later the audience saw small and dark shapes appear at the edge of the viewing area for the president.
+        3.0 Later, the audience saw a small, dark shape appear at the edge of the viewing area for the president.
+        3.0 Later, the audience saw a small, dark shape appearing at the edge of the viewing stand for the president.
+        2.0 Later, the audience will see a small, dark shape appear at the edge of the president's stand.
+        2.0 Later, the audience saw a small, dark shape appear at the edge of the presidential screen.
+        3.0 Later, the audience saw a small, dark shape appear at the edge of the presidential box.
+        2.0 Later the audience saw small, dark shapes appear at the edge of a screen for the president.
+55. +0.75 She had black eyes, long and intriguingly tilted, and the way she walked was melody.
+   base 1.35: { BODY SEE | o N+3 } PI { SOMEONE SEX(=-5) | o } { SAME(=+4) | i T-2 } E { GRAIN(=-3) TEXT | o } ; { BODY SEE | o N+3 D+3 } { LONG | i T-2 } AND { ABOVE(=+3) | i T-2 I-2 } { WANT KNOW | e } ; { MOVE | o } PI { SOMEONE SEX(=-5) | o D+3 } { SAME(=+4) | i T-2 } E { ART(=+5) SAY | o }
+        2.0 Her eyes were ink; the eyes stretched and rose slightly, willingly; the woman's movement was a poem.
+        1.5 Eyes of a woman were similar to a letter; the eyes were long and somewhat higher, knowingly; the woman's movement was the same as poetry.
+        1.0 The women's eyes resembled a liquid text; the eyes were long and rose slightly, curiously; the woman's movement was identical to literature.
+        1.0 A woman's eyes resembled a letter of liquid; the eyes stretched and rose slightly, curiously; and the woman's movement resembled eloquent speech.
+        1.0 Visible bodies of a woman resembled a liquid text; the visible bodies were long, rose slightly, and eagerly knew. The woman's movement resembled spoken art.
+        1.5 The eyes of a woman resembled a note; they stretched and rose a little, eagerly, and the woman's movement resembled literature.
+        1.0 The eyes of a woman were similar to a liquid text; the eyes longed and rose slightly, knowing lovingly; a movement of the woman was similar to an artistic statement.
+        1.5 A woman's eyes matched the ink; the eyes lengthened, rose a little, and eagerly; and the woman's movement matched the art of speech.
+        2.0 The eyes of a woman resembled ink; the eyes were long, and slightly rose, eagerly; a movement of the woman resembled poetry.
+        1.0 The eyes of a woman resembled a liquid text; the eyes longed and rose slightly, knowingly; the movement of the woman resembled a great poem.
+   d300 1.90: { SOMEONE SEX(=-5) | o D+3 }<woman> { JOIN BODY DO | i T-2 }<hold> E { PART(=-2) BODY SEE | o N+3 } LIKE { TIME LIVE(=-2) | o }<night> ; { PART(=-2) BODY SEE | o N+3 D+3 } { BIG LONG | i T-2 }<long> ; { PART(=-2) INSIDE(=-5) | o N+3 } PI { PART(=-2) BODY SEE | o N+3 D+3 } { ABOVE(=+4) | i T-2 I-5 }<high> ; { PART(=-2) BODY SEE | o N+3 D+3 } { WANT KNOW | i T-2 K+5 }<interest (curiosity)> E { SOMEONE | o }<person> ; AND { MOVE(=0) | o D+3 }<walk> PI { SOMEONE SEX(=-5) | o D+3 }<woman> { SAY HAPPEN ART(=+5) | i T-2 }
+        2.0 The woman held her eyes like night; they were long, their inner corners barely raised, and they interested a person, and the woman's walk was artful.
+        2.0 The woman embraced him; her eyes, like the night, were long and somewhat raised, and they made the person curious, and the woman's walk sang out.
+        2.0 The woman had eyes like night, long eyes with slightly raised outer corners that drew people's interest, and women walking made music.
+        2.0 The woman had eyes like night; the eyes longed, the outer parts of the eyes rose slightly, the eyes caught someone's interest, and the woman's walk sounded like music.
+        2.5 The woman had eyes like night; the outer parts of her eyes were slightly raised; the eyes aroused curiosity in a person; and the woman's walk was graceful.
+        1.0 The woman held the eyes like night; the body was long; the inner parts of the body were rather high; the body's curiosity made her approach a person; and the walk of the woman was recorded.
+        1.5 A woman kept her eyes dark as night; her eyes were long, her lashes slightly high, and her eyes showed interest in a person; and a woman walked and sang.
+        2.0 The woman held her eyes like the night; the eyes were long; the outer parts of the eyes were barely high; the eyes interested a person; and the walk of the woman sounded musical.
+        2.0 A woman held dark, long-lashed eyes that were rather high and made people curious; and a woman's walk was an art.
+        2.0 The woman held her eyes like night; her eyes were long; the outer parts of her eyes were barely high; her eyes were forced to be curious about a person; and the woman's walk was artful.
+   d1000 2.10: { BODY SEE | o tool N+3 }<eye> PI { SOMEONE SEX(=-5) | o }<woman> { SEE ART MOOD(=-5) | i T-2 }<black> ; { BODY SEE | o tool N+3 D+3 }<eye> { BIG LONG | i T-2 }<long> AND { LONG SIDE(=+5) | i T-2 M-5 }<straight> { ABOVE(=+2) | e } { WANT KNOW | e K+3 }<interest (curiosity)> ; { DO SEE | o quality D+3 }<manner (way of acting)> PI { MOVE(=0) | o }<walk> PI { SOMEONE SEX(=-5) | o }<woman> { SAME(=+4) | i T-2 }<similar> E { ART(=+5) SAY | o }<music>
+        2.5 A woman's black eyes were long and slanted; interestingly upward, the manner of a woman's walk resembled music.
+        2.0 A woman's eyes were dark; the eyes were long and not straight, somewhat curious; a woman's manner of walking was similar to music.
+        2.5 The woman's eyes were black; her eyes were long and not straight, and with some curiosity, the manner of a woman's walk was similar to music.
+        2.0 A woman's dark eyes, long and straight, are of great interest; her manner of walking is similar to music.
+        2.0 A woman's eyes were black; the eyes were long and not straight, with some interest above; a woman's manner of walking was similar to music.
+        2.5 A woman's eyes were black; the eyes were long and not straight, rather curious; the manner of a woman's walk resembled music.
+        1.5 A woman's black eye; the long and straight eyes are of particular interest; the manner of walking of a woman is similar to music.
+        2.0 A woman's eyes were black; her eyes were long and not straight, rather intriguing; the way a woman walks is similar to music.
+        2.0 A woman's eyes were black; her eyes were long and rather crooked, curiously; the way a woman walks is similar to music.
+        2.0 The woman's eyes turned black; her eyes were long and straight, which was somewhat interesting; a woman's manner of walking was similar to music.
+43. +0.65 Winston apologized and quickly set the hat right.
+   base 1.05: "Winston" { SAY | i T-2 } E { MOOD(=-3) | o quality } FOR { CARE(=-5) | o D+3 } ; "Winston" { MOVE(=+4) | e } { DO PLACE CARE(=+5) | i T-2 } E { LONG(=-5) | o D+3 } FOR { BODY ABOVE(=+5) | o }
+        1.0 Winston sadly spoke about the careless fault; quickly, Winston took care of the cord for the head.
+        1.0 Winston spoke of sadness because of the mistake; Winston quickly made the cloth for the head.
+        0.5 Winston said in sadness over the mistake; hastily, Winston carefully tended the cloth for the upper body.
+        1.0 Winston sadly spoke of the careless mistake, and quickly sewed the cloth meant for the upper body.
+        1.0 Winston said sorrow for the carelessness; Winston quickly and carefully placed the thread for an upper body.
+        2.0 Winston spoke sadly about the mistake; quickly, he tended to the cloth for the head.
+        1.0 Winston said sadness for the mistake; Winston quickly acted carefully with the thread for the upper body.
+        1.0 Winston expressed sadness for the carelessness; Winston quickly acted carefully on the cloth for the upper body.
+        0.5 Winston said sorrow was for the mistake; hastily, Winston had carefully handled the cloth for the upright body.
+        1.5 Winston expressed sorrow over the carelessness; Winston quickly took great care with the cloth for the head.
+   d300 0.60: "Winston" { SAY | i T-2 }<say> [ LA [ { SOMEONE(=+5) | o } { DO CARE(=-5) | i T-2 } ] { SOMEONE(=+5) | o } { MOOD(=-3) | i } ] ; "Winston" { MOVE(=+4) | e } { CHANGE GOOD CARE(=+5) | i T-2 } E { PLACE THING | o quality D+3 }<position> PI { LONG(=-4) BODY ABOVE(=+5) | o D+3 }
+        1.5 Winston said: "If I carelessly do it, I am sad." Winston quickly improved the position at the top of the garment.
+        1.0 Winston said, "If I am careless, I am sad"; Winston quickly improved the position of the upper neck.
+        0.0 Winston said, "If I was careless, I was sad," and then quickly and carefully improved his position above.
+        0.5 Winston said: if I acted carelessly, I would be sad; Winston quickly improved the position at the top of a rod.
+        0.5 Winston said that when I was careless, I was sad. Winston quickly improved, with care, the position of the upper arm.
+        0.5 Winston said that if I acted carelessly, I would be sad; Winston quickly improved the posture of the upper body.
+        0.0 Winston said that if I am careless, I feel sad; Winston quickly improved his position above the long body.
+        1.0 Winston said: "When I act carelessly, I am sad." Winston quickly and carefully corrected his position on top of the upper wire.
+        1.0 Winston said that when I had been careless, I was sad; Winston quickly improved his position on the upper textile.
+        0.0 Winston said that if I did wrong, I would be sad; Winston quickly improved his position on the shirt.
+   d1000 1.70: "Winston" { SAY CARE(=-4) MOOD(=-3) | i T-2 } ; "Winston" { MOVE(=+4) | e } { DO PLACE | i T-2 }<put> E { LONG(=-5) BODY | o D+3 }<wear (clothes)> FOR { BODY ABOVE(=+5) | o }<head (body)> { GOOD CARE(=+5) | e }<right (correct)>
+        2.0 Winston sadly confessed; Winston hurriedly put on the hat correctly.
+        2.0 Winston spoke sadly; then Winston quickly put on the headwear correctly.
+        2.0 Winston spoke carelessly and sadly; Winston quickly put the head covering on, correctly.
+        1.5 Winston was upset; Winston moved and put on a hat for his head, correctly.
+        1.5 Winston spoke sadly; Winston quickly put on the headwear correctly.
+        2.0 Winston said so carelessly and sadly; Winston quickly put the hat on his head properly.
+        1.0 Winston said, carelessly and sadly; Winston quickly put on the right clothes for the head.
+        2.0 Winston muttered sadly; Winston quickly put his hat on correctly.
+        2.0 Winston grumbled; Winston quickly put the hat on his head correctly.
+        1.0 Winston spoke carelessly and sadly; Winston quickly put on his hat correctly.
+50. +0.65 He saw them, specks against the gray, but closing fast.
+   base 1.10: { SOMEONE(=-3) SEX(=+5) | o } { SEE | i T-2 } E { SOMEONE(=-5) | o N+3 } ; LA [ { SOMEONE(=-5) | o N+3 } LIKE { PART(=-5) | o N+3 } { BIG(=-5) | i T-2 } [ { SIDE(=-5) | e } { ABOVE(=+5) GRAIN(=-5) MOOD(=-3) | o D+3 } ] ] { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=+4) | i T-2 } { MOVE(=+5) | e }
+        1.0 He saw others; when others, like tiny particles, had shrunk back into the rising sad vapor, others rushed closer.
+        1.0 He saw the others; if the others, like particles, grew big backward toward the sad upper air, the others approached rapidly.
+        1.0 Boys saw others; when others, like tiny particles, were behind the sad rising gas, they approached rapidly.
+        1.0 A man saw others; when others, like small particles, had faded back into the dismal sky, the others quickly drew near.
+        1.0 A man saw others; if others, like particles, shrank backward into the sad upper gas, others approached rapidly.
+        1.0 A boy saw them; if they, like crumbs, had grown big, retreating into the sad air above, they came rushing close.
+        1.0 A boy saw them; if they, like small parts, had been tiny and had looked backward at the upper gas sadness, they moved near quickly.
+        2.0 A man saw them, and when they, like small particles, grew huge, they quickly moved closer.
+        1.0 A man saw them; when they, like tiny particles, had shrunk back beneath the rising dust of sorrow, they rushed closer.
+        1.0 A man saw others; when they, like tiny particles, shrank back under high grief, the others quickly drew near.
+   d300 0.90: { SOMEONE SEX(=+5) | o }<man> { SEE | i T-2 }<see> E { SOMEONE(=-5) | o N+3 } ; LA [ { SOMEONE(=-5) | o N+3 } { PLACE PART(=-5) | i T-2 }<point (dot)> { PLACE SIDE(=+5) | e } PI { PLACE | o D+3 }<place> { SEE HEAT(=-2) GRAIN(=0) | a } ] { SOMEONE(=-5) | o N+3 } { CHANGE(=-5) TIME(=0) | e }<still (even now)> { MOVE NEAR(=+5) | i T-2 }<come> { MOVE(=+5) | e }
+        1.0 The man saw others; when they pointed ahead at a dimly lit place, others still came quickly.
+        1.0 A man saw others; when others pointed forward to a dimly lit place, the others still came quickly.
+        1.0 The man saw others, and when they pointed ahead at a dim place, others still came quickly.
+        1.0 A man saw them; if they pointed ahead at a clear place, they still came quickly.
+        1.0 The man saw others. As others pointed ahead at the dim place, still others came rushing.
+        1.0 The man saw them; when they pointed ahead at the dim spot, they still came rushing.
+        1.0 A man sees people; when people point forward at the visible place, people still come quickly.
+        1.0 The man saw others; when others pointed ahead at a dimly lit place, the others still came rapidly.
+        0.0 A man sees no one; when no one points ahead at a dim place, no one still comes quickly.
+        1.0 The man saw them; when they pointed ahead to a dim place, they still came rushing up.
+   d1000 1.75: { SOMEONE(=-5) SEX(=+5) | o } { SEE | i T-2 }<see> E { SOMEONE(=-5) | o N+3 } ; LA [ { SOMEONE(=-5) | o N+3 } { SEE THINK(=-2) | i T-2 }<seem> E { BIG(=-4) | a } { PLACE PART(=-5) | o N+3 }<point (dot)> { PART INSIDE(=0) | e }<surface> PI { SEE ART | o D+3 }<color> LIKE { HEAT(=+5) GRAIN(=-5) | o result } ] { SOMEONE(=-5) | o N+3 } { MOVE(=+4) | e } { MOVE NEAR(=+4) | i T-2 A0 }<approach>
+        2.0 He saw them; when they seemed to be tiny dots on a surface the colour of flames, they rapidly approached.
+        1.0 Men saw them; if they seemed like large dots on a colored surface, like burnt results, they moved quickly and approached.
+        2.5 He saw them; when they seemed like small dots on the colored surface, like flames, they quickly approached.
+        1.5 He sees them; when they seem a big point on the surface, like the color of heat, they approach.
+        2.0 He saw them; when they seemed to be small dots on the surface, colored like embers, they quickly approached.
+        1.5 He saw them; and when they seemed to see tiny smoke-like specks on the surface of the picture, they quickly approached.
+        2.0 He saw them, and when they seemed to have a large spot on the surface, colored like steam, they quickly approached.
+        2.0 He saw them; as they seemed like small specks on a flame-colored surface, they rapidly approached.
+        1.0 He saw others; when they seemed to see small dots on a colored surface like sparks, they quickly approached.
+        2.0 He saw them; when they seemed like small dots on a surface of an ember-like color, they quickly approached.
+53. +0.65 Lord whistled tunelessly as he fought the steering wheel.
+   base 0.80: LA [ "Lord" { FIGHT | i T-2 } E { MOVE CHANGE | o tool D+3 } PI { MOVE DO | o tool D+3 } ] { SOMEONE SEX(=+5) | o } { SAY GRAIN(=-5) | i T-2 } { ART(=+5) SAY | e M-5 }
+        1.5 If Lord fought with the machine's engine, he hissed inarticulately.
+        0.5 When the Lord fought with the weapons of change and the means of action, the man whispered, not artfully.
+        1.0 When the Lord fought with the means of change and of action, a man spoke vaguely, not eloquently.
+        1.0 When Lord fought with the engine of the vehicle, a man hissed without eloquence.
+        1.0 If Lord fought with a tool of change and a tool of action, a man spoke faintly, not artfully.
+        0.5 If the Lord fought with the machinery of motion and action, a man whispered, but never eloquently.
+        1.0 If the Lord fought with the means of movement and the means of action, the man murmured, not eloquently.
+        0.5 If the Lord fought with the tools of change and with the tools of action, a man whispered, not eloquently.
+        0.5 When Lord fought with the instrument of change in the mechanism, a man breathed out, not eloquently.
+        0.5 When the Lord fought with the instrument of change in the instrument of action, a man spoke vaguely and not eloquently.
+   d300 1.60: "Lord" { DO | i T-2 A0 }<make> E { SAY HAPPEN ABOVE(=+4) | o D-3 } FROM { GRAIN(=-5) LIVE | o }<air> PI { BODY CONSUME(=+5) | o } ; { SAY HAPPEN | o D+3 }<sound (noise)> { SAY HAPPEN ART(=+5) | i T-2 M-5 } LA [ { SOMEONE SEX(=+5) | o D+3 }<man> { FIGHT(=+2) | i T-2 A0 } E { CHANGE SIDE | o tool D+3 } PI { MOVE ART(=-5) LAND(=+5) | o tool D+3 }<car> ]
+        2.5 The Lord made a sound of breath from air; the sound was not musical, when the man struggled with the car's steering wheel.
+        1.0 The Lord made a high sound from air and breath; the sound was not heard when a man struggled with the car.
+        2.0 The Lord made a loud sound from the air through the mouth, and the sound was not music when the man struggled with a car's steering wheel.
+        1.5 God made a loud sound out of breath; that sound was never music, when a man wrestled with a car's steering wheel.
+        2.0 Lord made a high-pitched sound from air in the lungs; the sound was not musical when the man hit the steering wheel of the car.
+        1.0 The Lord made a loud sound out of the air, in the ear; the sound was not artificial, when a man was fighting with the steering wheel in a car.
+        2.0 The Lord made a high sound from the breath of the lungs; the sound was not sung while a man struggled with the steering wheel of a car.
+        0.5 The Lord made a loud sound out of the air in the lungs; that noise is not mechanical, as when a man turns the wheel of a car.
+        1.5 The Lord made a loud sound from the breath of the mouth; the sound was not an art when the man fought with the car.
+        2.0 The Lord made the upper sound from the air found in breath; that sound was not music when the man struggled with the steering wheel of the car.
+   d1000 1.45: LA [ "Lord" { DO CAN(=-3) FIGHT(=0) | i T-2 A0 }<struggle> E { LONG(=0) SIDE(=-5) | o D+3 }<circle> FOR { MOVE ART(=-4) DO | o }<drive (vehicle)> ] { SOMEONE SEX(=+5) | o }<man> { ART(=+5) SAY GRAIN(=-5) | i T-2 A0 } { ART(=+5) SAY | e M-5 }<music>
+        2.0 While Lord struggled with the wheel while driving, a man sang off-key.
+        1.0 If Lord had struggled to drive the wheel, the man had sung, but not musically.
+        2.0 While the Lord struggles to drive a vehicle, the man sings, though not music.
+        1.0 When "Lord" struggles to drive in a circle, a man plays music.
+        1.0 If the Lord struggled to drive a vehicle around the circle, the man sang without music.
+        1.5 When Lord struggled with the steering wheel to drive, the man finished playing no music.
+        2.0 While the Lord struggled around the circle of driving a vehicle, the man sang, not really in a musical way.
+        1.0 When "Lord" struggled to drive around the circle, the man played a wind instrument, not musically.
+        1.0 If the Lord struggled on the track, a man sang out of tune.
+        2.0 When "Lord" struggled to drive around the circle, the man began to play music quietly, not in a musical way.
+46. +0.50 That house was ten years off his life let himself.
+   base 0.35: { PLACE LIVE | o D+3 } { GIVE(=-4) | i T-2 } E "10" { TIME | o N+3 } FROM { HEAT CHANGE PART(=+2) | o } PI { LIVE | o quality } PI { SOMEONE(=-3) SEX(=+5) | o } ; { SOMEONE(=-3) SEX(=+5) | o } { DO | i T-2 K+0 } E { SOMEONE(=-3) SAME(=+5) | o }
+        1.5 The home took ten summers of his life, and he let the same person do it.
+        0.0 The home gave ten times from the warm changes in the quality of life; a man did this to the same man.
+        0.0 The home was seized ten times because of the total heat change of boys' living conditions; boys let the same people do it.
+        0.5 The home was taken ten times by temperature changes in a man's living conditions; a man allowed the same person to act.
+        0.0 A home was seized ten times by the total heat change in the quality of life of a man; a man let the same man act.
+        0.0 The home was surrendered ten times in a man's life; a man allowed the same person to do it.
+        0.5 The house took ten periods of partial heat change from the life of a boy; a boy let a similar boy do it.
+        0.5 The house was seized ten times over a man's lifetime; one man let an identical man act.
+        0.0 The house had been seized ten times over, from the total heat changes of human life; a man let the same man act.
+        0.5 A man rented out the house for ten years, measured by the full heat of his life, and let the same man act.
+   d300 0.85: { PLACE LIVE | o D+3 }<house> { GIVE(=-3) | i T-2 }<take> E "10" { TIME HEAT PART(=+2) | o N+3 }<year> PI { LIVE(=+5) | o quality }<life> PI { SOMEONE SEX(=+5) | o }<man> ; { SOMEONE SEX(=+5) | o }<man> { GIVE CAN | i T-2 }<let> E { SOMEONE SEX(=+5) SAME(=+5) | o }
+        1.0 The house took ten years of a man's life; a man allowed a man exactly like himself.
+        1.0 The house took ten years of a man's life; one man let the same man go.
+        0.5 The man took the house for ten years of his life, and he allowed the same man to stay.
+        2.0 The house took ten years of a man's life; the man allowed himself.
+        1.0 The house took ten years of the man's life; the man let himself stay the same man.
+        1.0 The house took ten years of a man's life; one man let the identical man.
+        0.5 The house took ten years of a man's life; a man allowed the same man to have it.
+        0.5 The man took a house, ten years of his life; the man could let the same man go.
+        0.0 A man bought the house ten years into his life; a man let someone exactly like himself.
+        1.0 A man took the house for ten years of his life; another man let the same man go.
+   d1000 0.85: { PLACE LIVE | o D+3 }<house> { GIVE(=-3) | i T-2 }<take> E "10" { TIME HEAT PART(=+2) | o N+3 }<year> PI { LIVE(=+5) | o quality }<life> PI { SOMEONE(=-5) SEX(=+5) | o } ; { SOMEONE(=-5) SEX(=+5) | o } { GIVE CAN | i T-2 }<let> [ { SOMEONE(=-5) SEX(=+5) SAME(=+5) | o } { THINK(=0) | i }<think> ]
+        1.5 The house took 10 years of his life; he let himself think.
+        1.0 A house took ten years of a man's life; men allowed the same men to think.
+        0.5 The house took ten years of their lives; they let themselves think.
+        1.0 He took a house for ten years of his life; he let himself think.
+        0.5 He spent ten years of his life in the house; he let himself think.
+        1.0 The house took ten years of his life; he let the very same man think.
+        1.0 A house takes ten years of a man's life; a man lets another man think.
+        1.0 The house took ten years of his life; he let himself think.
+        0.5 The house took ten years of his life; he let himself think.
+        0.5 He took a house for 10 years of his life; he let himself think.
+58. +0.45 For a moment he felt like a thief discovered.
+   base 1.05: { TIME BIG(=-4) | e } { SOMEONE SEX(=+5) | o } { FEEL | i T-2 } [ { SOMEONE SEX(=+5) | o } { SAME(=+4) | i T-2 } E { GIVE(=-5) | o agent D-3 } { SEE KNOW | a V-4 } ]
+        2.0 For a moment he felt that he had been recognized as a thief.
+        1.0 Long ago he felt that he had been like a known thief.
+        1.0 A man recently felt that another man had resembled a known thief.
+        1.0 A man briefly felt that another man resembled a known thief.
+        0.0 Briefly a man felt that a man resembling him seized a known observer.
+        1.0 Briefly, he felt that a man resembled a known thief.
+        1.5 Shortly, a man felt that a man resembled a thief who had been recognized.
+        1.0 A man briefly felt that a man who resembled a known thief had been seen.
+        1.5 Long ago a man felt that a man resembled a thief who was recognized.
+        0.5 For a moment, a man felt that another man had imitated a known thief.
+   d300 1.05: { TIME PART(=-5) | e }<moment> { SOMEONE SEX(=+5) | o D+3 }<man> { FEEL KNOW(=0) | i T-2 }<feel> [ { SOMEONE SEX(=+5) | o D+3 }<man> { SAME(=+5) | i T-2 } E { SOMEONE GIVE(=-5) | o D-3 } [ { SOMEONE | o }<person> { SEE GIVE(=0) | i T-2 R-3 }<find> E { SOMEONE GIVE(=-5) | o D+3 } ] ]
+        2.5 For a moment the man felt he was the same as a thief whom a person had found.
+        1.5 For a moment the man felt the same as a robber; a person had found the robber.
+        0.0 For a moment the man felt the same, and he gave someone to the person who had found them before.
+        2.5 For a moment the man felt identical to a thief whom a person found.
+        1.0 For a moment the man felt he was the same as a person who had found the thief.
+        1.0 For a moment the man felt that he was the same man as the thief whom someone had found.
+        0.0 A moment later, a man felt calm; the same man took the person he had found.
+        1.5 For a moment the man felt like the thief; a person had found the thief.
+        0.5 In a moment a man feels the same as a man, when a person finds the thief who seizes him.
+        0.0 For a moment the man felt that the same man had seized the person who had found another person to seize.
+   d1000 1.50: { TIME PART(=-5) | e }<moment> { SOMEONE SEX(=+5) | o }<man> { FEEL KNOW(=0) | i T-2 }<feel> [ { SOMEONE SEX(=+5) | o }<man> { SAME(=+4) | i T-2 }<similar> E { GIVE(=-5) | o agent D-3 } [ { SEE BEGIN(=-5) | i V-4 T-2 }<discover> ] ]
+        2.0 A man momentarily felt that a man resembling a thief had been discovered.
+        1.5 For a moment, a man felt that a man similar to a thief had been discovered.
+        1.0 Briefly, a man felt; a man similar to a thief was discovered.
+        1.0 For a moment, a man felt that a similar man was discovered by a thief.
+        1.5 For a moment, a man felt that a man similar to a thief had been discovered.
+        2.0 For a moment, the man felt like a man who resembled a thief who had been discovered.
+        1.0 For a moment, a man felt that a similar man had been found to be a thief.
+        1.5 For a moment the man felt that a man similar to a thief had been discovered.
+        2.0 For a moment, a man felt that a man who resembled a thief had been discovered.
+        1.5 For a moment a man felt that a similar man, a thief, had been discovered.
+44. +0.40 Tears burned behind his eyes as he prayed and meditated tonight.
+   base 1.25: LA [ { SOMEONE(=-3) SEX(=+5) | o } { SAY WANT ABOVE(=+5) | i T-2 } AND { THINK FEEL(=-5) } { TIME LIVE(=-2) TIME(=0) | e } ] { GRAIN(=-3) SEE BODY | o N+3 } [ { PLACE SIDE(=-5) | o } PI { BODY SEE | o N+3 } PI { SOMEONE(=-3) SEX(=+5) | o } ] { HEAT(=+5) | i T-2 }
+        2.0 When he wanted to call out and think calmly, he was still dozing; tears burned behind his eyes.
+        0.5 If a man had spoken up and calmly thought for a while, the fog at the back of a man's view was hot.
+        1.0 As those men, still asleep, spoke of wishing to rise and thought calmly, tears burned behind the eyes of the men.
+        1.0 When a man, having prayed and calmly reflected, was asleep at that time, tears burned behind a man's eyes.
+        1.0 If a man said he wished to rise and thought calmly while still asleep, water bodies in the back places among visible bodies of a man heated up.
+        1.0 If a man had asked and thought calmly while still asleep, the watery eyes behind a man's eyes burned.
+        1.0 When a boy, who had wanted to speak up and had thought calmly while drowsing, the tears behind the boy's eyes burned.
+        1.5 If a man once voiced his strong wish and thought calmly then, the vapours at the back of a man's eyes burned.
+        1.5 When a man had spoken ardently and thought calmly, still, tears from the back of a man's eyes had burned.
+        2.0 When a man had spoken aloud and thought calmly for a while, tears burned in a man's eyes.
+   d300 1.75: LA [ { SOMEONE SEX(=+5) | o }<man> { SAY WANT(=+5) | i T-2 } E { SOMEONE WANT(=+5) ABOVE(=+5) | o D+3 } AND { THINK FEEL(=-5) INSIDE(=+5) | i T-2 } { TIME(=0) | a }<present (current), current> { TIME LIVE(=-2) | e D+3 }<night> ] { GRAIN(=-3) MOOD(=-3) SEE | o N+3 } { HEAT(=+4) | i T-2 } { PLACE SIDE(=-5) | e } PI { BODY SEE | o tool N+3 } PI { SOMEONE SEX(=+5) | o }<man>
+        2.0 When the man said that he loved his beloved and calmly thought within this night, tears burned behind the man's eyes.
+        2.0 When the man said he loved the One above and calmly thought about this night, tears burned behind the man's eyes.
+        2.0 If a man said he wanted the highest and calmly reflected tonight, tears burned behind the man's eyes.
+        2.0 If a man said he wanted the beloved and reflected quietly tonight, tears burned behind a man's eyes.
+        2.0 Tonight, when the man shouted to the beloved and felt calm inside, tears burned in the man's eyes.
+        1.5 When the man said he wanted what was above, and inwardly thought about the present night, the dim tears burned backward in the man's eyes.
+        2.0 If a man says he wants the highest and feels inwardly calm tonight, tears sting behind a man's eyes.
+        1.0 When the man said he wanted the highest desire and thought calmly in the present night, gloomy shadows became warm, seen backward through the eyes of the man.
+        1.0 When the man wanted to speak and was calmly thinking of this night, a gloomy look flared up behind a man's eye.
+        2.0 When the man said he wanted the highest wish and calmly thought inside the present night, tears stung back in the man's eyes.
+   d1000 1.65: LA [ { SOMEONE(=-5) SEX(=+5) | o } { SAY THINK(=+4) ABOVE(=+5) | i T-2 } AND { THINK MOVE(=-5) FEEL(=-4) | i T-2 } { TIME(=0) | a }<present (current), current> { TIME LIVE(=-2) | e }<night> ] { CONSUME(=-5) GRAIN(=-3) MOOD(=-3) | o result N+3 } { HEAT(=+5) CHANGE | i T-2 }<burn> { PLACE SIDE(=-5) | e } PI { BODY SEE | o tool N+3 D+3 }<eye> PI { SOMEONE(=-5) SEX(=+5) | o }
+        2.0 When he spoke and reflected tonight, tears burned behind his eyes.
+        1.5 As men proclaim and quietly consider this present night, tears burned behind the eyes of men.
+        2.0 When he said and thought strongly and calmly in the present night, tears burned back in the man's eyes.
+        1.0 When he thinks above and not moving tonight, the smoke burns behind his eye.
+        2.0 If he firmly claims and calmly thinks about tonight, tears burned back into his eyes.
+        2.0 As he confidently spoke and calmly thought this very night, tears burned behind his eyes.
+        1.0 While he speaks loudly and thinks calmly at the present night, he drinks a bitter liquid that burns at the edge of his eye.
+        2.0 When he asserted and calmly thought tonight, tears burned behind his eyes.
+        2.0 While he stated confidently and anxiously wondered about the present night, tears burned behind his eyes.
+        1.0 If he has made up his mind and is calmly hesitating at night, tears burn behind his eyes.
+59. +0.40 There was something almost insulting in her tone, but I disregarded it.
+   base 1.50: LA [ { SAY FEEL | o D+3 } PI { SOMEONE SEX(=-5) | o } { NEAR(=+4) | e } { SAY FRIEND(=-5) | i T-2 } ] { SOMEONE(=+5) | o } { THINK CARE | i T-2 M-5 V+4 } E { SAY FEEL | o D+3 }
+        1.0 When her words were pointedly hostile, I deliberately did not weigh the statement carefully.
+        1.5 If the emotion of a woman closely spoke hostilely, I deliberately did not think carefully about the feeling of that speech.
+        2.0 When the woman nearby had spoken unkindly of her feelings, I deliberately did not consider them carefully.
+        1.5 When a woman's expression of feeling was closely hostile, I deliberately did not weigh that expression carefully.
+        1.0 If the feeling in a nearby woman spoke unkindly, I deliberately did not think carefully about the feeling.
+        1.5 If the emotional words of a woman nearby were hostile, I deliberately did not consider the emotional words.
+        2.5 When the woman nearby spoke hostilely, I deliberately did not think carefully about her words.
+        1.0 When a woman's emotions were voiced unkindly close by, I did not deliberately weigh the emotional words.
+        1.5 When a woman's hostile words came close, I deliberately did not think carefully about the sentiment.
+        1.5 When a woman's words turned sharply hostile, I deliberately refused to weigh her feelings.
+   d300 1.35: { SAY BODY | o D+3 }<voice> PI { SOMEONE SEX(=-5) | o D+3 }<woman> { NEAR(=+4) PART(=+2) | e }<almost, nearly> { SAY FRIEND(=-4) ABOVE(=-4) | i T-2 } E { SOMEONE(=+5) | o } ; { SAME(=-5) | e }<different> { SOMEONE(=+5) | o } { THINK(=0) | i T-2 M-5 V+4 }<think> E { SAY FRIEND(=-4) ABOVE(=-4) | o D+3 }
+        1.0 The woman's voice almost muttered to me; differently, I deliberately ignored the muttering.
+        2.0 The woman's voice almost spoke harshly to me; I, differently, deliberately did not think about the harsh words.
+        1.5 The woman's voice nearly muttered at me, but I did not deliberately think about the muttering.
+        1.5 The woman's voice almost scolded me; differently, I did not deliberately think about the scolding.
+        1.5 The woman's voice almost hissed at me; I, in contrast, did not think about the hiss on purpose.
+        1.0 The woman's voice almost spoke softly to me; differently, I deliberately did not think about the quiet words.
+        1.5 A woman's voice nearly insulted me; a different person did not think the insult was spoken.
+        1.0 The voice of a woman almost whispered to me; differently, I did not deliberately think about the whisper.
+        1.5 A woman's voice almost spoke harshly down to me; but I, differently, did not deliberately think the unkind words.
+        1.0 A woman's voice almost muttered to me; differently, I had not thought of that muttering.
+   d1000 1.90: { SAY FEEL | o quality D+3 }<tone (of voice)> PI { SOMEONE SEX(=-5) | o }<woman> { NEAR(=+4) PART(=+2) | e }<almost, nearly> { SAY FRIEND(=-4) ABOVE(=-4) | i T-2 } ; { SAME(=-5) | e }<different> { SOMEONE(=+5) | o } { THINK(=0) CARE(=+5) | i T-2 M-5 }<consider> E { SAY FEEL | o quality D+3 }<tone (of voice)>
+        1.0 The tone of a woman almost became harsh and low; on the other hand, I did not carefully consider the tone.
+        2.0 The woman's tone of voice was almost hostile and low; differently, I did not carefully consider the tone of voice.
+        2.0 A woman's tone of voice nearly turned hostile; differently, I did not consider the tone of voice.
+        2.0 A woman's tone of voice almost turned hostile; I, differently, did not consider the tone of voice.
+        2.0 The woman's tone was almost hostile; differently, I did not consider the tone of voice.
+        2.0 The woman's voice nearly sounded hostile and low; differently, I did not consider the tone of voice.
+        2.0 The tone of a woman's voice is almost unfriendly; but I do not consider the tone of voice carefully.
+        2.0 A woman's tone of voice almost sounded harsh; but I did not consider the tone differently.
+        2.0 The woman's tone of voice was almost hostile; differently, I did not consider the tone carefully.
+        2.0 A woman's tone of voice was nearly hostile and whispered; I, differently, did not consider the tone.
+60. +0.35 I was so cruel to Tolley, so unfair.
+   base 1.00: { SOMEONE(=+5) | o } { FRIEND(=-5) | i T-2 I+4 } E "Tolley" ; { SOMEONE(=+5) | o } { GIVE SAME(=+5) | i T-2 M-5 I+4 }
+        1.0 I was deeply hostile to Tolley; I did not fully yield.
+        1.5 I was very hostile to Tolley; I did not give the same at all.
+        1.0 I was very hostile to Tolley; I did not reciprocate the same.
+        1.0 I was very hostile toward Tolley; I very much did not reciprocate.
+        1.0 I was deeply hostile to Tolley; I utterly failed to reciprocate.
+        1.0 I was very hostile to Tolley; I absolutely did not give the same.
+        0.5 I deeply hated Tolley; I did not reciprocate equally.
+        1.0 I was intensely hostile to Tolley; I did not give the same, to the same degree.
+        1.0 I was utterly hostile to Tolley; I did not return the same.
+        1.0 I was deeply hostile toward Tolley; I absolutely did not do the same.
+   d300 0.90: { SOMEONE(=+5) | o } { FRIEND(=-5) | i T-2 I+4 } E "Tolley" ; { SOMEONE(=+5) | o } { DO RULE(=+5) SAME(=+5) | i T-2 M-5 I+4 } E "Tolley"
+        0.5 I deeply hated Tolley; I never fully obeyed Tolley.
+        1.0 I was intensely hostile toward Tolley; I did not treat Tolley the same way at all.
+        1.0 I was very hostile to Tolley, but I never officially acted the same way toward him.
+        0.5 I hated Tolley deeply; I absolutely did not obey Tolley.
+        1.0 I deeply hated Tolley; I completely did not obey Tolley.
+        1.0 I was very hostile to Tolley; I did not at all do the same as Tolley.
+        1.0 I was deeply hostile to Tolley; I did not follow Tolley's rules.
+        1.0 I deeply disliked Tolley; I absolutely did not obey Tolley in the same official way.
+        1.0 I was very hostile to Tolley; I strongly did not obey Tolley.
+        1.0 I was bitterly hostile to Tolley; I absolutely did not treat Tolley by the same official rules.
+   d1000 1.35: { SOMEONE(=+5) | o } { DO FRIEND(=-5) | i T-2 I+4 } E "Tolley" ; { SOMEONE(=+5) | o } { DO SOMEONE | i T-2 }<act> { RULE(=+5) SAME(=+5) | e M-5 I+4 }
+        1.5 I deeply wronged Tolley; I acted very unofficially.
+        2.0 I treated Tolley very badly; I did not act officially.
+        1.0 He deeply betrayed Tolley; he acted in no way officially.
+        1.0 I harmed Tolley; I did not act very lawfully.
+        1.0 I deeply wronged Tolley; I acted completely unofficially.
+        1.0 I treated Tolley very cruelly; I did not act officially at all.
+        2.0 I treated Tolley cruelly; I did not act strictly by the rules.
+        2.0 I greatly wronged Tolley; I did not act by the rules at all.
+        1.0 I was very hostile to "Tolley"; I acted very informally.
+        1.0 I attacked Tolley; I did not act officially at all.
+54. +0.20 A second twitched his shirtsleeve, and he felt a brief burn on his upper arm.
+   base 1.15: { FIGHT(=+5) THING(=-5) BIG(=-4) | o D-3 } { SAME(=-5) | a } { MOVE TOUCH BIG(=-4) | i T-2 } E { LONG(=-5) | o D+3 } FOR { BODY LONG DO | o } PI { SOMEONE SEX(=+5) | o } ; { SOMEONE SEX(=+5) | o } { FEEL | i T-2 } E { FEEL HEAT(=+5) GOOD(=-3) | o D-3 } { TIME BIG(=-4) | a } PI { PART(=-2) ABOVE(=+5) | o D+3 } PI { BODY LONG DO | o } PI { SOMEONE SEX(=+5) | o }
+        2.0 A small bullet, a different one, grazed the nerve; the man felt a brief burning pain in the upper part of his spinal cord.
+        1.0 A small weapon, unlike others, hit the cloth for the garment of a man; a man felt a long, intense, painful feeling in the upper part of the garment.
+        1.0 A different small weapon moved softly over the thread for a man's body fastening; a man felt a brief burning pain in the upper part of a man's body.
+        1.0 A small, different weapon was gently moved over the cloth made for men's clothing, and a man felt a brief burning pain in the upper part of men's garments.
+        0.5 A different small inanimate war object was lightly touched by the thread of a man's cord; a man briefly felt a fiery pain in the upper part of his cord-making body.
+        1.5 A different small weapon gently moved the thread across a man's limb; he felt a brief, burning pain in the upper part of his limb.
+        1.5 A small, different weapon moved sharply, and a thread for a man's limb; a man felt a brief, burning, unpleasant feeling in the upper part of a man's limb.
+        1.0 A war machine, unlike other things, pressed the cloth for men's clothing, and a man felt a brief, fierce distress at the top of men's garments.
+        1.0 A different large weapon had roughly moved for the clothing of a man; a man had felt a long-lasting, burning unease in the upper parts of a man's clothing.
+        1.0 A different small bullet grazed the thread of a tailor, and a man briefly felt burning pain at the top of the tailor's work.
+   d300 0.75: "2nd" { THING(=-5) FIGHT(=+5) BIG(=-3) | o D-3 } { MOVE BIG(=-3) | i T-2 } E { PART(=-2) LONG(=-5) BODY | o } FOR { BODY LONG DO | o } PI { SOMEONE SEX(=+5) | o D+3 }<man> ; AND { SOMEONE SEX(=+5) | o D+3 }<man> { FEEL KNOW(=0) | i T-2 }<feel> E { FEEL HEAT(=+5) | o D-3 } [ { FEEL HEAT(=+5) | o D+3 } { TIME BIG(=-3) | i T-2 } ] PI { PART(=-2) ABOVE(=+4) | o } PI { BODY LONG DO | o } PI { SOMEONE SEX(=+5) | o D+3 }<man>
+        0.5 The second small weapon moved slightly, a part of the clothing for the man; and the man felt anger, which quickly passed over the top of the man's clothes.
+        1.0 A small weapon moved slightly and touched a hair of the man; the second man felt a burning, and the burning passed over the upper part of the man's beard.
+        1.0 A second small weapon moved slightly over a man's clothing, and the man felt a burning sensation that faded above his clothes.
+        0.5 A second small weapon moved slightly over a strand of a man's hair; and a man briefly felt a strong feeling at the top of his hair.
+        1.5 A second weapon moved slightly toward the man's arm; the man felt a burning passion, brief, at the top of his arm.
+        1.0 The second, small weapon moves slightly toward the long part of the body for the man's legs; and the man feels a fierce burning heat in the upper part of a man's long limb.
+        0.0 The second opponent moved slightly toward a man's beard; and a man felt intense heat, and above him was hair.
+        0.5 The second small weapon moved slightly; the man felt intense anger, and the top of the man's hair moved with it.
+        1.0 The second small weapon moved slowly over the hair of a man; and a man felt a fiery feeling, brief, over the upper parts of the barber's work.
+        0.5 The second, smaller war device moved slightly, part of a garment for the tailor of a man; and the man felt intense passion, which passed briefly, part of a top garment of the tailor of a man.
+   d1000 1.35: "2nd" { THING(=-5) | o D-3 }<object (thing)> FOR { FIGHT(=+4) HEAT(=+4) | o tool }<gun> { MOVE(=+5) BIG(=-3) | i T-2 } E { LONG(=-5) | o D+3 } FOR { BODY LONG ABOVE(=+3) | o D+3 }<arm (body)> PI { SOMEONE SEX(=+5) | o }<man> ; { SOMEONE SEX(=+5) | o }<man> { FEEL KNOW(=0) | i T-2 }<feel> E { TIME PART(=-5) | a }<moment> { HEAT(=+5) CHANGE | o result D-3 } PI { PART(=-2) ABOVE(=+5) | o } PI { BODY LONG ABOVE(=+3) | o D+3 }<arm (body)> PI { SOMEONE SEX(=+5) | o }<man>
+        1.0 A 2nd object for a gun rushed to the sleeve of the arm; a man momentarily felt a burn at the top of a man's arm.
+        1.0 A second object for a gun rushed slightly toward the sleeve of a man's arm; a man felt a brief moment of heat on the upper part of the arm of a man.
+        2.0 A second object for a gun darted and grabbed the cloth of a man's arm; the man felt, for a moment, a burn on the upper part of the arm.
+        1.0 The second object for a gun moved, and it was long, for the arm of a man; a man felt, for a moment, a heat change in part of the upper arm of a man.
+        2.0 A second round for a gun shot the sleeve of a man's arm; the man felt, for a moment, a burn on the upper part of his arm.
+        1.0 A second item for the gun moved quickly to a wooden stock for a man's arm; the man felt, for a moment, a burn on the upper part of the man's arm.
+        1.0 The second item for a gun moved quickly. A man felt a moment of heat change in the upper part of the arm of the man.
+        2.0 The second bullet from the gun fired through the sleeve of a man's arm; the man felt a brief burn on his upper arm.
+        1.0 The second object for a gun moved sharply against a man's arm; a man momentarily felt a flash on top of his arm.
+        1.5 A second gun-like object moved quickly along the arm of a man; a man felt a burning sensation for a moment at the top of a man's arm.
+42. +0.20 Indeed, we are forced to go much farther.
+   base 2.20: { THINK(=+5) KNOW(=+5) | e M+4 } { SOMEONE(=+5) | o N+3 } { MOVE | i T0 V-4 K+5 } { NEAR(=-4) | e C+3 I+4 }
+        2.0 We are certainly being forced to move much farther away.
+        2.5 We are certainly being forced to move much farther.
+        2.5 Surely we are being pushed to move much further away.
+        2.0 Surely, we were forced to move much farther away.
+        2.5 We are certainly forced to move much farther away.
+        3.0 We are certainly forced to move much farther.
+        0.5 Certainly, we are forced to move much closer.
+        2.0 Surely we are forced to move much farther away.
+        2.5 Certainly, we are made to move much farther away.
+        2.5 Surely we are forced to move much farther away.
+   d300 2.35: { HAPPEN KNOW(=+5) | e }<fact> { SOMEONE(=+5) | o N+3 } { MOVE SIDE(=+5) | i T0 K+5 V-4 } { NEAR(=-4) | e C+3 I+4 }<far>
+        2.0 In fact, we were forced to move forward much farther.
+        3.0 In fact, we are forced to advance much farther.
+        2.5 In fact, we are being forced to move much farther ahead.
+        3.0 In fact, we are forced to move much farther.
+        2.5 In fact, we are being driven much farther ahead.
+        3.0 In fact, we are forced to advance much farther.
+        1.5 It is a fact that people are being taught to move forward, much farther ahead.
+        1.0 It is well known that we are being moved far ahead.
+        2.0 It is a known fact that we are being forced far forward.
+        3.0 In fact, we are forced to advance much farther.
+   d1000 2.40: { THINK(=+5) SAME(=+5) | e }<indeed> { SOMEONE(=+5) | o N+3 } { MOVE NEAR(=-3) | i K+5 V-4 }<go> { NEAR(=-5) SIDE(=+5) | e C+3 I+4 }<further (farther)>
+        2.5 Indeed, we were forced to go much further.
+        2.0 Indeed, we were forced to go much farther.
+        3.0 Indeed, we are made to go much further.
+        2.0 Indeed, we were made to go much farther away.
+        3.0 Indeed, we are being forced to go much further.
+        2.0 Indeed, we were forced to go much farther.
+        2.5 Indeed, we are forced to go further.
+        2.0 Indeed, we were forced to go much farther.
+        3.0 Indeed, we are forced to go much farther.
+        2.0 Indeed, we were forced to go even further away.
+48. +0.10 He had peered through the darkness at the rampart.
+   base 0.95: LA [ { TIME LIVE(=-2) | o D+3 } { SEE CAN(=-4) | i T-2 } ] { SOMEONE(=-3) SEX(=+5) | o } { SEE CARE(=+4) CAN(=-3) | i T-2 R-3 } E { LAND(=+5) ABOVE(=+4) JOIN(=-4) | o D+3 } FOR { FIGHT(=+5) | o }
+        1.0 When the past was hard to see, he had earlier looked closely at the high ground for battle.
+        1.5 When the night was hard to see, a man had carefully watched the hilltops for war.
+        1.0 When sleep was hard to see, boys had carefully noticed the high, isolated land for war.
+        1.0 When night was dim, a man had cautiously watched the upland for battle.
+        1.0 If the time of sleep was hard to see, a man had earlier carefully seen with difficulty the high dry land for war.
+        0.5 If sleep was hard to see, a man had carefully observed the elevated ground for war.
+        0.5 If the time of sleep was hard to see, a young man had carefully and with difficulty looked beforehand at the highlands for war.
+        1.0 If the sleepy hour was hard to see, a man had earlier looked carefully at the highland for war.
+        0.5 When that dormant age was hard to discern, a man had carefully surveyed the highlands for war.
+        1.5 In the old days, when a man could barely see, he had carefully watched the highlands for signs of war.
+   d300 1.30: LA [ { PLACE | o D+3 }<place> { SEE GIVE(=+5) | i M-5 T-2 }<light (brightness)> ] { SOMEONE SEX(=+5) | o }<man> { SEE CARE(=+5) CAN(=-3) | i T-2 R-3 } E { THING(=-5) JOIN(=-5) ABOVE(=+4) | o D+3 } FOR { FIGHT(=+5) | o }<war>
+        1.0 When the place was unlit, a man had hardly been able to see the equipment for war.
+        1.0 When the place was dark, the man had earlier struggled to see the objects above, for war.
+        1.0 If the place was dark, the man had earlier had difficulty seeing the lifted military equipment.
+        1.0 If the place was dark, the man barely made out the projectile for war.
+        1.0 When the place was dark, the man struggled to inspect the detached upper parts of an object for war.
+        2.0 When the place was not lit, the man had carefully seen, with difficulty, the separating barrier above for the war.
+        2.0 When the place was unlit, a man struggled to see the lofty stone object meant for war.
+        1.0 When the place was dark, the man had earlier been able to see the roof, before the war.
+        2.0 When the place was unlit, a man had earlier looked carefully, with difficulty, at a raised stone barrier for war.
+        1.0 When the room was dark, the man could hardly see the weapons up above meant for war.
+   d1000 1.05: { SOMEONE(=-5) SEX(=+5) | o } { CAN(=-3) | e }<hard (difficult), difficult> { SEE CARE(=+3) | i T-2 R-3 }<look (at)> E { PLACE JOIN(=-4) TOUCH(=+5) | o D+3 }<wall> FOR { FIGHT CARE(=+5) | o }<defense> { MOVE SIDE SAME(=-5) | e }<cross (go across)> PI { SEE CAN(=-3) | o quality D+3 }
+        1.5 He had looked at the defensive wall with difficulty, crossing it in poor visibility.
+        1.0 Men looked with difficulty at the defensive wall and crossed it, a difficult sight to see.
+        1.0 He had earlier looked carefully, with difficulty, at the wall built for defense, and crossed over the difficulty of seeing.
+        1.0 He found it hard to look at the defensive wall, and crossing over was hard to see.
+        1.0 He had looked hard at the defensive wall, then crossed over with difficulty.
+        1.0 He looked at the defensive wall with difficulty, and crossed the difficulty of vision.
+        1.0 He had difficulty looking at the defensive wall, and crossing it led to trouble.
+        1.0 He looked hard at the defensive wall, which he crossed with difficulty in the dark.
+        1.0 A man with difficulty looked at the defensive wall and went to the other side with difficulty.
+        1.0 He had difficulty looking at the defensive wall, and crossing it was difficult.
+26. +0.05 Everyone had heard of the American contractor who had spurned an escort.
+   base 0.85: { SOMEONE | o } { MANY(=+5) | a } { CONSUME(=+5) SAY KNOW | i T-2 R-3 } E { PLACE DO VALUE | o agent D+3 } PI "America" [ { SAME | o D+3 } { SAY WANT(=-5) | i T-2 R-3 } E { MOVE JOIN FIGHT | o agent D-3 } ]
+        1.5 Everyone had earlier learned and talked about the builders in America; the same one had refused a soldier.
+        1.0 Everyone had heard and known the merchant in America, and the same man had earlier spoken against a soldier.
+        0.5 Everyone had earlier learned from an American trader, while the same had been strongly refused by a protester.
+        1.0 Everyone had earlier been informed about the American merchant, and the same person had earlier protested against a soldier.
+        1.0 All had earlier heard of the American planner, and the same had earlier denounced a militant.
+        1.0 Everyone had heard the American envoy say that the same man had refused a soldier.
+        0.0 All people had earlier learned of America's leaders; the same people had earlier refused a combatant.
+        1.0 Everyone had learned from American merchants, and the same person had earlier spoken against a recruiter.
+        0.5 Everyone had earlier learned from an economist in America; the same one had refused to speak with a war mobilizer.
+        1.0 Every person who had learned from the American merchant was the same one who had earlier refused a soldier.
+   d300 0.80: { MANY(=+5) | a } { SOMEONE PART(=+5) | o }<people> { CONSUME(=+4) SAY | i T-2 R-3 }<hear> E { "America" | a } { DO PLACE JOIN | o agent D+3 } [ { WANT(=-5) | i T-2 R-3 } E { MOVE JOIN(=+5) CARE(=+5) | o agent D-3 } ]
+        0.5 All people had heard that American settlers had earlier hated a careful immigrant.
+        1.0 All people had heard that the Americans had refused a diligent organizer.
+        0.5 Everyone had heard of American planners, who had previously hated careful organizers.
+        1.5 All people heard of the American settler, who had refused help.
+        0.5 All people had heard of the American residents who had not wanted a careful partner.
+        1.0 Many people heard of the American settler, who had refused to join the careful mover.
+        1.0 Everyone heard about America's settlers, who had refused immigrants.
+        0.0 Everyone had heard of America, where settlers had arrived; earlier they had refused to join a careful group of immigrants.
+        0.0 All people heard America, a uniter of places, who had earlier refused a careful union.
+        2.0 All people had heard of the American builder, who had refused a careful connector.
+   d1000 0.90: { MANY(=+5) | a } { SOMEONE | o N+5 }<person> { CONSUME(=+4) SAY | i T-2 R-3 }<hear> E { DO VALUE | o agent D+3 }<worker> FOR { TEXT RULE(=+5) JOIN(=+4) | o N+3 }<contract (agreement)> PI "America" [ { SAY WANT(=-4) | i T-2 R-3 }<refuse> E { FIGHT CARE(=+5) | o agent D-3 } FOR { MOVE NEAR(=-5) | o }<trip (journey)> ]
+        1.0 Everyone had heard about the workers' contract in America, which had refused a soldier for the journey.
+        1.0 Everyone had heard that workers on the America contract refused to act as soldiers for the trip.
+        1.0 Everyone earlier heard about the workers' contracts in America; a soldier earlier refused the trip.
+        1.0 Many people heard that a worker for the America contract refused the trip.
+        0.0 All people had earlier heard of the workers' contracts in America; a defender had refused the journey.
+        1.0 Everyone had heard that the workers under the American contract refused the far trip of a careful soldier.
+        0.5 Everyone heard workers talk about a contract in America; a soldier refused to make the journey.
+        0.5 Everyone had heard of the workers' contracts in America that soldiers had refused for a trip abroad.
+        2.0 All people had heard that the workers, under American contracts, refused a guard for the journey.
+        1.0 Many people heard that the American contract workers had refused a careful opponent for a journey abroad.
+22. -0.20 This difference is made up of many factors.
+   base 2.40: { HAPPEN | o agent N+3 } { MANY(=+3) | a } { JOIN | e } { DO | i } E { SAME(=-3) | o quality D+3 }
+        2.0 Many causes jointly affect the peculiarity.
+        2.0 Many causes also make the difference.
+        2.0 Many causes jointly bring about the quality of difference.
+        3.0 Many causes jointly produce the difference.
+        3.0 Many causes together make the difference.
+        2.0 Many causes act together to produce the special quality.
+        1.0 Many causes together produce the similarity.
+        3.0 Many causes come together to produce the difference.
+        3.0 Many causes together produce the difference.
+        3.0 Many causes together produce the difference.
+   d300 1.55: { NEAR(=+5) | a } { SAME(=-5) | o quality D+3 } { JOIN INSIDE(=+4) | i }<include, involve> E { MANY(=+3) | a } { HAPPEN | o agent N+3 }<cause>
+        1.0 Close differences involve many causes.
+        2.0 The close differences involve many causes.
+        1.0 Close differences involve many causes.
+        2.0 The immediate difference involves many causes.
+        2.0 The close difference involves many causes.
+        2.0 The nearby difference involves many causes.
+        1.0 Nearby differences involve many causes.
+        1.5 The immediate differences involve many causes.
+        1.0 Close opposites include many causes.
+        2.0 The close difference involves many causes.
+   d1000 2.20: { NEAR(=+5) | a } { SAME(=-5) | o quality D+3 }<difference> { PART(=+2) PART(=-2) | i }<consist> E { MANY(=+3) | a } { HAPPEN PART(=-2) | o agent N+3 }<factor>
+        2.0 The immediate difference consists of many factors.
+        2.0 The immediate difference consists of many factors.
+        2.0 The nearby difference consists of many factors.
+        2.0 The present difference consists of many factors.
+        2.0 The immediate difference consists of many factors.
+        3.0 This difference consists of many factors.
+        2.0 The main difference consists of many factors.
+        3.0 The difference here consists of many factors.
+        2.0 The close difference consists of many factors.
+        2.0 The nearby difference consists of many factors.
+4. -0.35 The explosion sent the hood of the car flying over the roof of the house.
+   base 0.95: { HAPPEN HEAT(=+5) JOIN(=-5) | o D+3 } { MOVE | i T-2 K+5 } E { INSIDE(=0) ABOVE TOUCH(=+4) | o D+3 } PI { SIDE(=+5) | o D+3 } PI { MOVE LAND(=+5) | o tool D+3 } [ { MOVE GRAIN(=-5) ABOVE(=+5) | i T-2 } E { INSIDE(=0) ABOVE | o D+3 } PI { PLACE LIVE | o D+3 } ]
+        1.5 The explosion forced the hard top of the vehicle's front to move, while smoke rose to the roof of the house.
+        0.0 The firebreak forced a move onto the hard front surface with a land vehicle, as the gas rose to the upper edge of the living place.
+        1.0 The fiery separation event forced the hard upper edge of the front to move by means of a land vehicle, where gas rose to the top of the living place.
+        1.0 The cooling event forced the hard front surface of the excavator to shift; steam rose over the upper surface of the house.
+        1.0 The burning separation forced someone to move the hard upper edge at the front of the vehicle; gas rose to the upper border in the home.
+        2.0 The fire forced the hard surface at the front of the vehicle to shift, and it rose above the edge of the home.
+        1.0 The blaze forced the hard surface at the front of the land vehicle to move, as gas rose up over the living place.
+        0.0 The wildfire was forced onto the front surface of a vehicle, which rose above the top of the house.
+        1.0 The explosion forced the hard upper front of the vehicle to move; it had risen above the surface of the house.
+        1.0 The fiery separation forced the upper surface of the vehicle's front, which had raised fumes toward the surface of the place where people live.
+   d300 1.45: { HAPPEN SAY(=+5) HEAT(=+5) | o D+3 } { GIVE(=+5) NEAR(=-5) | i T-2 }<send> E { JOIN ABOVE(=+5) INSIDE(=0) | o D+3 }<cover> { SIDE(=+5) | a } PI { MOVE ART(=-5) LAND(=+5) | o tool D+3 }<car> [ { MOVE GRAIN(=-5) LIVE | i T-2 } { ABOVE(=+5) | e } E { PART(=-2) ABOVE(=+5) | o D+3 } PI { PLACE LIVE | o D+3 }<house> ]
+        1.0 The explosion sent the cover forward onto the car, as smoke drifted up to the top of the house.
+        2.0 The explosion sent the car's cover forward, and it drifted up over the top of the house.
+        2.0 An explosion sent the front cover of a car flying, and smoke rose above the top of the house.
+        0.0 The sender sent the cover to the front of the car as the wind blew up to the top of the house.
+        2.0 An explosion sent the car's front cover flying as the car drove up onto the roof of the house.
+        2.0 The loud, heated incident sent the front cover of the car flying, while the engine ran up over the house.
+        1.5 An explosion sent the cover flying at the front of a car, as the gas rose to the top of a house.
+        1.0 The explosion sent the front cover of the car, while the air moved up to the top of the house.
+        1.0 The explosion sent the front cover of the car; a breeze moved upward over the top parts of the house.
+        2.0 An explosion sent the front cover of the car, which ran on gas, up onto the roof of the house.
+   d1000 0.60: { HEAT(=+5) MOVE(=+5) SAY(=+5) | o D+3 } { MOVE ABOVE(=+5) GRAIN(=-5) | i T-2 K+5 }<fly> E { JOIN ABOVE(=+5) INSIDE(=0) | o tool D+3 } FOR { MOVE DO ART(=-5) | o tool D+3 }<motor> PI { MOVE ART(=-5) LAND(=+5) | o tool D+3 }<car> ; { JOIN ABOVE(=+5) INSIDE(=0) | o tool D+3 } { MOVE ABOVE(=+5) GRAIN(=-5) | i T-2 }<fly> { ABOVE(=+5) | e }<above> E { JOIN ABOVE(=+5) INSIDE(=0) | o tool D+3 } FOR { PLACE LIVE | o D+3 }<house>
+        1.0 Jets forced aircraft engines for cars to fly; the aircraft flew above the house.
+        0.5 The roar of fire forced the aircraft to fly; an aircraft above is for the car's engine, and an aircraft above is for a house.
+        0.5 The roar of fire forced the flying machine, an engine for a car, to fly upward, a tool for the house.
+        0.0 A jet makes an aircraft fly with a car motor; the aircraft flies above, and an aircraft flies for a house.
+        1.0 The jet was made to fly with a wing for a car's engine; a wing soared above, for the house.
+        0.0 A rocket forced a flying lift-device for the car's motor; a lift-device flew high above, a lift-device for the house.
+        0.0 A jet flies; a flying machine soars above; a fastening above is made for a car's motor; a fastening above is made for a house.
+        1.0 Jets were made to fly with a roof for the car engine; a roof flew above, for the house.
+        2.0 The fiery roar forced the engine cover of the car to fly; a roof flew high above the house.
+        0.0 A jet engine makes an airplane fly, an airplane flies above a house, and a car has a motor.
