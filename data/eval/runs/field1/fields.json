@@ -1,0 +1,102 @@
+[
+[
+"war",
+"FIGHT(=+5)",
+"war, army, weapons"
+],
+[
+"sea",
+"LAND(=-5)",
+"sea, ships, sailing"
+],
+[
+"law",
+"RULE(=+5)",
+"law, courts, police"
+],
+[
+"art",
+"ART(=+5)",
+"art, music, theatre"
+],
+[
+"technology",
+"ART(=-5)",
+"technology, machines, engineering"
+],
+[
+"trade",
+"VALUE(=-5)",
+"trade, money, business"
+],
+[
+"food",
+"CONSUME(=+5)",
+"food, cooking, meals"
+],
+[
+"health",
+"BODY",
+"body, health, medicine"
+],
+[
+"science",
+"MEASURE",
+"science, mathematics, research"
+],
+[
+"education",
+"KNOW(=+5)",
+"school, teaching, learning"
+],
+[
+"politics",
+"RULE(=+4) LAND",
+"government, elections, nations"
+],
+[
+"nature",
+"THING",
+"animals, plants, environment"
+],
+[
+"people",
+"SOMEONE",
+"family, relationships, society"
+],
+[
+"home",
+"PLACE LIVE",
+"house, furniture, chores"
+],
+[
+"emotion",
+"FEEL",
+"feelings, moods, inner life"
+],
+[
+"sport",
+"FIGHT(=-5)",
+"sport, games, competition"
+],
+[
+"travel",
+"NEAR(=-5)",
+"journeys, transport, foreign places"
+],
+[
+"history",
+"TIME(=-5)",
+"past, ancient times, heritage"
+],
+[
+"literature",
+"TEXT",
+"books, writing, language"
+],
+[
+"work",
+"DO",
+"jobs, workplace, careers"
+]
+]
