@@ -1,4 +1,4 @@
-# short1 — short clauses do not help (−0.14; +0.02 without one weak reader), Toki Pona still well ahead
+# short1 — short clauses not adopted (−0.14, borderline "hurt", resting on one reader); Toki Pona still well ahead
 
 Pre-registered: [dec.md](dec.md) (commit `91785d5`; codes `7b57b0c`, readings `269a21b`, both before judging). Script [run.py](run.py);
 every sentence with codes and readings [result.txt](result.txt); codes [codes.json](codes.json), statistics [check.txt](check.txt).
@@ -20,13 +20,13 @@ every sentence with codes and readings [result.txt](result.txt); codes [codes.js
 
 ## Decision by the rule
 
-- **Short clauses are not adopted; the usual revision stays.** The instruction was followed (+0.75 clauses per sentence, threshold +0.5), so this is a real test.
-- The letter of the rule says "short clauses hurt": the upper bound is −0.001, just below 0 (−0.001 to −0.010 with other bootstrap seeds).
-  **That word rests on one reader.** r4 scored 0.60, the other three 1.20–1.26. Without r4 alone the difference is +0.02 [−0.12 … +0.16] (computed after the result);
-  without the lowest reader of each arm, as announced, −0.02 [−0.17 … +0.13]. The safe reading is "no gain", not "harm".
-- Neither version comes near the +0.2 needed for adoption, though without r4 a gain up to about +0.15 is not excluded.
-- **Toki Pona** is above short on 48 of 60 sentences and above rev on 47 (5 equal). With both languages allowed to write at length, the distance
-  did not shrink. So the wording of the task does not look like the main cause of the gap in hold1.
+- **Verdict by the rule: short clauses hurt** (interval below 0), borderline: the upper bound is −0.001, and −0.001 to −0.010 with other bootstrap
+  seeds. They are not adopted; the usual revision stays. The instruction was followed (+0.75 clauses per sentence, threshold +0.5), so this is a real test.
+- **Interpretation, not the rule:** the harm rests on one reader, r4 (0.60; the other three 1.20–1.26). Without the lowest reader of each arm, as announced
+  in dec.md, the difference is −0.02 [−0.17 … +0.13]. Without r4 alone, computed after the result, +0.02 [−0.12 … +0.16]. So harm is doubtful,
+  and no version shows a gain; a small one, up to about +0.15, is not excluded.
+- **Toki Pona** is above short on 48 of 60 sentences and above rev on 47 (5 equal). Within this run the distance is no smaller
+  with the permission (short − tp −0.65) than without it (rev − tp −0.52). The permission that Toki Pona had in hold1 gave min-co nothing here.
 
 Forecast: rev 1.25, short 1.4, tp 1.85. Right for rev, wrong for the sign of short − rev.
 
@@ -37,9 +37,11 @@ Forecast: rev 1.25, short 1.4, tp 1.85. Right for rev, wrong for the sign of sho
 
 ## Caveats
 
-- **Readers.** r3 (short) was stopped by a safeguard and by the rule not run again, so short has 4 readers. r4 reported less care on lines 8–60 and
-  "rough readings"; its lines were complete sentences, so nothing was returned, and its scores count in the main result.
-- A session restart interrupted 13 readers before they wrote anything; they were started again. The texts of r1 and r4 were restored from the agent logs.
+- **Readers.** r3 (short) was stopped by a safeguard and by the rule not run again, so short has 4 readers. r4 reported less care on lines 8–60, and the
+  scores agree (computed after the result): 1.00 on its lines 1–7 (the other short readers on the same sentences 1.05), 0.55 on lines 8–60 (others 1.25).
+  Its lines were complete sentences, so the rule returned nothing, and its scores count in the main result.
+- A session restart interrupted 13 readers before they wrote anything; they were started again. The texts of r1 and r4 were restored from the agent logs;
+  every line of r4 was matched to its code, and ten were compared by eye: they are in the right places.
 - Toki Pona without the extra point was not run, so its own gain from it is unknown. Model readers know Toki Pona from training and not min-co.
 - Each arm had its own 3 revisers; differences between them are part of the noise.
 - The sentences are shorter than in hold1, so means are not comparable between the runs.
