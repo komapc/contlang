@@ -62,3 +62,15 @@ def test_spec_builds(version, kind, task):
     doc = spec.load(version=version)
     assert "{{" not in text
     assert all(name in text for name in spec.root_names(doc))
+
+
+@pytest.mark.parametrize("version", [v for v in VERSIONS if v != "v1" and (spec.LANG / v / "dictionary.txt").exists()])
+def test_dictionary(version):
+    """Каждая статья словарика — правильный код этой версии; значения и коды не повторяются."""
+    v = Validator(spec.load(version=version))
+    entries = [line.split(" = ", 1) for line in (spec.LANG / version / "dictionary.txt").read_text().splitlines()]
+    assert entries and all(len(e) == 2 for e in entries)
+    bad = {m: [i.msg for i in v.check(c) if i.level == "error"] for m, c in entries}
+    assert not {m: b for m, b in bad.items() if b}
+    for column in zip(*entries):
+        assert len(column) == len(set(column))
