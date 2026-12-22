@@ -1,78 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="582" viewBox="0 0 820 582" font-family="Helvetica, Arial, sans-serif" font-size="13">
-<rect width="820" height="582" fill="#fcfcfb"/>
-<text x="16.0" y="30.0" fill="#0b0b0b" text-anchor="start" font-size="17" font-weight="bold">Learn X roots: how often is a word guessed?</text>
-<text x="16.0" y="52.0" fill="#52514e" text-anchor="start" font-size="13" font-weight="normal">A reader who knows only the X roots sees a min-co code for a word and names the word; share named right (judges),</text>
-<text x="16.0" y="70.0" fill="#52514e" text-anchor="start" font-size="13" font-weight="normal">weighted by how often words occur in English texts. Each word is one code of up to 3 min-co words.</text>
-<line x1="16" x2="38" y1="91" y2="91" stroke="#2a78d6" stroke-width="3" stroke-dasharray=""/>
-<text x="44.0" y="95.0" fill="#0b0b0b" text-anchor="start" font-size="13" font-weight="normal">min-co v2c, free number of roots (band = 95 %)</text>
-<line x1="378.8" x2="400.8" y1="91" y2="91" stroke="#1c5aa6" stroke-width="2" stroke-dasharray="6 3"/>
-<text x="406.8" y="95.0" fill="#0b0b0b" text-anchor="start" font-size="13" font-weight="normal">v2c, exactly 4 roots</text>
-<line x1="564.8" x2="586.8" y1="91" y2="91" stroke="#123d73" stroke-width="2" stroke-dasharray="2 3"/>
-<text x="592.8" y="95.0" fill="#0b0b0b" text-anchor="start" font-size="13" font-weight="normal">exactly 5 roots</text>
-<line x1="16" x2="38" y1="111" y2="111" stroke="#eb6834" stroke-width="2" stroke-dasharray=""/>
-<text x="44.0" y="115.0" fill="#0b0b0b" text-anchor="start" font-size="13" font-weight="normal">PCA axes, 3 values per word</text>
-<line x1="249.6" x2="271.6" y1="111" y2="111" stroke="#b8461a" stroke-width="2" stroke-dasharray=""/>
-<text x="277.6" y="115.0" fill="#0b0b0b" text-anchor="start" font-size="13" font-weight="normal">4 values</text>
-<line x1="354.0" x2="376.0" y1="111" y2="111" stroke="#7d2e10" stroke-width="2" stroke-dasharray=""/>
-<text x="382.0" y="115.0" fill="#0b0b0b" text-anchor="start" font-size="13" font-weight="normal">5 values</text>
-<circle cx="469.4" cy="111" r="5" fill="#1baf7a"/>
-<text x="486.4" y="115.0" fill="#0b0b0b" text-anchor="start" font-size="13" font-weight="normal">Toki Pona</text>
-<rect x="456.0" y="132" width="174.0" height="340" fill="#f2f1ec"/>
-<text x="464.0" y="148.0" fill="#52514e" text-anchor="start" font-size="11.5" font-weight="normal">above 51: + the most frequent</text>
-<text x="464.0" y="163.0" fill="#52514e" text-anchor="start" font-size="11.5" font-weight="normal">English words as roots</text>
-<line x1="70" x2="630" y1="472.0" y2="472.0" stroke="#e4e3de" stroke-width="0.8"/>
-<text x="62.0" y="476.0" fill="#52514e" text-anchor="end" font-size="13" font-weight="normal">0%</text>
-<line x1="70" x2="630" y1="404.0" y2="404.0" stroke="#e4e3de" stroke-width="0.8"/>
-<text x="62.0" y="408.0" fill="#52514e" text-anchor="end" font-size="13" font-weight="normal">20%</text>
-<line x1="70" x2="630" y1="336.0" y2="336.0" stroke="#e4e3de" stroke-width="0.8"/>
-<text x="62.0" y="340.0" fill="#52514e" text-anchor="end" font-size="13" font-weight="normal">40%</text>
-<line x1="70" x2="630" y1="268.0" y2="268.0" stroke="#e4e3de" stroke-width="0.8"/>
-<text x="62.0" y="272.0" fill="#52514e" text-anchor="end" font-size="13" font-weight="normal">60%</text>
-<line x1="70" x2="630" y1="200.0" y2="200.0" stroke="#e4e3de" stroke-width="0.8"/>
-<text x="62.0" y="204.0" fill="#52514e" text-anchor="end" font-size="13" font-weight="normal">80%</text>
-<line x1="70" x2="630" y1="132.0" y2="132.0" stroke="#e4e3de" stroke-width="0.8"/>
-<text x="62.0" y="136.0" fill="#52514e" text-anchor="end" font-size="13" font-weight="normal">100%</text>
-<text x="70.0" y="490.0" fill="#52514e" text-anchor="middle" font-size="13" font-weight="normal">1</text>
-<text x="177.9" y="490.0" fill="#52514e" text-anchor="middle" font-size="13" font-weight="normal">3</text>
-<text x="296.1" y="490.0" fill="#52514e" text-anchor="middle" font-size="13" font-weight="normal">10</text>
-<text x="403.9" y="490.0" fill="#52514e" text-anchor="middle" font-size="13" font-weight="normal">30</text>
-<text x="456.0" y="490.0" fill="#52514e" text-anchor="middle" font-size="13" font-weight="normal">51</text>
-<text x="522.1" y="490.0" fill="#52514e" text-anchor="middle" font-size="13" font-weight="normal">100</text>
-<text x="630.0" y="490.0" fill="#52514e" text-anchor="middle" font-size="13" font-weight="normal">300</text>
-<text x="350.0" y="512.0" fill="#52514e" text-anchor="middle" font-size="13" font-weight="normal">roots to learn (X), log scale</text>
-<polygon points="70.0,472.0 177.9,446.0 296.1,396.0 364.1,348.8 403.9,308.5 456.0,262.2 522.1,254.2 590.2,201.5 630.0,191.1 630.0,232.5 590.2,244.8 522.1,306.0 456.0,313.3 403.9,361.0 364.1,400.2 296.1,435.2 177.9,467.2 70.0,472.0" fill="#d6e5f7" opacity="0.8"/>
-<polyline points="177.9,467.0 228.0,460.9 296.1,441.1 364.1,412.3 403.9,389.0 456.0,356.7 502.7,319.8 540.0,295.2 590.2,276.2 630.0,271.3" fill="none" stroke="#eb6834" stroke-width="2"/>
-<polyline points="228.0,460.4 296.1,431.5 364.1,391.7 403.9,354.6 456.0,295.8 502.7,253.1 540.0,222.9 590.2,202.7 630.0,199.0" fill="none" stroke="#b8461a" stroke-width="2"/>
-<polyline points="228.0,459.9 296.1,425.6 364.1,366.5 403.9,322.6 456.0,256.6 502.7,202.2 540.0,175.6 590.2,162.7 630.0,159.5" fill="none" stroke="#7d2e10" stroke-width="2"/>
-<polyline points="296.1,403.6 403.9,316.3 456.0,271.6 522.1,265.4 590.2,244.3 630.0,214.2" fill="none" stroke="#1c5aa6" stroke-width="2" stroke-dasharray="6 3"/>
-<polyline points="296.1,407.7 403.9,311.4 456.0,290.8 522.1,258.7 590.2,221.5 630.0,225.2" fill="none" stroke="#123d73" stroke-width="2" stroke-dasharray="2 3"/>
-<polyline points="70.0,472.0 177.9,457.8 296.1,416.8 364.1,375.6 403.9,334.7 456.0,288.3 522.1,279.3 590.2,221.6 630.0,211.0" fill="none" stroke="#2a78d6" stroke-width="3"/>
-<circle cx="70.0" cy="472.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="70.0" y="462.0" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">0</text>
-<circle cx="177.9" cy="457.8" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="177.9" y="447.8" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">4</text>
-<circle cx="296.1" cy="416.8" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="300.1" y="435.8" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">16</text>
-<circle cx="364.1" cy="375.6" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="368.1" y="394.6" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">28</text>
-<circle cx="403.9" cy="334.7" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="407.9" y="353.7" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">40</text>
-<circle cx="456.0" cy="288.3" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="460.0" y="307.3" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">54</text>
-<circle cx="522.1" cy="279.3" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="526.1" y="298.3" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">57</text>
-<circle cx="590.2" cy="221.6" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="590.2" y="211.6" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">74</text>
-<circle cx="630.0" cy="211.0" r="4.5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<text x="630.0" y="201.0" fill="#0b0b0b" text-anchor="middle" font-size="11" font-weight="normal">77</text>
-<text x="638.0" y="219.0" fill="#0b0b0b" text-anchor="start" font-size="13" font-weight="bold">min-co v2c</text>
-<text x="638.0" y="234.0" fill="#0b0b0b" text-anchor="start" font-size="11" font-weight="normal">(free / 4 / 5 roots)</text>
-<text x="638.0" y="275.3" fill="#0b0b0b" text-anchor="start" font-size="11.5" font-weight="normal">PCA, 3 values</text>
-<text x="638.0" y="197.0" fill="#0b0b0b" text-anchor="start" font-size="11.5" font-weight="normal">PCA, 4 values</text>
-<text x="638.0" y="163.5" fill="#0b0b0b" text-anchor="start" font-size="11.5" font-weight="normal">PCA, 5 values</text>
-<circle cx="540.0" cy="359.8" r="6" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
-<text x="550.0" y="377.8" fill="#0b0b0b" text-anchor="start" font-size="12" font-weight="normal">Toki Pona: 120 words, 33</text>
-<text x="16.0" y="538.0" fill="#52514e" text-anchor="start" font-size="10.5" font-weight="normal">PCA lines: a word is written as r values (-5..+5) on r of X automatic meaning axes (PCA of word vectors); its reader knows the exact</text>
-<text x="16.0" y="552.0" fill="#52514e" text-anchor="start" font-size="10.5" font-weight="normal">position of all 21,514 words. min-co: roots2 (free number of roots) and roots3 (exactly 4 / 5), 120 words; Toki Pona: size1. Above 51,</text>
-<text x="16.0" y="566.0" fill="#52514e" text-anchor="start" font-size="10.5" font-weight="normal">up to 29 of the 120 test words are themselves roots (see roots2/README).</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="536" viewBox="0 0 860 536" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Share of words guessed against the number of roots learned: min-co, Toki Pona, and a machine with PCA axes">
+<rect width="860" height="536" fill="#ffffff"/>
+<text x="16.0" y="32.0" fill="#191919" text-anchor="start" font-size="19" font-weight="bold">With 51 roots, a reader guesses about half of the words (54 %)</text>
+<text x="16.0" y="55.0" fill="#52514e" text-anchor="start" font-size="13" font-weight="normal">Share of words guessed from their code by a reader who knows only the roots; frequent words count more.</text>
+<line x1="58" x2="648" y1="430.0" y2="430.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50.0" y="434.0" fill="#52514e" text-anchor="end" font-size="12" font-weight="normal">0 %</text>
+<line x1="58" x2="648" y1="342.5" y2="342.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50.0" y="346.5" fill="#52514e" text-anchor="end" font-size="12" font-weight="normal">25 %</text>
+<line x1="58" x2="648" y1="255.0" y2="255.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50.0" y="259.0" fill="#52514e" text-anchor="end" font-size="12" font-weight="normal">50 %</text>
+<line x1="58" x2="648" y1="167.5" y2="167.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50.0" y="171.5" fill="#52514e" text-anchor="end" font-size="12" font-weight="normal">75 %</text>
+<line x1="58" x2="648" y1="80.0" y2="80.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="50.0" y="84.0" fill="#52514e" text-anchor="end" font-size="12" font-weight="normal">100 %</text>
+<text x="58.0" y="448.0" fill="#666666" text-anchor="middle" font-size="12" font-weight="normal">1</text>
+<text x="171.6" y="448.0" fill="#666666" text-anchor="middle" font-size="12" font-weight="normal">3</text>
+<text x="296.2" y="448.0" fill="#666666" text-anchor="middle" font-size="12" font-weight="normal">10</text>
+<text x="409.8" y="448.0" fill="#666666" text-anchor="middle" font-size="12" font-weight="normal">30</text>
+<text x="464.7" y="448.0" fill="#191919" text-anchor="middle" font-size="12" font-weight="bold">51</text>
+<text x="534.4" y="448.0" fill="#666666" text-anchor="middle" font-size="12" font-weight="normal">100</text>
+<text x="648.0" y="448.0" fill="#666666" text-anchor="middle" font-size="12" font-weight="normal">300</text>
+<text x="353.0" y="470.0" fill="#52514e" text-anchor="middle" font-size="12" font-weight="normal">roots to learn (log scale)</text>
+<line x1="464.7" x2="464.7" y1="80" y2="430" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="456.7" y="94.0" fill="#52514e" text-anchor="end" font-size="12" font-weight="normal">the 51 roots of min-co v2c</text>
+<text x="472.7" y="94.0" fill="#52514e" text-anchor="start" font-size="12" font-weight="normal">plus common English words</text>
+<polygon points="58.0,430.0 171.6,403.2 296.2,351.7 367.9,303.2 409.8,261.7 464.7,214.0 534.4,205.8 606.1,151.6 648.0,140.8 648.0,183.4 606.1,196.2 534.4,259.1 464.7,266.6 409.8,315.7 367.9,356.0 296.2,392.1 171.6,425.1 58.0,430.0" fill="#257de0" opacity="0.12"/>
+<polyline points="171.6,424.9 224.5,418.6 296.2,398.2 367.9,368.5 409.8,344.5 464.7,311.3 513.8,273.3 553.2,248.0 606.1,228.5 648.0,223.4" fill="none" stroke="#a3a29c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224.5,418.0 296.2,388.3 367.9,347.3 409.8,309.1 464.7,248.7 513.8,204.6 553.2,173.5 606.1,152.8 648.0,149.0" fill="none" stroke="#a3a29c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="224.5,417.5 296.2,382.3 367.9,321.4 409.8,276.2 464.7,208.3 513.8,152.3 553.2,124.9 606.1,111.6 648.0,108.3" fill="none" stroke="#a3a29c" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.0,430.0 171.6,415.4 296.2,373.1 367.9,330.8 409.8,288.7 464.7,240.9" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="464.7,240.9 534.4,231.6 606.1,172.2 648.0,161.3" fill="none" stroke="#257de0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 7"/>
+<circle cx="58.0" cy="430.0" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 1 roots: 0 %</title></circle>
+<circle cx="171.6" cy="415.4" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 3 roots: 4 %</title></circle>
+<circle cx="296.2" cy="373.1" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 10 roots: 16 %</title></circle>
+<circle cx="367.9" cy="330.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 20 roots: 28 %</title></circle>
+<circle cx="409.8" cy="288.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 30 roots: 40 %</title></circle>
+<circle cx="464.7" cy="240.9" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 51 roots: 54 %</title></circle>
+<circle cx="534.4" cy="231.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 100 roots: 57 %</title></circle>
+<circle cx="606.1" cy="172.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 200 roots: 74 %</title></circle>
+<circle cx="648.0" cy="161.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>min-co, 300 roots: 77 %</title></circle>
+<text x="288.2" y="363.1" fill="#191919" text-anchor="end" font-size="13" font-weight="bold">16 %</text>
+<text x="399.8" y="280.7" fill="#191919" text-anchor="end" font-size="13" font-weight="bold">40 %</text>
+<text x="473.7" y="260.9" fill="#191919" text-anchor="start" font-size="13" font-weight="bold">54 %</text>
+<circle cx="553.2" cy="314.5" r="6" fill="#00b894" stroke="#ffffff" stroke-width="2"><title>Toki Pona, 120 words: 33 %</title></circle>
+<text x="564.2" y="315.5" fill="#191919" text-anchor="start" font-size="13" font-weight="bold">Toki Pona: 33 %</text>
+<text x="564.2" y="331.5" fill="#52514e" text-anchor="start" font-size="12" font-weight="normal">with its 120 words</text>
+<text x="660.0" y="175.3" fill="#191919" text-anchor="start" font-size="14" font-weight="bold">min-co: 77 %</text>
+<text x="660.0" y="191.3" fill="#52514e" text-anchor="start" font-size="12" font-weight="normal">band = 95 % interval</text>
+<text x="660.0" y="112.3" fill="#52514e" text-anchor="start" font-size="12" font-weight="normal">machine, 5 numbers per word</text>
+<text x="660.0" y="145.0" fill="#52514e" text-anchor="start" font-size="12" font-weight="normal">machine, 4 numbers per word</text>
+<text x="660.0" y="227.4" fill="#52514e" text-anchor="start" font-size="12" font-weight="normal">machine, 3 numbers per word</text>
+<text x="16.0" y="494.0" fill="#52514e" text-anchor="start" font-size="11" font-weight="normal">Dotted part: common English words were added as roots, so up to 29 of the 120 test words are roots themselves.</text>
+<text x="16.0" y="509.0" fill="#52514e" text-anchor="start" font-size="11" font-weight="normal">Machine: a word is given by 3, 4 or 5 numbers on automatic axes (PCA of word vectors). Its reader has all 21,514 words by heart, which no person can do.</text>
+<text x="16.0" y="524.0" fill="#52514e" text-anchor="start" font-size="11" font-weight="normal">Toki Pona was read with disguised words. Codes with exactly 4 or 5 roots gave no clear gain: all lines are in axes_all.svg.</text>
 </svg>
