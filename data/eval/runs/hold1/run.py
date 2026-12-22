@@ -118,7 +118,7 @@ def new_codes(sc):
 def tp_words():
     t = spec("tp", "dec")
     d = t[t.index("exist):") + 7:t.index("Phrases:")]
-    return {w for e in re.findall(r"(?:^|, )([a-z/]+) \(", d) for w in e.split("/")}
+    return {w for e in re.findall(r"(?:^|, |\n)([a-z/]+) \(", d) for w in e.split("/")}
 
 
 def words(code):
@@ -134,7 +134,7 @@ def check(sc):
     from validator import Validator
     v, out = Validator(), []
     tw = tp_words()
-    assert len(tw) >= 118, len(tw)
+    assert len(tw) >= 120, len(tw)
     for arm, cs in new_codes(sc).items():
         if arm == "tp":
             for i, c in enumerate(cs):

@@ -1,0 +1,12 @@
+problems left in the codes:
+one_2 item 9 (sentence 29): role_not_noun: роль `agent` только после `| o` | { SOMEONE SEX(=+5) | o D+3 } { PLACE LIVE SOMEONE | i agent T-2 } PI "London" ; { SOMEONE SEX(=+5) | o } { JOIN(=+5) SOMEONE RULE(=+5) | i T-2 } ; { SOMEONE SEX(=+5) | o } { GIVE(=0) | i T-2 } E { "3" | a } { SOMEONE SEX(=+5) HAPPEN | o result N+3 }
+one_2 item 10 (sentence 30): label_before_bar: метка `M-5` до `|`; no_form: слово без `| форма`: CAN | { BODY ABOVE(=+5) | o } PI { SOMEONE SEX(=+5) | o } { INSIDE(=+5) GIVE(=0) | i CAN M-5 } E { KNOW THINK GOOD | o quality } { MANY(=0) GOOD | a } FOR [ { RULE(=+4) DO | i } E { FIGHT(=+5) SOMEONE PART(=+5) | o D-3 } ] ; { MANY(=-5) | e C-3 I+4 } { FIGHT(=+5) SOMEONE PART(=+5) | o D-3 } PI { BIG(=+4) | a }
+one_2 item 17 (sentence 37): axis_on_axisless: SEE(=+3) | { CHANGE SIDE(=+3) | o D+3 } FOR [ { DO VALUE | o } PI { MANY(=+3) SAME(=+3) | a } { CHANGE TOUCH(=-3) | i } { MANY(=-1) | e } ] { CHANGE SEE(=+3) | i T0 A0 } { KNOW CAN(=+4) | a C+3 }
+one_3 item 2 (sentence 42): label_before_bar: метка `K+3` до `|` | LA [ { SOMEONE | o } { DO FIGHT(=-5) | i T-2 } E { HAPPEN SAME(=+3) | o N+1 } { SEE SIDE(=+5) | e } E { THINK(=+5) PART(=+5) | o D-3 } PI { SOMEONE SAME(=+5) RULE(=-2) | o N+3 } ] { SOMEONE | o } { SEE K+3 | i T-2 } E { SOMEONE PART | o quality N+1 } [ { THINK(=+5) MEASURE | i T-2 V-4 } { GOOD(=-2) | a } ]
+
+per sentence:
+  one: words 7.8, roots 14.2
+  rev: words 8.5, roots 15.4
+  conc: words 8.6, roots 14.3
+  tp: words 33.0 (particles included)
+  conc: word roots used 153 times, 53 different, in 49 sentences: BALL BIRD BOAT BRIDGE CAPTAIN CATTLE CHAIR CHILD CITIZEN DOCTOR EARTH EQUIPMENT FATHER FINGER HAIR HAND HEAD HILL HOLE HORSE HOUSE HUSBAND KNEE LEADER MACHINE MAN MATERIAL MEMBER MOTOR MUSCLE NECK PARENT POET ROAD ROOM SEED SHELTER SHOP SKY SNAKE SOLDIER SON SOUL STREET SUN SURFACE TEACHER WALL WATER WIFE WOMAN WORKER WRITER

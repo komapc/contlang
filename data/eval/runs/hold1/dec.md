@@ -41,3 +41,7 @@ Model readers know Toki Pona and the English word roots from training; they do n
 conc − rev now includes a separate encoder run, so it is noisier than in write1.
 
 **Claude's forecast:** one 0.75, rev 1.1, conc 1.35, tp 1.8 (rev − one +0.35, conc − rev +0.25, conc − tp −0.45).
+
+**Notes added after the codes, before the readings (2026-12-22).** No agent was stopped. Two revisers fixed form errors once: conc 1 had written the
+placeholder `LINK` literally in 13 codes, rev 3 had one misplaced mark. The dictionary check in `run.py` missed the word `a`; corrected
+(it only reports, no code depends on it). Rules and thresholds are unchanged.
