@@ -1,0 +1,9 @@
+1. text measure of technology (formula) / body see, form (shape), appear certainly / ending, completion / rare event => A formula certainly takes a shape meant for ending a rare event.
+2. the difference / be joined, passive / many agents (causes) => The difference is joined by many agents.
+3. things / include, involve / friendly act, kindness / help / engineer, technician / plan, future action / proclamation, public declaration / technical manuals => The things include kindness and help for the engineer; plans and proclamations are for technical manuals.
+4. types, kinds / very good bargain => The types are very good bargains.
+5. woman / was located, at the edge / boat / happen, occur / others / hurry gently => The woman was at the edge of the boat; when it happens, others hurry gently.
+6. the public / heard / America / trader / had refused / reformer, campaigner => The public heard that the trader from America had refused a reformer.
+7. you / hold on / a while, a short span of life / you / might want / include / own, private / ordinary / span of life => If you hold on for a while, you might want to include your own ordinary span of life.
+9. identical / cases, instances / were special => The identical cases were special.
+10. better, more pleasant / days / picture, image / woman / was located, was at / edges, borders => When the days are better, the pictures look like a woman who was at the edges.

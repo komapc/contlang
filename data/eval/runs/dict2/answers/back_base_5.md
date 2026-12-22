@@ -1,0 +1,10 @@
+1. closely / surface / inner / careful weapon / detached from outside / closely / fine thread / product / wanted / shrink / heat dissipation => The inner surface of a carefully made carbon tool was closely detached from outside, and the product, joined with fine aluminium thread, wanted to shrink the heat it emitted.
+2. decisively / we / forced to move / much farther => Decisively, we were forced to move much farther away.
+3. mumbled sadly / quickly / improved / shirt => Winston mumbled sadly; Winston quickly improved the shirt.
+4. man / demanded / calmly reflected / now asleep / tears / back / eyes / man / burned => When the man demanded and calmly reflected while now asleep, tears burned at the back of the man's eyes.
+5. event / waged a major war / soldiers / ended well => An event took place: a major war was waged, and the soldiers of the Confederacy ended it successfully.
+6. home / seized / seasons / life / man / man / let / same person => The man seized ten seasons of life at home; the same person let it happen.
+7. soon / all viewers / watched / body / small / hard to see / began to see / edge / lookout / higher authority => Soon all the viewers watched a small, hard-to-see body begin to see from the edge of the lookout meant for the higher authority.
+8. man / carefully watched with difficulty / high ground / inwardly / poor visibility => The man had carefully watched the high ground with difficulty, and inwardly he perceived poor visibility.
+9. shortly / harsh speech / far / baton / was spoken => Shortly before, a harsh speech had been spoken from far away, within a baton.
+10. man / saw / them / they / crumbled / visibly / gloomy vapor above / otherwise / they / approached / rapidly => The man saw them; they crumbled visibly beneath the gloomy vapor above; otherwise, they approached rapidly.
