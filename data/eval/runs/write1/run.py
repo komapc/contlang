@@ -19,7 +19,8 @@ import numpy as np
 D = Path(__file__).resolve().parent
 RUNS = D.parent
 ITEMS = D.parents[1] / "items/bench1"
-READERS = {"r1": "rev", "r2": "conc", "r3": "base", "r4": "conc", "r5": "base", "r6": "rev", "r7": "base", "r8": "rev", "r9": "conc"}
+# r4 (conc) was stopped by a model safeguard and is left out, see the amendment in dec.md
+READERS = {"r1": "rev", "r2": "conc", "r3": "base", "r5": "base", "r6": "rev", "r7": "base", "r8": "rev", "r9": "conc"}
 ARMS = ("base", "rev", "conc")
 CHUNK = 20
 WORDS = json.load(open(D / "word_roots.json"))
@@ -137,6 +138,8 @@ def has_word_root(s):
 def readings(sc):
     rs = {}
     for r, order in json.load(open(D / "lists.json")).items():
+        if r not in READERS:
+            continue
         a = parse(sc / f"read/{r}/sents_out.md")
         assert set(a) == set(range(1, N + 1)), (r, len(a))
         for k, i in enumerate(order, 1):
@@ -201,7 +204,7 @@ def score(sc):
     out.append(f"    English has a word root (n={h.sum()}): {boot(e[h])}")
     out.append(f"    English has none (n={(~h).sum()}): {boot(e[~h])}")
     best = np.array([by[r] for r in READERS])
-    out.append("  best of 3 readings: " + ", ".join(f"{a} {np.max([by[r] for r in READERS if READERS[r] == a], axis=0).mean():.2f}" for a in ARMS) + f"; best of 9: {best.max(0).mean():.2f}")
+    out.append("  best reading of an arm (base and rev 3 readers, conc 2): " + ", ".join(f"{a} {np.max([by[r] for r in READERS if READERS[r] == a], axis=0).mean():.2f}" for a in ARMS) + f"; best of all 8: {best.max(0).mean():.2f}")
     codes = {"base": MC, **json.load(open(D / "codes.json"))}
     ov = [v for v in S.values() if len(v) == 2]
     out.append(f"  judges on {len(ov)} shared items: exact {np.mean([a == b for a, b in ov]):.0%}, ±1 {np.mean([abs(a - b) <= 1 for a, b in ov]):.0%}")

@@ -39,3 +39,8 @@ identity against the gain by composition); words and roots per sentence by arm; 
 - A word root is an English word: a person has to learn 150 more items, the model reader already knows them.
 
 **Claude's forecast:** rev − base +0.35; conc − rev +0.2.
+
+## Amendment (after the readings, before any judging)
+
+Reader r4 (arm conc) was stopped by a model safeguard (API error, category "bio") and wrote no usable result. It was not run again.
+conc therefore has **2 readers** instead of 3, 480 readings are judged instead of 540, and conc − rev is less precise. The thresholds do not change.
