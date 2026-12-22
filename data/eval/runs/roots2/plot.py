@@ -1,4 +1,4 @@
-"""roots2 → size1/axes.svg: one clear chart "learn X roots → how often is a word guessed".
+"""roots2 → size1/axes.svg: "learn X roots → how often is a word guessed", the main lines only; size1/axes_all.svg: all lines.
     .venv/bin/python data/eval/runs/roots2/plot.py
 """
 import json
@@ -84,5 +84,57 @@ T(16, H - 30, "position of all 21,514 words. min-co: roots2 (free number of root
               "Above 51,", fs=10.5)
 T(16, H - 16, "up to 29 of the 120 test words are themselves roots (see roots2/README).", fs=10.5)
 out.append("</svg>")
+(S1 / "axes_all.svg").write_text("\n".join(out))
+
+# ---- the main chart: min-co, Toki Pona, and the PCA machine as grey context ----
+BLUE, AQUA, GREY, INK, INK2, SURF = "#257de0", "#00b894", "#a3a29c", "#191919", "#666666", "#ffffff"
+W, H, px, py, pw, ph = 860, 536, 58, 80, 590, 350
+out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif" role="img" '
+       'aria-label="Share of words guessed against the number of roots learned: min-co, Toki Pona, and a machine with PCA axes">', f'<rect width="{W}" height="{H}" fill="{SURF}"/>']
+
+
+def path(pts, c, w, dash=""):
+    d = " ".join(f"{lx(X):.1f},{ly(v):.1f}" for X, v in pts)
+    out.append(f'<polyline points="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"' + (f' stroke-dasharray="{dash}"' if dash else "") + "/>")
+
+
+def dot(X, v, c, r, tip):
+    out.append(f'<circle cx="{lx(X):.1f}" cy="{ly(v):.1f}" r="{r}" fill="{c}" stroke="{SURF}" stroke-width="2"><title>{tip}</title></circle>')
+
+
+u = {p["X"]: 100 * p["U"] for p in P}
+T(16, 32, f"With 51 roots, a reader guesses about half of the words ({u[51]:.0f} %)", c=INK, fs=19, fw="bold")
+T(16, 55, "Share of words guessed from their code by a reader who knows only the roots; frequent words count more.", fs=13)
+for v in (0, 25, 50, 75, 100):
+    out.append(f'<line x1="{px}" x2="{px + pw}" y1="{ly(v):.1f}" y2="{ly(v):.1f}" stroke="#e6e6e6" stroke-width="1"/>')
+    T(px - 8, ly(v) + 4, f"{v} %", a="end", fs=12)
+for X in (1, 3, 10, 30, 51, 100, 300):
+    T(lx(X), py + ph + 18, f"{X}", a="middle", fs=12, c=INK if X == 51 else INK2, fw="bold" if X == 51 else "normal")
+T(px + pw / 2, py + ph + 40, "roots to learn (log scale)", a="middle", fs=12)
+out.append(f'<line x1="{lx(51):.1f}" x2="{lx(51):.1f}" y1="{py}" y2="{py + ph}" stroke="{INK2}" stroke-width="1.5" stroke-dasharray="6 4"/>')
+T(lx(51) - 8, py + 14, "the 51 roots of min-co v2c", a="end", fs=12)
+T(lx(51) + 8, py + 14, "plus common English words", fs=12)
+out.append(f'<polygon points="{" ".join([f"{lx(p["X"]):.1f},{ly(100 * p["hi"]):.1f}" for p in P] + [f"{lx(p["X"]):.1f},{ly(100 * p["lo"]):.1f}" for p in P[::-1]])}" fill="{BLUE}" opacity="0.12"/>')
+for r in (3, 4, 5):
+    path(mm[r], GREY, 1.5)
+path([(X, v) for X, v in u.items() if X <= 51], BLUE, 3)
+path([(X, v) for X, v in u.items() if X >= 51], BLUE, 3, "2 7")
+for X, v in u.items():
+    dot(X, v, BLUE, 5, f"min-co, {X} roots: {v:.0f} %")
+for X, dx, dy, a in ((10, -8, -10, "end"), (30, -10, -8, "end"), (51, 9, 20, "start")):
+    T(lx(X) + dx, ly(u[X]) + dy, f"{u[X]:.0f} %", c=INK, a=a, fs=13, fw="bold")
+dot(120, tp, AQUA, 6, f"Toki Pona, 120 words: {tp:.0f} %")
+T(lx(120) + 11, ly(tp) + 1, f"Toki Pona: {tp:.0f} %", c=INK, fs=13, fw="bold")
+T(lx(120) + 11, ly(tp) + 17, "with its 120 words", fs=12)
+xr = px + pw + 12
+T(xr, ly(u[300]) + 14, f"min-co: {u[300]:.0f} %", c=INK, fs=14, fw="bold")
+T(xr, ly(u[300]) + 30, "band = 95 % interval", fs=12)
+for r, dy in ((5, 4), (4, -4), (3, 4)):
+    T(xr, ly(mm[r][-1][1]) + dy, f"machine, {r} numbers per word", fs=12)
+for k, s in enumerate(("Dotted part: common English words were added as roots, so up to 29 of the 120 test words are roots themselves.",
+                       "Machine: a word is given by 3, 4 or 5 numbers on automatic axes (PCA of word vectors). Its reader has all 21,514 words by heart, which no person can do.",
+                       "Toki Pona was read with disguised words. Codes with exactly 4 or 5 roots gave no clear gain: all lines are in axes_all.svg.")):
+    T(16, H - 42 + 15 * k, s, fs=11)
+out.append("</svg>")
 (S1 / "axes.svg").write_text("\n".join(out))
-print("axes.svg")
+print("axes.svg, axes_all.svg")

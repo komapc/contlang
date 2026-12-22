@@ -2,7 +2,7 @@
 
 Pre-registered: [dec.md](dec.md) (commit `18cfc82`, before codes). Script: [run.py](run.py); numbers [result.txt](result.txt),
 chart points [points.json](points.json), codes [codes.json](codes.json), all answers and judge scores [answers/](answers/).
-Chart: [size1/axes.svg](../size1/axes.svg) (made by [roots2/plot.py](../roots2/plot.py)).
+Chart with these lines: [size1/axes_all.svg](../size1/axes_all.svg) (made by [roots2/plot.py](../roots2/plot.py)).
 
 ## Result — min-co v2c (120 size1 words, 2 readers × 2 judges per arm; judges agree exactly on 93 %;
 X = 200 added later by the [dec.md](dec.md) amendment, judged in its own batch of 2)
