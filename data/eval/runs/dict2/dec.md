@@ -37,3 +37,10 @@ arms; `lost.json`). A process that failed technically and wrote nothing is start
 covers sentences and readers, not the luck of one writing; this matters most for d1000 − d300. The dictionary and the sentences both come from Brown.
 
 **Claude's forecast:** base 1.00, d300 1.40 (+0.40), d1000 1.70 (+0.70).
+
+## Amendment 1 (2026-12-22, after the first writing, before any reading)
+
+A safety classifier stopped two writers before they wrote anything (base, sentences 11–20; d300, sentences 31–40), and one writer (base, 21–30) left out sentence 28 after such a stop. The launcher
+called the first two a technical failure, because the processes reported the stop in their own words; the script now recognises this. By the rule nothing is run again: sentences 11–20 and 31–40 are
+dropped from all arms. Of the third writer only sentence 28 is dropped, since its other nine codes are complete. **39 of 60 sentences remain;** the decision rule is unchanged, the intervals get wider.
+If a reader stopped in this way leaves out lines, the lines are missing values.

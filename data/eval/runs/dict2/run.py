@@ -4,7 +4,7 @@
     $P $S enc SC → SC/enc/{base,d300,d1000}_{1..6}     $P $S back SC     $P $S rev SC     $P $S fix SC (only if there are errors in form)
     $P $S read SC → codes.json, plan.json, SC/read/r1..r30     $P $S judge SC → pairs.json, SC/judge/s1..s15
     $P $S save SC → answers/     $P $S score SC → result.txt, judge/
-Every agent is a separate process outside the repository. lost.json: {"chunks": [], "read": [], "judge": []}.
+Every agent is a separate process outside the repository. lost.json: {"chunks": [], "sents": [], "read": [], "judge": []}.
 """
 import importlib.util
 import json
@@ -26,11 +26,11 @@ ENTRIES = json.load(open(RUNS / "dict1/dict.json"))
 SIZE = {"base": 0, "d300": 300, "d1000": len(ENTRIES)}
 ARMS, N, CHUNK, JUDGES, PER = tuple(SIZE), len(SENTS), 10, 15, 10
 READERS = {f"r{k + 1}": ARMS[k % 3] for k in range(3 * PER)}
-LOST = {"chunks": [], "read": [], "judge": []}
+LOST = {"chunks": [], "sents": [], "read": [], "judge": []}  # sents: numbers from 1
 if (D / "lost.json").exists():
     LOST.update(json.load(open(D / "lost.json")))
 PARTS = [c for c in range(1, N // CHUNK + 1) if c not in LOST["chunks"]]
-KEEP = [i for i in range(N) if i // CHUNK + 1 in PARTS]
+KEEP = [i for i in range(N) if i // CHUNK + 1 in PARTS and i + 1 not in LOST["sents"]]
 CODE = ("sonnet", "codes.md", "Read spec.md (language and task), items.md and, if there are any, the dictionary files dict1.md, dict2.md, dict3.md in the current folder in full, all of them to the "
         "last line, " + d1.p1.HAND + ", and write codes.md in the same folder. Do not open any other file or folder. Report only: done, and anything left unfinished.")
 n1.PROMPT.update(enc=CODE, rev=CODE, fix=CODE)
@@ -72,27 +72,32 @@ def lines(sc, st, arm, name="codes.md"):
     out = [""] * N
     for c in PARTS:
         a = parse(sc / f"{st}/{arm}_{c}/{name}")
-        assert set(a) == set(range(1, CHUNK + 1)), (st, arm, c, len(a))
-        for k in a:
-            out[(c - 1) * CHUNK + k - 1] = clean(a[k])
+        for i in rng(c):
+            assert i % CHUNK + 1 in a, (st, arm, c, i % CHUNK + 1)
+            out[i] = clean(a[i % CHUNK + 1])
     return out
 
 
 def rng(c):
-    return range((c - 1) * CHUNK, c * CHUNK)
+    """Kept sentences of a part; every sentence keeps its number within the part."""
+    return [i for i in range((c - 1) * CHUNK, c * CHUNK) if i in KEEP]
+
+
+def part(f, c):
+    return "".join(f"{i % CHUNK + 1}. {f(i)}\n" for i in rng(c))
 
 
 def enc(sc):
     for arm in ARMS:
         for c in PARTS:
-            put(sc / f"enc/{arm}_{c}", folder(arm, TASK["enc"]) | {"items.md": numbered(SENTS[i] for i in rng(c))})
+            put(sc / f"enc/{arm}_{c}", folder(arm, TASK["enc"]) | {"items.md": part(lambda i: SENTS[i], c)})
 
 
 def back(sc):
     for arm in ARMS:
         x, g = lines(sc, "enc", arm), gloss(arm)
         for c in PARTS:
-            put(sc / f"back/{arm}_{c}", {"spec.md": dec(arm) + TASK["back"], "sents.md": numbered(g(x[i]) for i in rng(c))})
+            put(sc / f"back/{arm}_{c}", {"spec.md": dec(arm) + TASK["back"], "sents.md": part(lambda i: g(x[i]), c)})
 
 
 def rev(sc):
@@ -101,7 +106,7 @@ def rev(sc):
         assert all("=>" in b[i] for i in KEEP), ("read-back without the word-by-word part", arm)
         for c in PARTS:
             put(sc / f"rev/{arm}_{c}", folder(arm, TASK["rev"]) | {
-                "items.md": "".join(f"{k}. ORIGINAL: {SENTS[i]}\n   CODE: {x[i]}\n   READ AS: {b[i]}\n\n" for k, i in enumerate(rng(c), 1))})
+                "items.md": part(lambda i: f"ORIGINAL: {SENTS[i]}\n   CODE: {x[i]}\n   READ AS: {b[i]}\n", c)})
 
 
 def fix(sc):
@@ -217,5 +222,10 @@ if __name__ == "__main__":
     c, sc = sys.argv[1], Path(sys.argv[2])
     if c == "launch":
         n1.launch(sc, sys.argv[3])
+        for f in sorted((sc / sys.argv[3]).glob("*/agent.json")):  # a stop the process reports in its own words (amendment)
+            a = json.loads(f.read_text())
+            if "safety classifier" in str(a.get("result")).lower():
+                f.write_text(json.dumps(a | {"status": "safeguard"}, indent=1, ensure_ascii=False))
+                print("safeguard:", f.parent.name)
     else:
         {"enc": enc, "back": back, "rev": rev, "fix": fix, "read": read, "judge": judge, "save": save, "score": score}[c](sc)
