@@ -1,0 +1,63 @@
+[
+{
+"from": "bench1 hold 8",
+"s": "Usually a veteran has to hang himself to get space on the front page.",
+"old": "{ MANY(=+3) SAME(=+3) | e } LA [ { WANT | i } E { PLACE | o } PI { SIDE(=+5) TEXT | o D+3 } PI { TEXT HAPPEN KNOW | o D+3 } ] { FIGHT(=+5) SOMEONE TIME(=-4) | o D-3 } { LIVE(=-5) LONG(=-5) ABOVE(=+4) | i K+5 V-4 } E { SOMEONE SAME(=+5) | o }",
+"disagree": [
+[
+8,
+"HE"
+]
+],
+"marked": [],
+"new": "{ MANY(=+3) SAME(=+3) | e } LA [ { WANT | i } E { PLACE | o } PI { SIDE(=+5) TEXT | o D+3 } PI { TEXT HAPPEN KNOW | o D+3 } ] { FIGHT(=+5) SOMEONE TIME(=-4) | o D-3 } { LIVE(=-5) LONG(=-5) ABOVE(=+4) | i K+5 V-4 } E { SOMEONE SAME(=+5) | o }"
+},
+{
+"from": "bench1 hold 27",
+"s": "Historians have had two reasons for persisting so long in their investigations.",
+"old": "{ TIME(=-5) KNOW(=+5) | o agent N+3 } { CHANGE(=-5) | i T-1 A0 } E [ { SEE WANT KNOW | i } ] { TIME BIG(=+4) | e I+4 } ; { \"2\" | a } { THINK HAPPEN | o N+3 } { DO | i T-1 } E { SAME(=+5) HAPPEN | o D+3 }",
+"disagree": [],
+"marked": [],
+"new": "{ TIME(=-5) KNOW(=+5) | o agent N+3 } { CHANGE(=-5) | i T-1 A0 } E [ { SEE WANT KNOW | i } ] { TIME BIG(=+4) | e I+4 } ; { \"2\" | a } { THINK HAPPEN | o N+3 } { DO | i T-1 } E { SAME(=+5) HAPPEN | o D+3 }"
+},
+{
+"from": "bench1 hold 16",
+"s": "Occasionally, Seigner draws some justly deserved laughs by his quick shifts from one personality to another.",
+"old": "{ MANY(=0) TIME | e } LA [ \"Seigner\" { MOVE(=+5) | e } { CHANGE SAME(=-5) | i } E { SOMEONE MOOD | o quality N+3 } ] \"Seigner\" { GIVE(=0) | i } E { MANY(=0) | a } { RULE(=+3) GOOD(=+4) | a } { SAY(=+4) MOOD(=+5) | o N+3 }",
+"disagree": [],
+"marked": [],
+"new": "{ MANY(=0) TIME | e } LA [ \"Seigner\" { MOVE(=+5) | e } { CHANGE SAME(=-5) | i } E { SOMEONE MOOD | o quality N+3 } ] \"Seigner\" { GIVE(=0) | i } E { MANY(=0) | a } { RULE(=+3) GOOD(=+4) | a } { SAY(=+4) MOOD(=+5) | o N+3 }"
+},
+{
+"from": "bench1 hold 56",
+"s": "Phil started to take his clothes off and Frankie sat down on the bench again.",
+"old": "\"Phil\" { BEGIN(=-5) | i T-2 } [ { JOIN(=-5) | i } E { LONG(=-5) BODY | o tool N+3 } PI \"Phil\" ] ; \"Frankie\" { BODY SIDE(=-5) ABOVE(=-2) | i T-2 } E { LONG(=+5) BODY SIDE(=-5) | o tool D+3 } { JOIN(=+5) TIME | e }",
+"disagree": [],
+"marked": [],
+"new": "\"Phil\" { BEGIN(=-5) | i T-2 } [ { JOIN(=-5) | i } E { LONG(=-5) BODY | o tool N+3 } PI \"Phil\" ] ; \"Frankie\" { BODY SIDE(=-5) ABOVE(=-2) | i T-2 } E { LONG(=+5) BODY SIDE(=-5) | o tool D+3 } { JOIN(=+5) TIME | e }"
+},
+{
+"from": "bench1 hold 47",
+"s": "When the parents emerged from the bedroom a few minutes later, the maid greeted them quietly.",
+"old": "LA [ { GIVE(=+5) LIVE | o agent N+3 D+3 } { MOVE INSIDE(=-5) | i T-2 } E { PLACE LIVE(=-2) | o D+3 } { TIME(=+1) | e } { TIME PART(=-5) | o N+1 } ] { DO PLACE SEX(=-5) | o agent D+3 } { SAY FRIEND(=+4) | i T-2 } E { GIVE(=+5) LIVE | o agent N+3 D+3 } { SAY(=-4) | e }",
+"disagree": [],
+"marked": [],
+"new": "LA [ { GIVE(=+5) LIVE | o agent N+3 D+3 } { MOVE INSIDE(=-5) | i T-2 } E { PLACE LIVE(=-2) | o D+3 } { TIME(=+1) | e } { TIME PART(=-5) | o N+1 } ] { DO PLACE SEX(=-5) | o agent D+3 } { SAY FRIEND(=+4) | i T-2 } E { GIVE(=+5) LIVE | o agent N+3 D+3 } { SAY(=-4) | e }"
+},
+{
+"from": "bench1 hold 44",
+"s": "Fletcher nodded as he listened to the instructions and said he would arrange the things Rector requested.",
+"old": "\"Fletcher\" { MOVE ABOVE(=-3) | i T-2 } E { BODY ABOVE(=+5) | o D+3 } { SAME(=+5) SAY | e } ; LA [ \"Fletcher\" { CONSUME(=+5) SAY | i T-2 A+0 } E { SAY RULE KNOW(=+4) | o N+3 D+3 } ] ; \"Fletcher\" { SAY | i T-2 } [ \"Fletcher\" { DO SIDE(=+5) | i T+2 } E { THING | o N+3 D+3 } [ \"Rector\" { SAY WANT | i T-2 } ] ]",
+"disagree": [],
+"marked": [],
+"new": "\"Fletcher\" { MOVE ABOVE(=-3) | i T-2 } E { BODY ABOVE(=+5) | o D+3 } { SAME(=+5) SAY | e } ; LA [ \"Fletcher\" { CONSUME(=+5) SAY | i T-2 A+0 } E { SAY RULE KNOW(=+4) | o N+3 D+3 } ] ; \"Fletcher\" { SAY | i T-2 } [ \"Fletcher\" { DO SIDE(=+5) | i T+2 } E { THING | o N+3 D+3 } [ \"Rector\" { SAY WANT | i T-2 } ] ]"
+},
+{
+"from": "bench1 dev 24",
+"s": "So that his customers should not soil their hands, Feuchtwanger issued white gloves.",
+"old": "LA [ \"Feuchtwanger\" { WANT | i T-2 } [ { BODY DO | o N+3 } PI { GIVE(=0) VALUE | o agent N+3 } { CHANGE GOOD(=-3) GRAIN(=0) | i M-5 } ] ] ; \"Feuchtwanger\" { GIVE(=+5) | i T-2 } E { LONG(=-5) BODY DO | o N+3 } LIKE { GRAIN(=0) HEAT(=-5) | o }",
+"disagree": [],
+"marked": [],
+"new": "LA [ \"Feuchtwanger\" { WANT | i T-2 } [ { BODY DO | o N+3 } PI { GIVE(=0) VALUE | o agent N+3 } { CHANGE GOOD(=-3) GRAIN(=0) | i M-5 } ] ] ; \"Feuchtwanger\" { GIVE(=+5) | i T-2 } E { LONG(=-5) BODY DO | o N+3 } LIKE { GRAIN(=0) HEAT(=-5) | o }"
+}
+]

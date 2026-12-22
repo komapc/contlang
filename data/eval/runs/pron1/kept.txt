@@ -1,0 +1,7 @@
+I: 15 sentences, kept old 97%, new 99%
+YOU: 5 sentences, kept old 100%, new 100%
+HE: 45 sentences, kept old 49%, new 99%
+SHE: 10 sentences, kept old 27%, new 95%
+WE: 10 sentences, kept old 98%, new 100%
+THEY: 13 sentences, kept old 69%, new 88%
+new - old: with he/she (n=52) +0.06; only I/you/we/they (n=27) +0.02
