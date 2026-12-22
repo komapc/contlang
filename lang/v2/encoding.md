@@ -14,6 +14,8 @@ This is a rule about the way of writing. Roots, axes, marks and grammar are not 
 
 One round, not more: further rounds have not been tested. Both task files are exact copies of those used in the confirmed experiment. They expect every word in
 braces, so build both specifications with `scripts/eval/prepare.py spec enc|dec sents OUT.md --lang v2 --braces`.
+Append the task to the specification. In the reader specification first delete its own last section, `## Task`, otherwise the reader gets two tasks.
+Built this way, the reader specification is the one of the experiment, and the encoder specification differs from it in one introductory sentence.
 
 In the experiments the writer and the reviser were Sonnet and the reader Haiku. Other combinations have not been tested.
 
