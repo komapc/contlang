@@ -34,7 +34,11 @@ min-co asks a narrower, measurable question: how much meaning a very small vocab
 
 ## What the tests showed
 
-min-co uses Toki Pona as its benchmark. In a blind test on 100 single words, with a language model writing the codes and two blind readers, also models, decoding them, min-co codes led readers closer to the target word than Toki Pona phrases, by a factor of about 2 to 2.4 depending on the version of the notation. In whole sentences the difference disappeared: context helps Toki Pona readers, and min-co is not ahead there. One caveat favours min-co: the models know Toki Pona from training and min-co only from a short specification. The data and method are in [rethinking the language](../../docs/en/rethink.md).
+min-co uses Toki Pona as its benchmark. In a blind test on 100 single words, with a language model writing the codes and two blind readers, also models, decoding them, min-co codes led readers closer to the target word than Toki Pona phrases, by a factor of about 2 to 2.4 depending on the version of the notation. The method is in [rethinking the language](../../docs/en/rethink.md).
+
+In whole sentences Toki Pona is ahead. On 60 sentences, scored from 0 to 3 for how much of the meaning came through, Toki Pona got 1.73 and min-co 1.08, a gap of 0.65 (95% interval 0.47 to 0.83); on short paragraphs readers recovered 58% of the facts against 43% ([test data](../eval/runs/base1/README.md)). An earlier, smaller test had found no clear difference in sentences.
+
+The models know Toki Pona from training and min-co only from a short specification, but that explains only part of the gap. When the Toki Pona words were replaced with made-up ones the reader had never seen, its score fell from 1.71 to 1.54, still above min-co's 1.04 in the same test ([test data](../eval/runs/tpx1/README.md)). Scores shift from test to test because the judges are models too, so only numbers from the same test can be compared.
 
 ## Which one to learn
 
