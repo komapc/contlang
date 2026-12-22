@@ -1,0 +1,356 @@
+{
+"e1": {
+"plain": {
+"p1d": [
+"{ SOMEONE SEX(=-5) | o } { THINK BEGIN(=-5) | i T-2 } E { TEXT DO CONSUME(=+5) | o D+3 } PI { CONSUME(=+5) GOOD BIG(=-3) | o D+3 } ; { DO SEE KNOW | i T-2 } E { THING(=-5) | o D+3 } ; { WANT(=+3) | i T-2 } E { THING(=-5) | o D+3 } ; { GIVE JOIN(=+4) | i T-2 } E { THING(=-5) | o D+3 } [ { FIGHT(=-5) PLACE | e D+3 } ]",
+"{ DO HEAT(=+4) | o D+3 } PI { MANY(=-1) SAME(=-5) TIME | o } { HAPPEN | i T-2 } FOR { DO SEE ART | o } LA [ { SOMEONE SEX(=-5) | o } { SAY KNOW(=+5) | i T-2 V-4 } [ { SOMEONE SEX(=-5) | o } { PART(=-2) FIGHT(=-5) BEGIN(=+4) | i } ] ]",
+"{ TIME MANY(=+1) SAME(=-4) | o D+3 } { PLACE | i T-2 } PI { LAND(=+5) ABOVE(=-5) | o D+3 } PI { PLACE BIG(=+3) MOVE | o D+3 } PI \"Beverly Hilton\" ; { PLACE | i T-2 } FOR { SEE THINK(=+5) CARE(=+4) | o N+3 } AND { BODY CONSUME SEE | o N+3 } PI { SOMEONE THINK(=+5) | o agent N+3 }"
+],
+"p2d": [
+"{ RULE(=+4) SOMEONE | o } \"Hubert Humphrey\" { KNOW CAN(=+5) | e } { SOMEONE SEX(=+5) | i } [ { JOIN | i } E { FEEL BODY LIVE | o } AND { FEEL WANT(=+4) | o } ]",
+"{ SOMEONE SEX(=+5) | o } LIKE { PART(=+5) MANY(=+4) | o } PI { SOMEONE(=+5) | o N+3 } { WANT | i } [ { CAN | i } [ { MOVE(=-5) BODY ABOVE(=-5) | i } ; { THINK FEEL(=-5) | i } ; { FEEL(=+3) | i V-4 } FOR { PLACE INSIDE(=-5) BIG(=+4) | o D+3 } ] ]",
+"{ GIVE | i K0 ! } { SOMEONE(=+5) | o N+3 } [ { JOIN | i } E { LONG(=+5) MOVE(=-5) | o N+3 C+3 } AND { PLACE RULE(=+4) WANT(=-4) | o N+3 C-3 } [ { NEAR(=+4) | e } PI { PLACE GRAIN(=-3) MOVE(=+3) | o N+3 } AND { PLACE THING(=0) CARE | o N+3 } ] ]",
+"{ GIVE | i K0 ! } { SOMEONE(=+5) | o N+3 } LIKE { SOMEONE LAND | o N+3 D+3 } PI \"France\" [ { JOIN | i } E { PLACE CONSUME(=+5) INSIDE(=-5) | o N+3 } [ { PLACE | e } { SOMEONE(=+5) | o N+3 } { CAN | i M-3 } [ { FEEL(=-5) | i } ; { SAY FRIEND | i } { MOVE(=-4) FEEL(=-5) | e } ; { WANT(=+3) SEE | i } E { SOMEONE PART(=+5) MOVE | o D+3 } ] ] ]"
+],
+"p3d": [
+"{ SAME(=-4) | a D+3 } { SAY ART | o } { BIG(=+3) | a } { CHANGE CAN(=+5) | a } { MEASURE(=-5) SAME(=-4) | a } { CARE(=+4) DO KNOW | i T-2 V-4 A+5 I+5 } { GOOD(=+5) | e }",
+"LA [ { MOVE(=-5) CAN(=-3) | o } ] { FEEL(=+4) WANT(=-2) | o } PI { BEGIN(=-5) | o D+3 } { HAPPEN | i T-2 M+4 K+5 } E { CARE(=-4) | o result N+3 D+3 } PI { PART(=-2) ART | o D-3 } PI { SOMEONE SEX(=-5) | o } { BEGIN(=-5) | a } ; { SOMEONE SEX(=-5) | o } { HEAT CHANGE | i M-3 } { MOVE(=-4) | e }",
+"LA [ { SAME(=-5) | e } ] { TIME PART(=+2) | e } PI { SAY ART GOOD(=+5) | o } PI { SOMEONE SEX(=-5) | o } { SOMEONE SEX(=-5) | o } { CAN | i T-2 } [ { SAY ART | i } E { PART(=-2) KNOW(=+4) ART | o D+3 } { GOOD(=+5) | e } ]"
+],
+"p4d": [
+"{ NEAR(=+5) | e } { SIDE(=-5) | e } PI { GRAIN(=+5) ABOVE(=0) | o D+3 } PI { LONG MOVE DO | o tool N+3 D+3 } { PLACE | i } { LONG JOIN(=+4) MOVE(=-5) | o N+3 D+3 }",
+"{ THING(=-5) | o N+3 D+3 } { CAN | i M-3 } [ { MOVE | i } E { MEASURE(=-5) NEAR(=+4) | o } ] ; { SIDE MOVE | i } { SAME(=-5) ABOVE | e } PI { LONG MOVE DO | o tool N+3 D+3 }",
+"{ MEASURE(=-5) MANY | o } PI { LONG JOIN(=+4) MOVE(=-5) | o N+3 } { WANT CARE | i V-4 } { HAPPEN | i } FROM [ { MEASURE(=-5) MANY | o } PI { MOVE CARE(=-5) | o N+3 } { WANT CARE | i V-4 } [ { MOVE | i K-5 V-4 } ] ]"
+],
+"p5d": [
+"{ PLACE | e } PI { PLACE BIG | o D+3 } \"Piazza Navona\" { PLACE | i } { PLACE CONSUME(=+5) | o N+3 } { MANY(=+3) | a } { GOOD(=+4) | a } [ { PLACE | e } { SOMEONE(=+3) | o } { CAN | i } [ { MOVE(=-5) BODY ABOVE(=-5) | i } ; { CONSUME(=+5) GRAIN(=-3) | i } AND { CONSUME(=+5) TIME | i } ; { SEE | i } E { PLACE LAND(=-5) MOVE(=+3) | o N+3 D+3 } PI { PLACE BIG | o D+3 } ] ]",
+"{ PLACE SEE | o D+3 } { SIDE(=+5) | a } PI { SOMEONE(=+3) | o } { CARE(=+4) | e M+4 } { SEE FIGHT(=-5) ART | i } ; { MANY(=+3) | e } { SEE | i V-4 } { PLACE | e } PI { SEE MOVE ART | o N+3 } { KNOW | i } E \"Rome\"",
+"{ HAPPEN | e M-3 } { SOMEONE SAY ART | o D-3 } PI { PLACE MOVE | o } { MOVE | i T+2 } FOR [ { GIVE JOIN(=+5) | i } E { TOUCH SAME(=-4) | o D+3 } ]"
+],
+"p6d": [
+"[ { JOIN | i } E { RULE THINK(=+5) | o N+3 } { MEASURE BIG(=+4) | a } ] { PLACE INSIDE(=-5) | i } PI { TEXT PART(=-2) BEGIN(=+5) | o D+3 }",
+"{ BEGIN(=+2) | e } { SAY THINK | o D+3 } { PART(=-2) PLACE | i V-4 } E { SAY THINK(=+2) DO | o D-3 } FOR [ { DO HAPPEN | i } E { MANY(=0) PART(=-2) | o } PI { VALUE(=+4) CAN | o D+3 } PI { TEXT BIG(=+3) | o D+3 } FOR { RULE THINK(=+5) TIME(=+4) | o } ]",
+"LIKE { LAND(=+5) BEGIN(=-5) | o D-3 } FOR { SAY THINK(=+2) | o D+3 } { SOMEONE(=+5) | o } { GIVE | i } E { SEE THINK | o } FOR { DO BEGIN(=-5) | a D+3 } { DO WANT | o D+3 } [ { TEXT | i T-2 V-4 } { ABOVE(=+4) | e } ] ; { THING(=-5) | o } { KNOW CHANGE | i } E { WANT SIDE(=+5) | o D+3 }"
+],
+"p7d": [
+"{ CARE(=+5) SEE ART(=-4) | o tool D-3 } { DO PLACE | i V-4 } FOR [ { THING(=-5) | o } { SIDE(=+5) JOIN | i } E { LAND ABOVE(=+5) CARE | o } ]",
+"{ THING(=-5) | o } { CAN | i } { DO | i V-4 } { CARE(=+4) MEASURE(=0) BIG(=+4) | e } FROM { SEE LAND MEASURE | o N+3 } { TIME SAME(=+3) | a }",
+"LA [ { SEE ART(=-4) | o tool D+3 } { DO PLACE | i V-4 A+5 } ] { SEE | i V-4 } E { SEE SAME | o tool D-3 } PI { MEASURE MOVE(=+3) ART(=-5) | o tool D+3 N+1 } ; { PLACE LONG(=+5) | o D+3 } { MOVE CHANGE | i V-4 } [ { BEGIN(=+5) | e } { THING(=-5) | o } { SIDE(=+5) JOIN | i A+5 } ]"
+],
+"p8d": [
+"{ TIME(=-1) PART(=-2) | o N+3 } { MANY(=-1) | e } { HAPPEN | i T-2 } FROM [ { SOMEONE(=+5) | o } { BEGIN(=+5) SEE | i T-2 R-3 } E { SOMEONE(=-5) | o N+3 } ] ; { SOMEONE(=-5) | o N+3 } { CHANGE | i T-2 R-3 } ; { SOMEONE(=+5) | o } { CHANGE | i T-2 R-3 }",
+"{ PLACE | e } PI { SIDE(=+5) PART(=+5) LONG | o D+3 I+5 } { SOMEONE SEX(=+5) | o N+1 } \"2\" { BODY CARE(=-5) | i T-2 V-4 } ; AND { MOVE CAN(=-3) | i T-2 } ; { MOVE | i T-2 } E { BODY GRAIN(=-3) | o } { SIDE(=-5) | e } PI { SOMEONE(=-5) | o N+3 }",
+"{ SAY ART LONG(=+2) | o agent N+3 M-5 } { PLACE | e } ; { SAY ART GRAIN(=-5) | o agent N+3 M-5 } ; AND { LONG(=-5) BODY HEAT(=+2) | o N+3 D+3 } { PLACE ABOVE(=+2) INSIDE(=0) | i T-2 V-4 } FROM { LAND GRAIN(=0) BIG(=-4) | o } PI { LONG(=-5) BIG(=-5) | o D-3 }",
+"{ SOMEONE(=-5) | o N+3 } { MOVE FIGHT(=+5) | i T-2 } { JOIN | e } { LONG TOUCH(=+4) FIGHT(=+5) | o tool N+3 } { JOIN(=+4) | a V-4 } ; LIKE { JOIN(=+4) | a V-4 } PI { BODY SIDE(=+5) | o N+3 D+3 } PI { SOMEONE(=-5) | o N+3 } { PLACE | i T-2 } { FEEL(=+4) FRIEND(=-4) | o } AND { FEEL WANT(=-4) | o } AND { FEEL GOOD(=-5) | o }",
+"{ PART(=+5) LONG | o N+3 } { SAME(=+5) | e } PI { THING(=-5) | o N+3 } { NEAR MOVE | i T-2 } { ABOVE(=-4) | e } PI { LONG PLACE MOVE | o D+3 } ; AND ; { BODY SIDE(=+5) | o N+3 D+3 } { MANY(=+5) | a } { SAME(=+5) | i T-2 } ; { SOMEONE(=-5) | o N+3 } { MOVE | i T-2 } PI { LAND(=-5) BIG(=+4) | o D-3 } FROM { LAND GRAIN(=0) | o }"
+],
+"p9d": [
+"{ SOMEONE SEX(=+5) | o } { MOVE(=+5) | i T-2 } { KNOW(=-4) FEEL(=+4) | e } FOR { BEGIN(=-1) SIDE CHANGE | o D+3 } PI { LAND ABOVE(=-4) LONG | o D+3 } ; AND ; { CAN DO | i T-2 A+5 } E { THING(=-5) | o }",
+"{ CARE(=-5) | e I+4 } { MOVE FEEL(=+5) | i T-2 } E { THING(=+4) MOVE | o D+3 } { SIDE(=0) | e } FOR { LAND ABOVE(=-4) JOIN | o D-3 } ; { SOMEONE SEX(=+5) | o } { MOVE(=+4) SIDE(=+5) | i T-2 } { JOIN | e } { MOVE(=+4) | o } { CHANGE BIG(=-3) | a M-5 }",
+"{ CHANGE(=-2) MOVE(=-4) | e } { LAND ABOVE(=-4) LONG | o D+3 } { MOVE ABOVE(=+4) | i T-2 } ; { HAPPEN | i T-2 } E { SOMEONE SEX(=+5) | o } [ { MOVE | i K+5 } FOR { LAND INSIDE(=-5) BIG(=+4) | o } ]",
+"{ SAME(=-5) | e } { SOMEONE SEX(=+5) | o } { WANT CARE | i } [ { DO THINK(=-3) | i } E { THING(=-5) | o D+3 } ]",
+"{ SOMEONE SEX(=+5) | o } { MOVE ABOVE(=+4) CAN(=-3) | i T-2 } { PLACE INSIDE(=-5) | e } PI { LAND ABOVE(=-4) BIG(=-3) | o D+3 } ; { LAND GRAIN(=0) JOIN(=-4) | o D+3 } { MOVE ABOVE | i T-2 } { SIDE(=-5) | e } PI { SOMEONE SEX(=+5) | o } ; AND ; { SEE MOVE(=+5) | i T-2 } { NEAR | e }"
+],
+"p10d": [
+"\"Linda\" { MOVE(=-5) TIME | i T+2 K+5 V-4 } ; { SOMEONE SEX(=-5) | o } { KNOW | i T-2 }",
+"{ SAME(=-5) | e } { THING(=-5) | o ? } { SAME(=+5) | i T-2 } E { TIME PART(=+5) | o D-3 } { GOOD(=+2) RULE | a } \"6\" { TIME PART | o N+3 } LA [ { BEGIN(=+4) | e } { TIME PART(=+5) BIG | o N+3 C+3 } \"20\" { HAPPEN | i T-2 A+5 } ]",
+"{ TIME BIG | o N+3 } PI { SEE | o } LA [ { SOMEONE VALUE(=-5) | o } \"John\" { DO CAN(=-4) | i T-2 } LA [ { PLACE | e M-5 } { GIVE CARE | o } AND { KNOW FRIEND | o } PI { SOMEONE SEX(=-5) JOIN | o } [ { SOMEONE SEX(=+5) | o } { WANT CARE | i } E { THING(=-5) | o } FOR [ { MOVE SIDE(=+5) | i } ] ] ] ]",
+"{ KNOW CAN(=+5) | e } { SOMEONE SEX(=+5) | o } { DO | i T-2 R-3 } E { HAPPEN GOOD(=+5) SAME(=-4) | o N+3 }"
+]
+},
+"re": {
+"p1d": [
+"{ FIGHT(=-5) | o } PI { DO CONSUME(=+5) HEAT | o } RE { SOMEONE SEX(=-5) | o } { THINK BEGIN(=-5) | i T-2 } E { TEXT DO CONSUME(=+5) | o D+3 } PI { CONSUME(=+5) GOOD BIG(=-3) | o D+3 } ; { DO SEE KNOW | i T-2 } E { THING(=-5) | o D+3 } ; { WANT(=+3) | i T-2 } E { THING(=-5) | o D+3 } ; { GIVE JOIN(=+4) | i T-2 } E { THING(=-5) | o D+3 } [ { FIGHT(=-5) PLACE | e D+3 } ]",
+"{ DO HEAT(=+4) | o D+3 } PI { MANY(=-1) SAME(=-5) TIME | o } { HAPPEN | i T-2 } FOR { DO SEE ART | o } LA [ { SOMEONE SEX(=-5) | o } { SAY KNOW(=+5) | i T-2 V-4 } [ { SOMEONE SEX(=-5) | o } { PART(=-2) FIGHT(=-5) BEGIN(=+4) | i } ] ]",
+"{ TIME MANY(=+1) SAME(=-4) | o D+3 } { PLACE | i T-2 } PI { LAND(=+5) ABOVE(=-5) | o D+3 } PI { PLACE BIG(=+3) MOVE | o D+3 } PI \"Beverly Hilton\" ; { PLACE | i T-2 } FOR { SEE THINK(=+5) CARE(=+4) | o N+3 } AND { BODY CONSUME SEE | o N+3 } PI { SOMEONE THINK(=+5) | o agent N+3 }"
+],
+"p2d": [
+"{ PLACE FEEL(=-5) INSIDE(=-5) | o N+3 } PI { PLACE BIG(=+4) | o } RE { RULE(=+4) SOMEONE | o } \"Hubert Humphrey\" { KNOW CAN(=+5) | e } { SOMEONE SEX(=+5) | i } [ { JOIN | i } E { FEEL BODY LIVE | o } AND { FEEL WANT(=+4) | o } ]",
+"{ SOMEONE SEX(=+5) | o } LIKE { PART(=+5) MANY(=+4) | o } PI { SOMEONE(=+5) | o N+3 } { WANT | i } [ { CAN | i } [ { MOVE(=-5) BODY ABOVE(=-5) | i } ; { THINK FEEL(=-5) | i } ; { FEEL(=+3) | i V-4 } FOR { PLACE INSIDE(=-5) BIG(=+4) | o D+3 } ] ]",
+"{ GIVE | i K0 ! } { SOMEONE(=+5) | o N+3 } [ { JOIN | i } E { LONG(=+5) MOVE(=-5) | o N+3 C+3 } AND { PLACE RULE(=+4) WANT(=-4) | o N+3 C-3 } [ { NEAR(=+4) | e } PI { PLACE GRAIN(=-3) MOVE(=+3) | o N+3 } AND { PLACE THING(=0) CARE | o N+3 } ] ]",
+"{ GIVE | i K0 ! } { SOMEONE(=+5) | o N+3 } LIKE { SOMEONE LAND | o N+3 D+3 } PI \"France\" [ { JOIN | i } E { PLACE CONSUME(=+5) INSIDE(=-5) | o N+3 } [ { PLACE | e } { SOMEONE(=+5) | o N+3 } { CAN | i M-3 } [ { FEEL(=-5) | i } ; { SAY FRIEND | i } { MOVE(=-4) FEEL(=-5) | e } ; { WANT(=+3) SEE | i } E { SOMEONE PART(=+5) MOVE | o D+3 } ] ] ]"
+],
+"p3d": [
+"{ SAY ART SEE | o } RE { SAME(=-4) | a D+3 } { SAY ART | o } { BIG(=+3) | a } { CHANGE CAN(=+5) | a } { MEASURE(=-5) SAME(=-4) | a } { CARE(=+4) DO KNOW | i T-2 V-4 A+5 I+5 } { GOOD(=+5) | e }",
+"LA [ { MOVE(=-5) CAN(=-3) | o } ] { FEEL(=+4) WANT(=-2) | o } PI { BEGIN(=-5) | o D+3 } { HAPPEN | i T-2 M+4 K+5 } E { CARE(=-4) | o result N+3 D+3 } PI { PART(=-2) ART | o D-3 } PI { SOMEONE SEX(=-5) | o } { BEGIN(=-5) | a } ; { SOMEONE SEX(=-5) | o } { HEAT CHANGE | i M-3 } { MOVE(=-4) | e }",
+"LA [ { SAME(=-5) | e } ] { TIME PART(=+2) | e } PI { SAY ART GOOD(=+5) | o } PI { SOMEONE SEX(=-5) | o } { SOMEONE SEX(=-5) | o } { CAN | i T-2 } [ { SAY ART | i } E { PART(=-2) KNOW(=+4) ART | o D+3 } { GOOD(=+5) | e } ]"
+],
+"p4d": [
+"{ LONG JOIN(=+4) MOVE(=-5) | o tool } PI { DO ART(=-5) | o tool } RE { NEAR(=+5) | e } { SIDE(=-5) | e } PI { GRAIN(=+5) ABOVE(=0) | o D+3 } PI { LONG MOVE DO | o tool N+3 D+3 } { PLACE | i } { LONG JOIN(=+4) MOVE(=-5) | o N+3 D+3 }",
+"{ THING(=-5) | o N+3 D+3 } { CAN | i M-3 } [ { MOVE | i } E { MEASURE(=-5) NEAR(=+4) | o } ] ; { SIDE MOVE | i } { SAME(=-5) ABOVE | e } PI { LONG MOVE DO | o tool N+3 D+3 }",
+"{ MEASURE(=-5) MANY | o } PI { LONG JOIN(=+4) MOVE(=-5) | o N+3 } { WANT CARE | i V-4 } { HAPPEN | i } FROM [ { MEASURE(=-5) MANY | o } PI { MOVE CARE(=-5) | o N+3 } { WANT CARE | i V-4 } [ { MOVE | i K-5 V-4 } ] ]"
+],
+"p5d": [
+"{ MOVE NEAR(=-5) | o } PI \"Rome\" RE { PLACE | e } PI { PLACE BIG | o D+3 } \"Piazza Navona\" { PLACE | i } { PLACE CONSUME(=+5) | o N+3 } { MANY(=+3) | a } { GOOD(=+4) | a } [ { PLACE | e } { SOMEONE(=+3) | o } { CAN | i } [ { MOVE(=-5) BODY ABOVE(=-5) | i } ; { CONSUME(=+5) GRAIN(=-3) | i } AND { CONSUME(=+5) TIME | i } ; { SEE | i } E { PLACE LAND(=-5) MOVE(=+3) | o N+3 D+3 } PI { PLACE BIG | o D+3 } ] ]",
+"{ PLACE SEE | o D+3 } { SIDE(=+5) | a } PI { SOMEONE(=+3) | o } { CARE(=+4) | e M+4 } { SEE FIGHT(=-5) ART | i } ; { MANY(=+3) | e } { SEE | i V-4 } { PLACE | e } PI { SEE MOVE ART | o N+3 } { KNOW | i } E \"Rome\"",
+"{ HAPPEN | e M-3 } { SOMEONE SAY ART | o D-3 } PI { PLACE MOVE | o } { MOVE | i T+2 } FOR [ { GIVE JOIN(=+5) | i } E { TOUCH SAME(=-4) | o D+3 } ]"
+],
+"p6d": [
+"{ TEXT BIG(=+3) | o } PI { RULE THINK(=+5) | o } RE [ { JOIN | i } E { RULE THINK(=+5) | o N+3 } { MEASURE BIG(=+4) | a } ] { PLACE INSIDE(=-5) | i } PI { TEXT PART(=-2) BEGIN(=+5) | o D+3 }",
+"{ BEGIN(=+2) | e } { SAY THINK | o D+3 } { PART(=-2) PLACE | i V-4 } E { SAY THINK(=+2) DO | o D-3 } FOR [ { DO HAPPEN | i } E { MANY(=0) PART(=-2) | o } PI { VALUE(=+4) CAN | o D+3 } PI { TEXT BIG(=+3) | o D+3 } FOR { RULE THINK(=+5) TIME(=+4) | o } ]",
+"LIKE { LAND(=+5) BEGIN(=-5) | o D-3 } FOR { SAY THINK(=+2) | o D+3 } { SOMEONE(=+5) | o } { GIVE | i } E { SEE THINK | o } FOR { DO BEGIN(=-5) | a D+3 } { DO WANT | o D+3 } [ { TEXT | i T-2 V-4 } { ABOVE(=+4) | e } ] ; { THING(=-5) | o } { KNOW CHANGE | i } E { WANT SIDE(=+5) | o D+3 }"
+],
+"p7d": [
+"{ SIDE JOIN CARE | o } FOR { MOVE SEE ART(=-5) | o tool } RE { CARE(=+5) SEE ART(=-4) | o tool D-3 } { DO PLACE | i V-4 } FOR [ { THING(=-5) | o } { SIDE(=+5) JOIN | i } E { LAND ABOVE(=+5) CARE | o } ]",
+"{ THING(=-5) | o } { CAN | i } { DO | i V-4 } { CARE(=+4) MEASURE(=0) BIG(=+4) | e } FROM { SEE LAND MEASURE | o N+3 } { TIME SAME(=+3) | a }",
+"LA [ { SEE ART(=-4) | o tool D+3 } { DO PLACE | i V-4 A+5 } ] { SEE | i V-4 } E { SEE SAME | o tool D-3 } PI { MEASURE MOVE(=+3) ART(=-5) | o tool D+3 N+1 } ; { PLACE LONG(=+5) | o D+3 } { MOVE CHANGE | i V-4 } [ { BEGIN(=+5) | e } { THING(=-5) | o } { SIDE(=+5) JOIN | i A+5 } ]"
+],
+"p8d": [
+"{ FIGHT(=+5) | o } RE { TIME(=-1) PART(=-2) | o N+3 } { MANY(=-1) | e } { HAPPEN | i T-2 } FROM [ { SOMEONE(=+5) | o } { BEGIN(=+5) SEE | i T-2 R-3 } E { SOMEONE(=-5) | o N+3 } ] ; { SOMEONE(=-5) | o N+3 } { CHANGE | i T-2 R-3 } ; { SOMEONE(=+5) | o } { CHANGE | i T-2 R-3 }",
+"{ PLACE | e } PI { SIDE(=+5) PART(=+5) LONG | o D+3 I+5 } { SOMEONE SEX(=+5) | o N+1 } \"2\" { BODY CARE(=-5) | i T-2 V-4 } ; AND { MOVE CAN(=-3) | i T-2 } ; { MOVE | i T-2 } E { BODY GRAIN(=-3) | o } { SIDE(=-5) | e } PI { SOMEONE(=-5) | o N+3 }",
+"{ SAY ART LONG(=+2) | o agent N+3 M-5 } { PLACE | e } ; { SAY ART GRAIN(=-5) | o agent N+3 M-5 } ; AND { LONG(=-5) BODY HEAT(=+2) | o N+3 D+3 } { PLACE ABOVE(=+2) INSIDE(=0) | i T-2 V-4 } FROM { LAND GRAIN(=0) BIG(=-4) | o } PI { LONG(=-5) BIG(=-5) | o D-3 }",
+"{ SOMEONE(=-5) | o N+3 } { MOVE FIGHT(=+5) | i T-2 } { JOIN | e } { LONG TOUCH(=+4) FIGHT(=+5) | o tool N+3 } { JOIN(=+4) | a V-4 } ; LIKE { JOIN(=+4) | a V-4 } PI { BODY SIDE(=+5) | o N+3 D+3 } PI { SOMEONE(=-5) | o N+3 } { PLACE | i T-2 } { FEEL(=+4) FRIEND(=-4) | o } AND { FEEL WANT(=-4) | o } AND { FEEL GOOD(=-5) | o }",
+"{ PART(=+5) LONG | o N+3 } { SAME(=+5) | e } PI { THING(=-5) | o N+3 } { NEAR MOVE | i T-2 } { ABOVE(=-4) | e } PI { LONG PLACE MOVE | o D+3 } ; AND ; { BODY SIDE(=+5) | o N+3 D+3 } { MANY(=+5) | a } { SAME(=+5) | i T-2 } ; { SOMEONE(=-5) | o N+3 } { MOVE | i T-2 } PI { LAND(=-5) BIG(=+4) | o D-3 } FROM { LAND GRAIN(=0) | o }"
+],
+"p9d": [
+"{ MOVE(=+5) FIGHT | o } PI { MOVE THING(=+4) | o agent } RE { SOMEONE SEX(=+5) | o } { MOVE(=+5) | i T-2 } { KNOW(=-4) FEEL(=+4) | e } FOR { BEGIN(=-1) SIDE CHANGE | o D+3 } PI { LAND ABOVE(=-4) LONG | o D+3 } ; AND ; { CAN DO | i T-2 A+5 } E { THING(=-5) | o }",
+"{ CARE(=-5) | e I+4 } { MOVE FEEL(=+5) | i T-2 } E { THING(=+4) MOVE | o D+3 } { SIDE(=0) | e } FOR { LAND ABOVE(=-4) JOIN | o D-3 } ; { SOMEONE SEX(=+5) | o } { MOVE(=+4) SIDE(=+5) | i T-2 } { JOIN | e } { MOVE(=+4) | o } { CHANGE BIG(=-3) | a M-5 }",
+"{ CHANGE(=-2) MOVE(=-4) | e } { LAND ABOVE(=-4) LONG | o D+3 } { MOVE ABOVE(=+4) | i T-2 } ; { HAPPEN | i T-2 } E { SOMEONE SEX(=+5) | o } [ { MOVE | i K+5 } FOR { LAND INSIDE(=-5) BIG(=+4) | o } ]",
+"{ SAME(=-5) | e } { SOMEONE SEX(=+5) | o } { WANT CARE | i } [ { DO THINK(=-3) | i } E { THING(=-5) | o D+3 } ]",
+"{ SOMEONE SEX(=+5) | o } { MOVE ABOVE(=+4) CAN(=-3) | i T-2 } { PLACE INSIDE(=-5) | e } PI { LAND ABOVE(=-4) BIG(=-3) | o D+3 } ; { LAND GRAIN(=0) JOIN(=-4) | o D+3 } { MOVE ABOVE | i T-2 } { SIDE(=-5) | e } PI { SOMEONE SEX(=+5) | o } ; AND ; { SEE MOVE(=+5) | i T-2 } { NEAR | e }"
+],
+"p10d": [
+"{ JOIN WANT(=+5) RULE | o } PI \"Linda\" RE \"Linda\" { MOVE(=-5) TIME | i T+2 K+5 V-4 } ; { SOMEONE SEX(=-5) | o } { KNOW | i T-2 }",
+"{ SAME(=-5) | e } { THING(=-5) | o ? } { SAME(=+5) | i T-2 } E { TIME PART(=+5) | o D-3 } { GOOD(=+2) RULE | a } \"6\" { TIME PART | o N+3 } LA [ { BEGIN(=+4) | e } { TIME PART(=+5) BIG | o N+3 C+3 } \"20\" { HAPPEN | i T-2 A+5 } ]",
+"{ TIME BIG | o N+3 } PI { SEE | o } LA [ { SOMEONE VALUE(=-5) | o } \"John\" { DO CAN(=-4) | i T-2 } LA [ { PLACE | e M-5 } { GIVE CARE | o } AND { KNOW FRIEND | o } PI { SOMEONE SEX(=-5) JOIN | o } [ { SOMEONE SEX(=+5) | o } { WANT CARE | i } E { THING(=-5) | o } FOR [ { MOVE SIDE(=+5) | i } ] ] ] ]",
+"{ KNOW CAN(=+5) | e } { SOMEONE SEX(=+5) | o } { DO | i T-2 R-3 } E { HAPPEN GOOD(=+5) SAME(=-4) | o N+3 }"
+]
+}
+},
+"e2": {
+"plain": {
+"p1d": [
+"{ SOMEONE SEX(=-5) | o } { THINK BEGIN(=-5) | i T-2 } E { TEXT KNOW(=+5) DO | o D+3 } FOR { CONSUME(=+5) GRAIN(=+5) BIG(=-3) | o } ; { DO CONSUME(=+5) | i T-2 } E { SOMEONE | o } ; { WANT(=+3) | i T-2 } E { SOMEONE | o } ; { GIVE INSIDE(=+4) | i T-2 } E { SOMEONE | o } { FIGHT(=-5) | o D+3 }",
+"{ DO HEAT(=+4) | o D+3 } { MANY(=-2) \"2\" | a } { HAPPEN | i T-2 } { SEE ART(=-3) DO | o } FOR LA [ { SOMEONE | o } { KNOW(=+5) SAY | i T-2 V-4 } [ { SOMEONE SEX(=-5) | o } { FIGHT(=-5) BEGIN(=+5) SOMEONE | i T-2 } ] ]",
+"{ HAPPEN TIME \"3\" | o D+3 } { PLACE | i T-2 } { PLACE ABOVE(=-5) | o } PI { PLACE ART MOVE | o BIG(=+3) } PI \"Beverly Hilton\" ; AND { SEE THINK(=+5) CARE(=+4) | o N+3 } FOR { SOMEONE THINK(=+5) RULE | o N+3 } ; { BODY CONSUME(=+5) SAY | o N+3 } FOR { SOMEONE THINK(=+5) RULE | o N+3 }"
+],
+"p2d": [
+"{ RULE(=+4) SOMEONE | o } \"Hubert Humphrey\" { KNOW CAN(=+5) SEE | e } { SOMEONE SEX(=+5) | i } [ { SOMEONE | o } { JOIN | i } E { LIVE FEEL THINK | o } AND { FEEL WANT(=+3) BODY | o } ]",
+"{ SOMEONE SEX(=+5) | o } , { SAME MANY(=+3) | e } { SOMEONE SAME SOMEONE(=+5) | o N+3 } , { WANT | i } [ { CAN | i } [ { MOVE(=-5) ABOVE(=-3) BODY | i } ; { THINK FEEL(=-4) | i } ; { FEEL MOVE | i V-4 } { PLACE INSIDE(=-5) BIG(=+4) | o D+3 } ] ]",
+"{ SOMEONE(=+4) | o N+3 } { HAPPEN GIVE | i ! K0 } E { PLACE MOVE(=-5) LONG(=+5) | o N+3 C+3 } AND { PLACE RULE CAN(=-5) | o N+3 C-3 } { NEAR | a } { PLACE LAND(=-4) MOVE(=+3) | o N+3 } AND { PLACE THING(=0) CARE | o N+3 }",
+"{ SOMEONE(=+4) | o N+3 } , { SAME | e } { SOMEONE LAND \"France\" | o N+3 D+3 } , { HAPPEN GIVE | i ! K0 } E { PLACE CONSUME(=+5) INSIDE(=-5) | o N+3 } [ { PLACE | e } { SOMEONE(=+4) | o N+3 } { CAN | i } [ { FEEL(=-4) | i } ; { SAY | i } { TIME MOVE(=-4) | e } ; { WANT(=+3) SEE | i } E { SOMEONE PART(=+5) MOVE | o D+3 } ] ]"
+],
+"p3d": [
+"{ BODY SAY ART | o D+3 } { BIG(=+3) | a } AND { TOUCH(=-3) CHANGE | a } , { JOIN | e } { MEASURE(=-5) CAN SAME(=-4) | o } , { RULE CARE(=+4) KNOW(=+5) | i T-2 V-4 I+5 A+5 }",
+"{ FEEL WANT(=-3) MOOD | o } { BEGIN(=-5) | a } { HAPPEN | i T-2 M+3 } E { CARE(=-4) | o N+3 D+3 } PI { PART ART HAPPEN | o BEGIN(=-5) } PI { SOMEONE SEX(=-5) | o } ; { SOMEONE SEX(=-5) | o } { HEAT CHANGE BEGIN(=-5) | i M-3 } { MOVE(=-3) | e }",
+"{ CHANGE(=-5) SAME(=-5) | e } , LA [ { SOMEONE SEX(=-5) | o } { PART(=+2) GOOD(=+4) | i } PI { SAY ART BODY | o } ] , { SOMEONE SEX(=-5) | o } { CAN | i T-2 } [ { SAY ART | i } E { PART ART HAPPEN | o D+3 } { KNOW MANY(=+3) | a } { GOOD(=+5) BIG | e } ]"
+],
+"p4d": [
+"{ NEAR(=+4) SIDE(=-4) | e } { PLACE BIG(=-4) GRAIN(=+5) | o D+3 } PI { MOVE TOUCH LONG(=0) | o N+3 D+3 } { PLACE | i } { LONG(=0) JOIN MOVE(=-5) | o N+3 D+3 }",
+"{ SOMEONE THING(=-5) | o N+3 } { SAME JOIN | e } { CAN MOVE | i } E { MEASURE(=-5) NEAR(=+3) | o } , { SAME(=-5) | e } { SIDE ABOVE MEASURE | i } [ { MOVE TOUCH LONG(=0) | o N+3 D+3 } ]",
+"{ MEASURE(=-5) MANY | o } PI { LONG(=0) JOIN MOVE(=-5) | o N+3 } { WANT CARE | a V-4 } { HAPPEN FROM | i } { MEASURE(=-5) MANY | o } PI { MOVE CARE(=-5) | o N+3 } [ { SOMEONE | o } { JOIN(=-3) HAPPEN | i K-5 V-4 M+4 } ]"
+],
+"p5d": [
+"{ PLACE | e } \"Piazza Navona\" { PLACE | i N+3 } { PLACE CONSUME(=+5) | o N+3 } { GOOD(=+4) MOOD(=+3) | a } [ { PLACE | e } { SOMEONE(=+3) | o } { CAN | i } [ { MOVE(=-5) ABOVE(=-3) BODY | i } ; { CONSUME(=+5) GRAIN(=-3) | i } AND { CONSUME(=+5) TIME | i } ; { SEE | i } E { PLACE LAND(=-4) MOVE(=+3) | o N+3 D+3 } PI { PLACE NEAR(=+5) BIG | o D+3 } ] ]",
+"{ PLACE SEE HAPPEN | o D+3 } { SIDE(=+5) | a } PI { SOMEONE(=+3) | o } { KNOW CARE(=+4) | e } { SAME ART HAPPEN | i } ; { SOMEONE THING(=-5) | o } { SEE HAPPEN | i MANY(=+3) } { PLACE | e } { SEE ART MOVE | o N+3 } PI { TEXT | o } \"Rome\"",
+"{ THINK(=-3) | e } { ART SAY SOMEONE | o D-3 } PI { PLACE MOVE | o } { MOVE NEAR | i T+2 } [ { SOMEONE | o } { JOIN | i } E { TOUCH FEEL SAME(=-4) | o D+3 } ]"
+],
+"p6d": [
+"{ TEXT BEGIN(=+5) PART | o D+3 } { CAN(=-5) | i } [ { TEXT JOIN INSIDE(=+4) | i } E { RULE THINK(=+5) | o } PI { THINK TEXT | o N+3 } { SAME | a } { INSIDE(=+5) MEASURE(=-5) | o } AND { BIG | o } ]",
+"{ HAPPEN FROM | e } , { SAY TEXT THINK | o D+3 } { BEGIN(=+5) PLACE | i V-4 } PI { DO THINK SAY | o D-3 } FOR { DO HAPPEN | o } PI { MANY(=-2) PART | o } PI { VALUE(=+4) CAN | o quality } PI { TEXT BIG | o D+3 } FOR { RULE THINK(=+5) | o } { TIME(=+3) | a }",
+"{ SAME PLACE ABOVE(=-4) | e } FOR { DO THINK SAY | o D+3 } , { SOMEONE(=+5) | o } { GIVE SEE | i } E { MEASURE(=-5) SEE | o } { DO | o \"1\" D+3 } { TEXT MANY ABOVE | a } , { KNOW CAN(=+5) DO | o } PI { WANT BEGIN(=+5) PLACE | o }"
+],
+"p7d": [
+"{ SEE ART(=-4) MOVE | o D-3 } { CARE(=+5) | a } { DO PLACE | i V-4 } [ { SOMEONE THING(=-5) | o } { SIDE(=+5) SAME | i } { NEAR | e } { LAND SIDE(=+5) ABOVE(=+5) | o } { SAME(=+5) CARE | a } ]",
+"{ SOMEONE | o } { CAN DO | i } E { SOMEONE THING(=-5) | o } { CARE(=+5) | e I+4 } { TIME(=0) | a } { MEASURE(=-5) LAND ART(=-4) | o N+3 } { DO | o tool }",
+"LA [ { SEE ART(=-4) MOVE | o D+3 } { DO PLACE | i V-4 A+5 } ] , { SOMEONE | o } { SEE CARE | i } E { SEE SAME ART(=-4) | o D-3 } PI { MEASURE MOVE CHANGE | o tool N+3 D+3 } ; { PLACE ABOVE LONG(=+5) | o D+3 } { MOVE CHANGE SIDE | i V-4 } LA [ { SOMEONE THING(=-5) | o } { SIDE(=+5) SAME | i A+5 } ]"
+],
+"p8d": [
+"{ TIME MEASURE(=-5) MANY(=-1) | i T-2 } LA [ { SOMEONE(=+5) | o } { SEE | i T-2 R-3 } E { SOMEONE(=-5) | o N+3 } { TIME BEGIN(=+5) | e } ] , { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { CHANGE | i T-2 R-3 } ; AND { SOMEONE(=+5) | o } { CHANGE | i T-2 R-3 }",
+"{ PLACE | e } { PART SIDE(=+5) | o I+5 D+3 } , { SOMEONE SEX(=+5) | o N+1 \"2\" } { BODY CARE(=-4) TOUCH(=+4) | i T-2 V-4 } ; AND { MOVE CARE(=-4) CAN(=-3) | i T-2 } , { GIVE(=0) MOVE SIDE(=-5) | i } E { BODY GRAIN(=-3) | o } { SIDE(=-5) | e } PI { SOMEONE(=-5) | o N+3 }",
+"{ SOMEONE SAY(=+4) TOUCH | o agent N+3 M-5 } { PLACE | e } , { SOMEONE SAY ART | o agent N+3 M-5 } , ; { BODY LONG(=-5) HEAT | o N+3 D+3 } { SEE HEAT(=+3) | a } { JOIN ABOVE | i T-2 V-4 } { LAND GRAIN(=0) | o } FROM { PART(=-5) BIG(=-5) | o }",
+"{ SOMEONE(=-5) | o N+3 } { MOVE FIGHT(=+5) SAME | i T-2 } { JOIN | e } { FIGHT LONG(=0) | o tool N+3 } { JOIN TOUCH(=+4) | a V-4 } ; AND { SAME CHANGE(=-5) | e } { PLACE | e } { BODY SIDE(=+5) | o N+3 } PI { SOMEONE(=-5) | o N+3 } { PLACE | i T-2 } { FEEL WANT(=-4) | o } , { FEEL WANT(=-3) MOOD | o } , AND { FEEL GOOD(=-5) | o }",
+"{ PART SIDE | o N+3 } { BEGIN(=0) SIDE | a } PI { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=+3) | i T-2 } { PLACE MOVE | o D+3 } { ABOVE(=-3) | e } ; AND { BODY SIDE(=+5) | o N+3 D+3 } { SAME(=+5) | i T-2 } { MANY(=+5) | e } ; AND { SOMEONE(=-5) | o N+3 } { MOVE | i T-2 } { PLACE | e } { LAND(=-5) BIG | o } FROM { LAND GRAIN(=0) | o }"
+],
+"p9d": [
+"{ SOMEONE SEX(=+5) | o } { MOVE(=+5) | i T-2 } { KNOW(=-4) FEEL(=+4) | e } FOR { PLACE CHANGE SIDE | o D+3 } { SIDE(=+3) NEAR | a } PI { LAND ABOVE(=-4) LONG | o D+3 } ; AND { CAN BEGIN(=+5) | i T-2 } E { SOMEONE THING(=-5) | o }",
+"LA [ { SOMEONE SEX(=+5) | o } { MOVE(=+4) GIVE | i CARE(=-5) } E { THING(=+4) MOVE LAND | o D+3 } { SIDE(=0) | e } { INSIDE(=+3) | e } { LAND ABOVE(=-4) JOIN | o D-3 } ] , { SOMEONE SEX(=+5) | o } { MOVE(=+5) SIDE(=+5) | i T-2 } { JOIN | e } { MOVE(=+5) | o } { CHANGE(=-5) | a }",
+"{ MOVE(=-4) CHANGE | e } { LAND ABOVE(=-4) GRAIN | o D+3 } { MOVE ABOVE(=+5) | i T-2 } , { MOVE SOMEONE | i K+5 } E { SOMEONE SEX(=+5) | o } { SIDE(=+5) | e } { LAND PLACE INSIDE(=-5) | o }",
+"{ CHANGE(=-5) SAME(=-5) | e } { SOMEONE SEX(=+5) | o } { WANT RULE DO | i M+4 } E { CAN(=-3) HAPPEN | o }",
+"{ SOMEONE SEX(=+5) | o } { MOVE ABOVE CAN(=-3) | i T-2 } { INSIDE(=-5) | e } PI { LAND ABOVE(=-4) BIG(=-3) | o D+3 } , LA [ { LAND GRAIN(=0) TOUCH(=-3) | o D+3 } { MOVE | i } { SIDE(=-5) | e } PI { SOMEONE SEX(=+5) | o } ] , AND { SEE MOVE(=+5) | i T-2 } { NEAR | e }"
+],
+"p10d": [
+"\"Linda\" { WANT RULE MOVE(=-5) | i T+2 M+4 } ; { SOMEONE SEX(=-5) | o } { KNOW | i T-2 }",
+"{ SAME(=-5) | e } { THING | o ? } { HAPPEN | i T-2 } { GOOD SAME(=+3) RULE | a } { TIME MEASURE | o \"6\" N+3 } { TIME | o } PI { MOON | o }",
+"{ TIME | o N+3 } PI { SEE | o } LA [ { SOMEONE CARE VALUE(=-5) | o } \"John\" { FIGHT CAN(=-3) DO | i T-2 } { JOIN(=-5) | e } { GIVE CAN | o } AND { KNOW FEEL FRIEND | o } PI { SOMEONE SEX(=-5) JOIN | o } { SAME | a } [ { SOMEONE SEX(=+5) | o } { WANT CARE | i T-2 } E { SOMEONE | o } FOR { MOVE SIDE(=+5) | o } ] ]",
+"{ KNOW CAN(=+5) | e } , { SOMEONE SEX(=+5) | o } { DO | i T-2 R-3 A+5 } E { HAPPEN SAME(=-4) GOOD(=+4) | o N+3 }"
+]
+},
+"re": {
+"p1d": [
+"{ FIGHT(=-5) | o } FOR { CONSUME(=+5) HEAT(=+4) DO | o } RE { SOMEONE SEX(=-5) | o } { THINK BEGIN(=-5) | i T-2 } E { TEXT KNOW(=+5) DO | o D+3 } FOR { CONSUME(=+5) GRAIN(=+5) BIG(=-3) | o } ; { DO CONSUME(=+5) | i T-2 } E { SOMEONE | o } ; { WANT(=+3) | i T-2 } E { SOMEONE | o } ; { GIVE INSIDE(=+4) | i T-2 } E { SOMEONE | o } { FIGHT(=-5) | o D+3 }",
+"{ DO HEAT(=+4) | o D+3 } { MANY(=-2) \"2\" | a } { HAPPEN | i T-2 } { SEE ART(=-3) DO | o } FOR LA [ { SOMEONE | o } { KNOW(=+5) SAY | i T-2 V-4 } [ { SOMEONE SEX(=-5) | o } { FIGHT(=-5) BEGIN(=+5) SOMEONE | i T-2 } ] ]",
+"{ HAPPEN TIME \"3\" | o D+3 } { PLACE | i T-2 } { PLACE ABOVE(=-5) | o } PI { PLACE ART MOVE | o BIG(=+3) } PI \"Beverly Hilton\" ; AND { SEE THINK(=+5) CARE(=+4) | o N+3 } FOR { SOMEONE THINK(=+5) RULE | o N+3 } ; { BODY CONSUME(=+5) SAY | o N+3 } FOR { SOMEONE THINK(=+5) RULE | o N+3 }"
+],
+"p2d": [
+"{ PLACE INSIDE(=-5) MOVE(=-5) | o N+3 } PI { PLACE NEAR(=+5) BIG | o } RE { RULE(=+4) SOMEONE | o } \"Hubert Humphrey\" { KNOW CAN(=+5) SEE | e } { SOMEONE SEX(=+5) | i } [ { SOMEONE | o } { JOIN | i } E { LIVE FEEL THINK | o } AND { FEEL WANT(=+3) BODY | o } ]",
+"{ SOMEONE SEX(=+5) | o } , { SAME MANY(=+3) | e } { SOMEONE SAME SOMEONE(=+5) | o N+3 } , { WANT | i } [ { CAN | i } [ { MOVE(=-5) ABOVE(=-3) BODY | i } ; { THINK FEEL(=-4) | i } ; { FEEL MOVE | i V-4 } { PLACE INSIDE(=-5) BIG(=+4) | o D+3 } ] ]",
+"{ SOMEONE(=+4) | o N+3 } { HAPPEN GIVE | i ! K0 } E { PLACE MOVE(=-5) LONG(=+5) | o N+3 C+3 } AND { PLACE RULE CAN(=-5) | o N+3 C-3 } { NEAR | a } { PLACE LAND(=-4) MOVE(=+3) | o N+3 } AND { PLACE THING(=0) CARE | o N+3 }",
+"{ SOMEONE(=+4) | o N+3 } , { SAME | e } { SOMEONE LAND \"France\" | o N+3 D+3 } , { HAPPEN GIVE | i ! K0 } E { PLACE CONSUME(=+5) INSIDE(=-5) | o N+3 } [ { PLACE | e } { SOMEONE(=+4) | o N+3 } { CAN | i } [ { FEEL(=-4) | i } ; { SAY | i } { TIME MOVE(=-4) | e } ; { WANT(=+3) SEE | i } E { SOMEONE PART(=+5) MOVE | o D+3 } ] ]"
+],
+"p3d": [
+"{ SOMEONE SAY ART | o agent } PI { SAY ART HAPPEN | o } RE { BODY SAY ART | o D+3 } { BIG(=+3) | a } AND { TOUCH(=-3) CHANGE | a } , { JOIN | e } { MEASURE(=-5) CAN SAME(=-4) | o } , { RULE CARE(=+4) KNOW(=+5) | i T-2 V-4 I+5 A+5 }",
+"{ FEEL WANT(=-3) MOOD | o } { BEGIN(=-5) | a } { HAPPEN | i T-2 M+3 } E { CARE(=-4) | o N+3 D+3 } PI { PART ART HAPPEN | o BEGIN(=-5) } PI { SOMEONE SEX(=-5) | o } ; { SOMEONE SEX(=-5) | o } { HEAT CHANGE BEGIN(=-5) | i M-3 } { MOVE(=-3) | e }",
+"{ CHANGE(=-5) SAME(=-5) | e } , LA [ { SOMEONE SEX(=-5) | o } { PART(=+2) GOOD(=+4) | i } PI { SAY ART BODY | o } ] , { SOMEONE SEX(=-5) | o } { CAN | i T-2 } [ { SAY ART | i } E { PART ART HAPPEN | o D+3 } { KNOW MANY(=+3) | a } { GOOD(=+5) BIG | e } ]"
+],
+"p4d": [
+"{ DO ART(=-5) | o tool } FOR { JOIN MOVE(=-5) | o } RE { NEAR(=+4) SIDE(=-4) | e } { PLACE BIG(=-4) GRAIN(=+5) | o D+3 } PI { MOVE TOUCH LONG(=0) | o N+3 D+3 } { PLACE | i } { LONG(=0) JOIN MOVE(=-5) | o N+3 D+3 }",
+"{ SOMEONE THING(=-5) | o N+3 } { SAME JOIN | e } { CAN MOVE | i } E { MEASURE(=-5) NEAR(=+3) | o } , { SAME(=-5) | e } { SIDE ABOVE MEASURE | i } [ { MOVE TOUCH LONG(=0) | o N+3 D+3 } ]",
+"{ MEASURE(=-5) MANY | o } PI { LONG(=0) JOIN MOVE(=-5) | o N+3 } { WANT CARE | a V-4 } { HAPPEN FROM | i } { MEASURE(=-5) MANY | o } PI { MOVE CARE(=-5) | o N+3 } [ { SOMEONE | o } { JOIN(=-3) HAPPEN | i K-5 V-4 M+4 } ]"
+],
+"p5d": [
+"{ MOVE NEAR(=-5) SEE | o } PI \"Rome\" RE { PLACE | e } \"Piazza Navona\" { PLACE | i N+3 } { PLACE CONSUME(=+5) | o N+3 } { GOOD(=+4) MOOD(=+3) | a } [ { PLACE | e } { SOMEONE(=+3) | o } { CAN | i } [ { MOVE(=-5) ABOVE(=-3) BODY | i } ; { CONSUME(=+5) GRAIN(=-3) | i } AND { CONSUME(=+5) TIME | i } ; { SEE | i } E { PLACE LAND(=-4) MOVE(=+3) | o N+3 D+3 } PI { PLACE NEAR(=+5) BIG | o D+3 } ] ]",
+"{ PLACE SEE HAPPEN | o D+3 } { SIDE(=+5) | a } PI { SOMEONE(=+3) | o } { KNOW CARE(=+4) | e } { SAME ART HAPPEN | i } ; { SOMEONE THING(=-5) | o } { SEE HAPPEN | i MANY(=+3) } { PLACE | e } { SEE ART MOVE | o N+3 } PI { TEXT | o } \"Rome\"",
+"{ THINK(=-3) | e } { ART SAY SOMEONE | o D-3 } PI { PLACE MOVE | o } { MOVE NEAR | i T+2 } [ { SOMEONE | o } { JOIN | i } E { TOUCH FEEL SAME(=-4) | o D+3 } ]"
+],
+"p6d": [
+"{ TEXT BIG | o } FOR { RULE THINK(=+5) | o } RE { TEXT BEGIN(=+5) PART | o D+3 } { CAN(=-5) | i } [ { TEXT JOIN INSIDE(=+4) | i } E { RULE THINK(=+5) | o } PI { THINK TEXT | o N+3 } { SAME | a } { INSIDE(=+5) MEASURE(=-5) | o } AND { BIG | o } ]",
+"{ HAPPEN FROM | e } , { SAY TEXT THINK | o D+3 } { BEGIN(=+5) PLACE | i V-4 } PI { DO THINK SAY | o D-3 } FOR { DO HAPPEN | o } PI { MANY(=-2) PART | o } PI { VALUE(=+4) CAN | o quality } PI { TEXT BIG | o D+3 } FOR { RULE THINK(=+5) | o } { TIME(=+3) | a }",
+"{ SAME PLACE ABOVE(=-4) | e } FOR { DO THINK SAY | o D+3 } , { SOMEONE(=+5) | o } { GIVE SEE | i } E { MEASURE(=-5) SEE | o } { DO | o \"1\" D+3 } { TEXT MANY ABOVE | a } , { KNOW CAN(=+5) DO | o } PI { WANT BEGIN(=+5) PLACE | o }"
+],
+"p7d": [
+"{ DO SIDE CARE(=+5) | o } FOR { MEASURE MOVE CHANGE | o tool N+3 } RE { SEE ART(=-4) MOVE | o D-3 } { CARE(=+5) | a } { DO PLACE | i V-4 } [ { SOMEONE THING(=-5) | o } { SIDE(=+5) SAME | i } { NEAR | e } { LAND SIDE(=+5) ABOVE(=+5) | o } { SAME(=+5) CARE | a } ]",
+"{ SOMEONE | o } { CAN DO | i } E { SOMEONE THING(=-5) | o } { CARE(=+5) | e I+4 } { TIME(=0) | a } { MEASURE(=-5) LAND ART(=-4) | o N+3 } { DO | o tool }",
+"LA [ { SEE ART(=-4) MOVE | o D+3 } { DO PLACE | i V-4 A+5 } ] , { SOMEONE | o } { SEE CARE | i } E { SEE SAME ART(=-4) | o D-3 } PI { MEASURE MOVE CHANGE | o tool N+3 D+3 } ; { PLACE ABOVE LONG(=+5) | o D+3 } { MOVE CHANGE SIDE | i V-4 } LA [ { SOMEONE THING(=-5) | o } { SIDE(=+5) SAME | i A+5 } ]"
+],
+"p8d": [
+"{ MOVE | o } PI { SOMEONE FIGHT(=+5) | o agent N+3 } RE { TIME MEASURE(=-5) MANY(=-1) | i T-2 } LA [ { SOMEONE(=+5) | o } { SEE | i T-2 R-3 } E { SOMEONE(=-5) | o N+3 } { TIME BEGIN(=+5) | e } ] , { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { CHANGE | i T-2 R-3 } ; AND { SOMEONE(=+5) | o } { CHANGE | i T-2 R-3 }",
+"{ PLACE | e } { PART SIDE(=+5) | o I+5 D+3 } , { SOMEONE SEX(=+5) | o N+1 \"2\" } { BODY CARE(=-4) TOUCH(=+4) | i T-2 V-4 } ; AND { MOVE CARE(=-4) CAN(=-3) | i T-2 } , { GIVE(=0) MOVE SIDE(=-5) | i } E { BODY GRAIN(=-3) | o } { SIDE(=-5) | e } PI { SOMEONE(=-5) | o N+3 }",
+"{ SOMEONE SAY(=+4) TOUCH | o agent N+3 M-5 } { PLACE | e } , { SOMEONE SAY ART | o agent N+3 M-5 } , ; { BODY LONG(=-5) HEAT | o N+3 D+3 } { SEE HEAT(=+3) | a } { JOIN ABOVE | i T-2 V-4 } { LAND GRAIN(=0) | o } FROM { PART(=-5) BIG(=-5) | o }",
+"{ SOMEONE(=-5) | o N+3 } { MOVE FIGHT(=+5) SAME | i T-2 } { JOIN | e } { FIGHT LONG(=0) | o tool N+3 } { JOIN TOUCH(=+4) | a V-4 } ; AND { SAME CHANGE(=-5) | e } { PLACE | e } { BODY SIDE(=+5) | o N+3 } PI { SOMEONE(=-5) | o N+3 } { PLACE | i T-2 } { FEEL WANT(=-4) | o } , { FEEL WANT(=-3) MOOD | o } , AND { FEEL GOOD(=-5) | o }",
+"{ PART SIDE | o N+3 } { BEGIN(=0) SIDE | a } PI { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=+3) | i T-2 } { PLACE MOVE | o D+3 } { ABOVE(=-3) | e } ; AND { BODY SIDE(=+5) | o N+3 D+3 } { SAME(=+5) | i T-2 } { MANY(=+5) | e } ; AND { SOMEONE(=-5) | o N+3 } { MOVE | i T-2 } { PLACE | e } { LAND(=-5) BIG | o } FROM { LAND GRAIN(=0) | o }"
+],
+"p9d": [
+"[ { SOMEONE SEX(=+5) | o } { MOVE(=+5) | i } { PLACE | e } { THING(=+4) MOVE LAND | o } ] RE { SOMEONE SEX(=+5) | o } { MOVE(=+5) | i T-2 } { KNOW(=-4) FEEL(=+4) | e } FOR { PLACE CHANGE SIDE | o D+3 } { SIDE(=+3) NEAR | a } PI { LAND ABOVE(=-4) LONG | o D+3 } ; AND { CAN BEGIN(=+5) | i T-2 } E { SOMEONE THING(=-5) | o }",
+"LA [ { SOMEONE SEX(=+5) | o } { MOVE(=+4) GIVE | i CARE(=-5) } E { THING(=+4) MOVE LAND | o D+3 } { SIDE(=0) | e } { INSIDE(=+3) | e } { LAND ABOVE(=-4) JOIN | o D-3 } ] , { SOMEONE SEX(=+5) | o } { MOVE(=+5) SIDE(=+5) | i T-2 } { JOIN | e } { MOVE(=+5) | o } { CHANGE(=-5) | a }",
+"{ MOVE(=-4) CHANGE | e } { LAND ABOVE(=-4) GRAIN | o D+3 } { MOVE ABOVE(=+5) | i T-2 } , { MOVE SOMEONE | i K+5 } E { SOMEONE SEX(=+5) | o } { SIDE(=+5) | e } { LAND PLACE INSIDE(=-5) | o }",
+"{ CHANGE(=-5) SAME(=-5) | e } { SOMEONE SEX(=+5) | o } { WANT RULE DO | i M+4 } E { CAN(=-3) HAPPEN | o }",
+"{ SOMEONE SEX(=+5) | o } { MOVE ABOVE CAN(=-3) | i T-2 } { INSIDE(=-5) | e } PI { LAND ABOVE(=-4) BIG(=-3) | o D+3 } , LA [ { LAND GRAIN(=0) TOUCH(=-3) | o D+3 } { MOVE | i } { SIDE(=-5) | e } PI { SOMEONE SEX(=+5) | o } ] , AND { SEE MOVE(=+5) | i T-2 } { NEAR | e }"
+],
+"p10d": [
+"[ \"Linda\" { WANT(=+5) | i } E \"John\" ] RE \"Linda\" { WANT RULE MOVE(=-5) | i T+2 M+4 } ; { SOMEONE SEX(=-5) | o } { KNOW | i T-2 }",
+"{ SAME(=-5) | e } { THING | o ? } { HAPPEN | i T-2 } { GOOD SAME(=+3) RULE | a } { TIME MEASURE | o \"6\" N+3 } { TIME | o } PI { MOON | o }",
+"{ TIME | o N+3 } PI { SEE | o } LA [ { SOMEONE CARE VALUE(=-5) | o } \"John\" { FIGHT CAN(=-3) DO | i T-2 } { JOIN(=-5) | e } { GIVE CAN | o } AND { KNOW FEEL FRIEND | o } PI { SOMEONE SEX(=-5) JOIN | o } { SAME | a } [ { SOMEONE SEX(=+5) | o } { WANT CARE | i T-2 } E { SOMEONE | o } FOR { MOVE SIDE(=+5) | o } ] ]",
+"{ KNOW CAN(=+5) | e } , { SOMEONE SEX(=+5) | o } { DO | i T-2 R-3 A+5 } E { HAPPEN SAME(=-4) GOOD(=+4) | o N+3 }"
+]
+}
+},
+"e3": {
+"plain": {
+"p1d": [
+"{ SOMEONE SEX(=-5) | o } { THINK BEGIN(=-5) | i T-2 } E { TEXT DO CONSUME(=+5) | o D+3 } FOR { CONSUME(=+5) HEAT BIG(=-3) | o } ; { DO KNOW THINK(=-2) | i T-2 } E { THING(=-5) | o } ; { WANT(=+3) | i T-2 } E { THING(=-5) | o } ; AND { GIVE(=+5) INSIDE(=+5) | i T-2 } E { THING(=-5) | o } { FIGHT(=-5) | o INSIDE(=+5) D+3 }",
+"{ HAPPEN HEAT DO | o D+3 } PI \"2\" { HAPPEN | i T-2 } { SEE ART DO | e } LA [ { SOMEONE | o } { SAY KNOW(=+5) | i T-2 V-4 } E { SOMEONE SEX(=-5) | o } [ { SOMEONE SEX(=-5) | o } { FIGHT(=-5) BEGIN(=+5) SOMEONE | i T-2 } ] ]",
+"{ HAPPEN | o D+3 } PI \"3\" { HAPPEN | i T-2 } { ABOVE(=-5) PLACE | e } PI { PLACE BIG MOVE | o D+3 } PI \"Beverly Hilton\" ; AND { HAPPEN | i T-2 } FOR { SEE BODY | o N+3 } PI { THINK(=+5) | o agent N+3 } { THINK GOOD(=-3) CARE(=+4) | a } AND { BODY CONSUME(=+5) | o N+3 } PI { THINK(=+5) | o agent N+3 }"
+],
+"p2d": [
+"{ RULE(=+4) SOMEONE SEX(=+5) | o } \"Hubert Humphrey\" { KNOW CAN(=+5) | e } { SOMEONE SEX(=+5) | i } FROM { THING(=-5) SAME(=-5) FEEL | o } AND { BODY FEEL WANT | o }",
+"{ SOMEONE SEX(=+5) | o } LIKE { PART(=+5) MANY(=+3) SOMEONE(=+5) | o } { WANT | i } [ { CAN | i } [ { MOVE(=-5) ABOVE(=-5) | i } ; { THINK FEEL(=-5) | i } ; AND { FEEL | i V-4 } FROM { PLACE INSIDE(=-5) BIG(=+4) | o D+3 } ] ]",
+"{ GIVE | i K0 ! } { SOMEONE(=+5) | o N+3 } [ { JOIN | i } E { LONG(=+5) MOVE(=-5) | o C+3 N+3 } AND { PLACE JOIN(=-4) | o C-3 N+3 } { NEAR(=+4) | a } PI { PLACE LAND(=-3) MOVE | o N+3 } AND { PLACE THING(=0) CARE | o N+3 } ]",
+"{ GIVE | i K0 ! } { SOMEONE(=+5) | o N+3 } LIKE { SOMEONE(=-5) LAND | o N+3 } \"France\" [ { JOIN | i } E { PLACE CONSUME(=+5) INSIDE(=-5) | o N+3 } PI [ { SOMEONE(=+5) | o N+3 } { CAN | i } [ { FEEL(=-5) | i } ; { SAY | i } { MOVE(=-3) FEEL(=-4) | e } ; AND { WANT(=+3) | i } E { SOMEONE PART(=+5) MOVE | o D+3 } ] ] ]"
+],
+"p3d": [
+"{ SAY ART | o D+3 } { BIG | a } AND { CHANGE CAN(=+5) | a } { JOIN | i } E { BIG MEASURE(=-5) SAME(=-4) | o } ; { THING(=-5) | o } { RULE CARE(=+5) | i T-2 V-4 A+5 } { GOOD(=+5) | e }",
+"{ FEEL WANT(=-3) | o quality } PI { BEGIN(=-5) | o } { HAPPEN | i T-2 M+4 } E { CARE(=-4) | o N+3 D+3 } PI { PART ART SEE | o BEGIN(=-5) } PI { SOMEONE SEX(=-5) | o } ; AND { SOMEONE SEX(=-5) | o } { HEAT(=+3) BEGIN(=-5) | i M-3 } { MOVE(=-3) | e }",
+"LA [ { SOMEONE SEX(=-5) | o } { PART(=+2) | i } PI { SAY ART GOOD(=+5) | o } ] { SOMEONE SEX(=-5) | o } { CAN | i T-2 } [ { SAY ART | i } E { PART ART SEE | o KNOW(=+5) D+3 } { GOOD(=+5) | e } ]"
+],
+"p4d": [
+"{ NEAR(=+4) | e } { SIDE(=-5) | e } PI { LAND BIG GRAIN(=+5) | o D+3 } PI { TOUCH DO LONG | o tool N+3 D+3 } { PLACE | i } { LONG(=0) JOIN(=-5) MOVE(=-5) | o N+3 D+3 }",
+"{ THING(=-5) | o N+3 } { CAN | i } { MOVE | i } { NEAR BIG(=-3) MEASURE(=-5) | e } ; { SAME(=-4) | a } { ABOVE SIDE | o } \"90\" { SIDE | i } E { TOUCH DO LONG | o tool N+3 D+3 }",
+"{ MEASURE(=-5) MANY | o } PI { LONG(=0) JOIN(=-5) MOVE(=-5) | o N+3 } { WANT VALUE(=+5) | i V-4 } { HAPPEN | i } FROM [ { MANY | a } { MOVE CARE(=-5) | o N+3 } { MOVE | i K-5 V-4 } ]"
+],
+"p5d": [
+"{ PLACE | i } PI { PLACE NEAR(=+5) BIG | o } \"Piazza Navona\" { MANY(=+3) | a } { GOOD(=+4) | a } { PLACE CONSUME(=+5) | o N+3 } PI [ { SOMEONE(=+3) | o } { CAN | i } [ { MOVE(=-5) ABOVE(=-5) | i } ; { CONSUME(=+5) | i } E { GRAIN(=-3) | o } AND { CONSUME(=+5) TIME(=0) | o } ; AND { SEE | i } E { PLACE LAND(=-3) MOVE | o N+3 D+3 } PI { PLACE NEAR BIG | o D+3 } ] ]",
+"{ PLACE SEE | o D+3 } { SIDE(=+5) | a } PI { SOMEONE(=+3) | o } { ART(=+5) SEE | i M+4 } ; AND { HAPPEN MANY(=+3) | i } PI { SEE ART MOVE | o N+3 } PI { TEXT | o } \"Rome\"",
+"{ SOMEONE ART SAY | o D-3 } PI { PLACE MOVE | o } { MOVE SIDE | i T+2 M-3 } [ { JOIN | i } E { SAME(=-4) FEEL TOUCH | o D+3 } ]"
+],
+"p6d": [
+"{ RULE THINK | o N+3 } PI { BIG(=+4) INSIDE(=+4) | a } AND { BIG MEASURE | o } { INSIDE(=-5) | i } PI { RULE PLACE | o } PI { TEXT BEGIN(=+5) PART | o D+3 }",
+"{ SAY THINK | o D+3 } { BEGIN(=+5) SIDE | e } { JOIN(=-4) | i V-4 } PI { DO THINK SAY | o D-3 } FOR [ { DO HAPPEN | i } E { PART(=-2) VALUE(=+5) CAN | o D+3 } PI { TEXT BIG | o D+3 } FOR { RULE THINK | o T+2 } ]",
+"LIKE { LAND PLACE BEGIN(=-5) | o } FOR { DO THINK SAY | o D+3 } { SOMEONE(=+5) | o } { GIVE | i } E { SEE THINK | o } PI { DO VALUE | o BEGIN(=-5) D+3 } { TEXT ABOVE(=+5) | a V-4 } ; { KNOW CAN(=+5) DO | o } PI { WANT PLACE SIDE(=+5) | o }"
+],
+"p7d": [
+"{ SEE MEASURE TOUCH(=+2) | o tool } { CARE(=+5) | a D-3 } { DO PLACE | i V-4 } FOR [ { THING(=-5) | o } { SIDE(=+5) SAME(=+5) | i } PI { ABOVE LAND SIDE | o } { SAME(=+5) GOOD | a } ]",
+"{ THING(=-5) | o } { CAN | i } { DO | i V-4 } PI { CARE(=+5) | o MEASURE(=0) } { BIG(=+4) | a } FROM { ART(=-5) LAND MEASURE | o N+3 } { TIME(=0) HAPPEN | a }",
+"LA [ { SEE MEASURE TOUCH | o tool D+3 } { DO PLACE | i V-4 A+5 } ] { THING(=-5) SEE SAME | o D-3 } PI { MEASURE MOVE CHANGE | o tool N+3 } { SEE | i V-4 } ; AND { PLACE LONG(=+5) | o D+3 } { MOVE SIDE(=-5) | i V-4 } LA [ { THING(=-5) | o } { SIDE(=+5) SAME(=+5) | i } ]"
+],
+"p8d": [
+"{ TIME MEASURE | o N+1 } { PART | a } { HAPPEN | i T-2 } LA [ { SOMEONE(=+5) | o } { SEE BEGIN(=+5) | i T-2 } E { SOMEONE(=-5) | o N+3 } ] ; { SAME(=-5) | a } { SOMEONE(=-5) | o N+3 } { CHANGE | i T-2 A+5 } ; AND { SOMEONE(=+5) | o } { CHANGE | i T-2 A+5 }",
+"PI { PLACE SIDE(=+5) | o I+5 D+3 } PI { FIGHT PART(=+5) LONG(=0) | o } \"2\" { SOMEONE SEX(=+5) | o N+3 } { BODY CARE(=-5) TOUCH | i T-2 V-4 } ; AND { MOVE CARE(=-4) CAN(=-3) | i T-2 } ; { GIVE(=+3) | i T-2 } E { BODY GRAIN(=-3) | o } { SIDE(=-5) | e }",
+"{ SOMEONE FIGHT SAY | o N+3 M-5 } { NEAR(=+5) | a } ; { SOMEONE ART SAY | o N+3 M-5 } ; AND { LONG(=-5) BODY | o N+3 D+3 } { SEE HEAT(=+5) | a } { ABOVE JOIN | i T-2 V-4 } FROM { GRAIN(=0) LAND | o BIG(=-4) }",
+"{ SOMEONE(=-5) | o N+3 } { MOVE FIGHT(=+5) | i T-2 } { JOIN | e } { TOUCH LONG(=0) FIGHT | o tool N+3 JOIN(=+5) } ; AND { SAME(=+4) | e } { JOIN | i T-2 V-4 } PI { BODY SIDE(=+5) SEE | o N+3 } PI { SOMEONE(=-5) | o N+3 } { FEEL WANT(=-5) | o } AND { FEEL WANT(=-5) SIDE(=-5) | o } AND { FEEL GOOD(=-5) BODY | o }",
+"{ FIGHT PART(=+5) LONG(=0) | o N+3 } { SIDE(=-5) SAME(=+5) | a } PI { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=+3) ABOVE(=-3) | i T-2 } PI { PLACE MOVE LAND | o D+3 } ; AND { BODY SIDE(=+5) SEE | o N+3 D+3 } { SAME(=+5) | i T-2 I+4 } ; AND { SOMEONE(=-5) | o N+3 } { MOVE | i T-2 } PI { LAND(=-5) BIG | o } FROM { GRAIN(=0) LAND | o }"
+],
+"p9d": [
+"{ SOMEONE SEX(=+5) | o } { MOVE(=+5) | i T-2 } { KNOW(=-5) FEEL(=+5) | e } FOR { CHANGE SIDE PLACE | o NEAR(=+3) D+3 } PI { LAND ABOVE(=-4) LONG | o D+3 } ; AND { CAN CHANGE | i T-2 A+5 } E { THING(=-5) | o }",
+"{ CARE(=-5) | e } { MOVE(=+5) K+5 | i } E { THING(=+4) BIG MOVE | o D+3 } { SIDE | e INSIDE(=0) } PI { LAND ABOVE(=-4) JOIN | o D-3 } ; { SOMEONE SEX(=+5) | o } { MOVE SIDE(=+5) | i T-2 } { MOVE(=+5) CHANGE(=-5) | e }",
+"{ MOVE(=-4) | e } { LAND ABOVE(=-4) LAND(=-3) | o D+3 } { MOVE ABOVE(=+5) | i T-2 } ; { MOVE | i K+5 } E { SOMEONE SEX(=+5) | o } FOR { LAND INSIDE(=-5) BIG | o }",
+"{ SAME(=-5) | e } { SOMEONE SEX(=+5) | o } { WANT VALUE(=+5) | i } [ { DO CAN(=-3) THINK(=-3) | i } E { THING(=-5) | o } ]",
+"{ SOMEONE SEX(=+5) | o } { MOVE ABOVE(=+4) CAN(=-3) | i T-2 } { INSIDE(=-5) | e } PI { LAND ABOVE(=-4) BIG(=-3) | o D+3 } ; { LAND GRAIN(=0) JOIN(=-4) | o D+3 } { MOVE ABOVE | i } { SIDE(=-5) | e } PI { SOMEONE SEX(=+5) | o } ; AND { SEE MOVE(=+5) | i T-2 } { NEAR | e }"
+],
+"p10d": [
+"\"Linda\" { MOVE(=-5) TIME(=+2) | i T+2 K+5 V-4 } ; { SOMEONE SEX(=-5) | o } { KNOW | i T-2 }",
+"{ SAME(=-5) | e } { THING | o ? } { PART | i T-2 ? } { GOOD SAME(=+3) | a } \"6\" { TIME MEASURE BIG(=+1) | o N+3 } LA [ { TIME MEASURE BIG | o N+3 } \"20\" { MANY | a C+3 } { TIME(=-3) HAPPEN | i T-2 } ]",
+"{ TIME MEASURE BIG | o N+3 } PI { SEE | o quality } LA [ { SOMEONE VALUE(=-3) | o } \"John\" { FIGHT DO CAN(=-3) | i T-2 } { JOIN(=-5) | e } FROM { GIVE GOOD | o } AND { KNOW FRIEND(=+4) | o } PI { SOMEONE SEX(=-5) JOIN | o SAME(=-4) } [ { SOMEONE SEX(=+5) | o } { WANT VALUE(=+5) | i } E { SOMEONE | o } FOR [ { MOVE SIDE(=+5) | i } ] ] ]",
+"{ KNOW THINK(=+5) | e } { SOMEONE SEX(=+5) | o } { DO | i T-2 A+5 } E { THING(=-5) GOOD(=+5) SAME(=-4) | o N+3 }"
+]
+},
+"re": {
+"p1d": [
+"{ FIGHT(=-5) | o } FOR { CONSUME(=+5) HEAT BIG(=-3) | o } RE { SOMEONE SEX(=-5) | o } { THINK BEGIN(=-5) | i T-2 } E { TEXT DO CONSUME(=+5) | o D+3 } FOR { CONSUME(=+5) HEAT BIG(=-3) | o } ; { DO KNOW THINK(=-2) | i T-2 } E { THING(=-5) | o } ; { WANT(=+3) | i T-2 } E { THING(=-5) | o } ; AND { GIVE(=+5) INSIDE(=+5) | i T-2 } E { THING(=-5) | o } { FIGHT(=-5) | o INSIDE(=+5) D+3 }",
+"{ HAPPEN HEAT DO | o D+3 } PI \"2\" { HAPPEN | i T-2 } { SEE ART DO | e } LA [ { SOMEONE | o } { SAY KNOW(=+5) | i T-2 V-4 } E { SOMEONE SEX(=-5) | o } [ { SOMEONE SEX(=-5) | o } { FIGHT(=-5) BEGIN(=+5) SOMEONE | i T-2 } ] ]",
+"{ HAPPEN | o D+3 } PI \"3\" { HAPPEN | i T-2 } { ABOVE(=-5) PLACE | e } PI { PLACE BIG MOVE | o D+3 } PI \"Beverly Hilton\" ; AND { HAPPEN | i T-2 } FOR { SEE BODY | o N+3 } PI { THINK(=+5) | o agent N+3 } { THINK GOOD(=-3) CARE(=+4) | a } AND { BODY CONSUME(=+5) | o N+3 } PI { THINK(=+5) | o agent N+3 }"
+],
+"p2d": [
+"{ PLACE INSIDE(=-5) FEEL(=-5) | o N+3 } PI { PLACE NEAR(=+5) BIG | o } RE { RULE(=+4) SOMEONE SEX(=+5) | o } \"Hubert Humphrey\" { KNOW CAN(=+5) | e } { SOMEONE SEX(=+5) | i } FROM { THING(=-5) SAME(=-5) FEEL | o } AND { BODY FEEL WANT | o }",
+"{ SOMEONE SEX(=+5) | o } LIKE { PART(=+5) MANY(=+3) SOMEONE(=+5) | o } { WANT | i } [ { CAN | i } [ { MOVE(=-5) ABOVE(=-5) | i } ; { THINK FEEL(=-5) | i } ; AND { FEEL | i V-4 } FROM { PLACE INSIDE(=-5) BIG(=+4) | o D+3 } ] ]",
+"{ GIVE | i K0 ! } { SOMEONE(=+5) | o N+3 } [ { JOIN | i } E { LONG(=+5) MOVE(=-5) | o C+3 N+3 } AND { PLACE JOIN(=-4) | o C-3 N+3 } { NEAR(=+4) | a } PI { PLACE LAND(=-3) MOVE | o N+3 } AND { PLACE THING(=0) CARE | o N+3 } ]",
+"{ GIVE | i K0 ! } { SOMEONE(=+5) | o N+3 } LIKE { SOMEONE(=-5) LAND | o N+3 } \"France\" [ { JOIN | i } E { PLACE CONSUME(=+5) INSIDE(=-5) | o N+3 } PI [ { SOMEONE(=+5) | o N+3 } { CAN | i } [ { FEEL(=-5) | i } ; { SAY | i } { MOVE(=-3) FEEL(=-4) | e } ; AND { WANT(=+3) | i } E { SOMEONE PART(=+5) MOVE | o D+3 } ] ] ]"
+],
+"p3d": [
+"{ SAY ART | o agent SEX(=-5) } PI { SAY ART SEE | o } RE { SAY ART | o D+3 } { BIG | a } AND { CHANGE CAN(=+5) | a } { JOIN | i } E { BIG MEASURE(=-5) SAME(=-4) | o } ; { THING(=-5) | o } { RULE CARE(=+5) | i T-2 V-4 A+5 } { GOOD(=+5) | e }",
+"{ FEEL WANT(=-3) | o quality } PI { BEGIN(=-5) | o } { HAPPEN | i T-2 M+4 } E { CARE(=-4) | o N+3 D+3 } PI { PART ART SEE | o BEGIN(=-5) } PI { SOMEONE SEX(=-5) | o } ; AND { SOMEONE SEX(=-5) | o } { HEAT(=+3) BEGIN(=-5) | i M-3 } { MOVE(=-3) | e }",
+"LA [ { SOMEONE SEX(=-5) | o } { PART(=+2) | i } PI { SAY ART GOOD(=+5) | o } ] { SOMEONE SEX(=-5) | o } { CAN | i T-2 } [ { SAY ART | i } E { PART ART SEE | o KNOW(=+5) D+3 } { GOOD(=+5) | e } ]"
+],
+"p4d": [
+"{ MOVE(=-5) DO | o tool } FROM { LONG(=0) | o N+3 } RE { NEAR(=+4) | e } { SIDE(=-5) | e } PI { LAND BIG GRAIN(=+5) | o D+3 } PI { TOUCH DO LONG | o tool N+3 D+3 } { PLACE | i } { LONG(=0) JOIN(=-5) MOVE(=-5) | o N+3 D+3 }",
+"{ THING(=-5) | o N+3 } { CAN | i } { MOVE | i } { NEAR BIG(=-3) MEASURE(=-5) | e } ; { SAME(=-4) | a } { ABOVE SIDE | o } \"90\" { SIDE | i } E { TOUCH DO LONG | o tool N+3 D+3 }",
+"{ MEASURE(=-5) MANY | o } PI { LONG(=0) JOIN(=-5) MOVE(=-5) | o N+3 } { WANT VALUE(=+5) | i V-4 } { HAPPEN | i } FROM [ { MANY | a } { MOVE CARE(=-5) | o N+3 } { MOVE | i K-5 V-4 } ]"
+],
+"p5d": [
+"{ NEAR(=-5) | o } PI \"Rome\" RE { PLACE | i } PI { PLACE NEAR(=+5) BIG | o } \"Piazza Navona\" { MANY(=+3) | a } { GOOD(=+4) | a } { PLACE CONSUME(=+5) | o N+3 } PI [ { SOMEONE(=+3) | o } { CAN | i } [ { MOVE(=-5) ABOVE(=-5) | i } ; { CONSUME(=+5) | i } E { GRAIN(=-3) | o } AND { CONSUME(=+5) TIME(=0) | o } ; AND { SEE | i } E { PLACE LAND(=-3) MOVE | o N+3 D+3 } PI { PLACE NEAR BIG | o D+3 } ] ]",
+"{ PLACE SEE | o D+3 } { SIDE(=+5) | a } PI { SOMEONE(=+3) | o } { ART(=+5) SEE | i M+4 } ; AND { HAPPEN MANY(=+3) | i } PI { SEE ART MOVE | o N+3 } PI { TEXT | o } \"Rome\"",
+"{ SOMEONE ART SAY | o D-3 } PI { PLACE MOVE | o } { MOVE SIDE | i T+2 M-3 } [ { JOIN | i } E { SAME(=-4) FEEL TOUCH | o D+3 } ]"
+],
+"p6d": [
+"{ TEXT BEGIN(=+5) PART | o } PI { TEXT BIG | o } FOR { RULE THINK | o } RE { RULE THINK | o N+3 } PI { BIG(=+4) INSIDE(=+4) | a } AND { BIG MEASURE | o } { INSIDE(=-5) | i } PI { RULE PLACE | o } PI { TEXT BEGIN(=+5) PART | o D+3 }",
+"{ SAY THINK | o D+3 } { BEGIN(=+5) SIDE | e } { JOIN(=-4) | i V-4 } PI { DO THINK SAY | o D-3 } FOR [ { DO HAPPEN | i } E { PART(=-2) VALUE(=+5) CAN | o D+3 } PI { TEXT BIG | o D+3 } FOR { RULE THINK | o T+2 } ]",
+"LIKE { LAND PLACE BEGIN(=-5) | o } FOR { DO THINK SAY | o D+3 } { SOMEONE(=+5) | o } { GIVE | i } E { SEE THINK | o } PI { DO VALUE | o BEGIN(=-5) D+3 } { TEXT ABOVE(=+5) | a V-4 } ; { KNOW CAN(=+5) DO | o } PI { WANT PLACE SIDE(=+5) | o }"
+],
+"p7d": [
+"{ SIDE(=+5) SAME(=+5) DO | o } PI { MEASURE MOVE CHANGE | o tool N+3 } RE { SEE MEASURE TOUCH(=+2) | o tool } { CARE(=+5) | a D-3 } { DO PLACE | i V-4 } FOR [ { THING(=-5) | o } { SIDE(=+5) SAME(=+5) | i } PI { ABOVE LAND SIDE | o } { SAME(=+5) GOOD | a } ]",
+"{ THING(=-5) | o } { CAN | i } { DO | i V-4 } PI { CARE(=+5) | o MEASURE(=0) } { BIG(=+4) | a } FROM { ART(=-5) LAND MEASURE | o N+3 } { TIME(=0) HAPPEN | a }",
+"LA [ { SEE MEASURE TOUCH | o tool D+3 } { DO PLACE | i V-4 A+5 } ] { THING(=-5) SEE SAME | o D-3 } PI { MEASURE MOVE CHANGE | o tool N+3 } { SEE | i V-4 } ; AND { PLACE LONG(=+5) | o D+3 } { MOVE SIDE(=-5) | i V-4 } LA [ { THING(=-5) | o } { SIDE(=+5) SAME(=+5) | i } ]"
+],
+"p8d": [
+"{ SOMEONE FIGHT(=+5) | o N+3 } PI { FIGHT(=+5) TIME(=-4) | o } RE { TIME MEASURE | o N+1 } { PART | a } { HAPPEN | i T-2 } LA [ { SOMEONE(=+5) | o } { SEE BEGIN(=+5) | i T-2 } E { SOMEONE(=-5) | o N+3 } ] ; { SAME(=-5) | a } { SOMEONE(=-5) | o N+3 } { CHANGE | i T-2 A+5 } ; AND { SOMEONE(=+5) | o } { CHANGE | i T-2 A+5 }",
+"PI { PLACE SIDE(=+5) | o I+5 D+3 } PI { FIGHT PART(=+5) LONG(=0) | o } \"2\" { SOMEONE SEX(=+5) | o N+3 } { BODY CARE(=-5) TOUCH | i T-2 V-4 } ; AND { MOVE CARE(=-4) CAN(=-3) | i T-2 } ; { GIVE(=+3) | i T-2 } E { BODY GRAIN(=-3) | o } { SIDE(=-5) | e }",
+"{ SOMEONE FIGHT SAY | o N+3 M-5 } { NEAR(=+5) | a } ; { SOMEONE ART SAY | o N+3 M-5 } ; AND { LONG(=-5) BODY | o N+3 D+3 } { SEE HEAT(=+5) | a } { ABOVE JOIN | i T-2 V-4 } FROM { GRAIN(=0) LAND | o BIG(=-4) }",
+"{ SOMEONE(=-5) | o N+3 } { MOVE FIGHT(=+5) | i T-2 } { JOIN | e } { TOUCH LONG(=0) FIGHT | o tool N+3 JOIN(=+5) } ; AND { SAME(=+4) | e } { JOIN | i T-2 V-4 } PI { BODY SIDE(=+5) SEE | o N+3 } PI { SOMEONE(=-5) | o N+3 } { FEEL WANT(=-5) | o } AND { FEEL WANT(=-5) SIDE(=-5) | o } AND { FEEL GOOD(=-5) BODY | o }",
+"{ FIGHT PART(=+5) LONG(=0) | o N+3 } { SIDE(=-5) SAME(=+5) | a } PI { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=+3) ABOVE(=-3) | i T-2 } PI { PLACE MOVE LAND | o D+3 } ; AND { BODY SIDE(=+5) SEE | o N+3 D+3 } { SAME(=+5) | i T-2 I+4 } ; AND { SOMEONE(=-5) | o N+3 } { MOVE | i T-2 } PI { LAND(=-5) BIG | o } FROM { GRAIN(=0) LAND | o }"
+],
+"p9d": [
+"[ { SOMEONE SEX(=+5) | o } PI { THING(=+4) BIG MOVE | o } { MOVE(=+5) NEAR(=-4) | i } E { FRIEND(=-5) | o N+3 } ] RE { SOMEONE SEX(=+5) | o } { MOVE(=+5) | i T-2 } { KNOW(=-5) FEEL(=+5) | e } FOR { CHANGE SIDE PLACE | o NEAR(=+3) D+3 } PI { LAND ABOVE(=-4) LONG | o D+3 } ; AND { CAN CHANGE | i T-2 A+5 } E { THING(=-5) | o }",
+"{ CARE(=-5) | e } { MOVE(=+5) K+5 | i } E { THING(=+4) BIG MOVE | o D+3 } { SIDE | e INSIDE(=0) } PI { LAND ABOVE(=-4) JOIN | o D-3 } ; { SOMEONE SEX(=+5) | o } { MOVE SIDE(=+5) | i T-2 } { MOVE(=+5) CHANGE(=-5) | e }",
+"{ MOVE(=-4) | e } { LAND ABOVE(=-4) LAND(=-3) | o D+3 } { MOVE ABOVE(=+5) | i T-2 } ; { MOVE | i K+5 } E { SOMEONE SEX(=+5) | o } FOR { LAND INSIDE(=-5) BIG | o }",
+"{ SAME(=-5) | e } { SOMEONE SEX(=+5) | o } { WANT VALUE(=+5) | i } [ { DO CAN(=-3) THINK(=-3) | i } E { THING(=-5) | o } ]",
+"{ SOMEONE SEX(=+5) | o } { MOVE ABOVE(=+4) CAN(=-3) | i T-2 } { INSIDE(=-5) | e } PI { LAND ABOVE(=-4) BIG(=-3) | o D+3 } ; { LAND GRAIN(=0) JOIN(=-4) | o D+3 } { MOVE ABOVE | i } { SIDE(=-5) | e } PI { SOMEONE SEX(=+5) | o } ; AND { SEE MOVE(=+5) | i T-2 } { NEAR | e }"
+],
+"p10d": [
+"{ WANT(=+5) | o } PI \"Linda\" RE \"Linda\" { MOVE(=-5) TIME(=+2) | i T+2 K+5 V-4 } ; { SOMEONE SEX(=-5) | o } { KNOW | i T-2 }",
+"{ SAME(=-5) | e } { THING | o ? } { PART | i T-2 ? } { GOOD SAME(=+3) | a } \"6\" { TIME MEASURE BIG(=+1) | o N+3 } LA [ { TIME MEASURE BIG | o N+3 } \"20\" { MANY | a C+3 } { TIME(=-3) HAPPEN | i T-2 } ]",
+"{ TIME MEASURE BIG | o N+3 } PI { SEE | o quality } LA [ { SOMEONE VALUE(=-3) | o } \"John\" { FIGHT DO CAN(=-3) | i T-2 } { JOIN(=-5) | e } FROM { GIVE GOOD | o } AND { KNOW FRIEND(=+4) | o } PI { SOMEONE SEX(=-5) JOIN | o SAME(=-4) } [ { SOMEONE SEX(=+5) | o } { WANT VALUE(=+5) | i } E { SOMEONE | o } FOR [ { MOVE SIDE(=+5) | i } ] ] ]",
+"{ KNOW THINK(=+5) | e } { SOMEONE SEX(=+5) | o } { DO | i T-2 A+5 } E { THING(=-5) GOOD(=+5) SAME(=-4) | o N+3 }"
+]
+}
+}
+}
