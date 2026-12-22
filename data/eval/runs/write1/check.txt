@@ -1,0 +1,11 @@
+problems left in the codes:
+base_1 item 10 (sentence 10): unknown_root: LAW | { SAME(=+5) KNOW | o agent } { KNOW(=+5) FRIEND | i T-2 } ; { SEX(=+5) SOMEONE | o } { GIVE(=+5) | i T-2 } E { SOMEONE(=+5) | o N+3 } E { LAW SAME | o D-3 } { LONG BEGIN | e }
+base_2 item 2 (sentence 22): no_form: слово без `| форма`: SAME | { CHANGE SIDE(=+5) VALUE | o D+3 } { MANY(=+3) | e I+4 } { DO | i } E { TIME(=-5) | o } AND { TIME VALUE(=-5) | o } { SAME(=-5) } { GOOD VALUE | o }
+base_2 item 7 (sentence 27): no_form: слово без `| форма`: SAME | { VALUE(=-5) SOMEONE | o N+3 } AND { FIGHT SOMEONE | o N+3 } { SAME(=+5) } { TEXT SAY | o D-3 } { PART(=-2) | i }
+base_2 item 8 (sentence 28): unknown_root: PLANT | { LAND PLANT THING | o D-3 } { GIVE(=+5) | i } E { PLACE LIVE GOOD(=+4) | o } { WANT(=+5) SOMEONE BIG(=-4) | o N+3 }
+
+per sentence:
+  base: words 5.4, roots 8.5, changed from base 0
+  rev: words 7.5, roots 12.7, changed from base 60
+  conc: words 7.2, roots 11.9, changed from base 60
+  conc: word roots used 101 times, 54 different, in 40 sentences: ATOM BALL BED BOAT CATTLE CHAIR CHILD CITIZEN DOCTOR DOOR EARTH EMPLOYEE FACE FARM FLOOR GIRL GUEST GUN HAIR HAND HAT HOUSE INSTRUMENT LEADER MACHINE MAN MEMBER MOTHER MOTOR MOUNTAIN MOUTH PIECE PLANT ROAD ROCK ROOM SHELTER SHIP SHOP SKY STUDENT SUN SURFACE TELEPHONE TOOL TREE WALL WATER WEAPON WIFE WINE WOMAN WORKER WRITER
