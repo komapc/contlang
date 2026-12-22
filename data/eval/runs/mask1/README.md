@@ -57,13 +57,14 @@ Checked in the logs:
 - Nobody saw test sentences or which arm a text belongs to: there are none in the notes and titles, and the agents were told to open only their own folder.
   The full note files were not passed on, only the index.
 
-What follows: the context was the same for all arms of a run, so differences between arms are not biased in an obvious way. But readers and judges knew the question and the earlier result,
+What follows: in short1 the context was the same for all arms, so its differences are not biased in an obvious way. Here it was not: tp and rev were read with the context
+of short1, mask and gloss with that of mask1. In both runs readers and judges knew the question and the earlier result,
 and expectation can favour Toki Pona. That is not measured. Later runs need neutral branch names, commit titles and notes before any agent starts.
 
 ## Caveats
 
 - m2 (mask) was stopped by a safeguard and by the rule not run again, so mask has 4 readers.
 - The readings of tp and rev are those of short1. Judged again here they got 1.85 and 1.22 (1.72 and 1.20 there): scores are comparable only within a run.
-- The tp readers were told the name of the language; mask and gloss readers were not.
+- The instructions of tp name the language, those of mask and gloss do not (but the commit title did).
 - The texts were written by models that know Toki Pona, and are about four times as long in words as the min-co codes.
 - Judges: exact agreement 70 %, ±1 99 %; anchor error 0.30–0.50 (limit 0.8).
