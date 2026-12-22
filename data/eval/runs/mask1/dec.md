@@ -44,3 +44,8 @@ revised by models that know it. So a surviving advantage may still contain some 
 older than those of mask and gloss (same day, model and prompt), and their scores in short1 are known: 1.72 and 1.20. Texts differ in length (30.9 words against 7.5).
 
 **Claude's forecast:** tp 1.7, mask 1.35, gloss 1.6, rev 1.2.
+
+**Notes added during the readings (2026-12-22).** Reader m2 (mask) was stopped by a safeguard ("[bio]"); by the rule it is not run again (`lost.json`).
+Reader m1 mentioned "the min-co notes in memory": the readers get Claude's project notes, which name Toki Pona and its lead (not the sentences). This makes
+recognition easier here and applies to every arm and probably to earlier runs as well. Found during the readings, before judging.
+All other 9 readings are complete; the rule for unfinished lines returned nothing.
