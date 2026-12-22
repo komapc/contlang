@@ -51,3 +51,8 @@ The arms come from separate reviser runs, 3 per arm, so a difference between rev
 **Notes added after the codes, before the readings (2026-12-22).** No agent was stopped. No invalid codes. The instruction was followed: 2.13 clauses in short
 against 1.38 in rev before the fix below. One reviser of short had quoted two common English words, "tsunami" and "chop suey", which the spec forbids and the
 script does not detect; both lines went back once and are now written with roots. "real" stays quoted in all arms (the sentence is about that word), and so does the variable "i".
+
+**Notes added during the readings (2026-12-22).** The session restarted while the readers worked. r1 and r4 had finished; their texts were restored from the agent
+logs. The other 13 had written nothing and were started again with the same prompt. Then reader r3 (short) was stopped by a safeguard ("[bio]"); by the rule it is
+not run again (`lost.json`), so short has 4 readers.
+All 14 readings are complete; the rule for unfinished lines returned nothing (0–9 lines with few function words per reader).
