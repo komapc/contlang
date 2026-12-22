@@ -1,0 +1,20 @@
+1. { DO ART(=-5) | o agent D+3 } [ { CAN(=+3) | i } { CHANGE | i V-4 } LIKE { LONG(=0) ABOVE(=+3) SIDE(=+3) | o } ] { HAPPEN SAME(=-4) | i D+3 } PI { THING NEAR(=+5) | o } [ "Af" { HAPPEN | i } FOR { MANY(=+5) | a } "i" ]
+2. { MANY(=+5) | a } { NEAR(=+5) | a } { THINK | o result N+3 D+3 } { VALUE(=+5) | i I+4 } LA [ { SOMEONE | o } { THINK | i } E { DO CARE(=+5) FIGHT(=+5) | o } AND { RULE DO | o } PI { DO BODY GOOD(=+3) | o } ]
+3. { SOMEONE(=-5) | o N+3 } { MOVE JOIN(=+3) SIDE(=-5) | i T-2 R+3 } E { THING | o } { TIME PART(=-2) | e } PI { SOMEONE(=-5) | a N+3 } { MOVE NEAR(=-3) | o }
+4. { SOMEONE SEX(=-5) | o } { SAY | i T-2 } E { SAY KNOW SOMEONE | o D+3 } { FEEL(=-4) MOVE(=-3) | e } LA [ { SOMEONE SEX(=-5) | o } { THINK TIME(=-3) | i T-2 A+0 } { WANT(=+4) | e } ]
+5. [ { SOMEONE SEX(=+5) | o } { CHANGE BEGIN(=-5) THINK | i } E { ART(=-5) | a } { CAN(=-3) THINK | o N+3 } ] { FEEL(=-4) GOOD(=+3) | i T-2 } FOR { SOMEONE SEX(=+5) | o }
+6. { SOMEONE SEX(=+5) | o } { THINK | i T-2 } E [ { SOMEONE SEX(=+5) | o } { THINK(=+5) | i T-2 } { KNOW(=+5) | e I+4 } ] ; { SAME(=-5) | e } { SOMEONE SEX(=+5) | o } { KNOW(=+5) | i T-2 M-3 }
+7. LA [ { SOMEONE SEX(=+5) | a } { BODY LIVE FEEL | o D+3 } { MOVE SAY(=+4) | i T-2 A+0 } { FEEL(=+5) | e I+4 } ] { SAME(=-5) | e } { THING | o D+3 } { HAPPEN VALUE(=+4) | i T-2 M-5 }
+8. { SOMEONE(=-5) | o N+3 } { BEGIN(=+5) | i T-2 } E [ { THINK TIME(=+2) | i } E [ { SOMEONE SEX(=-5) | o } { LIVE(=-5) | i T+2 } { TIME(=+1) | e I+5 } ] ] ; { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { THINK TIME(=+2) | i T-2 } E [ { SOMEONE SEX(=-5) | o } { LIVE(=-5) | i T+2 } { TIME INSIDE(=+5) | e } "1-2" { TIME LIVE(=-2) | o N+1 } ]
+9. { SOMEONE SEX(=+5) | o } { BEGIN(=+5) | i T-2 } E [ { GIVE(=-3) | i } E { LONG(=-5) BODY ABOVE | o D+3 } ] ; "Jess" { MOVE ABOVE(=-5) LIVE(=-2) | i T-2 } [ { TOUCH | i } E { PLACE ABOVE(=-5) | o D+3 } PI { PLACE LIVE | o } ]
+10. LA [ "Pat" { DO SAME(=+5) | i A+0 } E { SAY RULE | o result } { CARE(=+4) SAME(=+3) | e } ] "Pat" { DO | i T-2 K+5 } E [ { PLACE INSIDE(=+5) | o } PI { MANY(=+5) | a } { PLACE BIG(=-3) LONG(=-5) | o } PI { LONG(=-5) BODY | o } { INSIDE(=-5) | i } ] ; "Pat" { SEE | i T-2 M-5 } E { THING | o D-3 }
+11. "Tilghman" { THINK MOVE(=+5) | i T-2 A+0 } ; "Tilghman" { THINK(=-3) MOVE(=-5) | i T-2 } { MANY(=-5) | e } { TIME PART(=-5) | e }
+12. { SAME(=-5) THINK | e } { BIG(=+4) TIME | e R-3 } { TIME THINK(=+5) | o D+3 } FOR { MOVE SIDE(=-3) NEAR(=+5) | o } ; "Donovan" { SEE CARE(=+4) | i T-2 R+3 A+0 } E { MANY(=+5) | a } { PART(=-5) SEE | o } PI { PLACE GRAIN(=-5) ABOVE(=+5) | o D+3 }
+13. { HAPPEN | o agent D+3 } { SAME(=+5) | i } [ { SEE | a M-5 } { FIGHT(=+5) LONG MOVE(=+5) | o agent D+3 } LIKE { LIVE(=-5) SOMEONE | o } { MOVE SIDE(=+5) | i T-2 } E { FIGHT(=+5) LONG MOVE(=+5) | o tool } { ABOVE(=+3) | e C+3 I-3 } { HAPPEN TIME | e } "3rd" ]
+14. { SOMEONE(=+5) | o } { SAY | i M+4 } E [ { BODY SEE | o D+3 } { DO ART CHANGE | i T-2 V-4 } { GOOD(=+3) | e } ]
+15. { SOMEONE SEX(=-5) | o } { GIVE(=-3) TOUCH | i T-2 A+0 } E { SOMEONE SEX(=+5) | a } { THING(=-5) TOUCH(=+5) LAND | o D+3 } ; "1" { BODY PART(=-2) GIVE(=-3) | o tool } { DO | i T-2 }
+16. { SOMEONE(=-5) | o N+3 } { WANT | i } E { TEXT NEAR(=-5) | o D-3 } [ { SOMEONE(=+5) | o } { CONSUME(=-5) TEXT | i } E { THINK WANT DO | o N+3 } AND { THING WANT(=+4) | o N+3 } AND { RULE SIDE(=+5) | o quality } PI { SOMEONE SEX(=+5) | o } ]
+17. { SOMEONE(=+5) | o } { THINK | i T-2 R-3 } { MANY(=+5) | e } E [ { SOMEONE SEX(=-5) | o } { GOOD(=+4) | i T-2 I+4 } { SEE | e } ]
+18. { SAME(=-5) THINK | e } { TIME(=-3) | e } { SOMEONE(=+5) | o N+3 } { DO | i T-2 M-5 } E { MANY(=+3) | a } { THING | o } ; { SOMEONE(=+5) | o N+3 } { SAY | i T-2 } { MANY(=-1) | a } { THING | o } ; { SOMEONE(=+5) | o N+3 } { TOUCH(=-4) WANT(=+5) | i T-2 M-3 } { MANY(=-1) | e }
+19. { HAPPEN | e M+4 } { RULE DO | o D+3 } PI { SOMEONE SEX(=+5) FIGHT(=+5) | o D-3 } { SAME(=+5) | i } [ { DO GOOD(=+1) | i } { MANY(=-1) | e } ] ; { MANY(=+3) | a C+3 } { THING | o } { VALUE(=+4) | i M-5 }
+20. "Tommy Momoyama" { PART(=-2) | i T-2 } PI { HAPPEN GOOD(=+3) | o N+3 D+3 } { NEAR(=+5) | a }
