@@ -1,0 +1,10 @@
+seed 0 [-0.0023 … 0.1438] nan 10
+seed 1 [-0.0028 … 0.1420] nan 27
+seed 2 [-0.0071 … 0.1432] nan 23
+seed 3 [-0.0039 … 0.1424] nan 14
+full trios only 0.058 [-0.0130 … 0.1347] nan 0
+sd of true differences between codes 0.17, noise sd of one reading 0.43
+perfect choice of 3 (normal model) 0.14
+3 readings per code -> gain 0.08
+6 readings per code -> gain 0.10
+12 readings per code -> gain 0.11

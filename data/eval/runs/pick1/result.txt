@@ -1,0 +1,914 @@
+# pick1 — result
+
+## Sentences (bench2 a, 60), meaning 0–3, new readers; 95 % intervals
+  ordinary code (mean of the three sets) 1.07; chosen code 1.14; sets A 1.00 / B 1.12 / C 1.09
+  chosen − ordinary +0.07 [-0.00 … +0.14]  ← decides (sentences and trios of readers resampled)
+  only sentences resampled +0.07 [+0.01 … +0.13]
+  by trio of readers: +0.04 / +nan / +0.06 / +0.07
+  one winner in 47 sentences: +0.08 [-0.02 … +0.17]; codes at least 1 point apart in the selection (5): +0.24 [-0.03 … +0.52] (for information)
+  chosen by one selection trio only: +0.07 / +0.01 / +0.03 (for information)
+  selection readers themselves: chosen − ordinary +0.24 (inflated by the choice)
+  correlation of the difference from the sentence mean, selection against new readers: 0.28
+  judges: exact 70%, ±1 100%; anchor error 0.30–0.40
+
+## By sentence, largest gain first
+55. +0.74 She was holding on to his rock with one hand.
+   A  selection 0.67, new 0.67: { SOMEONE SEX(=-5) | o D+3 } { JOIN TOUCH(=+4) | i T-2 A0 } E { THING(=-5) BIG | o D+3 } PI { SOMEONE(=-5) SEX(=+5) | o } { BODY PART(=-2) GIVE(=-5) | e } "1"
+        0.5 The woman was tightly bound to the big object by a man's grip on her arm, once.
+        1.0 The woman touched and joined the large object of a man, partly seizing it bodily, "1".
+        0.5 The man had physically connected the large object to another man, once.
+   B* selection 1.50, new 2.00: { BODY PART(=-2) GIVE(=-3) | o } "1" PI { SOMEONE SEX(=-5) | o D+3 } { TOUCH GIVE(=-3) | i T-2 A0 } E { THING(=-5) BIG | o D+3 } PI { SOMEONE SEX(=+5) | o D+3 }
+        2.0 One of the woman's hands held the big object of the man.
+        2.5 A hand of one woman was grabbing the big stone of the man.
+        2.0 A limb of one woman touched the huge boulder of the man.
+        1.5 One limb of the woman touched gently the big rock of the man.
+   C  selection 1.00, new 1.12: { SOMEONE SEX(=-5) | o } { GIVE(=-3) TOUCH | i T-2 A+0 } E { SOMEONE SEX(=+5) | a } { THING(=-5) TOUCH(=+5) LAND | o D+3 } ; "1" { BODY PART(=-2) GIVE(=-3) | o tool } { DO | i T-2 }
+        1.5 A woman seized a hard male stone on the ground, and she did it with one hand.
+        1.0 A woman seized a man on the hard ground; one did it with a hand.
+        1.0 The woman passed a hard stone to a man, and she did it with one hand.
+        1.0 She grabbed the hard ground, and one hand did so.
+4. +0.60 It is very chic to drive foreign cars.
+   A  selection 0.83, new 0.38: [ { MOVE DO | i } E { MOVE LAND(=+5) RULE(=-5) | o tool N+3 } { NEAR(=-5) LAND | a } ] { GOOD(=+3) ART WANT(=+4) | i I+4 }
+        0.0 Moving by private road transport nearby, people intensely want good art.
+        0.0 Traveling by informal land vehicles far away, one is quite good at loving art.
+        0.5 Using informal land vehicles near the coast is a good thing, which strongly appeals to art lovers.
+        1.0 Driving private vehicles abroad is very enjoyable.
+   B  selection 0.17, new 0.33: [ { MOVE DO | i } E { MOVE LAND(=+5) | o tool N+3 } { NEAR(=-5) LAND | a } ] { ART BODY GOOD(=+4) | i I+4 }
+        0.5 Traveling by foreign vehicles is extremely good for the arts.
+        0.0 Traveling by vehicles to distant lands, body art is very good.
+        0.5 Driving vehicles to remote places is very good for your health.
+   C* selection 1.17, new 1.25: [ { MOVE DO | i } E { MOVE LAND(=+5) | o tool N+3 } { LAND SAME(=-5) | a } ] { GOOD SEE TIME(=0) | i I+4 }
+        1.0 Traveling in vehicles unlike land looks very good right now.
+        1.0 Moving by many different land vehicles is very good to see right now.
+        1.5 Travelling with vehicles across different land looks very good now.
+        1.5 Driving different vehicles looks very good right now.
+2. +0.50 President Kennedy, in signing the relief measure into law, stressed he regarded it as an exception.
+   A  selection 1.33, new 1.25: LA [ { RULE(=+4) ABOVE(=+5) LAND | o agent } "Kennedy" { TIME SAME(=+5) | e } { CHANGE RULE(=+5) TEXT | i T-2 } E { TEXT RULE | o D+3 } FOR { DO GIVE(=+5) GOOD | o } ] { SOMEONE(=-4) SEX(=+5) | o D+3 } { SAY VALUE(=+5) FEEL(=+4) | i T-2 } E [ { SOMEONE(=-4) SEX(=+5) | o D+3 } { THINK | i T-2 } E [ { TEXT RULE | o D+3 } { SAME(=-4) | i D-3 } ] ]
+        1.5 When the head of state Kennedy then amended the law for charitable acts, the man spoke passionately and thought the law was special.
+        1.5 When the high official Kennedy immediately changed the official text for a good cause, the man said, with great feeling, that he thought the official text was different.
+        1.0 When President Kennedy amended the law on charitable giving at the same time, the man praised it and thought the law was special.
+        1.0 If President Kennedy always amended the law for public welfare, he enthusiastically praised a man who thought the law was special.
+   B* selection 1.50, new 1.88: LA [ "Kennedy" { DO RULE(=+5) | i T-2 } E { RULE(=+5) TEXT | o D+3 } FOR { GIVE(=+5) GOOD | o } ] { SOMEONE RULE(=+4) ABOVE(=+5) | o D+3 } "Kennedy" { SAY VALUE(=+5) | i T-2 } [ { SOMEONE SAME(=+5) SEX(=+5) | o } { THINK | i T-2 } [ { RULE(=+5) TEXT SAME(=+5) | o D+3 } { INSIDE(=-5) RULE SAME(=+3) | i } ] ]
+        2.0 When Kennedy enacted the official law for a good gift, the higher authority, Kennedy himself, stated that he thought the very same statute was outside the ordinary rules.
+        1.5 If Kennedy officially issued the official document for a good gift, the high official said that Kennedy had thought the same official text was an internal matter.
+        1.5 If Kennedy enacted the official law for the good of giving, the leader Kennedy said it was vital, and the man believed the same official document did not apply under ordinary rules.
+        2.5 When Kennedy signed the law for the public good, the president stated that he himself thought the same official document fell outside the usual rules.
+   C  selection 1.17, new 1.00: LA [ { SOMEONE RULE(=+4) LAND | o } "Kennedy" { TEXT RULE(=+5) | i T-2 } E { RULE TEXT | o D+3 } FOR { GIVE GOOD | o } ] { SOMEONE(=-5) SEX(=+5) | o D+3 } { SAY VALUE(=+4) | i T-2 } [ { SOMEONE(=-5) SEX(=+5) | o D+3 } { THINK | i T-2 } [ { RULE TEXT | o D+3 } { SAME(=-4) HAPPEN | i } ] ]
+        1.0 When a national official, Kennedy, wrote the official document for charity, the man earlier spoke with great importance, and the man thought that the document had a somewhat similar effect.
+        1.0 If the national authorities wrote Kennedy's official text for good giving, the men praised it and thought the official text was special.
+        1.0 When an official named Kennedy wrote the official charity statement, the men praised it and thought the document was special.
+35. +0.47 Each failed catastrophically in an invasion of Russia and each brought ruin on the country that worshipped him.
+   A  selection 1.17, new 1.00: LA [ { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { FIGHT(=+5) MOVE INSIDE(=+4) | i T-2 } E { "Russia" | o } ] { SOMEONE(=-2) SEX(=+5) | o } { DO GOOD(=-5) | i T-2 } { MOOD(=-5) | e I+4 } ; { MANY(=+5) SOMEONE(=-2) SEX(=+5) | o } { CHANGE GOOD(=-5) | i T-2 } E { LAND | o D+3 } [ { WANT(=+5) ABOVE(=+5) | i T-2 } E { SOMEONE(=-2) SEX(=+5) | o } ]
+        1.0 When all men fought their way into Russia, a man fared badly in a tragic way, and all men badly altered the land, which hungrily wanted the men.
+        1.0 When all men invaded Russia, some men did terrible harm very tragically, and all men made the land worse, which had loved men above all.
+        1.0 If all the men fought their way into Russia, a man acted badly and very sadly; all the men made the land worse, and wanted the man above them.
+        1.0 If all men invaded Russia, one man did wrong very tragically, and all men made the land worse while wanting to promote a man.
+   B  selection 1.33, new 0.83: LA [ { SOMEONE(=-5) SEX(=+5) | o D+3 } { PART(=-2) MANY(=+5) | a } { MOVE INSIDE(=+5) FIGHT(=+5) | i T-2 } E "Russia" ] { SOMEONE(=-2) SEX(=+5) | o } { DO GOOD(=+3) | i T-2 M-5 } { GOOD(=-5) | e I+5 } ; AND { SOMEONE(=-5) SEX(=+5) | o D+3 } { PART(=-2) MANY(=+5) | a } { CHANGE GOOD(=-5) | i T-2 I+5 } E { LAND RULE | o D+3 } [ { WANT(=+5) THINK ABOVE(=+5) | i T-2 } E { SOMEONE(=-2) SEX(=+5) | o } ]
+        0.0 If most of the men went to war in Russia, some men did very poorly, and most men deteriorated terribly while wanting official land and aspiring to be some men.
+        1.0 When the man fought his way into Russia, some men did not do well, very badly; and the men changed the ruling of the land badly, wanting to think highly of some men.
+        1.5 When the man invaded Russia, he did not do well at all; and the man severely worsened the government, which had strongly wanted to lead him.
+   C* selection 1.50, new 1.62: { MANY(=+5) | a } { SOMEONE(=-5) SEX(=+5) | o } { DO GOOD(=-5) | i T-2 A+5 } { MOOD(=-5) BIG(=+4) | e } LA [ { SOMEONE(=-5) SEX(=+5) | o } { FIGHT(=+5) MOVE INSIDE(=+5) | i T-2 } E "Russia" ] ; { MANY(=+5) | a } { SOMEONE(=-5) SEX(=+5) | o } { GIVE | i T-2 } E { CHANGE GOOD(=-5) | o result } PI { LAND | o D+3 } [ { VALUE(=+5) ABOVE(=+5) WANT(=+5) | i T-2 } E { SOMEONE(=-5) SEX(=+5) | o } ]
+        2.0 All men did terrible harm when men invaded Russia; all men brought ruin upon the land they hold dear.
+        1.0 All the male others acted badly and tragically, very large, when they fought inside Russia; all the male others gave a bad change of the land, which male others highly valued and wanted.
+        1.5 All men tragically did great harm when they invaded Russia; all men gave bad results to the land, which men prized and wanted.
+        2.0 When men invaded Russia, all men completely and gravely did harm; and all men gave harmful consequences to the land they had cherished.
+59. +0.46 Actually, all a man in uniform has to do is to get by.
+   A  selection 0.17, new 0.12: { HAPPEN SAME(=+5) | e } { MANY(=+5) | a } { DO | o } [ { SOMEONE SEX(=+5) FIGHT(=+5) | o D-3 } [ { JOIN BODY | i } E { SAME(=+5) | a } { LONG(=-5) BODY | o } ] { DO | i K+5 V-4 } ] { SAME(=+5) | i } [ { LIVE CHANGE(=-5) | i } ]
+        0.0 Exactly the same thing happens again and again: many deeds are done when a male warrior is forced to join an identical long body, and the same holds for decay.
+        0.5 Likewise, all deeds of a male soldier, forced to join identical bodies, are the same as remaining alive.
+        0.0 Likewise, all acts are the same as a soldier forced to embrace a slender body, which remains unchanged.
+        0.0 All actions done in the same way by a warrior who was forced to wear identical garments remain unchanged.
+   B* selection 1.00, new 0.75: { HAPPEN | e M+4 } { THING MANY(=+5) | o } [ { FIGHT | o agent D-3 } { DO | i K+5 V-4 } ] { SAME | i } E [ { LIVE CAN | i } { GOOD(=+1) | e I-3 } ]
+        1.0 Surely all things occur when a warrior is forced to act, the same as living fairly well.
+        1.0 Certainly, all things are the same: a fighter is forced to act, and living capably, one can do fairly well.
+        0.5 Certainly, all things are made equal when a fighter is forced to act, and living can be somewhat good.
+        0.5 Surely all things are like a fighter forced to act, who can live a little well.
+   C  selection 0.83, new 0.00: { HAPPEN | e M+4 } { RULE DO | o D+3 } PI { SOMEONE SEX(=+5) FIGHT(=+5) | o D-3 } { SAME(=+5) | i } [ { DO GOOD(=+1) | i } { MANY(=-1) | e } ] ; { MANY(=+3) | a C+3 } { THING | o } { VALUE(=+4) | i M-5 }
+        0.0 Surely the government among soldiers is the same as those who do little good, and far more things are worthless.
+        0.0 Certainly, the official action of a male warrior is the same; it rarely does a little good; more things are not valued.
+        0.0 Certainly the official action against the soldier is like rarely doing any good; many more things are not worth it.
+16. +0.40 Two noted troupes from overseas will get the fall dance season off to a sparkling start.
+   A  selection 1.17, new 1.17: "2" { PART(=+5) SOMEONE | o N+3 } { KNOW MANY(=+3) | a } { NEAR(=-5) LAND | a } FOR { ART MOVE | o } { DO BEGIN(=-5) | i T+2 } E { TIME PART | o D+3 } FOR { ART MOVE | o } PI { TIME CHANGE HEAT(=-3) | o } { GOOD(=+5) ART FEEL(=+4) | e }
+        1.0 Two widely known crowds in a far land will start the autumn transport period very skillfully.
+        1.0 The two whole people, fairly known and far away, will start the time part for a vehicle, in the time of the cool change, excellently and technically intensely.
+        1.5 "2" groups of well-informed people from far-off lands will begin their transport-technology moment in autumn, beautifully.
+   B* selection 1.33, new 1.62: { PART(=+5) ART(=+5) MOVE | o agent N+3 } "2" { KNOW | a V-4 I+4 } { NEAR(=-5) LAND(=-5) | a } { DO BEGIN(=-5) | i T+2 } E { TIME PART | o D+3 } { TIME CHANGE HEAT(=-2) | a } FOR { ART(=+5) MOVE BODY | o } { GOOD(=+4) FEEL(=+4) | e }
+        1.0 Two very well-known coastal performers will begin the autumn for the dancers, feeling very good.
+        2.0 Two well-known performers from overseas will begin the seasonal interval for dance, happily.
+        2.0 Two well-known overseas dancers will soon begin a brief seasonal change of dance, happily.
+        1.5 Two famous coastal master performers will begin the winter season, happily for dancers.
+   C  selection 0.67, new 0.88: "2" { PART(=+5) ART MOVE | o agent N+1 } { KNOW MANY(=+3) | a V-4 } { NEAR(=-5) LAND(=-5) | a } { BEGIN(=-5) | i T+2 } E { TIME PART | o D+3 } { CHANGE HEAT(=-3) TIME | a } FOR { ART MOVE | o } { GOOD(=+5) FEEL(=+4) SEE | e }
+        1.0 Two well-known artistic performers, far away at sea, will begin the moment of a temporary cooling change for art movement, with great pleasure.
+        1.0 Two or a few well-known foreign dancers will begin a new era, a cooling time for dance, and it will look beautiful.
+        1.0 Two widely known art movers, near the shore, will begin a period; the cooling era changes for the art movement, and it is seen very favorably.
+        0.5 Two widely known offshore engineers will begin the winter period for transport, quite pleasantly.
+32. +0.38 Much of this lacked the active support of the pastor.
+   A  selection 0.67, new 0.38: { PART MANY(=+3) | o } PI { NEAR(=+5) HAPPEN | o D+3 } { GIVE(=0) | i T-2 M-5 } E { DO FRIEND(=+4) | o D+3 } { DO FEEL(=+3) | a } PI { SOMEONE RULE ABOVE(=+5) | o D+3 } PI { PART(=+5) SOMEONE ABOVE(=+5) | o D+3 }
+        0.5 Many parts of the nearby event did not give a moving kindness to the higher authorities of the upper crowd.
+        0.5 Many parts of the nearby event were not given: the kind and exciting deed of the high authority over the leading group.
+        0.5 Many of the nearby events did not give the friendly deed, which was part of the high authority and of all the people above.
+        0.0 Most people at the nearby event did not exchange a friendly, affectionate act among high officials and high groups.
+   B  selection 0.00, new 0.00: { SOMEONE RULE | o D+3 } PI { PLACE THINK ABOVE(=+5) | o D+3 } { DO FEEL(=+2) | e } { GIVE DO | i T-2 M-5 } E { MANY(=+3) PART | o } PI { THING NEAR(=+5) | o }
+        0.0 The government of the capital acted with feeling, but did not give to many parts of nearby things.
+        0.0 The ruler, in the upper room of thought, excitedly did not distribute many parts among nearby things.
+        0.0 The official in the capital eagerly did not provide many of the nearby parts.
+   C* selection 1.00, new 0.75: { PART(=-2) BIG | o } PI { DO NEAR(=+5) | o D+3 } { GIVE(=0) | i T-2 M-5 } E { DO FEEL(=+3) | a } { FRIEND(=+4) DO | o D+3 } PI { RULE CARE SAY | o agent D+3 } PI { PLACE ABOVE(=+5) VALUE(=+5) | o D+3 }
+        0.5 A big part of current events did not bring pleasant kindness to the careful spokesperson of the highest office.
+        1.0 A large part of the nearby action did not receive the passionate kindness of the caring authorities of the precious high place.
+        1.0 A large part of the local work did not give enthusiastic kindness from the careful official speaker in the most valuable place.
+        0.5 A large part of the present did not bring satisfying work, nor the kindly deed of the official spokesperson at the top.
+10. +0.32 To have refused would have been political suicide.
+   A  selection 0.50, new 0.17: LA [ { SOMEONE | o D+3 } { WANT(=-5) SAY | i T-2 M-3 } ] { SOMEONE | o D+3 } { LIVE(=-5) DO | i T-2 M+4 V+4 } E { LIVE DO | o } { RULE(=+4) FIGHT(=0) | a } PI { SOMEONE SAME(=+5) | o D+3 }
+        0.5 If the people perhaps refused to speak, they were surely killed on purpose in military killings among the same people.
+        0.0 When the person may have refused to speak, they certainly and deliberately killed the official military leader, the same person.
+        0.0 If the person may refuse to speak, that person certainly killed a life in a legal dispute with the same person.
+   B* selection 1.00, new 0.75: LA [ { SOMEONE | o } { WANT(=-5) | i T-2 R-3 } ] { HAPPEN SAME(=+5) | o D+3 } { SAME(=+5) | i T-2 M+4 } E { DO LIVE(=-5) | o } { RULE(=+4) FIGHT(=0) | a } FOR { SOMEONE SAME(=+5) | o }
+        1.0 When someone had refused earlier, the same event certainly happened: an official execution for the same person.
+        0.0 If someone had not wanted it before, the same event was certainly the same act of killing, officially neutral, for the same person.
+        0.5 If someone had refused earlier, the same event would certainly lead to death, an authorized fight for the same people.
+        1.5 If someone had refused, the very same event would certainly have happened: an official execution for the same person.
+   C  selection 0.33, new 0.38: LA [ { SOMEONE | o } { WANT(=-5) | i T-2 } ] { SOMEONE SAME(=+5) | o D+3 } { LIVE(=-5) DO | i T-2 M+4 } E { SOMEONE SAME(=+5) | o } { RULE(=+4) LAND | e }
+        0.0 When someone hated, the very same person certainly killed the same person, officially.
+        0.0 If someone had refused, that same person would certainly have killed the very same person in the country.
+        0.5 If someone refused, that same person certainly killed the same person, in an official, nationwide way.
+        1.0 If someone refused, that very person would certainly have been executed by the state.
+3. +0.32 A secret conspiracy of manufacturers is hardly such a vehicle.
+   A  selection 0.67, new 0.67: { THINK JOIN FRIEND(=-3) | o D-3 } { SEE CAN(=-5) | a } FROM { DO THING | o agent N+3 } { SAME(=+5) | i M-4 } E { DO | o tool D-3 } { SAY TIME(=-1) SAME(=+4) | a }
+        1.0 An unfriendly bond of thought that is invisible, made by craftsmen, is probably not the same tool, as recently stated.
+        0.5 An unfriendly association is hard to see from the doers; it is probably not the same as the instrument, and nearly identical in speech.
+        0.5 An invisible sense of companionship, made by actors, probably is not the same kind of tool as a similar recent statement.
+   B* selection 1.17, new 1.38: { JOIN THINK FRIEND(=-4) | o D-3 } { SAY(=-5) RULE(=-5) | a } FROM { DO THING(=-5) MANY(=+5) | o agent N+3 } { SAME(=+5) | i M-4 } E { DO | o tool D-3 } { SAME(=+5) | a }
+        1.5 A secret, hostile link with manufacturers is probably not the same tool.
+        1.0 A secret, hostile disagreement probably does not come from the many manufacturers who use the same tool.
+        2.0 A hostile alliance, unofficially formed by manufacturers, probably isn't identical to a tool.
+        1.0 A hostile, unofficial, secret alliance arising from many inanimate agents does not equal the same tool.
+   C  selection 0.83, new 1.12: { THINK JOIN GOOD(=-3) | o D-3 } { SAY(=-5) RULE(=-5) | a } FROM { DO THING(=-5) | o agent N+3 } { SAME | i M-4 } E { DO | o tool D-3 } { SAME(=+5) | a }
+        1.0 The private agreement made by workers probably is not the very same as the tool itself.
+        1.5 A misguided, private idea from builders probably isn't the same tool.
+        0.5 A small good idea, an informal whisper from builders, is probably not the same as the tool, which is exactly identical.
+        1.5 A poor verbal agreement made by manufacturers is not the same as the tool.
+31. +0.31 The promise that the lion and the lamb will lie down together was given in the future tense.
+   A  selection 1.17, new 1.25: { SAY GIVE THINK(=+5) | o D+3 } [ { "Panthera leo" | o D+3 } AND { LIVE BEGIN(=-5) | o D+3 } PI { "Ovis aries" | o } { MOVE(=-5) ABOVE(=-4) BODY | i T+2 } { NEAR(=+5) | e } ] { SAY | i T-2 V-4 } [ { DO | i } E { SAY RULE TIME(=+4) | o D+3 } ]
+        1.5 It was decided and announced that the lion and the lamb would rest nearby, to be declared officially in the future.
+        1.0 The decision statement, in which the lion and the newborn sheep will soon stand nearby, was said, to make the official time statement.
+        1.0 The announcement about a lion and a sheep lying down nearby was made, and it was said that the official schedule would be kept.
+        1.5 The decision, that the lion and the sheep will lie side by side, was announced in order to make the upcoming official statement.
+   B* selection 1.50, new 1.83: { SAY GIVE THINK(=+5) | o D+3 } [ "Panthera leo" AND { LIVE BEGIN(=-4) | a } "Ovis" { LIVE(=-2) ABOVE(=-4) | i T+2 } { JOIN | e } ] { SAY | i T-2 V-4 } { INSIDE(=+5) | e } PI { TIME(=+4) | o D+3 } PI { SAY PART RULE | o }
+        2.0 The promise that lions and sheep will lie down together is said to be fulfilled in the distant future, as a proverb.
+        2.0 The statement of decision, that "Panthera leo" and young "Ovis" will sleep together, was uttered in grammar at the right time.
+        1.5 The announced decision, with Panthera leo and Ovis, will sleep together; it was said within the future, in a formal statement.
+   C  selection 1.33, new 1.50: { SAY THINK(=+5) DO | o D+3 } [ { "Panthera leo" | o D+3 } AND { "Ovis" | o } { LIVE BEGIN(=-5) | a } { ABOVE(=-5) MOVE(=-5) | i T+2 } { JOIN | e } ] { SAY | i T-2 V-4 } { TIME(=+3) RULE SAY | e }
+        1.0 The declared statement, that the lion and the young sheep will fall together, was later officially announced.
+        1.5 The decision that lions and young sheep will fall together was officially announced later.
+        2.0 The decision was stated: the lion and young sheep will later lie down together, as formally said.
+        1.5 The decision statement about young Panthera leo and Ovis, which will lie down together, was officially announced later.
+43. +0.29 They were going to follow it for part of their journey.
+   A  selection 0.50, new 0.50: LA [ { PART(=-2) TIME | e } { SOMEONE(=-5) | o N+3 } { MOVE NEAR(=-5) | i T-2 } ] { SOMEONE(=-5) | o N+3 } { MOVE SAME(=+5) | i T-2 R+3 } E { THING | o D+3 }
+        0.5 When others occasionally went far away, others later moved the same thing.
+        0.5 If they occasionally moved far away, they later moved the same thing.
+        0.5 If they occasionally departed, they later did the same thing.
+   B* selection 0.83, new 0.88: { SOMEONE(=-5) | o N+3 } { MOVE | i T-2 R+3 } { SIDE(=-5) | e } PI { THING | o D+3 } FOR { PART(=-2) | o } PI { MOVE NEAR(=-5) | o D+3 } PI { SOMEONE(=-5) | o N+3 }
+        1.0 Later, others moved backward to a part of the object, of the distant travel of others.
+        1.0 Others moved backward, later, toward the thing that was part of their far journey.
+        0.5 They later moved backward in the thing, for a part, during the trip abroad, among others.
+        1.0 Afterwards they moved back, into an object, for a part of the distant movement among others.
+   C  selection 0.67, new 0.38: { SOMEONE(=-5) | o N+3 } { MOVE JOIN(=+3) SIDE(=-5) | i T-2 R+3 } E { THING | o } { TIME PART(=-2) | e } PI { SOMEONE(=-5) | a N+3 } { MOVE NEAR(=-3) | o }
+        0.5 They later returned something for a while, a distant trip among others.
+        0.5 Others later moved back together to things, briefly, among other short trips.
+        0.5 Others later went back together, and something happened briefly among others moving nearby.
+        0.0 Other people returned things briefly during their other short trips.
+47. +0.24 It was nothing, though his heart was thumping wildly.
+   A  selection 0.67, new 0.67: { THING | o D+3 } { SAME(=+5) | i T-2 } { MANY(=-5) THING | o } ; { SAME(=-5) | e } { SOMEONE(=-5) SEX(=+5) | a } { BODY PART(=-2) LIVE | o D+3 } FOR { MOVE GRAIN(=-3) | o } { MOVE(=+5) TOUCH(=+4) | i T-2 A0 } { FEEL(=+5) | e I+4 }
+        1.0 The thing was identical to nothing, and on the contrary, the male creature for liquid flow kept rushing very excitedly.
+        1.0 The thing was the same as nothing; differently, the male living body part for fluid movement was quickly touched and felt intensely.
+        0.0 The thing was the same, and nothing else was different; another man's living limb rushed with great excitement toward a stream.
+   B* selection 1.00, new 1.00: { THING | o } { SAME | i T-2 } E { THING MANY(=-5) | o } ; { SAME(=-5) | e } { BODY MOVE GRAIN(=-3) | o tool D+3 } PI { SOMEONE SEX(=+5) | o D+3 } { MOVE(=+5) TOUCH(=+4) | i T-2 A0 } { FEEL(=+5) | e I+4 }
+        0.5 A thing was the same as nothing, while, conversely, the man was quite excitedly pushing with a fluid tool.
+        1.0 A thing stayed the same as nothing; differently, the man's liquid-moving body tool rushed in and touched very intensely.
+        1.0 A thing was the same as nothing; conversely, the man, using a liquid body-moving tool, quickly touched and felt very intensely.
+        1.5 One thing was the same as nothing; differently, the man's pump pushed hard and excitedly.
+   C  selection 0.33, new 0.62: LA [ { SOMEONE SEX(=+5) | a } { BODY LIVE FEEL | o D+3 } { MOVE SAY(=+4) | i T-2 A+0 } { FEEL(=+5) | e I+4 } ] { SAME(=-5) | e } { THING | o D+3 } { HAPPEN VALUE(=+4) | i T-2 M-5 }
+        1.0 If a man's living body moves, shouting with intense feeling, then otherwise nothing of importance happens.
+        0.0 When a man's body moved and burned with feeling, the thing of value never happened.
+        0.5 If a man's body moved, loud and intense, something entirely different happened and was not valued.
+        1.0 When a man vividly expressed his bodily feelings, things turned out differently and did not matter much.
+46. +0.24 He made the decision with his eyes open, or so he thought.
+   A* selection 1.67, new 1.62: { SOMEONE(=-5) SEX(=+5) | o } { THINK | i T-2 } [ { SOMEONE(=-5) SEX(=+5) | o } { DO | i T-2 } E { THINK(=+5) | o result D+3 } { KNOW(=0) | e I+5 } ] ; { SAME(=-5) | e } { SOMEONE(=-5) SEX(=+5) | o } { CARE(=-5) | i T-2 M-3 }
+        2.5 He thought he had made the decision with full awareness, but on the contrary he was perhaps careless.
+        1.0 The man thought that another man had made the decision with full awareness; conversely, the man may have been careless.
+        2.0 A man thought that another man had made the decision, fully aware; conversely, a man probably was careless.
+        1.0 He thought he had made the decision and fully knew it; in contrast, another man had probably not cared.
+   B  selection 1.33, new 1.17: { SOMEONE SEX(=+5) | o D+3 } { THINK(=+5) | i T-2 } { KNOW MANY(=+5) | e } ; { SOMEONE SEX(=+5) | o D+3 } { THINK | i T-2 } E { THING NEAR(=+5) | o } ; { SAME(=-5) | e } { SOMEONE SEX(=+5) | o D+3 } { CARE(=-5) | i T-2 M-3 }
+        1.5 The man decided, knowing everything, and the man thought about nearby things, while, conversely, the man perhaps neglected something.
+        1.0 The man decided fully; the man thought about the nearby thing; differently, the man was probably careless.
+        1.0 The man fully decided; the man considered the present matter; but, differently, he may have been careless.
+   C  selection 1.17, new 1.38: { SOMEONE SEX(=+5) | o } { THINK | i T-2 } E [ { SOMEONE SEX(=+5) | o } { THINK(=+5) | i T-2 } { KNOW(=+5) | e I+4 } ] ; { SAME(=-5) | e } { SOMEONE SEX(=+5) | o } { KNOW(=+5) | i T-2 M-3 }
+        1.0 A man was thinking about another man who had decided with full awareness, while on the other hand a man may have known it.
+        2.0 A man thought that another man had decided knowingly; conversely, the first man probably did not know.
+        1.0 A man thought another man had decided knowingly; conversely, the man probably did not know.
+        1.5 He thought he had decided, fully aware; otherwise, he might have known it.
+14. +0.22 Both composers turn up on new imports from France.
+   A  selection 0.33, new 0.12: { ART SAY | o result N+3 } { BEGIN(=-5) | a } { MOVE NEAR(=-5) | a V-4 } PI "France" { JOIN PART | i } E "2" { ART SAY DO | o agent N+5 D+3 }
+        0.5 Early literary works, moved far abroad, are found in France, where two of the writers join in part.
+        0.0 The initial works, which were moved far, join a part of France, and all the speakers of the two make a statement.
+        0.0 Artistic statements, beginning to take shape, are passed nearby as part of France, and part of them joins the two speakers of art.
+        0.0 The first poems of exiles in France joined the second collection of all the poets.
+   B* selection 0.83, new 0.83: { SAY ART(=+5) TEXT | o agent N+3 D+3 } "2" { SEE | i V-4 } PI { THING(=-5) | o N+3 } { TIME(=-1) | a } FOR { SAY ART(=+5) | o } [ { VALUE MOVE | i T-2 V-4 } { LAND BEGIN(=-5) | e } "France" ]
+        1.0 The two writers were just now seen among inanimate objects for the sake of literary art, and goods were carried from the port of France.
+        0.5 Two of the recent authors' works in literature were originally valued in France.
+        1.0 Recent writers of literature found "2" among the objects, a work valued as art that came from France.
+   C* selection 0.83, new 0.75: "2" { TEXT | o agent N+3 D+3 } FOR { ART SAY CONSUME(=+5) | o } { SEE | i V-4 } PI { ART SAY | o tool N+3 } { TIME(=-1) | a } { DO | a V-4 } PI "France" AND { VALUE MOVE NEAR(=+5) | a V-4 }
+        0.5 The two writers for art audiences are seen in recently made art tools in France and in the nearby valued movement.
+        0.5 Two writers for the audience have recently been seen through broadcasting in France and by valued nearby people.
+        1.0 Two writers are seen, through recently made art recordings, by audiences in France and nearby.
+        1.0 Two writers aimed at audiences are seen in today's media, carried out in France, and closely valued.
+36. +0.21 The discoid shapes of sun and moon were also felt to indicate the shape of celestial things.
+   A  selection 1.00, new 0.62: { INSIDE(=0) THING(=-5) SEE | o N+3 D+3 } LIKE { THING(=-5) VALUE GIVE(=0) | o } PI { HEAT(=+5) ABOVE(=+5) THING(=-5) | o D+3 } AND { HEAT(=-3) ABOVE(=+5) THING(=-5) | o D+3 } { SAME | e } { THINK FEEL | i T-2 V-4 } [ { KNOW(=+5) | i } E { INSIDE(=0) THING(=-5) SEE | o D+3 } PI { THING(=-5) | o N+3 } PI { PLACE ABOVE(=+5) | o D+3 } ]
+        1.0 Visible surfaces are like currency of hot upper things and cold upper things, similarly considered, and one knows the visible surfaces of things in the high place.
+        1.0 The surfaces of objects, seen like goods such as the sun and the moon, were similarly thought and felt, as one knows the surfaces of objects in the sky.
+        0.5 The visible objects look like trade goods, and the hot upper objects and the warm upper objects are felt in exactly the same way, as one knows the visible objects among stones in the upper place.
+        0.0 The visible merchandise resembles the stove and the refrigerator, and is likewise regarded as something to display upstairs.
+   B  selection 1.17, new 1.00: { SEE BODY | o quality N+3 D+3 } PI "Sol" AND "Luna" LIKE { VALUE THING(=-5) | o tool N+3 } { SAME(=+5) JOIN | e } { FEEL THINK | i T-2 V-4 } [ { SEE GIVE(=+5) | i } E { SEE BODY | o quality D+3 } PI { THING | o N+3 } PI { PLACE ABOVE(=+5) | o D+3 } ]
+        1.0 The appearances of the sun and moon, like treasures, were felt together, as objects in the heavens were shown.
+        1.0 The looks of the Sun and Moon, like coins joined in the same way, were thought of; they show the bodily features of things in the high place.
+        1.0 The physical appearances of "Sol" and "Luna" resemble coins; they were closely regarded as showing their features in things in the high place.
+   C* selection 1.67, new 1.12: { VALUE GIVE(=0) THING(=-5) | a } { BODY SEE | o quality N+3 D+3 } PI { THING(=-5) HEAT(=+5) ABOVE(=+5) | o D+3 } AND { THING(=-5) HEAT(=-3) ABOVE(=+5) } { JOIN | e } { THINK | i T-2 V-4 } [ { SEE GIVE(=+5) | i } E { BODY SEE | o quality D+3 } PI { THING(=-5) ABOVE(=+5) | o N+3 } ]
+        2.0 The material appearances of the sun and the moon were thought to show the bodies' looks in the heavens.
+        1.0 Valuable visual qualities of the hot, high inanimate object and the cold high object were closely considered, showing the visual quality of high inanimate things.
+        1.5 The commercial appearances of the sun and moon were considered together, showing the look of heavenly bodies.
+        0.0 The appearances of valuable inanimate objects, found in hot and cold upper materials, were considered together.
+12. +0.19 Just the barest suggestion of a heel is found on teenage pumps.
+   A  selection 0.67, new 0.17: { BODY ABOVE(=-5) MOVE | o tool N+3 } { SEX(=-5) | a } FOR { SOMEONE SEX(=-5) | o N+3 } { LIVE BEGIN(=-3) | a } PI "13-19" { JOIN PART | i } E { LONG SIDE(=-5) ABOVE(=-5) | o D-3 } { BIG(=-5) | a I+5 } { SEE CAN(=-3) | a }
+        0.0 Devices for lowering the bodies of women, of young women aged 13 to 19 who join, are tiny, barely visible skirts.
+        0.5 Leg tools are for women aged 13 to 19 who join the lower back of the leg, which is very small and hard to see.
+        0.0 Women's shoes for girls aged 13–19 are worn with near-invisible, sheer stockings.
+   B* selection 0.83, new 0.50: { PART SIDE(=-5) ABOVE(=-5) | o D-3 } { BIG(=-5) | a I+5 } { SEE | i V-4 } { CAN(=-4) | e } PI { BODY ABOVE(=-5) INSIDE(=0) | o tool N+3 } FOR { SOMEONE SEX(=-5) BIG(=-1) | o N+3 }
+        0.0 A tiny lower-back part was barely seen among the lower-body tools, for the older women.
+        0.5 A back-lower part, very tiny, is seen with difficulty among body edge-tools, for a few women.
+        0.5 A rear lower part is very tiny and barely seen, using lower-body tools made for girls.
+        1.0 A very small lower part is barely visible among the lower-body tools made for girls.
+   C  selection 0.00, new 0.25: { LONG(=-5) BODY | o N+3 } FOR { BODY ABOVE(=-5) | o N+3 } { SEX(=-5) | a } FOR { SOMEONE LIVE BEGIN(=-3) | o N+3 } { JOIN | i } E { PART ABOVE(=-5) SIDE(=-5) | o D-3 } { BIG(=-5) | a I+5 }
+        0.0 Long threads serve women's lower bodies and infants, and one joins the lower back, which is extremely small.
+        0.5 Fabrics for women's lower undergarments, for babies, join a tiny lower part.
+        0.5 Cloth garments for lower bodies, female ones, for young people, join a tiny piece at the back and bottom.
+        0.0 Lower-body clothing for young women is made to join a small rear section.
+57. +0.19 I had always thought she was so beautiful.
+   A  selection 0.67, new 1.25: { SOMEONE(=+5) | o } { MANY(=+5) | e } { THINK | i T-2 R-3 } [ { SOMEONE SEX(=-5) | o D+3 } { GOOD(=+5) SEE ART | i T-2 I+4 } ]
+        3.0 I always thought the woman was truly beautiful.
+        1.0 I always thought earlier that the woman saw art very well.
+        0.5 I always thought, earlier, that the woman saw art very well.
+        0.5 I had always thought the woman greatly appreciated the art.
+   B  selection 1.00, new 0.67: { SOMEONE(=+5) | o } { THINK | i T-2 R-3 } { TIME MANY(=+5) | e } [ { SOMEONE SEX(=-5) | o D+3 } { GOOD(=+4) SEE ART | i T-2 I+4 } ]
+        1.0 I had always thought the woman had appreciated art greatly.
+        0.0 I always thought earlier; the woman saw the technique very well.
+        1.0 I always thought that the woman had very much appreciated art.
+   C* selection 2.50, new 1.25: { SOMEONE(=+5) | o } { THINK | i T-2 R-3 } { MANY(=+5) | e } E [ { SOMEONE SEX(=-5) | o } { GOOD(=+4) | i T-2 I+4 } { SEE | e } ]
+        1.5 I had long thought of a woman who looked very good.
+        1.0 I had always thought that a woman was very good, visibly.
+        1.0 I had always thought a woman was clearly very good.
+        1.5 I had always thought he looked very good.
+53. +0.17 For the unseen, ghostlike rifleman aimed a little higher the third time.
+   A  selection 0.83, new 0.50: { HAPPEN | o agent } { SAME(=+5) | i T-2 } [ { FIGHT(=+5) HEAT(=+5) LONG | o agent D+3 } [ { SEE | i M-5 V-4 } ] LIKE { SOMEONE LIVE(=-5) GRAIN(=-5) | o } { FIGHT(=+5) SEE | i T-2 } { ABOVE(=+5) | e I-5 C+3 } { HAPPEN TIME | e D+3 } "3rd" ]
+        1.0 The cause was the same: an unseen long-range warrior, like the dead ones who fought, was barely visible above at the third occasion.
+        1.0 The cause was the same as the long-lasting war makers, unseen like ghosts, who fought barely more at the third time.
+        0.0 The cause was the same as the fierce, long-lasting agent, like a corpse that fought barely more at the third.
+        0.0 The cause was the same: the long-running warmonger, unseen like a ghost, fought, barely more upward at that time, in the third.
+   B* selection 1.33, new 1.00: { HAPPEN | o agent D+3 } { SAME | i T-2 } [ { FIGHT HEAT LONG | o agent D+3 } LIKE { SOMEONE LIVE(=-5) GRAIN(=-5) | o } AND { SEE CAN(=-5) | a V-4 } { MOVE | i T-2 } E { FIGHT HEAT LONG | o tool D+3 } { ABOVE(=+3) | e I-3 } LA [ { THING NEAR(=+5) | o } { SAME | i T-2 } E { HAPPEN | o D+3 } "3rd" ] ]
+        1.0 The cause was the weapon, like an unseen ghost, and it moved the gun slightly upward when this nearby object matched the third event.
+        1.0 The cause was the same as a dead, gas-like person and an invisible one, moved by a fire tool slightly upward, when a nearby thing matched the third event.
+        1.0 The cause was the same: a warlike, fiery cause, like a dead gaseous person, and something hard to see was moved by a fiery war-rope, slightly above, when the nearby thing was the same as the third event.
+        1.0 The cause was the same as the gunner, like an invisible ghost; he moved the gun slightly when the nearby thing was the third event.
+   C  selection 1.17, new 1.00: { HAPPEN | o agent D+3 } { SAME(=+5) | i } [ { SEE | a M-5 } { FIGHT(=+5) LONG MOVE(=+5) | o agent D+3 } LIKE { LIVE(=-5) SOMEONE | o } { MOVE SIDE(=+5) | i T-2 } E { FIGHT(=+5) LONG MOVE(=+5) | o tool } { ABOVE(=+3) | e C+3 I-3 } { HAPPEN TIME | e } "3rd" ]
+        1.0 The cause is the same: the invisible wartime driver, like the dead, advanced with a war vehicle, somewhat higher, in the third instance.
+        1.0 The cause is the same: the gunner, unseen and like a dead man, advanced higher with a rifle, at the third time.
+        1.0 The cause is the same as an invisible long-range fighter that resembles the dead; the fighter advanced a missile somewhat higher, occasionally, in the third.
+21. +0.15 Meanwhile, three great terrible forces were coagulating and crystallizing.
+   A* selection 1.17, new 1.00: { SAME(=+5) TIME | e } { "3" | a } { BIG(=+4) | a } { GOOD(=-5) | a } { CAN DO | o agent N+3 } { CHANGE GRAIN(=+2) | i T-2 A0 } AND { CHANGE GRAIN(=+5) TOUCH(=+4) | i T-2 A0 }
+        1.0 Always, three huge and terrible capable workers solidified and hardened.
+        1.0 At the same time, large, bad, capable workers changed somewhat, and also changed sharply.
+        1.0 At the same time, three large, very bad, capable workers partly changed, and were changed hard and firm.
+        1.0 At the same time, three large, terrible workers solidified and then hardened.
+   B* selection 1.17, new 1.67: { TIME SAME(=+5) | e } "3" { CAN DO | o N+3 } { BIG(=+4) | a } AND { GOOD(=-5) } { CHANGE GRAIN(=+3) | i T-2 A0 } AND { CHANGE GRAIN(=+5) SEE | i T-2 A0 }
+        1.0 At the same time, three great abilities and something terrible solidified, and a visible solid change followed.
+        2.0 At the same time, three very large and terrible abilities were hardening and turning visibly solid.
+        2.0 At the same time, three very large and bad abilities hardened; they also became visibly solid.
+   C  selection 1.00, new 0.88: LA [ { SAME(=-5) THING | o N+3 } { HAPPEN | i T-2 A0 } ] { "3" | a } { BIG(=+4) | a } { GOOD(=-5) | a } { CAN DO | o agent N+3 } { CHANGE GRAIN(=-2) | i T-2 A0 } AND { CHANGE GRAIN(=+5) | i T-2 A0 }
+        1.0 If different things happened, three large, terrible, capable agents partly turned to gas and wholly turned solid.
+        1.0 When different things happened, three large, bad performers were changed to a liquid-like state, and also changed to a solid.
+        1.0 When different things happened, three large, terrible, capable people changed partially and completely.
+        0.5 If different things had happened, three huge, dangerous actors would have partly melted and completely solidified.
+52. +0.14 Yet long before the scheduled time for return, Donovan would be watching for every speck in the sky.
+   A* selection 1.83, new 1.38: { SAME(=-5) | e } LA [ { RULE THINK(=+5) | a } { TIME | o D+3 } FOR { MOVE SIDE(=-5) NEAR(=+5) | o } { HAPPEN | i T+2 R+3 } { TIME MANY | e } ] "Donovan" { SEE CARE(=+4) | i T-2 R+3 A0 } E { MANY(=+5) | a } { PART(=-5) SEE | o } PI { ABOVE(=+5) GRAIN(=-5) PLACE | o D+3 }
+        1.5 Conversely, when the authoritative time for returning will happen later, Donovan carefully watched all the fragments of the upper atmosphere.
+        1.0 Differently, if the decisive time for backward-nearby movement often happens later, Donovan carefully saw all the particles in the upper gas place.
+        1.5 Later, when the time to decide on returning home often arrives, Donovan carefully checks all glimpses of the sky.
+        1.5 Differently, when the decisive time for going home always comes later, Donovan carefully inspects every detail in the sky.
+   B  selection 1.33, new 1.00: { SAME(=-5) | e } LA [ { TIME RULE THINK(=+5) | o D+3 } FOR { MOVE SIDE(=-5) | o } { NEAR | i T-2 M-5 I+4 } ] "Donovan" { SEE WANT | i T-2 R+3 A0 } E { THING PART(=-5) MANY(=+5) | o } PI { PLACE ABOVE(=+5) | o D+3 }
+        1.0 Conversely, when the legal decision about the retreat is not near at all, Donovan afterward wanted to see the many small things of the upper place.
+        1.0 Differently, when the ruling on the return was not very close, Donovan later sought all the specks in the sky.
+        1.0 Conversely, if the timetable for backward movement did not draw near, Donovan later wanted to see all the small things in the upper place.
+        1.0 Otherwise, if the decision for retreat was not very near, Donovan later sought all small things in the upper place.
+   C  selection 1.67, new 1.33: { SAME(=-5) THINK | e } { BIG(=+4) TIME | e R-3 } { TIME THINK(=+5) | o D+3 } FOR { MOVE SIDE(=-3) NEAR(=+5) | o } ; "Donovan" { SEE CARE(=+4) | i T-2 R+3 A+0 } E { MANY(=+5) | a } { PART(=-5) SEE | o } PI { PLACE GRAIN(=-5) ABOVE(=+5) | o D+3 }
+        1.0 Conversely, long ago the decisive time was for retreat, and later Donovan carefully looked at all the small sights in the sky.
+        1.0 Oppositely, long before the decision moment, for a near return; Donovan later carefully looked at all the fine details of the upper air.
+        2.0 Conversely, long before the decision time for the retreat, Donovan later carefully observed every detail in the sky.
+56. +0.14 They want a letter from me on his motives, interests and leadership.
+   A  selection 1.00, new 1.12: { SOMEONE(=-5) | o N+3 } { WANT | i } E { TEXT NEAR(=-5) GIVE | o D-3 } [ { SOMEONE(=+5) | o } { TEXT | i T+2 } E { SOMEONE(=-5) SEX(=+5) | a } { WANT HAPPEN | o agent N+3 } AND { WANT KNOW | o N+3 } AND { RULE SIDE(=+5) | o quality } ]
+        1.0 They want a foreign donation text, which I will write to male others, to those who make things happen, to those who seek knowledge, and to progressive authority.
+        1.0 They want a distant text; I will write to men who want events and knowledge, and to the forward-facing authority.
+        1.0 They want a foreign document; I will write to male others who desire events, seek knowledge, and pursue leadership.
+        1.5 They want a letter from afar; I will write about the reasons for their wishes, their questions, and official progress.
+   B* selection 1.67, new 1.75: { SOMEONE(=-5) | o N+3 } { WANT | i } E { TEXT GIVE | o result D-3 } FROM { SOMEONE(=+5) | o } [ { SAY KNOW | i } E { HAPPEN | o agent N+3 } PI { DO | o N+3 } PI { SOMEONE SEX(=+5) | o D+3 } AND { WANT(=+3) | o result N+3 } PI { SOMEONE SEX(=+5) | o D+3 } AND { RULE SIDE(=+5) | o quality } PI { SOMEONE SEX(=+5) | o D+3 } ]
+        1.5 They want a written gift from me, to state the causes of men's deeds, desired results, and the leadership of men.
+        2.0 Strangers want a written gift from me: that they say and know the causes of the man's actions, his desires, and his official progress.
+        1.5 Others want a written gift from me, derived from what I say and know about the causes and actions of men, their desires, and their authority.
+        2.0 Others want a donation letter from me, to explain the causes, actions, and desired outcomes of men, and their leadership.
+   C* selection 1.67, new 1.33: { SOMEONE(=-5) | o N+3 } { WANT | i } E { TEXT NEAR(=-5) | o D-3 } [ { SOMEONE(=+5) | o } { CONSUME(=-5) TEXT | i } E { THINK WANT DO | o N+3 } AND { THING WANT(=+4) | o N+3 } AND { RULE SIDE(=+5) | o quality } PI { SOMEONE SEX(=+5) | o } ]
+        1.5 Others want a faraway text; I write out the thoughts, wishes, and deeds, the desired things, and the forward-looking authority of a man.
+        1.5 They want a distant letter; I write plans, things they desire, and the leadership of men.
+        1.0 They want a foreign text; I write plans, desired things, and the progress of law among men.
+38. +0.12 No general installation should be made until a model installation has been proved and its maximum capability determined.
+   A  selection 1.00, new 1.00: LA [ { "1st" | a } { SEE KNOW(=+5) | a } { JOIN THING(=-5) ART(=-4) | o D-3 } { KNOW(=+5) GOOD | i V-4 A+5 M-5 } ; { CAN DO | o quality C+5 } PI { "1st" | a } { JOIN THING(=-5) ART(=-4) | o D+3 } { THINK(=+5) MEASURE | i V-4 A+5 M-5 } ] { JOIN THING(=-5) ART(=-4) | o } { MANY(=+4) PLACE | a } { RULE(=+3) | e } { DO | i V-4 M-5 }
+        1.0 Since the first well-known machine was poorly understood and the greatest ability of the first machine was never measured, machines are not officially built in many places.
+        1.0 If the first clearly known thing is a well-known engineering connection, and the first technical connection is widely placed and thought about in measure, then the technical connection is widely placed in officialdom and is not done.
+        1.0 Although the first obvious machine is not well understood and its greatest ability was not measured, a widespread device is formally not used.
+   B* selection 1.17, new 1.12: LA [ { TIME SAME(=+5) | e } { PLACE DO ART(=-4) | o D-3 } FOR { DO KNOW | o } { KNOW GOOD THINK(=+5) | i V-4 A+5 M-5 } ; AND { CAN MEASURE(=-5) | o D+3 } { BIG | a C+5 } PI { PLACE | o D+3 } { MEASURE THINK(=+5) | i V-4 A+5 M-5 } ] { PLACE DO ART(=-4) | o N+3 } { MANY(=+3) | a } { DO | i M-5 V-4 ! }
+        1.5 When at the same time a technical workshop is not yet judged good knowledge, and the greatest measure of the place is not yet decided, then do not build many technical workshops!
+        1.0 Since research facilities for knowledge were never decided, and the biggest measurement of the place was never fixed, many technical facilities must not be built!
+        1.0 While research labs did not settle good knowledge and the greatest measurements at the same time, many technical plants must not be built!
+        1.0 While knowledge in a research facility was poorly determined, and the greatest limitation in measuring a place was not properly decided, many technical facilities must not be built!
+   C  selection 1.00, new 0.88: LA [ { BEGIN(=-5) KNOW | a } { ART(=-5) DO PLACE | o D-3 } { SEE THINK(=+5) GOOD | i V-4 A+5 M-5 } ; { BIG | a C+5 } { CAN | o quality D+3 } PI { THING | o D+3 } { MEASURE(=-5) THINK(=+5) | i V-4 A+5 M-5 } ] { MANY(=-5) | a } { MANY(=+5) PLACE | a } { ART(=-5) DO PLACE | o } { RULE(=+5) | e } { DO | i V-4 }
+        0.5 If a naive novice in a workshop never saw good thinking and the greatest ability of the thing was never measured, every workshop is officially done.
+        1.0 When the beginner's knowledge of a technical place is not seen as good, and the greatest ability of a thing is not fully measured, no places at all are officially done.
+        1.0 If the beginners' technical site is judged good, and the greatest capacity of things is measured as settled, then no place of technology is officially carried out.
+        1.0 If an uninformed factory was poorly judged and its greatest capacity went unmeasured, then in no place was any factory officially operated.
+50. +0.12 Complying methodically, Pat pulled pocket after pocket inside out without finding a thing.
+   A  selection 1.00, new 1.00: { DO RULE(=+4) SAME | i A0 } { CARE(=+5) SAME(=+3) | e } ; "Pat" { CHANGE INSIDE(=-5) | i T-2 } E { MANY(=+3) | a } { LONG(=-5) PLACE BIG(=-4) | o N+3 } PI { LONG(=-5) BODY | o } { MANY(=+3) | e } ; { SAME(=-5) | e } "Pat" { SEE GIVE(=0) | i T-2 } E { MANY(=-5) THING | o }
+        1.0 The same rules are carefully kept up as usual, Pat moved outward to many large textile places and often to clothing, and conversely Pat received nothing.
+        1.0 The official does the same thing very carefully and ordinarily; Pat changed on the outside, often with many small textile places and cloth bodies; conversely, Pat saw and gave no things.
+        1.0 Usually following the rules carefully, Pat left with many small textiles, often in clothing, while otherwise Pat saw nothing.
+   B* selection 1.17, new 1.00: LA [ "Pat" { DO | i A0 } { SAY RULE | e } AND { CARE(=+4) | e } ] "Pat" { MOVE | i T-2 } E { PLACE INSIDE(=+5) BIG(=-4) | o N+3 } PI { LONG(=-5) BODY | o } { MANY(=+3) | e } [ { INSIDE(=+5) | o } { CHANGE INSIDE(=-5) | i } ] [ { SEE GIVE(=0) | i M-5 } E { THING MANY(=-5) | o } ]
+        1.0 When Pat speaks formally and carefully, Pat often moves into small wardrobes of clothing, with the insides turned out, and cannot see anything.
+        1.0 When Pat acted privately and carefully, Pat moved into small inner places within clothing; many interiors changed outside, though nothing was seen.
+        1.5 When Pat formally and carefully acted, Pat moved into some large interiors, often in clothing, which changed from inside out, and saw nothing.
+        0.5 When Pat had spoken officially and carefully, Pat moved into small rooms, often dressed in clothing; the interior was altered from outside, and Pat saw nothing.
+   C  selection 1.00, new 0.62: LA [ "Pat" { DO SAME(=+5) | i A+0 } E { SAY RULE | o result } { CARE(=+4) SAME(=+3) | e } ] "Pat" { DO | i T-2 K+5 } E [ { PLACE INSIDE(=+5) | o } PI { MANY(=+5) | a } { PLACE BIG(=-3) LONG(=-5) | o } PI { LONG(=-5) BODY | o } { INSIDE(=-5) | i } ] ; "Pat" { SEE | i T-2 M-5 } E { THING | o D-3 }
+        0.5 When Pat repeated the same thing with similar care, Pat forced someone to leave the inner space of the long passage, yet Pat did not see anything.
+        1.5 When Pat carefully makes the same official declaration, Pat forced the inner spaces of small cloth places outward, and Pat saw nothing.
+        0.0 If Pat faithfully repeats the official announcement, Pat forced everyone into a crowded room, where they had to go outside, and Pat did not see the thing.
+        0.5 If Pat carefully makes the same official statement, Pat forced the people in many large rooms to take off their clothes; Pat did not see a thing.
+60. +0.12 Tommy Momoyama was one of these fortunate occasions.
+   A* selection 1.67, new 1.62: "Tommy Momoyama" { SAME(=+5) | i T-2 } { MANY "1" | o } PI { NEAR(=+5) | a D+3 } { GOOD(=+4) HAPPEN | a } { HAPPEN TIME | o N+3 }
+        1.5 Tommy Momoyama was identical to a single whole of the local, fortunate occasions.
+        1.0 Tommy Momoyama was once the same as many "1"s in the nearby good occasions.
+        2.0 Tommy Momoyama was one of the nearby good events of the time.
+        2.0 Tommy Momoyama was one of the nearby fortunate events.
+   B  selection 1.33, new 1.50: "Tommy Momoyama" { SAME | i T-2 } E { PART(=-2) | o } PI { HAPPEN GOOD(=+3) | o N+3 D+3 } { TIME(=-1) SAY | a V-4 }
+        1.5 Tommy Momoyama was the same as one of the good events, recently spoken of.
+        1.5 Tommy Momoyama was part of the good events, recently reported.
+        1.5 Tommy Momoyama was part of the good events, recently announced.
+   C  selection 1.33, new 1.38: "Tommy Momoyama" { PART(=-2) | i T-2 } PI { HAPPEN GOOD(=+3) | o N+3 D+3 } { NEAR(=+5) | a }
+        1.0 Tommy Momoyama took part in the good events nearby.
+        1.5 Tommy Momoyama was part of the nearby good events.
+        1.5 Tommy Momoyama was part of the nearby good events.
+        1.5 Tommy Momoyama belonged to the nearby good events.
+41. +0.11 The diagonalizable operator is the special case of this in which Af for each i.
+   A  selection 0.33, new 0.17: { MEASURE ART(=-5) DO | o agent D+3 } [ { CAN | i } [ { CHANGE | i } { ABOVE SIDE LONG | a } ] ] { SAME(=+5) | i } { SAME(=-4) | a D+3 } { KNOW PART(=-2) HAPPEN | o } PI { NEAR(=+5) THING | o D+3 } [ { HAPPEN | i } "Af" FOR { MANY(=+5) | a } "i" ]
+        0.5 The engineer who can alter the upper long side is the same, and a different fact about the nearby thing happens: "Af" for many "i".
+        0.0 The engineers who can extend things are identical to a special knowledge of nearby events, and "Af" happens for all "i".
+        0.0 The statistician who can change upward is identical to a different event in the nearby object.
+   B  selection 0.50, new 0.50: { CHANGE DO MEASURE | o tool D+3 } [ { CAN(=+3) CHANGE | i V-4 } { LONG SIDE(=+3) ABOVE(=+3) | e } ] { SAME | i } E { HAPPEN SAME(=-4) | o D+3 } PI { THING NEAR(=+5) | o } [ "Af" { HAPPEN | i } FOR { PART(=-2) MANY(=+5) | o } "i" ]
+        0.0 A gauge that can be adjusted lengthwise upward equals the unusual occurrence of nearby things, where "Af" happens for many "i".
+        0.5 The measuring device, which can be adjusted upward, equals the special event near the thing; Af happens for a part of many i.
+        1.0 The conversion tool, which can be easily changed, matches the exception here: "Af" occurs for part of all "i".
+        0.5 The transformer, which is easily altered lengthwise, equals the rare event in its immediate setting ("Af" occurs for most of "i").
+   C* selection 0.67, new 0.50: { DO ART(=-5) | o agent D+3 } [ { CAN(=+3) | i } { CHANGE | i V-4 } LIKE { LONG(=0) ABOVE(=+3) SIDE(=+3) | o } ] { HAPPEN SAME(=-4) | i D+3 } PI { THING NEAR(=+5) | o } [ "Af" { HAPPEN | i } FOR { MANY(=+5) | a } "i" ]
+        0.5 The engineer, who can be changed like a raised wire, makes a special event happen near things, and Af happens for all "i".
+        0.5 The engineer, who can be changed like a pole, sees a special event happen inside a nearby object, where "Af" happens for all "i".
+        0.5 The engineer can be changed like a rope above and ahead; it is part of the special event of nearby things, where "Af" happens for all "i".
+        0.5 An engineer who can be altered like a rising rod notices a rare event among nearby things, where "Af" happens for every "i".
+37. +0.10 From the point of view of word formation real might be expected to have two syllables.
+   A* selection 0.50, new 1.00: LA [ { SOMEONE | o } { SEE THINK | i } E { DO | o } PI { PART SAY | o N+3 } ] { SOMEONE | o } { THINK | i M-3 } E [ { "2" | a } { SAY PART(=-4) | o N+3 } PI "real" { HAPPEN | i } ]
+        1.0 When someone sees a deed of words, someone might think two special speeches actually happen.
+        1.0 If someone considers an action among several statements, that someone probably thinks two of the partial remarks about a real event happen.
+        1.0 If someone notices an act among statements, someone may believe that two fragmentary statements about something real occurred.
+        1.0 If someone sees an act in partial statements, they might think two partial statements really occur.
+   B  selection 0.17, new 0.83: LA [ { SOMEONE | o } { SEE | i } E { DO | o quality } PI { SAY PART | o N+3 } ] { SAY PART | o D+3 } FOR { HAPPEN SAME(=+5) | o quality } { THINK | i V-4 M-3 } [ { JOIN | i } E "2" { PART SAY | o N+3 } ]
+        1.0 When someone sees the skill in the words, a phrase may be thought fit for identical events, joined with two words.
+        1.0 If one sees the act in words, those words may be considered the same occurrence when two sets of words are joined.
+        0.5 If someone sees the quality of actions in words, a sentence for the sameness of events may be considered, joining two phrases.
+   C  selection 0.33, new 0.88: LA [ { SOMEONE | o } { SEE | i } [ { SAY PART(=-2) | o N+3 } { DO | i V-4 } ] ] "real" { THINK | i M-3 V-4 } [ { "2" | a } { SAY PART(=-4) | o N+3 } PI "real" { HAPPEN | i } ]
+        1.0 If someone sees phrases that were spoken, the "real" is perhaps considered, and two statements occur in the real.
+        0.5 When someone sees statements being made, something real may be considered; two statements about what is real happen.
+        1.0 When people see some phrases being made, reality is probably considered, and two short phrases occur in reality.
+        1.0 When someone sees speeches being made, the real thing is probably considered two small remarks that actually happen.
+28. +0.09 The next stage ahead is that of making it thoroughly at home in the local community.
+   A* selection 0.83, new 1.17: { PART DO | o D+3 } { TIME(=+1) | a } { SAME(=+5) | i } E [ { DO | i } E [ { SOMEONE(=-2) THING(=-5) | o } { FEEL(=-4) PLACE LIVE | i I+4 } [ { INSIDE(=+5) | i } E { SOMEONE PART(=+5) LIVE | o D+3 } { NEAR(=+5) PLACE | a } ] ] ]
+        1.5 Soon the act will be the same as doing something that makes people feel completely at home, joining the local community of the living.
+        1.0 The upcoming act is the same as doing, for some things to feel very calm in a living place, inside the living group of people nearby.
+        1.0 The forthcoming activity is the same as doing something to an object that quietly lives in a nearby place, inside a community of people.
+   B* selection 0.83, new 0.62: { PART DO | o D+3 } { TIME(=+1) | a } { SIDE(=+5) | a } { SAME(=+5) | i } E [ { DO | i } E [ { SOMEONE(=-2) THING | o } { PLACE LIVE FEEL(=-4) | i I+5 } { INSIDE(=+5) | e } PI { SOMEONE PART(=+5) NEAR(=+5) | o D+3 } ] ]
+        0.5 The immediate forward action is the same as doing things that are deeply calm within the closest group.
+        0.0 The brief forward actor is the same as the one who acts: some people, a living place is intensely calm inside, among the close group.
+        1.0 The act, soon forward, equals doing this: a creature lives very calmly deep inside among the nearby group of people.
+        1.0 The upcoming forward act is identical to doing a thing that quietly lives inside the nearby group.
+   C  selection 0.67, new 0.62: { DO PART(=-2) | o D+3 } { TIME(=+1) SIDE(=+4) | a } { SAME(=+5) | i } [ { SOMEONE | o } { CHANGE | i K+5 } E { THING | o D+3 } [ { THING | o D+3 } { SAME(=+5) | i I+5 } E { PART(=-2) FRIEND(=+4) | o } PI { PART(=+5) SOMEONE LIVE | o D+3 } PI { PLACE NEAR(=+5) | o D+3 } ] ]
+        1.0 The small deed is about to be exactly the same, and someone is forced to change the thing, which is completely the same as a small friendly part of the living community nearby.
+        0.5 The upcoming act is the same, as someone forces a thing to change, and the thing is utterly identical to a friend among the living nearby.
+        0.5 The small deed coming soon is the same as forcing a change in the thing, exactly like a friend among all living people in the nearby place.
+        0.5 The upcoming small act is the same as someone forced to change a thing, which is exactly the same as a friendly small part in the nearby community.
+27. +0.08 There were no words to say this but there was no need.
+   A* selection 1.17, new 0.88: LA [ { MANY(=-5) | a } { PART SAY | o N+3 } [ { SAY | i } E { NEAR(=+5) HAPPEN | o D+3 } ] { HAPPEN | i T-2 } ] { SOMEONE | o } { WANT VALUE(=+5) | i T-2 M-5 } E { PART SAY | o N+3 D+3 }
+        0.5 If no words about present events were spoken, people did not treasure them.
+        1.0 When no statements about the nearby event occurred, someone did not value those statements highly.
+        1.0 If no statements about the nearby event were made, someone did not want the important statements.
+        1.0 When no words about the immediate event were said, someone did not really want those words.
+   B  selection 0.00, new 0.50: LA [ { SAY PART | o N+3 } { HAPPEN | i T-2 M-5 } [ { SAY | i } E { THING NEAR(=+5) | o } ] ] { SAME(=-5) | e } { VALUE(=+5) WANT | o quality } { HAPPEN | i T-2 M-5 }
+        0.5 When no words were spoken to this thing nearby, nothing precious ever came of it.
+        0.5 If partial speeches did not happen, speaking to a nearby thing; differently, the valuable desire did not happen.
+        0.5 If no partial statements were made while speaking of the immediate matter, the value of desire was, in a different way, absent.
+   C  selection 0.67, new 1.00: { SAY PART(=-2) | o N+3 M-5 } FOR { SAME(=+5) THING | o D+3 } { HAPPEN | i T-2 } ; { SAME(=-5) | e } { SAY | o D+3 } { VALUE(=+5) | i T-2 M-5 }
+        0.5 No phrases were meant for the very same thing, which happened; conversely, the speech did not matter.
+        1.0 No words came up about the very same thing, and otherwise the speech was worthless.
+        1.0 Some words were not said for the same thing that happened; conversely, the speech was not valued.
+        1.5 No statements were made about the same thing; otherwise, the statement did not matter.
+23. +0.07 The second two pieces lap over the inner member of the keelson and butt against the outer member.
+   A* selection 1.50, new 1.25: { "2" | a } { PART | o N+3 D+3 } PI { "2nd" | a } { JOIN | o D+3 } { ABOVE(=+4) JOIN PART | i } E { PART(=-2) INSIDE(=+4) | o D+3 } PI { LONG(=+5) ABOVE(=-5) INSIDE(=+3) | o D+3 } PI { THING(=-5) LAND(=-5) MOVE | o D+3 } ; { SOMEONE(=-5) THING(=-5) | o N+3 } { JOIN BEGIN(=+5) TOUCH | i } E { PART(=-2) INSIDE(=-4) | o D+3 }
+        1.0 The second of two parts joins the upper section to the inner part, the lower inner beam to the vehicle, and others firmly fasten the outer part.
+        1.0 Two parts of the second joint add up to the inner part of the lower beam, and others begin to connect with the inner part of the boat.
+        2.0 The two parts of the second junction partly connect the inner part of the lower beam of the boat, and they finish joining the outer part.
+        1.0 The two second parts are joined to the inner part in the lower beam of the boat; other objects begin to contact the inner part.
+   B  selection 1.00, new 1.12: { PART | o N+3 D+3 } { "2nd" | a } "2" { PART ABOVE(=+3) JOIN | i } E { PART INSIDE(=+4) | o D+3 } PI { LONG(=+5) ABOVE(=-5) INSIDE(=+4) | o D+3 } PI { MOVE LAND(=-5) | o tool D+3 } ; AND { JOIN BEGIN(=+5) TOUCH | i } E { PART INSIDE(=-4) | o D+3 }
+        1.0 The second group adds 2 to the inner parts of the wooden frame found in the boat, and seals the outer parts shut.
+        1.5 The second parts of two join higher to the inner part, the inner beam of the ship; and join by touching to end the outer part.
+        1.0 The second pair of parts joins above, the inner part of the cord inside the underground vehicle; and the hard beginning joins the outer part.
+        1.0 The second parts of two join the inner part inside the lower beam of the ship, and begin to join the outer part.
+   C  selection 1.00, new 1.17: { "2nd" | a } { "2" | a } { PART | o N+3 D+3 } { ABOVE(=+5) JOIN PART(=-2) | i } E { PART(=-2) INSIDE(=+4) | o D+3 } PI { LONG(=+5) ABOVE(=-5) | o D+3 } PI { THING(=-5) MOVE LAND(=-5) | o } ; { PART | o N+3 D+3 } { TOUCH JOIN BEGIN(=+5) | i } E { PART(=-2) INSIDE(=-4) | o D+3 }
+        1.5 The second two parts rise to join a small inner piece of the long lower part of a ship, and the parts touch, beginning to join a small outer piece.
+        1.0 The second two parts join the inner parts under the beams among sea rocks, and the parts finish joining the outer parts.
+        1.0 The second of two parts is added to the inside of a ship's lower deck; the parts are firmly fastened at the outer end.
+11. +0.06 The very rules and regulations in every city are the primary case of slum conditions.
+   A  selection 1.33, new 1.33: { RULE(=+5) | o N+3 D+3 } AND { RULE(=+3) DO | o N+3 } PI { PLACE LIVE PART(=+5) | o N+5 } { BIG(=+4) | a } { PART(=+2) VALUE(=+5) | e } { BEGIN(=-5) HAPPEN DO | i } E { PLACE LIVE GOOD(=-4) | o quality }
+        2.0 The laws and regulations of all inhabited regions, which are very large and wholly important, initiate poor living conditions.
+        1.0 The official institutions and actions of all the residential districts are large and important, and they start to harm living conditions.
+        1.0 The laws and administrators in all residential areas are large, especially those beginning to act on poor housing quality.
+   B  selection 0.83, new 1.00: { RULE(=+5) | o N+3 D+3 } AND { RULE(=+5) TEXT | o N+3 } { SAME(=+5) | a } PI { PLACE LIVE PART(=+5) | o } { MANY(=+5) | a } { SAME(=+5) | i } E { HAPPEN | o agent D+3 } { ABOVE(=+5) VALUE(=+5) | a } PI { HAPPEN CHANGE(=-5) | o quality N+3 } PI { PLACE LIVE GOOD(=-5) | o N+3 } { VALUE(=-4) | a }
+        1.0 The laws and official documents are identical across many residential communities, and equal to the main cause of changes in the poor living places, which are of little worth.
+        1.0 The laws and identical official documents of the community are all the same: the supreme cause of events' stability in bad places to live is cheap.
+        1.0 The laws and legal texts, equal within a community, are all the same as the supreme cause of stability, in cheap, poor housing.
+        1.0 The authorities and the identical official documents are all the same as the causes of major, stable outcomes in communities and in cheap housing.
+   C* selection 1.50, new 1.25: { RULE(=+5) | o N+3 D+3 } AND { RULE(=+4) DO TEXT | o N+3 } PI { PLACE LIVE MANY(=+3) | o N+5 } { SAME | i } E { HAPPEN | o agent D+3 } { BEGIN(=-5) VALUE(=+4) | a } PI { PLACE LIVE GOOD(=-5) | o quality }
+        1.0 The laws and official documents are the same across all inhabited places, and the originally important cause lies in poor living conditions.
+        1.0 The laws and written official acts are the same in all populated places; the cause is a cheap start to the poor quality of life there.
+        1.0 The laws and the official writings of all inhabited places are the same as the cause of events, valued from the start among the poor quality of living places.
+        2.0 The laws and official regulations, across all populated places, are the same as the root cause, which is basic in poor living conditions.
+42. +0.06 All of these considerations are of critical importance in considering defense and medical management.
+   A  selection 1.33, new 1.12: { MANY(=+5) | a } { NEAR(=+5) | a } { THINK | o result N+3 D+3 } { SAME(=+5) | i } { VALUE(=+5) | a I+4 } LA [ { SOMEONE | o } { THINK | i A0 } E { CARE(=+5) FIGHT(=+5) | o } AND { BODY CHANGE GOOD(=+3) | a } { RULE DO | o } ]
+        1.0 Many nearby conclusions are very valuable when someone considers careful struggle and the good change of the body and of governance.
+        1.0 All nearby results of thought are very valuable, if someone thinks about careful war, improving the body, and official acts.
+        1.0 All nearby ideas are the same and very valuable, when someone thinks carefully about war and about a body that improves, in the lawmakers' way.
+        1.5 All the nearby ideas are identical and very important when someone considers careful fighting, a healthy body, and official duties.
+   B* selection 1.67, new 1.33: { PART THINK | o N+5 D+3 } { NEAR(=+5) | a } { VALUE(=+5) | i I+4 } [ { THINK | i A0 } E { CARE(=+4) LAND FIGHT | o } AND { RULE DO | o } FOR { CARE BODY GOOD(=-3) | o } ]
+        1.0 All the current ideas are very important, thinking carefully about the struggle for land and governance for the sake of the weak body.
+        1.5 All these ideas are very important when we think carefully about land conflicts and the rules for poor body care.
+        1.5 All the immediate thoughts greatly value thinking about careful national defense and official action for healthcare.
+   C  selection 1.50, new 1.38: { MANY(=+5) | a } { NEAR(=+5) | a } { THINK | o result N+3 D+3 } { VALUE(=+5) | i I+4 } LA [ { SOMEONE | o } { THINK | i } E { DO CARE(=+5) FIGHT(=+5) | o } AND { RULE DO | o } PI { DO BODY GOOD(=+3) | o } ]
+        2.0 All present ideas are extremely important when someone considers careful battle and official actions of benefit.
+        1.0 All nearby thoughts are very important, if someone thinks about the careful fight and the official act of good bodily deeds.
+        1.0 All nearby ideas are highly valued when people consider careful conflicts and legal actions in healthy exercise.
+        1.5 All these nearby ideas are very important if someone thinks about carefully waged war and law-making as part of good physical practice.
+45. +0.03 It was a relief to shift in his mind to technical problems.
+   A  selection 1.00, new 1.25: [ { SOMEONE(=-5) SEX(=+5) | o } { CHANGE BEGIN(=-5) THINK | i } E { ART(=-5) | a } { CAN(=-3) HAPPEN | o N+3 } ] { SAME(=+5) | i T-2 } { FEEL(=-5) GOOD | o D-3 }
+        2.0 A man who began to think about technical difficulties had the same sense of peace.
+        0.5 The man who began reconsidering technical difficulties stayed the same, feeling calm and content.
+        1.0 A man who began rethinking difficult technical events stayed the same, with a calm, good feeling.
+        1.5 A man who starts to think about technical problems was a source of calm contentment.
+   B* selection 1.17, new 1.83: [ { SOMEONE SEX(=+5) | o D+3 } { CHANGE | i } E [ { THINK | i } E { HAPPEN CAN(=-3) | o N+3 } { ART(=-5) | a } ] ] { FEEL(=-4) GOOD | i T-2 }
+        2.0 The man changed, thinking about technical difficulties, and felt calmly good.
+        2.0 The man, changing by thinking about difficult technical events, felt calm and good.
+        1.5 The man changed his mind about difficult technical events and felt good.
+   C* selection 1.17, new 0.88: [ { SOMEONE SEX(=+5) | o } { CHANGE BEGIN(=-5) THINK | i } E { ART(=-5) | a } { CAN(=-3) THINK | o N+3 } ] { FEEL(=-4) GOOD(=+3) | i T-2 } FOR { SOMEONE SEX(=+5) | o }
+        1.0 A man who began thinking about technical difficulties felt calmly pleased on behalf of another man.
+        1.5 A man who began changing his thinking technically, with difficult thoughts, felt calm and good, for the man.
+        0.5 A man who began to reason technically about thinking abilities felt content for him.
+        0.5 He began to revise unscientific problems, and felt pleased for him.
+29. +0.02 In combat, helping your CO make a fool of himself might mean getting yourself killed.
+   A* selection 1.17, new 1.12: LA [ { FIGHT(=+5) | o } { HAPPEN | i } ] [ { SOMEONE(=+3) | o } { DO FRIEND(=+4) | i } E { SOMEONE RULE(=+4) FIGHT(=+5) | o D+3 } PI { SOMEONE(=+3) | o } [ { SOMEONE(=-2) SEX(=+5) | o } { KNOW(=-5) DO | i } ] ] { HAPPEN | i M-3 } E [ { SOMEONE(=+3) | o } { LIVE(=-5) | i V-4 } ]
+        1.0 When war breaks out, you may befriend the commander of your foolish male companion, and you might be killed.
+        1.0 When war breaks out, you act kindly toward the military ruler, a foolish man; this probably will not happen, and you are killed.
+        1.0 When war broke out, a person acted kindly toward the military authority among people where a young man did not know how to act, and someone was probably killed.
+        1.5 If war happens, you may befriend the military commander among you, a man acting unknowingly, and it might happen that you are killed.
+   B  selection 1.00, new 1.00: LA [ { SOMEONE(=+3) | o } { FIGHT(=+5) | i } ] [ { SOMEONE(=+3) | o } { GIVE DO | i } E [ { SOMEONE RULE(=+4) FIGHT(=+5) | o D+3 } PI { SOMEONE(=+3) | o } { DO | i } E [ { SOMEONE(=-2) SEX(=+5) | o } { KNOW(=-5) MOOD(=+5) | i } ] ] ] { HAPPEN | i M-3 } E [ { SOMEONE(=+3) | o } { LIVE(=-5) | i V-4 } ]
+        1.0 If you fight, and act as an authoritative soldier doing what foolish men do, it is unlikely that you will be killed.
+        1.0 If some people fight, and some people act on behalf of the official warrior and then against a few foolish, intensely emotional men, then it probably happens that some people are killed.
+        1.0 If you fight and you give, and a soldier among you acts (a man ignorant of intense feeling), it may happen that you are killed.
+        1.0 If you fight, and serve the military among men who do not understand strong feelings, you may be killed.
+   C* selection 1.17, new 1.00: LA [ { FIGHT(=+5) | i } ] LA [ { SOMEONE(=+3) | o } { FRIEND(=+4) DO | i } E { RULE(=+4) FIGHT(=+5) | o agent D+3 } PI { SOMEONE(=+3) | o } [ { SOMEONE(=-5) SEX(=+5) | o } { DO KNOW(=-5) | i } ] ] { SOMEONE(=+3) | o } { LIVE(=-5) | i M-3 K+5 V-4 }
+        1.0 When one is fighting, and when you befriend the army officer of a man who acts in ignorance, you may perhaps be forced to die.
+        1.0 If there is war, and you befriend the military leaders among you while men remain ignorant, you may be killed.
+        1.0 If you fight, and if you befriend the official warrior among you while foolish men act, you may be made to die.
+34. +0.01 Then the wind died and the rain squall held steady.
+   A* selection 2.00, new 1.75: { TIME | e R+3 } { MOVE GRAIN(=-5) | o D+3 } { LIVE(=-5) | i T-2 } ; { MOVE GRAIN(=-3) ABOVE(=-4) | o D+3 } { FEEL(=+4) | a } { CHANGE(=-5) | i T-2 }
+        2.0 Later the airflow died, while the intense downward liquid flow stayed the same.
+        1.0 Later, the gas flow died, while the excited, rising liquid stayed the same.
+        2.0 Later the gas flow died; the exciting downward liquid flow remained unchanged.
+        2.0 Later the wind died down, while the strong undercurrent stayed the same.
+   B* selection 2.00, new 1.62: { TIME | e R+3 } { MOVE GRAIN(=-5) | o D+3 } { LIVE(=-5) | i T-2 } ; AND { GRAIN(=-3) ABOVE(=-4) MOVE | o D+3 } { FEEL(=+4) | a } { CHANGE(=-5) | i T-2 }
+        2.0 Later the wind died; the downward flow of liquid was intense and remained unchanged.
+        1.0 Later, the gas flow died, and the intense liquid flow below stayed the same.
+        1.0 Afterward the gas current died out, and the liquid current below was strongly felt and then changed.
+        2.5 Later the wind died down, and the intense rain stayed the same.
+   C  selection 1.50, new 1.67: { TIME SIDE(=+3) | e } { MOVE GRAIN(=-5) | o D+3 } { LIVE(=-5) | i T-2 } ; { GRAIN(=-3) ABOVE(=-5) FEEL(=+4) | o D+3 } { CHANGE(=-5) | i T-2 }
+        1.0 Afterward, the wind died down, and the excited lower liquid changed.
+        1.0 Later the wind died, and the excited liquid below remained unchanged.
+        3.0 Later the wind died, and the strong downflow of water stayed unchanged.
+8. +0.00 He is the first top administration officer to see the bottom of the slump.
+   A  selection 1.00, new 1.00: { SOMEONE(=-4) SEX(=+5) | o } { SAME(=+5) | i } E { RULE(=+4) SOMEONE | o D+3 } { ABOVE(=+5) | a } { BEGIN(=-5) | a C+5 } PI { RULE(=+4) LAND | o D+3 } [ { SEE | i } E { PLACE ABOVE(=-5) | o D+3 } PI { CHANGE ABOVE(=-5) VALUE | o D+3 } ]
+        1.0 A man is the same as the highest, earliest government of the nation, which observes the low place of devaluation.
+        1.0 A man is the same as the most senior official, the earliest of the land's rulers, who looks at the lowest place of cheap changes.
+        1.0 A man is the same as the official, the highest and most original part of the national authority, who sees the lower place and part of the declining value.
+        1.0 He is the same as the highest-ranking officer, the very earliest in the official territory, who saw the low place within the drop in value.
+   B* selection 1.33, new 1.00: { SOMEONE(=-4) SEX(=+5) | o } { SAME(=+5) | i } E { SOMEONE BEGIN(=-5) | o D+3 } PI { SOMEONE RULE(=+4) ABOVE(=+5) | o N+3 } [ { SEE | i } E { PART ABOVE(=-5) BEGIN(=+5) | o D+3 } PI { MOVE ABOVE(=-5) VALUE | o D+3 } ]
+        1.0 Some men are the same as the first ones among the high officials, who see the lower end of the decline in value.
+        1.0 A man is the same as the originator of the high authorities; [he sees the lower end of the downward movement of value].
+        1.0 A man is the same as the founder among the leaders, one who sees the top of things and the bottom of trade.
+   C  selection 1.17, new 1.00: { SOMEONE(=-5) SEX(=+5) | o D+3 } { RULE(=+4) DO ABOVE(=+5) | i } ; { SOMEONE(=-5) SEX(=+5) | o D+3 } { BEGIN(=-5) | e } { KNOW SEE | i } E { ABOVE(=-5) MEASURE(=0) | o D+3 } { ABOVE(=-5) | a C+5 } PI { VALUE CHANGE ABOVE(=-5) | o D+3 } PI { RULE(=+4) DO ABOVE(=+5) | o agent N+3 }
+        1.0 The man acts as a leader above, and the man at first perceives the lower level, even lower, of value changes by higher officials.
+        1.0 Men lead, and at first men understood the lowest level in the decline of value among the leaders.
+        1.0 The man leads, and begins to understand the lowest level of price decline among leaders.
+        1.0 The other men govern; at first the other men understood the lowest level, amid the drop in value, of the higher rulers.
+44. +0.00 The name fell with lazy affectionate remembrance from her lips.
+   A* selection 1.00, new 1.00: { SOMEONE SEX(=-5) | o D+3 } { SAY | i T-2 } E { SAY | o result D+3 } FOR { KNOW SOMEONE | o } { MOVE(=-3) FEEL(=-4) | e } { FRIEND(=+4) WANT | e } { KNOW TIME(=-3) | e }
+        1.0 The woman spoke words to inform someone calmly, kindly, and knowingly about the past.
+        1.0 The woman spoke the result to a knowledgeable person, slowly and calmly, kindly and knowingly from the past.
+        1.0 The woman said a statement to an old acquaintance, calmly and kindly.
+        1.0 The woman said a statement for the scholar, gently and warmly, with knowledge of the past.
+   B* selection 1.00, new 0.88: { SOMEONE SEX(=-5) | o D+3 } { SAY | i T-2 } E { SAY SOMEONE SAME(=-4) | o tool D+3 } { MOVE(=-3) FEEL(=-4) | e } AND { FRIEND(=+4) WANT(=+3) | e } ; LA [ { SOMEONE SEX(=-5) | o D+3 } { THINK | i T-2 A0 } E { TIME(=-3) | o } ]
+        1.0 The woman spoke through an intermediary, quietly and warmly, while she thought of the past.
+        1.0 While the woman had been thinking of the past, she said the special words of others slowly, calmly, and gladly.
+        1.0 The woman spoke to a person in a special way, gently, calmly and kindly; when she thought of long ago.
+        0.5 The man spoke to the other man uneasily and warmly, after he had thought about the past.
+   C* selection 1.00, new 0.83: { SOMEONE SEX(=-5) | o } { SAY | i T-2 } E { SAY KNOW SOMEONE | o D+3 } { FEEL(=-4) MOVE(=-3) | e } LA [ { SOMEONE SEX(=-5) | o } { THINK TIME(=-3) | i T-2 A+0 } { WANT(=+4) | e } ]
+        1.0 A woman calmly said the well-known words, as a woman had earlier thought eagerly about the past.
+        1.0 A woman quietly and slowly said the announcement, after she had eagerly considered it earlier.
+        0.5 A woman said the informed statement calmly, after she had recently thought it over intently.
+22. -0.00 Instead of motels, for the boatman there are marinas.
+   A* selection 1.17, new 1.12: { SAME(=-5) | e } { PLACE LIVE(=-2) MOVE | o N+3 } FOR { SOMEONE MOVE LAND(=+5) | o N+3 } ; { PLACE MOVE(=-5) LAND(=-5) | o N+3 } FOR { THING(=-5) LAND(=-5) MOVE | o N+3 } { HAPPEN | i } ; { SAME(=+5) THING(=-5) | o N+3 } { GOOD | i } FOR { SOMEONE MOVE LAND(=-5) | o D+3 }
+        1.5 Conversely, temporary lodgings are meant for overland travelers, harbors exist for ships, and the very same vessels are good for sailors.
+        1.0 Differently, resting places serve land travelers, harbors serve ships, and identical objects are good for sailors.
+        1.0 Conversely, dwellings for nomads and harbors for ships occur, and the same objects are good for seafarers.
+        1.0 Differently, settlements for migrants and harbors for ships arise, and the same objects are good for the sailors.
+   B* selection 1.17, new 1.00: FOR { SOMEONE MOVE LAND(=-5) | o D+3 } { PLACE MOVE(=-5) | o N+3 } FOR { MOVE LAND(=-5) BIG(=-2) | o tool N+3 } { HAPPEN | i } ; { PLACE LIVE(=-2) MOVE | o N+3 } FOR { SOMEONE MOVE LAND(=+5) | o N+3 } { HAPPEN | i M-5 }
+        1.0 For the seafarer, still places happen for large ships, while slowly moving places, for people rushing on land, do not happen.
+        1.5 For sailors, ports for boats happen, but rest stops for land travelers never happen.
+        0.5 For the person who travels underground, stations occur for the small underground vehicles; the resting places for those who travel on dry land do not happen.
+        1.0 For swimmers, docks are meant for small boats; resting places are meant for land travelers, though this never happens.
+   C* selection 1.17, new 1.00: LA [ { SOMEONE | o } { MOVE LAND(=-5) | i } ] { PLACE | o N+3 } FOR { THING(=-5) MOVE LAND(=-5) | o N+3 } { HAPPEN | i } ; { SAME(=-5) | e } { PLACE LIVE(=-2) MOVE | o N+3 } { HAPPEN | i M-5 }
+        1.0 When someone sails, ports for ships come about; conversely, quiet residences do not.
+        1.0 If someone travels by sea, places for ships happen; differently, a few moving places do not happen.
+        1.0 If someone sails, ports for ships arise; differently, active places do not arise.
+9. -0.00 He wants me to do everything for him.
+   A* selection 3.00, new 2.50: { SOMEONE(=-4) SEX(=+5) | o } { WANT(=+2) | i } E [ { SOMEONE(=+5) | o } { DO | i } E { THING MANY(=+5) | o } FOR { SOMEONE(=-4) SEX(=+5) | o D+3 } ]
+        3.0 A man wants me to do everything for that man.
+        2.0 Some men want me to do everything for the men.
+        3.0 A man wants me to do everything for him.
+        2.0 Men want me to do everything for the men.
+   B* selection 3.00, new 2.50: { SOMEONE(=-4) SEX(=+5) | o } { WANT | i } [ { SOMEONE(=+5) | o } { DO | i } E { THING MANY(=+5) | o } FOR { SOMEONE SAME(=+5) SEX(=+5) | o } ]
+        2.0 Some men want me to do everything for the same man.
+        2.5 A man wants me to do everything for himself.
+        2.5 A man wants me to do everything for the same man.
+        3.0 He wants me to do everything for that same man.
+   C* selection 3.00, new 2.83: { SOMEONE(=-5) SEX(=+5) | o D+3 } { WANT | i } [ { SOMEONE(=+5) | o } { DO | i } E { THING(=-5) MANY(=+5) | o } FOR { SOMEONE(=-5) SAME(=+5) SEX(=+5) | o D+3 } ]
+        3.0 The man wants me to do everything for the same man.
+        2.5 The man wants me to do all the inanimate things for the same man.
+        3.0 The man wants me to do all things for that same man.
+18. -0.01 Others huddled under the trees outside the fence.
+   A* selection 1.50, new 0.33: { SOMEONE(=-5) | o N+3 } { BODY JOIN PART(=+5) | i T-2 } { ABOVE(=-5) | e } { THING(=0) BIG(=+3) LIVE | o N+3 D+3 } { INSIDE(=-5) | e } { LONG INSIDE(=0) PLACE | o D+3 }
+        0.5 Others united as a whole below, and the large living plants were outside, in the long corridor.
+        0.0 Others united downward, and the large living things moved outward into the room.
+        0.5 They joined the large living animals below, outside the fence.
+   B* selection 1.50, new 1.62: { SOMEONE(=-5) | o N+3 } { MOVE(=-5) NEAR(=+5) PART(=+5) | i T-2 } PI { PLACE ABOVE(=-5) | o D+3 } PI { THING(=0) BIG(=+3) LONG(=+5) | o N+3 D+3 } { INSIDE(=-5) | e } { LONG(=+3) JOIN(=-5) LAND | o D+3 }
+        2.0 They gathered below among the large trees, outside the wooden boundary of the land.
+        1.5 They stood close together at the low place, beside the large wooden beams, outside, by the separated land.
+        1.5 They gathered in the basement with the large beams outside by the fence.
+        1.5 They gathered on the lower deck, among the big timbers outside, by the pier.
+   C  selection 1.17, new 1.00: { SOMEONE(=-5) SAME(=-5) | o N+3 } { PART(=+5) JOIN NEAR(=+5) | i T-2 } { ABOVE(=-5) | e } { THING(=0) BIG | o N+3 D+3 } { INSIDE(=-5) | e } { LONG(=+4) JOIN(=-5) | o tool D+3 }
+        1.0 Different people gathered close below, while the big things outward were separated by the saw.
+        1.0 Strangers gathered close below; the big things are outside, using a long cutting tool.
+        1.0 Other people gathered nearby below, and the large things were left outside with a cord for separating them.
+        1.0 Different people gathered below big objects, outside, using a saw.
+13. -0.01 Had a funny experience at Newport yesterday afternoon.
+   A* selection 1.33, new 1.67: { SOMEONE(=+5) | o } { FEEL | i T-2 } E { HAPPEN MOOD(=+5) | o D-3 } { PLACE | e } "Newport" { TIME PART BEGIN(=+3) | e } PI { TIME SEE | o D+3 } { TIME(=-1) | a }
+        2.0 I just felt a funny incident somewhere in Newport, early in the show.
+        2.0 I felt a funny experience there in Newport, shortly after the recent event.
+        1.0 I found the amusing event there in Newport, early in the recent sightseeing period.
+   B  selection 1.17, new 1.50: LA [ { TIME SEE ABOVE(=+3) | o } { SIDE(=-5) | a } { BEGIN(=+3) | i T-2 } ] { SOMEONE(=+5) | o } { FEEL | i T-2 } E { HAPPEN | o D-3 } { MOOD(=+5) | a } PI { PLACE | o } "Newport"
+        1.0 When hindsight had ended, I felt an amusing event in Newport.
+        2.0 When the backward view of time had begun, I felt a very funny event in Newport.
+        2.0 When a backward look toward the future began, I felt amused by a funny event in Newport.
+        1.0 When the look back began, I felt an amusing occurrence in Newport.
+   C* selection 1.33, new 1.25: { SOMEONE(=+5) | o } { GIVE(=0) | i T-2 } E { HAPPEN | o D-3 } { MOOD(=+5) | a } PI "Newport" { TIME SEE BEGIN(=+3) | e } PI { TIME SEE | o } { TIME(=-1) | a }
+        1.0 I gave a funny event in Newport, recently and late in the timetable.
+        2.0 I recently had a funny event at Newport, a visit just now.
+        1.0 I exchanged a very funny event in Newport, seen later on, part of what was seen recently.
+        1.0 I gave a funny event in Newport recently, on a recent schedule.
+6. -0.03 The missiles were to be armed with an underwater bomb.
+   A  selection 0.83, new 0.75: { FIGHT(=+5) LONG(=0) | o tool N+3 D+3 } { MOVE(=+5) ABOVE(=+5) | a } { JOIN(=+5) FIGHT | i V-4 T-2 R+3 } E { HEAT(=+5) SAY(=+5) FIGHT(=+5) | o tool D-3 } { ABOVE(=-5) LAND(=-5) | a }
+        0.0 The guns, rushing upward, were later joined in battle with an underground cannon.
+        1.0 The rising weapons were later joined in battle by a loud firearm, low at sea.
+        1.0 The war cords are rising fast; war was joined, and afterward a loud, hot weapon was used, low and below sea level.
+        1.0 High-speed weapons were later engaged by a cannon, underwater.
+   B* selection 1.17, new 0.83: { LONG MOVE(=+5) ABOVE(=+5) | o N+3 D+3 } FOR { FIGHT(=+5) | o } { JOIN | i T-2 R+3 } E { THING(=-5) FIGHT(=+5) | o D-3 } { INSIDE(=+5) LAND(=-5) | a } FOR { HAPPEN HEAT(=+5) SAY(=+5) | o }
+        1.5 Long-range missiles are meant for war, and they were later joined to a submerged war machine for an explosion.
+        1.0 The rising beams for war would later be joined to an underwater weapon for explosions.
+        0.0 The hoists for war were later joined to a landlocked weapon for a heated argument.
+   C  selection 0.67, new 1.00: { SOMEONE(=-5) | o N+3 } { JOIN | i T-2 R+3 } E { HEAT(=+5) FEEL(=+5) FIGHT(=+5) | o tool D-3 } { LAND(=-5) INSIDE(=+5) | a } PI { FIGHT MOVE(=+5) LONG(=0) | o tool N+3 D+3 }
+        1.0 They later joined a violent weapon, submerged among the torpedoes.
+        1.0 They were later connected to a fierce, submerged weapon, along with the rapid missiles.
+        1.0 They later joined with an intense weapon used underwater, alongside the missiles.
+        1.0 They later joined a fierce underwater weapon, in the torpedo tubes.
+33. -0.03 Mr. Rosenberg suggested that they go out and find one.
+   A  selection 1.00, new 1.25: { SOMEONE SEX(=+5) | o } { "Rosenberg" | a } { SAY WANT(=+2) | i T-2 } E [ { SOMEONE(=-5) | o N+3 } { MOVE INSIDE(=-4) | i T+2 } AND { GIVE(=0) SEE | i A+5 } E { "1" | a } { THING(=-5) | o D-3 } ]
+        1.0 A man, Rosenberg, said he wanted others to go inside and fully see a single object.
+        1.0 A man named Rosenberg said he wanted them to move in and to have seen one thing.
+        1.0 Rosenberg said he would like them to go inside and see one thing.
+        2.0 Rosenberg asked them to go outside and fetch a stone.
+   B* selection 1.50, new 1.00: { SOMEONE SEX(=+5) | o } "Rosenberg" { SAY GIVE THINK(=-2) | i T-2 } [ { SOMEONE(=-5) | o } { MOVE INSIDE(=-5) | i } AND { SEE GIVE(=0) | i } E { THING | o D-3 } ]
+        1.0 A man named Rosenberg spoke and gave it some thought, while others went outside and noticed a thing.
+        1.0 The man Rosenberg said, doubtfully, that others move outside and look at a thing.
+        1.0 A man named Rosenberg said he doubted that others left and saw a thing.
+        1.0 A man, Rosenberg said somewhat doubtfully, that others went outside and looked at a thing.
+   C  selection 1.33, new 0.83: { SEX(=+5) | a } "Rosenberg" { SAY GIVE(=+5) THINK | i T-2 } [ { SOMEONE(=-5) | o N+3 } { INSIDE(=-5) MOVE | i M-3 } ; { SOMEONE(=-5) | o N+3 } { GIVE(=0) SEE | i A+5 M-3 } E { "1" | o } ]
+        1.0 Rosenberg, a man, announced that they might have left, and that they had probably seen one.
+        1.0 The male Rosenberg said and thought: strangers probably moved outward; strangers probably saw the "1" and completed the exchange.
+        0.5 Male Rosenberg said strongly that others might leave; and others might have fully seen the number "1".
+40. -0.04 During the summers, Towsley often needed the assistance of a company operator.
+   A* selection 1.17, new 1.50: LA [ { TIME HEAT(=+4) | o N+3 D+3 } { HAPPEN | i T-2 } ] "Towsley" { MANY(=+3) TIME | e } { VALUE(=+5) WANT | i T-2 } E { DO FRIEND(=+4) | o D+3 } PI { SOMEONE DO ART(=-4) | o D-3 } PI { PART(=+5) SOMEONE VALUE | o D-3 }
+        1.5 When the hot season came, Towsley often longed for a friendly act from a technician among the valued elite.
+        1.0 When the warm seasons came, Towsley often cherished a kind deed by a craftsman, among precious people.
+        1.5 When summers came, Towsley often cherished the kind act of a technical worker in a valued group.
+        2.0 When summer came, Towsley often badly needed a kind act from someone in a technical role among a valued group.
+   B* selection 1.17, new 1.25: { INSIDE(=+5) | e } PI { TIME HEAT(=+4) | o N+3 D+3 } "Towsley" { MANY(=+3) | e } { VALUE(=+5) WANT | i T-2 } E { GIVE DO | o D+3 } PI { SOMEONE DO ART(=-4) | o D-3 } PI { VALUE DO PART(=+5) | o }
+        2.0 Inside the summers, Towsley often wanted the gift of a technician's valuable service.
+        1.0 Inwardly, in the hot seasons, Towsley often valued and wanted the gift of a certain technical deed, and the whole of valuable work.
+        1.0 Inside, among the warm times, Towsley often valued and wanted the giving act, part of a technical act, and part of all valuable acts.
+        1.0 In the summer months, Towsley often cherished the gift made for a technician, which is a complete treasure.
+   C  selection 1.00, new 1.50: LA [ { TIME HEAT(=+4) | o N+3 D+3 } { HAPPEN | i T-2 } ] "Towsley" { MANY(=+3) | e } { VALUE(=+4) WANT | i T-2 } E { FRIEND(=+4) DO | o quality D+3 } PI { DO ART(=-5) | o agent D-3 } PI { PART(=+5) VALUE GIVE(=0) | o }
+        1.0 When the summers came, Towsley often valued the kindness of an engineer in the marketplace.
+        2.0 If the hot times happened, Towsley often wanted the kindness of a technician, part of a valuable exchange group.
+        1.5 If the summers happened, Towsley often valued the friendliness of a technician in a valued group.
+26. -0.06 It had a festering hole as big as a silver dollar.
+   A* selection 0.50, new 0.62: { PLACE MANY(=-5) BODY | o D-3 } { GOOD(=-4) LIVE(=-4) CHANGE | a } [ { BIG SAME(=+5) | i } E { THING(=-5) VALUE GIVE(=0) | o D-3 } FROM { "silver" | o } ] PI { SOMEONE(=-2) THING(=+4) | o } { HAPPEN | i T-2 }
+        0.5 A decaying mortuary place, exactly like a large silver object, happened to a certain creature.
+        0.5 An empty, decaying place resembles a material object made of silver, and an animal appeared.
+        1.0 A deserted, decaying place containing a huge, cheap silver object happened to an animal.
+        0.5 A deserted, deteriorated place, equal in size to a silver coin, once happened among animals.
+   B  selection 0.33, new 0.25: { BODY JOIN(=-4) INSIDE(=+3) | o D-3 } { CONSUME(=-4) GOOD(=-5) GRAIN(=-3) | a } { BIG SAME(=+5) | a } [ { VALUE THING(=-5) | o tool D-3 } FROM "argentum" { BIG | i } ] PI { SOMEONE(=-2) THING | o } { HAPPEN | i T-2 }
+        0.0 A large, identical, poisonous inner body, with a silver metal tool, happened among some things.
+        0.5 A body joint that leaks foul liquid, equally large, and a cheap silver instrument that is big happened to a few things.
+        0.0 A body partly separated inside, something bad, liquid-like, and equally big; a stone-valued tool made of silver was large; part of someone's belongings happened.
+        0.5 A massive toxic organ was found in some creatures.
+   C  selection 0.00, new 1.17: { BODY JOIN(=-4) INSIDE(=+3) | o D-3 } { CONSUME(=-4) GRAIN(=-3) GOOD(=-4) | a } [ { BIG SAME(=+5) | i } E { VALUE GIVE(=0) THING(=-5) | o D-3 } FROM { "argentum" | o } ] PI { THING | o D+3 } { HAPPEN | i T-2 }
+        1.5 A harmful bodily discharge, about the size of a silver coin, happened to the thing.
+        1.0 A body part that badly leaks fluid was the same size as a silver object, and the thing happened.
+        1.0 A leaking joint, worth as much as a silver coin, happened in the thing.
+48. -0.06 They stopped expecting her to die the next minute, but only in the next day or two.
+   A  selection 0.17, new 0.75: { SOMEONE(=-5) | o N+3 } { BEGIN(=+5) THINK | i T-2 } [ { SOMEONE SEX(=-5) | o D+3 } { BEGIN(=+5) LIVE | i R+3 } { TIME(=+1) PART(=-5) | e D+3 } ] ; { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { THINK | i T-2 } [ { SOMEONE SEX(=-5) | o D+3 } { BEGIN(=+5) LIVE | i R+3 } { INSIDE(=+5) | e } { TIME(=+1) | a D+3 } "1" { THINK(=-3) | e } "2" { TIME HEAT ABOVE | o N+3 } ]
+        1.0 Others stopped thinking, and the woman will soon die; conversely, others thought she would die soon, perhaps in two years.
+        1.0 Strangers stopped thinking; the woman briefly ended her life later; differently, strangers thought the woman, ending later inside, briefly doubted "1" and "2" high-temperature periods.
+        1.0 They stopped thinking, and the woman died soon after; conversely, they thought she died indoors, perhaps around one or two in the afternoon.
+        0.0 Others began to think the woman would soon start to live; differently, others thought she would begin living inside, with "1" slightly thinking about "2" summer-times.
+   B* selection 1.33, new 0.88: { SOMEONE(=-5) | o N+3 } { BEGIN(=+5) | i T-2 } E [ { THINK SIDE(=+5) | i } E [ { SOMEONE SEX(=-5) | o D+3 } { BEGIN(=+5) LIVE | i T+2 } { TIME(=+1) PART(=-5) | e } ] ] ; { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { THINK | i T-2 } E [ { SOMEONE SEX(=-5) | o D+3 } { BEGIN(=+5) LIVE | i T+2 } { TIME(=+1) | e } PI { TIME SEE HEAT(=+3) | o N+1 } "1-2" ]
+        0.5 Others began to look ahead to a woman who will start to live shortly; conversely, others thought a woman will begin living soon, in a few summers, "1-2".
+        2.0 They ended by thinking ahead that the woman would soon die; differently, they thought she would die shortly, in one to two summers.
+        0.0 Others began to think forward about a woman who will soon begin living in part of the time; conversely, others thought that a woman will begin to live soon, among a few warm-seen times, "1-2".
+        1.0 They started planning for the woman to die soon, and differently, they thought she would die within a summer or two.
+   C  selection 1.00, new 1.17: { SOMEONE(=-5) | o N+3 } { BEGIN(=+5) | i T-2 } E [ { THINK TIME(=+2) | i } E [ { SOMEONE SEX(=-5) | o } { LIVE(=-5) | i T+2 } { TIME(=+1) | e I+5 } ] ] ; { SAME(=-5) | e } { SOMEONE(=-5) | o N+3 } { THINK TIME(=+2) | i T-2 } E [ { SOMEONE SEX(=-5) | o } { LIVE(=-5) | i T+2 } { TIME INSIDE(=+5) | e } "1-2" { TIME LIVE(=-2) | o N+1 } ]
+        1.0 They once began planning for a woman who would die very soon, while, conversely, they planned for a woman who would die within 1-2 years.
+        1.0 They ended, thinking about the future, that a woman will die very soon. Conversely, they thought about the future: a woman will die within a year or two.
+        1.5 They began to think a man would soon die; in contrast, they had thought he would die within one or two nights.
+58. -0.07 Yet even then we did nothing much but talk, and maybe neck a little.
+   A  selection 1.33, new 1.33: { SAME(=-5) | e } { TIME(=-2) | e D+3 } { SOMEONE(=+5) | o N+3 } { DO | i T-2 } E { MANY(=-5) BIG | a } { THING | o } { JOIN(=-5) | e } { SAY | o } ; AND { THINK(=-3) | e } { BODY TOUCH(=-4) WANT(=+5) | i T-2 I-5 }
+        2.0 Formerly we did none of the great things apart from speaking, and doubtfully we barely embraced.
+        1.0 Differently, earlier, we did not make big things separately, a speech; and doubtfully, the body barely wanted to touch softly.
+        1.0 Earlier, we did small things separately by speech, and doubtfully we barely touched them.
+   B* selection 1.50, new 1.12: { SAME(=-5) | e } { TIME(=-3) | e } { SOMEONE(=+5) | o N+3 } { DO | i T-2 M-5 } E { THING MANY(=+3) | o } ; { SOMEONE(=+5) | o N+3 } { SAY | i T-2 } ; AND { TOUCH WANT BODY | i T-2 M-3 } { MANY(=-1) | e }
+        1.5 Long ago, we did not do many things; we spoke, and the body perhaps wanted to touch, but rarely.
+        1.0 Conversely, long ago we did not do many things; we said so, and we perhaps seldom sought physical touch.
+        1.0 Previously we did not do many things; we said so, and we probably did not desire physical contact, though few did.
+        1.0 Conversely, previously we had not done many things; we said so, and we rarely, perhaps, wanted to touch the body.
+   C  selection 1.17, new 1.12: { SAME(=-5) THINK | e } { TIME(=-3) | e } { SOMEONE(=+5) | o N+3 } { DO | i T-2 M-5 } E { MANY(=+3) | a } { THING | o } ; { SOMEONE(=+5) | o N+3 } { SAY | i T-2 } { MANY(=-1) | a } { THING | o } ; { SOMEONE(=+5) | o N+3 } { TOUCH(=-4) WANT(=+5) | i T-2 M-3 } { MANY(=-1) | e }
+        1.0 Previously, without thinking, we did not do many things; we said few things; we may have tenderly loved them, rarely.
+        1.5 Conversely, we previously did not do many things, we said few things, and we may have seldom wanted to touch.
+        1.0 Thinking differently, in the past we did not do many things; we said few things; we probably gently wanted little.
+        1.0 Lately we have thought differently: we did not do many things, we said few things, and we probably loved them only a little.
+1. -0.10 The Skipjack became the fastest submarine ever built.
+   A* selection 1.83, new 1.17: "Skipjack" { BEGIN(=-5) SAME(=+5) | i T-2 } E { MOVE ABOVE(=-5) LAND(=-5) | o tool D+3 } { MOVE(=+5) | a C+5 } PI { MOVE ABOVE(=-5) LAND(=-5) | o tool N+5 } [ { DO JOIN | i V-4 T-2 R-3 } ]
+        1.5 Skipjack began the same, as the fastest of all submarines, which had been built earlier.
+        1.0 Skipjack began the submarine, the fastest of all, which had been assembled earlier.
+        1.0 Skipjack began the same way as the submarine, the fastest of all submarines that had been joined earlier.
+   B  selection 1.50, new 1.00: "Skipjack" { BEGIN(=-5) SAME(=+5) | i T-2 } E { MOVE INSIDE(=+4) LAND(=-5) | o tool D+3 } { MOVE(=+5) | a C+5 } [ { DO JOIN(=+5) | i V-4 A+5 } { TIME(=-3) MANY(=+5) | e } ]
+        1.0 Skipjack started exactly as the submarine did, and it was the fastest, having always been joined before.
+        1.0 Skipjack began just like the fastest submarine, which has always been fully connected beforehand.
+        1.0 Skipjack began identically to the submarine: the fastest one, built long ago.
+        1.0 Skipjack began the submarine, the fastest one, which had been built long ago.
+   C  selection 1.33, new 1.62: "Skipjack" { CHANGE | i T-2 } E { MOVE LAND(=-5) ABOVE(=-5) | o tool D+3 } { MOVE(=+5) | a C+5 } PI { MOVE LAND(=-5) ABOVE(=-5) | o tool N+5 } { DO | a V-4 T-2 }
+        1.5 Skipjack changed the submarine, which was built as the fastest of all submarines.
+        2.0 "Skipjack" changed into the fastest of all the sea vehicles, which was done.
+        1.5 Skipjack was converted into a submarine, the fastest of all submarines, and it was built.
+        1.5 The Skipjack converted the submarine, making it the fastest of all submarines that had been built.
+30. -0.10 Sprouted grains and seeds are used in salads and dishes such as chop suey.
+   A* selection 1.33, new 0.88: { CONSUME THING(=0) GRAIN(=0) | o N+3 } AND { THING(=0) BEGIN(=-5) | o N+3 } [ { BEGIN(=-5) CHANGE BIG | i T-2 A+5 } ] { PART(=-2) | i } E { CONSUME DO THING(=0) | o result N+3 } { HEAT(=-3) | a } AND { CONSUME DO | o result N+3 } LIKE { CONSUME JOIN HEAT(=+4) | o result } PI { "China" | o }
+        1.0 Grains and sprouts that had grown are parts of lukewarm food, and foods like hot dishes from China.
+        0.5 Consumed plain solids and starting things began changing greatly; partly, the consumed results are somewhat cool, and consumed results are like the hot consumed joined results of "China".
+        1.0 Grains and plants are consumed, and the plants that started growing have fully matured; part of them become warm dishes, and the foods are like the hot combined dishes of China.
+        1.0 Foods and starter ingredients, which have greatly changed, are partly mild food products, and also foods resembling hot Chinese dishes.
+   B  selection 1.00, new 1.17: { GRAIN THING(=0) | o N+3 } AND { THING(=0) BEGIN(=-5) PART | o N+3 } { THING(=0) BEGIN(=-5) ABOVE(=+3) | a A+5 } { JOIN | i V-4 } { INSIDE(=+5) | e } PI { CONSUME THING(=0) JOIN | o N+3 } AND { CONSUME DO | o result N+3 } LIKE { CONSUME JOIN HEAT(=+3) | o } PI "China"
+        1.5 Plant grains and sprouts are fully joined inside plant foods and dishes, like the hot soups of China.
+        1.0 Gases and solid particles, having risen, are joined within food and consumed products, like the hot dishes of China.
+        1.0 Liquids and initial components, completed and elevated, are joined inside combined consumables and food products, like a warm dish in China.
+   C  selection 1.17, new 0.88: { CONSUME THING(=0) GRAIN(=0) | o N+3 } AND { THING(=0) BEGIN(=-5) PART(=-5) } { BEGIN(=-5) BIG THING(=0) | a A+5 } { SAME | i } E { PART(=-2) | o N+3 } PI { CONSUME THING(=0) HEAT(=-4) | o N+3 } AND { CONSUME DO | o result N+3 } LIKE { JOIN CONSUME | o result } PI { "China" | o }
+        0.5 Foods and basic components, already large, are the same as parts of cold foods and food products, like Chinese cuisine.
+        1.0 Grains and seeds, fully sprouted, are the same as parts of cold plant food and food products like the combined ones in China.
+        1.0 Solid foods and fully grown seeds are equal to some parts in cooled dishes and food products resembling a meal in China.
+        1.0 Grain foods and fully grown seeds are like parts of cold foods, and food products are like the combined dishes found in China.
+25. -0.11 A tsunami is not a single wave but a series.
+   A  selection 0.83, new 0.50: { ABOVE LAND(=-5) BIG(=+5) | o D-3 } { SAME(=+5) | i M-5 } E { "1" | a } { ABOVE(=+3) LAND(=-5) MOVE | o } ; { ABOVE LAND(=-5) BIG(=+5) | o D+3 } { SAME(=+5) | i } E { PART(=+5) | o D-3 } FROM { ABOVE(=+3) LAND(=-5) MOVE | o N+3 } [ { MOVE SIDE(=-4) | i } E { SAME(=+5) | o } ]
+        0.0 A vast sky is not one thing; the sky is a whole formed from winds that retreat to the same place.
+        0.0 The vast sky is never a single aircraft; the same vast sky is a crowd of flying things, which returns to the same.
+        0.5 A large craft above the water is not the same as one aircraft; the large craft is the same as a whole part made from several aircraft that move back to the same thing.
+        1.5 A vast ocean is not one wave; the whole ocean is identical to the collection of waves, returning the same thing.
+   B* selection 1.00, new 0.33: { LAND(=-5) MOVE BIG(=+5) | o D-3 } { SAME | i M-5 } E "1" { LAND(=-5) ABOVE(=+3) MOVE | o } ; { SAME(=-5) | e } { SAME | i } E { PART(=+5) SIDE(=-4) | o D-3 } PI { LAND(=-5) ABOVE(=+3) MOVE | o N+3 }
+        0.5 A giant wave is not the same as a single rising wave, while a large rear group is, conversely, the same as among the waves.
+        0.0 A huge ship is not the same as the boat; differently, the same whole rear section belongs to several ships.
+        0.5 A huge wave is not one ship; differently, it resembles a rear section of the fleet.
+   C  selection 0.33, new 0.50: { LAND(=-5) BIG(=+5) MOVE | o D-3 } { SAME(=+5) | i M-5 } E { "1" | a } { LAND(=-5) ABOVE(=+4) MOVE | o } ; { THING | o D+3 } { SAME(=+5) | i } E { PART(=+5) | o D-3 } PI { LAND(=-5) ABOVE(=+4) MOVE | o N+3 } [ { SAME(=-5) TIME | e } { MOVE | i } ]
+        0.0 A large ship is not the same as one seaplane, and the thing is the same as a part of the aircraft, moving differently.
+        1.0 A huge wave is not a single tide, and the thing is the same as the whole tides moving at a different time.
+        0.0 An ocean is not a single continent; a thing is part of the continents, moving at different times.
+        1.0 A great ocean wave does not equal one tide, and the same thing as a whole is part of tides that move at other times.
+20. -0.12 There are two sides of a coin for this decision.
+   A  selection 1.33, new 1.12: { THINK(=+5) | o D+3 } { NEAR(=+5) | a } { JOIN PART | i } E "2" { SAME(=-5) SEE | o N+3 } LIKE { VALUE BIG(=-4) GRAIN(=+5) | o tool D-3 }
+        1.0 The decision is close at hand, joining the two opposite sides, like a coin.
+        1.0 The nearby decision joins two differing views, like a solid, precious tool.
+        1.0 The nearby decision partly joined two contrasting views, which look like a solid bullion bar.
+        1.5 The immediate decision involves differing views, much like a small coin.
+   B  selection 1.00, new 1.25: { THINK(=+5) | o result D+3 } { NEAR(=+5) | a } { JOIN | i } E { PART SEE | o N+3 } "2" { SAME(=-5) | a } LIKE { VALUE THING(=-5) BIG(=-4) | o D-3 }
+        1.5 The present decision joins two opposing aspects, like a trinket.
+        1.5 The close decision connects two opposite views, like a small cheap thing.
+        1.0 The nearby decision joins visible parts, two opposite ones, like a small jewel.
+        1.0 The immediate decision joins two different viewpoints, resembling a precious rock.
+   C* selection 1.50, new 1.00: { THINK(=+5) | o D+3 } { JOIN | i } E "2" { PART | o N+1 } { SAME(=-5) | a } LIKE { VALUE TOUCH(=+4) BIG(=-4) | o D-3 }
+        1.0 The decision joins two different parts, like a small, hard, valuable object.
+        1.0 The decision joins two different parts, like a precious, hard, small thing.
+        1.0 The decision joins a few of the two different parts, like a small, hard, valuable object.
+49. -0.12 He let go of the shirt, and Jess slumped to the floor.
+   A  selection 0.83, new 1.50: { SOMEONE(=-5) SEX(=+5) | o } { BEGIN(=+5) TOUCH JOIN | i T-2 } E { LONG(=-5) BODY ABOVE | o D+3 } ; "Jess" { MOVE ABOVE(=-5) LIVE(=-2) | i T-2 } { LAND(=+5) PLACE ABOVE(=-5) | e D+3 }
+        1.0 He fastened the blanket shut, and Jess lay down to sleep on the ground.
+        1.5 The man ended contact with the upper body; Jess sank, half asleep, down to the dry ground.
+        2.0 He ended the connection to the upper garment, and Jess fell asleep, down on the ground.
+   B  selection 0.50, new 0.88: { SOMEONE SEX(=+5) | o D+3 } { BEGIN(=+5) TOUCH JOIN | i T-2 } E { LONG(=-5) | o D+3 } FOR { BODY PART(=-2) ABOVE(=+3) | o } ; AND "Jess" { MOVE ABOVE(=-5) LIVE(=-2) | i T-2 } PI { ABOVE(=-5) INSIDE(=0) | o D+3 } PI { PLACE LIVE | o }
+        0.5 The man finished sewing the thread for the upper body part, and Jess lay down at the bottom edge of the house.
+        1.0 The man finished touching and joining the cord for the upper body part; and Jess moved down, asleep, at the lower edge of a house.
+        1.0 The man finished tying the thread around his upper body, and Jess went down to the basement of the house.
+        1.0 The man began sewing fabric for the upper body, and Jess went to bed on the lower floor of a home.
+   C* selection 1.00, new 1.00: { SOMEONE SEX(=+5) | o } { BEGIN(=+5) | i T-2 } E [ { GIVE(=-3) | i } E { LONG(=-5) BODY ABOVE | o D+3 } ] ; "Jess" { MOVE ABOVE(=-5) LIVE(=-2) | i T-2 } [ { TOUCH | i } E { PLACE ABOVE(=-5) | o D+3 } PI { PLACE LIVE | o } ]
+        1.0 A man began to seize the long lower body, and Jess lay down, touching the lower part of a dwelling.
+        1.0 A man finished handing over the top garment, and Jess lay down, touching the bed.
+        1.0 A man began to hand over the upper fabric; Jess moved downward, half asleep, and touched the lowest part of the dwelling.
+        1.0 A man began to take off his shirt; Jess moved down a little and touched the lower part of a living space.
+39. -0.14 So far as I can see, there is only one way out for the positivist.
+   A* selection 0.50, new 0.67: LA [ { SOMEONE(=+5) | o } { KNOW(=0) | i } ] { MANY(=-1) | e } { "1" | a } { PLACE MOVE INSIDE(=-5) | o } FOR { THINK ART(=+4) | o agent D+3 } [ { WANT | i } E { KNOW SEE ART(=-5) | o } ] { HAPPEN | i }
+        1.0 If I know, one exit rarely happens for the artist who wants technical sight.
+        0.0 When I know, rarely does an exit happen for the artist who wants to see technology.
+        1.0 If I am aware, a single exit rarely happens for the critic who wants to see the science.
+   B  selection 0.33, new 0.75: { SOMEONE(=+5) | o } { THINK | i } [ { DO MOVE INSIDE(=-5) | o tool } "1" { HAPPEN | i } FOR { SOMEONE THINK | o D+3 } [ { THINK(=+5) | i } E { KNOW ART(=-5) SEE | o } ] ; { DO | o tool } { SAME(=-5) | a } { HAPPEN | i M-5 } ]
+        1.0 I think that the one outside vehicle happens for the thinker, who decides to see science, and a different tool does not happen.
+        0.5 I think: the outward-moving tool, "1", happens for the thinker, who decides to see scientific knowledge; a different tool does not happen.
+        1.0 I think that one external tool happens for the thinker, who decides to learn technical seeing; a different tool does not occur.
+        0.5 I think that an external device, "1", happens for the thinker, who decides on technical knowledge of appearances; another tool does not happen.
+   C  selection 0.00, new 1.00: { SOMEONE(=+5) | o } { THINK | i } [ { "1" | a } { DO | o tool } FOR { MOVE INSIDE(=-5) | o } { HAPPEN | i } FOR { THINK ART(=+5) | o agent D+3 } [ { SOMEONE(=-5) | o } { THINK(=+5) | i } E { SEE CAN | a } { KNOW(=+5) ART(=-5) | o } ] ; { SAME(=-5) DO | o tool } { HAPPEN | i M-5 } ]
+        1.0 I think that a single tool for outward movement happens to be for the philosopher, who believes someone sees capable knowledge of technology, while a different tool does not happen.
+        1.0 I think one means of going out happens for the scholar, who decides what is possible, but the opposite means never happens.
+        1.0 I think a single means of leaving serves the philosopher, who holds that seeing is possible; the opposite means does not happen.
+        1.0 I think that one means of leaving happens for the thinker, who others decide is easily seen and knows technology; a different means does not happen.
+19. -0.15 However, some formulas are used more than others.
+   A* selection 1.17, new 1.25: { SAME(=-5) SAY | e } { MANY(=0) | a } { TEXT ART(=-5) MEASURE | o N+3 } { MANY(=+3) | e C+3 } { DO GIVE(=0) | i V-4 } ; { SAME(=-4) | a } { TEXT ART(=-5) MEASURE | o N+3 } { MANY(=+3) | e C-3 } { DO GIVE(=0) | i V-4 }
+        1.0 Conversely, some technical measurements are produced more often, while special technical measurements are produced less often.
+        1.0 Conversely, some technical specifications are made more often; similar technical specifications are made less often.
+        1.0 Speaking oppositely, some technical measurement texts are done more often; special technical measurement texts are done less often.
+        2.0 In contrast, some technical figures are handled more often; similar technical figures are handled less often.
+   B  selection 1.00, new 1.33: { SAME(=-5) THINK | e } { TEXT ART(=-5) MEASURE | o N+3 } { MANY(=0) | a } { SAME(=+5) | i } E { DO | o tool N+3 } { MANY(=+3) | e C+3 } ; { TEXT ART(=-5) MEASURE | o N+3 } { SAME(=-5) | a } { SAME(=+5) | i } E { DO | o tool N+3 } { MANY(=+3) | e C-3 }
+        2.0 Differently, some technical measures are the same as tools used more often, while different technical measures are the same as tools used less often.
+        1.0 Doubtfully, some scientific data texts are the same as the tools used more often; differently, the scientific measures are different and are the same as the tools used less often.
+        1.0 Viewed differently, some data resemble tools more often; other, different data resemble them less often.
+   C  selection 1.00, new 1.62: { SAME(=-5) JOIN | e } { TEXT RULE ART(=-4) | o N+3 } { MANY(=0) | a } { DO | i V-4 } { MANY(=+3) | e C+3 } { SAME(=-5) TEXT RULE | o N+3 }
+        1.0 Conversely, some official technical documents are produced, many more than informal texts.
+        1.5 Separately, some technical documents are drafted more often than different written rules.
+        2.0 Separately, some technical regulations are made more often than other statutes.
+        2.0 Separately, some official technical documents are produced more often than different official texts.
+5. -0.19 To accomplish this would necessitate some changes in methods, he said.
+   A* selection 1.50, new 1.00: { SOMEONE(=-4) SEX(=+5) | o } { SAY | i T-2 } E [ [ { DO BEGIN(=+5) GOOD | i } E { WANT DO | o result D+3 } { NEAR(=+5) | a } ] { WANT VALUE(=+5) | i T+2 } E { CHANGE | o N+3 } { MANY(=0) | a } PI { DO RULE | o N+3 } ]
+        1.0 Some men said they achieved the close, desired result and will want some valuable changes to official acts.
+        1.0 A man said he would finish well the nearby desire-result, and he will want some changes in official acts.
+        1.0 A man said he had finished well the purpose nearby, and that he will want some changes in rules.
+        1.0 A man said that beginning to do good, the desired result is near, and he will value some changes in government.
+   B  selection 1.17, new 1.25: { SOMEONE(=-4) SEX(=+5) | o } { SAY | i T-2 } [ LA [ { DO BEGIN(=+5) | i } E { THING NEAR(=+5) | o D+3 } ] { CHANGE | o N+1 } PI { DO RULE | o N+3 } { VALUE(=+5) | i R+3 M+4 } ]
+        1.0 A man said that when someone begins to do the nearby thing, a few changes in the administration will certainly be valued later.
+        1.5 Certain men said that if the nearby thing ends, a few changes in governance will surely be valued later.
+        1.5 A man said that if he begins the nearby thing, a few changes in official actions will certainly be valued later.
+        1.0 He said that if he stops the nearby thing, a few changes in the laws will certainly prove vital later.
+   C  selection 0.67, new 1.33: { SOMEONE(=-5) SEX(=+5) | o D+3 } { SAY | i T-2 } [ [ { DO BEGIN(=+5) | i } E { DO WANT | o result D+3 } ] { CHANGE | i T+2 K+5 } E { DO KNOW | o N+3 } { MANY(=0) | a } ]
+        1.0 The men said they finished the act they wanted and will force some changes in learning.
+        1.0 The man said that ending the wanted act will force others to know some actions.
+        2.0 The man said he would begin the result he wanted and would be forced to change some practices.
+7. -0.22 Yet this basic condition of outlawry and anarchy is not the work of Katanga.
+   A  selection 1.00, new 0.67: { SAME(=-5) SAY | e } "Katanga" { DO BEGIN(=-5) | i M-5 } E { HAPPEN PLACE | o quality D+3 } { NEAR(=+5) | a } { ABOVE(=-5) VALUE(=+4) | a } FROM { RULE(=+5) SAME(=-5) | o quality } AND { RULE(=+4) MANY(=-5) | o quality }
+        1.0 Conversely, Katanga did not begin the event's central location, which is moderately valuable, made from the difference of official law and the lack of rules.
+        0.0 Differently spoken, Katanga does not begin the nearby event place, which is low but valuable, made from official difference and official absence.
+        1.0 Quietly, Katanga did not start the nearby, undervalued quality of place, which comes from official yet different standards and from unrecognized authority.
+   B* selection 1.50, new 0.50: { SAME(=-5) THINK | e } "Katanga" { DO | i M-5 } E { HAPPEN CHANGE(=-5) | o quality D+3 } { NEAR(=+5) | a } { BEGIN(=-5) INSIDE(=+5) | a } FROM { RULE(=+5) MANY(=-5) | o quality } AND { RULE(=+4) MANY(=-5) | o quality }
+        0.5 Unlike Katanga, which does not act, the nearby domestic upheaval arises from a lack of law and a lack of authority.
+        0.0 Conversely, Katanga did not achieve close, inner stability, which comes from lawlessness and lack of authority.
+        1.0 Wrongly, Katanga did not create close internal stability from lawlessness and lack of authority.
+        0.5 In contrast, Katanga did not maintain its immediate internal stability, which stems from a lack of official authority and institutional power.
+   C  selection 1.00, new 1.00: { SAME(=-5) JOIN | e } "Katanga" { DO | i M-5 T-2 } E { HAPPEN | o quality D+3 } { ABOVE(=-5) VALUE(=+4) | a } FROM { RULE(=+5) MANY(=-5) | o quality } AND { RULE(=+4) MANY(=-5) | o quality }
+        1.0 Separately, Katanga did not make the event undervalued, due to lack of authority and institutional power.
+        1.5 Separately, Katanga never caused the event of lesser value that comes from the lack of official rule and the lack of authority.
+        0.5 Separately, Katanga did not do the quality of the event, which is cheap and made from lawlessness and informality.
+        1.0 Separately, Katanga did not experience an unworthy event, stemming from lawlessness and a lack of informal rules.
+54. -0.22 I must say the figure was well made up.
+   A* selection 1.00, new 1.12: { SOMEONE(=+5) | o } { SAY | i K+5 V-4 } [ { BODY | o D+3 } { ART CHANGE SEE | i T-2 V-4 } { GOOD(=+4) | e } ]
+        1.0 I was forced to say that the body of art was seen very well.
+        1.0 I am made to say: the body was technically changed and seen well.
+        1.5 I am forced to say that the body was well transformed by art.
+        1.0 I was made to say that the body had been well photographed.
+   B  selection 0.83, new 1.25: { SOMEONE(=+5) | o } { SAY | i K+5 V-4 } E [ { BODY | o D+3 } { SEE | a } { CHANGE SEE ART | i T-2 V-4 } { GOOD(=+3) | e } ]
+        1.0 I was made to say that the body had been skillfully changed by visual art.
+        1.0 I am forced to say that the visible body was nicely altered by art.
+        1.5 I was forced to say the visible body had been changed well through art.
+        1.5 I was forced to say that the visible body was artfully and well transformed.
+   C  selection 0.33, new 1.67: { SOMEONE(=+5) | o } { SAY | i M+4 } E [ { BODY SEE | o D+3 } { DO ART CHANGE | i T-2 V-4 } { GOOD(=+3) | e } ]
+        2.0 I certainly say the appearance was artfully and well changed.
+        1.5 I am certain to say that the image of the body was well altered by art.
+        1.5 I certainly say the appearance was well altered by art.
+24. -0.24 That way he can truck his parts right indoors and unload them under the roof.
+   A  selection 0.67, new 1.00: { HAPPEN SAME(=+5) | e } { SOMEONE(=-2) SEX(=+5) | o } { CAN | e } { MOVE BIG(=+3) THING(=-5) | i K+3 } E { THING(=-5) PART DO | o N+3 D+3 } PI { SOMEONE(=-2) SEX(=+5) | o } { INSIDE(=+5) PLACE LIVE | e } AND { MOVE ABOVE(=-4) THING(=-5) | i K+3 } E { SOMEONE(=-5) THING(=-5) | o N+3 } [ { ABOVE(=-5) | i } E { PART ABOVE(=+5) | o D+3 } PI { PLACE LIVE | o D+3 } ]
+        1.0 The same thing happens: a man can force a big machine to move among the parts of a man living inside, and can force inanimate things down onto others, lowering the upper part of the dwelling.
+        1.0 Equally, some men can easily make large objects move among the parts of objects inside homes, and make other objects descend toward the upper parts in the house.
+        1.0 Similarly, a man can make people move large stone blocks in the house, and can make things descend from the upper part of the house.
+        1.0 Similarly, a man can be forced to move heavy machine parts, and in his indoor home he is forced to lower others, the upper part of the house.
+   B  selection 0.83, new 1.38: { DO NEAR(=+5) | e } { SOMEONE(=-2) SEX(=+5) | o } { CAN | i } [ { MOVE GIVE LAND(=+5) | i } E { PART DO ART(=-4) | o N+3 } PI { SOMEONE(=-2) SEX(=+5) | o } { INSIDE(=+5) PLACE | e I+4 } ; AND { MOVE ABOVE(=-4) JOIN(=-4) | i } E { PART DO ART(=-4) | o N+3 D+3 } { ABOVE(=-4) | e } PI { PART ABOVE(=+5) | o D+3 } PI { PLACE LIVE | o D+3 } ]
+        2.0 Here, a man can move technical parts on land into a fully indoor space, and also lower and detach the technical parts below the top part of the house.
+        1.0 Some men can immediately move, giving parts of technical work to some men inside, very intensely; and they can move down and separate from the technical parts below the upper parts of the living place.
+        1.0 Acting nearby, a man can go over dry land and give to many engineers among men intensely inside the place; and a man moves downward, joined with many engineers below, part of the upper part of the living place.
+        1.5 Presently, a man can deliver technical parts within a place, and he can lower and attach technical parts in the highest part of the living place.
+   C* selection 1.17, new 0.83: LA [ { SOMEONE SEX(=+5) | o } { DO | i } E { SAME(=+5) DO | o D+3 } ] { CAN | i } [ { SOMEONE SEX(=+5) | o } { MOVE | i K+5 } E { PART(=-2) ART(=-4) | o N+3 D+3 } FOR { SOMEONE SEX(=+5) | o D+3 } { THING(=-5) MOVE BIG | e } { INSIDE(=+5) PLACE LIVE | e I+4 } ] ; { SOMEONE SEX(=+5) | o } { MOVE ABOVE(=-5) | i K+5 } E { SOMEONE(=-5) THING(=-5) | o N+3 } [ { PART ABOVE(=+5) | o D+3 } PI { PLACE LIVE | o D+3 } { ABOVE(=+5) | i } E { THING(=-5) | o N+3 D+3 } ]
+        0.5 When a man does the same, he can force technical parts upon the man, deeply and heavily inside; a man forces others down, and the top group in the residence is above the things.
+        1.0 If a man does the same act, he can force a man to move the bits of technology for the man, massively inside living places; a man forces others down, and the top part of the house rises to the inanimate things.
+        1.0 If he does the same, he can force the components on the man, massively and very domestically; he forces them down, while the upper part in the dwelling lifts the objects.
+17. -0.33 NBC had gathered a lot of historical material which it was eager to share.
+   A  selection 1.83, new 2.00: "NBC" { GIVE(=0) JOIN | i T-2 R-3 } E { THING KNOW TIME(=-4) | o N+3 } { MANY(=+3) | a } ; "NBC" { WANT(=+4) FEEL(=+4) | i T-2 } E [ { GIVE(=+5) PART | i } E { THING KNOW | o N+3 D+3 } ]
+        2.5 NBC had earlier joined many old facts; NBC strongly wanted to share the known things.
+        1.5 NBC earlier connected with many recently known things; NBC strongly wanted to fully share a part of the known things.
+        2.0 NBC partnered earlier with many old archives, and NBC eagerly wanted to share the information.
+        2.0 NBC previously joined many recent news items; NBC strongly wanted to share the information.
+   B* selection 2.00, new 1.50: "NBC" { GIVE(=-2) JOIN | i T-2 R-3 } E { TEXT TIME(=-4) | o N+3 } { MANY(=+3) | a } [ "NBC" { WANT FEEL(=+4) | i T-2 } [ { GIVE(=+5) PART | i } E { TEXT SAME(=+5) | o N+3 D+3 } ] ]
+        2.0 NBC had earlier joined many old documents, and NBC eagerly wanted to distribute the identical documents.
+        1.0 NBC earlier gave many old texts; NBC intensely wanted to give the same texts.
+        1.0 NBC earlier handed over many old texts, and NBC wanted to give away some of the same texts.
+        2.0 NBC had transmitted many old texts, and NBC eagerly wanted to share the same texts.
+   C  selection 1.83, new 2.00: "NBC" { GIVE(=0) JOIN | i T-2 R-3 } E { KNOW TEXT TIME(=-4) | o result N+3 } { MANY(=+3) | a } ; "NBC" { WANT(=+4) FEEL(=+4) | i T-2 } [ { GIVE PART(=-2) | i } E { KNOW TEXT | o result N+3 D+3 } FOR { SOMEONE(=-5) | o N+3 } ]
+        2.0 NBC earlier shared many old news archives, and NBC eagerly wanted to give some news reports to others.
+        2.0 NBC earlier joined many past knowledge texts, and NBC strongly wanted to share some of the knowledge texts with them.
+        2.0 NBC had given many old reports, and NBC was eager to hand the documents to others.
+51. -0.58 Thinking fast, Tilghman never hesitated for one instant.
+   A  selection 1.67, new 2.25: { THINK | i A0 } { MOVE(=+5) | e } ; "Tilghman" { MOVE(=-5) THINK(=-5) | i T-2 M-5 } { MANY(=-5) | e } "1" { TIME PART(=-5) | e }
+        2.0 One thinks quickly, but Tilghman never hesitated for a moment.
+        2.0 One thinks quickly; Tilghman, not standing still in doubt, never paused at "1" for a moment.
+        2.0 I thought quickly; Tilghman never once stood still in doubt, even for a moment.
+        3.0 He thought quickly; Tilghman never doubted, not even for a moment.
+   B  selection 1.50, new 2.50: LA [ { THINK | i A0 } { MOVE(=+5) | e } ] "Tilghman" { THINK(=-5) MOVE(=-5) | i T-2 } { MANY(=-5) | e } { TIME PART(=-5) | e }
+        1.5 When one thinks quickly, Tilghman hesitated and stopped, never for even a moment.
+        3.0 When thinking quickly, Tilghman never hesitated for an instant.
+        3.0 When one thinks quickly, Tilghman never hesitates for a moment.
+   C* selection 1.83, new 1.50: "Tilghman" { THINK MOVE(=+5) | i T-2 A+0 } ; "Tilghman" { THINK(=-3) MOVE(=-5) | i T-2 } { MANY(=-5) | e } { TIME PART(=-5) | e }
+        1.0 Tilghman hurried, while Tilghman doubted standing still and never for long.
+        2.0 Tilghman thought quickly; Tilghman doubted and stood still, never for a moment.
+        1.0 Tilghman quickly thought; Tilghman hesitated and never moved, even for a moment.
+        2.0 Tilghman decided, and Tilghman never hesitated for a moment.
+15. -0.60 On the whole, audiences will like this performance.
+   A* selection 2.00, new 0.67: { PART(=+2) | e } { SEE CONSUME(=+5) | o agent N+3 } { WANT(=+3) GOOD | i T+2 } E { ART DO LIVE | o D+3 } { NEAR(=+5) | a }
+        1.0 Partly, viewers will want good live performance close at hand.
+        1.0 Mostly, viewers will like the art of living, which is very close.
+        0.0 Readers nearby will thoroughly enjoy the art of living.
+   B  selection 1.67, new 1.62: { MANY(=+3) SAME(=+3) | e } { SOMEONE SEE | o agent N+3 } { WANT(=+3) GOOD | i T+2 } E { HAPPEN ART(=+5) SEE | o D+3 } { NEAR(=+5) | a }
+        2.0 Often, spectators will like the nearby art events.
+        2.0 Usually viewers will like the nearby art show.
+        1.0 Usually observers will like the local art exhibition.
+        1.5 Spectators will often enjoy the nearby art exhibition.
+   C  selection 1.33, new 1.50: { MANY(=+3) | e } { SEE | o agent N+3 } { WANT(=+3) | i T+2 } E { ART DO HAPPEN | o D+3 }
+        1.5 Often viewers will want the artistic performance.
+        1.5 Often, observers will want the art event.
+        1.5 Many viewers will want the art event.
+        1.5 Viewers will often want the artistic performance.
