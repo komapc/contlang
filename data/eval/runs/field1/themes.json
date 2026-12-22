@@ -1,0 +1,242 @@
+{
+"0": {
+"eng": "sea",
+"root": "{ LAND(=-5) | o }"
+},
+"1": {
+"eng": "politics",
+"root": "{ RULE(=+4) LAND | o }"
+},
+"2": {
+"eng": "trade",
+"root": "{ VALUE(=-5) | o }"
+},
+"3": {
+"eng": "travel",
+"root": "{ NEAR(=-5) | o }"
+},
+"4": {
+"eng": "work",
+"root": "{ DO | o }"
+},
+"5": {
+"eng": "war",
+"root": "{ FIGHT(=+5) | o }"
+},
+"6": {
+"eng": "politics",
+"root": "{ RULE(=+4) LAND | o }"
+},
+"7": {
+"eng": "trade",
+"root": "{ VALUE(=-5) | o }"
+},
+"8": {
+"eng": "people",
+"root": "{ SOMEONE | o }"
+},
+"9": {
+"eng": "politics",
+"root": "{ RULE(=+4) LAND | o }"
+},
+"10": {
+"eng": "law",
+"root": "{ RULE(=+5) | o }"
+},
+"11": {
+"eng": "nofield",
+"root": "nofield"
+},
+"12": {
+"eng": "nofield",
+"root": "nofield"
+},
+"13": {
+"eng": "art",
+"root": "{ ART(=+5) | o }"
+},
+"14": {
+"eng": "art",
+"root": "{ ART(=+5) | o }"
+},
+"15": {
+"eng": "art",
+"root": "{ ART(=+5) | o }"
+},
+"16": {
+"eng": "history",
+"root": "{ TIME(=-5) | o }"
+},
+"17": {
+"eng": "nofield",
+"root": "nofield"
+},
+"18": {
+"eng": "science",
+"root": "{ MEASURE | o }"
+},
+"19": {
+"eng": "nofield",
+"root": "nofield"
+},
+"20": {
+"eng": "history",
+"root": "{ TIME(=-5) | o }"
+},
+"21": {
+"eng": "sea",
+"root": "{ LAND(=-5) | o }"
+},
+"22": {
+"eng": "sea",
+"root": "{ LAND(=-5) | o }"
+},
+"23": {
+"eng": "work",
+"root": "{ DO | o }"
+},
+"24": {
+"eng": "nature",
+"root": "{ THING | o }"
+},
+"25": {
+"eng": "health",
+"root": "{ BODY | o }"
+},
+"26": {
+"eng": "emotion",
+"root": "{ FEEL | o }"
+},
+"27": {
+"eng": "people",
+"root": "{ SOMEONE | o }"
+},
+"28": {
+"eng": "war",
+"root": "{ FIGHT(=+5) | o }"
+},
+"29": {
+"eng": "food",
+"root": "{ CONSUME(=+5) | o }"
+},
+"30": {
+"eng": "nofield",
+"root": "nofield"
+},
+"31": {
+"eng": "nofield",
+"root": "nofield"
+},
+"32": {
+"eng": "nofield",
+"root": "nofield"
+},
+"33": {
+"eng": "sea",
+"root": "{ LAND(=-5) | o }"
+},
+"34": {
+"eng": "history",
+"root": "{ TIME(=-5) | o }"
+},
+"35": {
+"eng": "history",
+"root": "{ TIME(=-5) | o }"
+},
+"36": {
+"eng": "literature",
+"root": "{ TEXT | o }"
+},
+"37": {
+"eng": "technology",
+"root": "{ ART(=-5) | o }"
+},
+"38": {
+"eng": "science",
+"root": "{ MEASURE | o }"
+},
+"39": {
+"eng": "work",
+"root": "{ DO | o }"
+},
+"40": {
+"eng": "science",
+"root": "{ MEASURE | o }"
+},
+"41": {
+"eng": "war",
+"root": "{ FIGHT(=+5) | o }"
+},
+"42": {
+"eng": "travel",
+"root": "{ NEAR(=-5) | o }"
+},
+"43": {
+"eng": "emotion",
+"root": "{ FEEL | o }"
+},
+"44": {
+"eng": "technology",
+"root": "{ ART(=-5) | o }"
+},
+"45": {
+"eng": "emotion",
+"root": "{ FEEL | o }"
+},
+"46": {
+"eng": "emotion",
+"root": "{ FEEL | o }"
+},
+"47": {
+"eng": "health",
+"root": "{ BODY | o }"
+},
+"48": {
+"eng": "nofield",
+"root": "nofield"
+},
+"49": {
+"eng": "law",
+"root": "{ RULE(=+5) | o }"
+},
+"50": {
+"eng": "nofield",
+"root": "nofield"
+},
+"51": {
+"eng": "war",
+"root": "{ FIGHT(=+5) | o }"
+},
+"52": {
+"eng": "war",
+"root": "{ FIGHT(=+5) | o }"
+},
+"53": {
+"eng": "art",
+"root": "{ ART(=+5) | o }"
+},
+"54": {
+"eng": "sport",
+"root": "{ FIGHT(=-5) | o }"
+},
+"55": {
+"eng": "politics",
+"root": "{ RULE(=+4) LAND | o }"
+},
+"56": {
+"eng": "people",
+"root": "{ SOMEONE | o }"
+},
+"57": {
+"eng": "people",
+"root": "{ SOMEONE | o }"
+},
+"58": {
+"eng": "war",
+"root": "{ FIGHT(=+5) | o }"
+},
+"59": {
+"eng": "nofield",
+"root": "nofield"
+}
+}
