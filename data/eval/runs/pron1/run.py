@@ -139,7 +139,7 @@ def readings(sc):
     out = {}
     for r, p in json.load(open(D / "plan.json")).items():
         if r not in LOST["read"]:
-            a = parse(sc / f"read/{r}/sents_out.md")
+            a = {k: x for k, x in parse(sc / f"read/{r}/sents_out.md").items() if x.strip()}  # r10 ended with an empty line "41."
             assert set(a) == set(range(1, len(p) + 1)), (r, len(a))
             out.update({(r, i): a[k] for k, i in enumerate(p, 1)})
     return out
