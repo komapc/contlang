@@ -1,0 +1,20 @@
+1. "Skipjack" { CHANGE HAPPEN | i T-2 } E { MOVE(=+4) | a C+5 } { MOVE LAND(=-5) BIG(=+3) | o tool D+3 } PI { LAND(=-5) ABOVE(=-5) | o } [ { DO PLACE JOIN | i V-4 T-2 } { TIME MANY(=0) | e } ]
+2. LA [ { SOMEONE(=-5) SEX(=+5) | o } { DO TEXT | i T-2 } E { SAY SAME(=-4) SOMEONE | o } [ { CHANGE HAPPEN | i } E { RULE(=+5) TEXT | o D-3 } ] FOR { RULE(=+4) DO | o D+3 } FOR { GIVE CAN(=+4) | o } ] { RULE(=+4) ABOVE(=+5) LAND | o agent } "Kennedy" { SAY TOUCH(=+4) | i T-2 } E [ { SOMEONE(=-5) SEX(=+5) | o } { SEE THINK | i T-2 } E { THING | o D+3 } [ { HAPPEN PART(=-2) | i D-3 } { SAME(=-4) | a } ] ]
+3. { THINK SAME(=+5) | o D-3 } { KNOW RULE(=-5) | a } PI { DO THING(=-5) MANY(=+3) | o agent N+3 } { MANY(=-4) CAN(=-3) | e } { DO ART | i tool D-3 } { SAME(=+4) | a }
+4. [ { MOVE ART(=-4) DO | i } E { MOVE ART(=-5) LAND(=+5) | o tool N+3 } { LAND NEAR(=-5) | a } ] { GOOD(=+3) SEE TIME(=0) | i I+4 }
+5. { SOMEONE(=-5) SEX(=+5) | o } { SAY | i T-2 } E [ [ { DO GIVE(=0) GOOD(=+3) | i } E { THING | o D+3 } ] { WANT RULE | i T+2 } E { CHANGE | o N+1 } PI { DO ART | o tool N+3 } ]
+6. { FIGHT(=+5) MOVE ABOVE(=+5) | o tool N+3 D+3 } { JOIN(=+5) | i T-2 R+3 } E { FIGHT(=+5) HEAT(=+5) PART(=-5) | o tool D-3 } PI { LAND(=-5) ABOVE(=-5) | o }
+7. { SAME(=-5) | e } "Katanga" { DO | i M-5 } E { GOOD MEASURE(=0) TIME(=0) | o D+3 } { BEGIN(=-5) ABOVE(=-5) | a } FROM { RULE(=+5) MANY(=-5) | o } AND { RULE(=+4) MANY(=-5) | o }
+8. { SOMEONE(=-5) SEX(=+5) | o } { RULE(=+4) DO | o agent } { ABOVE(=+5) | a } PI { DO RULE(=+4) | o D+3 } { SEE | i } { BEGIN(=-5) | e } E { PART ABOVE(=-5) | o D+3 } PI { MOVE ABOVE(=-5) CARE(=-5) | o D+3 } { VALUE LAND | a }
+9. { SOMEONE(=-5) SEX(=+5) | o } { WANT(=+3) | i } E [ { SOMEONE(=+5) | o } { DO | i } E { THING MANY(=+5) | o } FOR { SOMEONE(=-5) SEX(=+5) | o } ]
+10. LA [ { SOMEONE | o } { SAY WANT(=-4) | i T-2 } ] { SOMEONE | o } { DO LIVE(=-5) | i T-2 M+4 } E { RULE(=-5) SOMEONE | o } { RULE(=+4) FIGHT(=0) | e }
+11. { RULE(=+4) DO | o N+3 D+3 } { SAME(=+5) | a } AND { RULE(=+5) TEXT | o N+3 } PI { PLACE LIVE BIG(=+4) | o N+5 } { HAPPEN PART(=-2) | i D+3 } { VALUE(=+4) BEGIN(=-5) | a } PI { GOOD MEASURE(=0) TIME(=0) | o N+3 } PI { PLACE LIVE | o N+3 } { GOOD(=-4) | a } AND { VALUE MANY(=-4) }
+12. { BIG(=-4) MANY(=-1) | e } { PART(=-2) ABOVE(=-5) SIDE(=-5) | o D-3 } { BIG(=-5) | a I+5 } { SEE GIVE(=0) | i V-4 } PI { LONG(=-5) BODY | o N+3 } FOR { BODY MOVE ABOVE(=-5) | o } FOR { SOMEONE SEX(=-5) | o N+3 } { LIVE BEGIN(=-3) | a }
+13. { SOMEONE(=+5) | o } { GIVE(=0) | i T-2 } E { KNOW DO | o D-3 } { MOOD(=+5) | a } PI "Newport" { TIME SEE BEGIN(=+2) | e } PI { TIME SEE | o } { TIME(=-1) | a R-3 }
+14. "2" { ART(=+5) SAY | o agent N+1 D+3 } { BEGIN(=-5) SEE CAN | i } PI { DO VALUE(=-5) | o result N+3 } { BEGIN(=-5) TIME(=-1) | a } [ { MOVE INSIDE(=+5) | i V-4 } ] PI "France"
+15. { SAME(=+3) MANY(=+4) | e } { PART(=+5) SEE CONSUME(=+4) | o N+3 } { WANT(=+2) | i T+2 } E { DO ART SEE | o D+3 }
+16. "2" { PART(=+5) | o N+1 } { KNOW(=+5) MANY(=+3) | a } { LAND NEAR(=-5) | a } FOR { MOVE BODY ART(=+5) | o } { BEGIN(=-5) | i T+2 K+5 } E { PART(=-2) TIME HEAT | o D+3 } FOR { MOVE BODY ART(=+5) | o } PI { TIME HEAT(=-1) BEGIN(=+5) | o } { SEE FEEL(=+4) | e }
+17. "NBC" { JOIN | i T-2 R-3 } E { MANY(=+3) MEASURE(=-5) | a } { THING(=-5) DO | o tool } { KNOW TIME(=-4) HAPPEN | a } [ { SOMEONE(=-5) | o } { WANT(=+3) | i T-2 I+4 } E [ { GIVE PART(=-2) | i } E { THING | o D+3 } ] ]
+18. { SOMEONE(=-5) | o N+3 } { BODY JOIN(=+5) NEAR(=+5) | i T-2 } PI { PLACE ABOVE(=-4) | o } PI { THING(=0) LONG(=+5) | o N+3 D+3 } { INSIDE(=-5) | e } PI { PLACE JOIN(=-4) TOUCH(=+5) | o D+3 } FROM { LONG(=+5) | o }
+19. { SAME(=-5) | e } { SAY RULE SAME(=+5) | o N+3 } { MANY(=0) | a } { DO GIVE(=-3) | i V-4 } { MANY(=+3) | e C+3 } ; { SAY RULE SAME(=+5) | o N+3 } { SAME(=-5) | a } { DO GIVE(=-3) | i V-4 } { MANY(=+3) | e C-3 }
+20. { THINK(=+5) | o result D+3 } { JOIN | i } E "2" { PART(=-2) INSIDE(=0) | o N+1 } LIKE { VALUE | o tool } FROM { THING(=-5) TOUCH(=+5) | o }

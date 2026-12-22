@@ -1,0 +1,7730 @@
+[
+{
+"m": "say",
+"c": [
+"SAY",
+"i",
+""
+]
+},
+{
+"m": "make",
+"c": [
+"DO",
+"i",
+""
+]
+},
+{
+"m": "go",
+"c": [
+"MOVE NEAR(=-3)",
+"i",
+""
+]
+},
+{
+"m": "new",
+"c": [
+"BEGIN(=-5) TIME(=-1)",
+"a",
+""
+]
+},
+{
+"m": "time",
+"c": [
+"TIME",
+"o",
+""
+]
+},
+{
+"m": "take",
+"c": [
+"GIVE(=-3)",
+"i",
+""
+]
+},
+{
+"m": "come",
+"c": [
+"MOVE NEAR(=+5)",
+"i",
+""
+]
+},
+{
+"m": "state (country), country",
+"c": [
+"LAND RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "get, receive, obtain",
+"c": [
+"GIVE(=0)",
+"i",
+""
+]
+},
+{
+"m": "know",
+"c": [
+"KNOW(=+5)",
+"i",
+""
+]
+},
+{
+"m": "use",
+"c": [
+"DO GIVE(=-3)",
+"i",
+""
+]
+},
+{
+"m": "now",
+"c": [
+"TIME(=0)",
+"e",
+""
+]
+},
+{
+"m": "give",
+"c": [
+"GIVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "man",
+"c": [
+"SOMEONE SEX(=+5)",
+"o",
+""
+]
+},
+{
+"m": "see",
+"c": [
+"SEE",
+"i",
+""
+]
+},
+{
+"m": "work",
+"c": [
+"DO VALUE",
+"i",
+""
+]
+},
+{
+"m": "look (at)",
+"c": [
+"SEE CARE(=+3)",
+"i",
+""
+]
+},
+{
+"m": "back",
+"c": [
+"SIDE(=-5)",
+"e",
+""
+]
+},
+{
+"m": "think",
+"c": [
+"THINK(=0)",
+"i",
+""
+]
+},
+{
+"m": "way (path)",
+"c": [
+"PLACE MOVE",
+"o",
+""
+]
+},
+{
+"m": "good",
+"c": [
+"GOOD(=+3)",
+"a",
+""
+]
+},
+{
+"m": "people",
+"c": [
+"SOMEONE PART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "seem",
+"c": [
+"SEE THINK(=-2)",
+"i",
+""
+]
+},
+{
+"m": "long",
+"c": [
+"BIG LONG",
+"a",
+""
+]
+},
+{
+"m": "own (one's own)",
+"c": [
+"RULE(=-5) SOMEONE",
+"a",
+""
+]
+},
+{
+"m": "place",
+"c": [
+"PLACE",
+"o",
+""
+]
+},
+{
+"m": "just (just now), recently",
+"c": [
+"TIME(=-1)",
+"e",
+""
+]
+},
+{
+"m": "world",
+"c": [
+"LAND PART(=+2)",
+"o",
+""
+]
+},
+{
+"m": "life",
+"c": [
+"LIVE(=+5)",
+"o",
+"quality"
+]
+},
+{
+"m": "become",
+"c": [
+"CHANGE HAPPEN",
+"i",
+""
+]
+},
+{
+"m": "tell",
+"c": [
+"SAY KNOW(=+5)",
+"i",
+""
+]
+},
+{
+"m": "still (even now)",
+"c": [
+"CHANGE(=-5) TIME(=0)",
+"e",
+""
+]
+},
+{
+"m": "show",
+"c": [
+"GIVE(=+5) SEE",
+"i",
+""
+]
+},
+{
+"m": "house",
+"c": [
+"PLACE LIVE",
+"o",
+""
+]
+},
+{
+"m": "call (shout for)",
+"c": [
+"SAY(=+4) NEAR(=+5)",
+"i",
+""
+]
+},
+{
+"m": "never",
+"c": [
+"MANY(=-5) TIME",
+"e",
+""
+]
+},
+{
+"m": "well",
+"c": [
+"GOOD(=+3)",
+"e",
+""
+]
+},
+{
+"m": "school",
+"c": [
+"PLACE KNOW(=+5)",
+"o",
+""
+]
+},
+{
+"m": "old",
+"c": [
+"TIME(=-5)",
+"a",
+""
+]
+},
+{
+"m": "day",
+"c": [
+"TIME SEE",
+"o",
+""
+]
+},
+{
+"m": "need",
+"c": [
+"WANT VALUE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "turn (change direction)",
+"c": [
+"CHANGE SIDE",
+"i",
+""
+]
+},
+{
+"m": "leave (depart)",
+"c": [
+"MOVE JOIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "year",
+"c": [
+"TIME HEAT PART(=+2)",
+"o",
+""
+]
+},
+{
+"m": "great",
+"c": [
+"GOOD(=+4) BIG",
+"a",
+""
+]
+},
+{
+"m": "want",
+"c": [
+"WANT(=+3)",
+"i",
+""
+]
+},
+{
+"m": "point (dot)",
+"c": [
+"PLACE PART(=-5)",
+"o",
+""
+]
+},
+{
+"m": "ask",
+"c": [
+"SAY WANT KNOW",
+"i",
+""
+]
+},
+{
+"m": "form (shape)",
+"c": [
+"BODY SEE",
+"o",
+""
+]
+},
+{
+"m": "begin, start",
+"c": [
+"BEGIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "again",
+"c": [
+"HAPPEN SAME(=+5)",
+"e",
+""
+]
+},
+{
+"m": "child, kid",
+"c": [
+"SOMEONE BIG(=-3)",
+"o",
+""
+]
+},
+{
+"m": "end",
+"c": [
+"BEGIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "problem",
+"c": [
+"HAPPEN CAN(=-3)",
+"o",
+""
+]
+},
+{
+"m": "area (region), region",
+"c": [
+"LAND PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "write",
+"c": [
+"DO TEXT",
+"i",
+""
+]
+},
+{
+"m": "high",
+"c": [
+"ABOVE(=+4)",
+"a",
+""
+]
+},
+{
+"m": "small, little",
+"c": [
+"BIG(=-3)",
+"a",
+""
+]
+},
+{
+"m": "program (computer)",
+"c": [
+"TEXT DO ART(=-5)",
+"o",
+""
+]
+},
+{
+"m": "system",
+"c": [
+"PART(=+2) JOIN DO",
+"o",
+""
+]
+},
+{
+"m": "head (body)",
+"c": [
+"BODY ABOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "follow",
+"c": [
+"MOVE SIDE(=-3) NEAR",
+"i",
+""
+]
+},
+{
+"m": "hold",
+"c": [
+"JOIN BODY DO",
+"i",
+""
+]
+},
+{
+"m": "fact",
+"c": [
+"HAPPEN KNOW(=+5)",
+"o",
+""
+]
+},
+{
+"m": "face (of head)",
+"c": [
+"BODY SIDE(=+5) SEE",
+"o",
+""
+]
+},
+{
+"m": "keep",
+"c": [
+"JOIN CHANGE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "course (lessons)",
+"c": [
+"KNOW(=+5) PART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "stand",
+"c": [
+"BODY MOVE(=-5) ABOVE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "group",
+"c": [
+"PART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "run",
+"c": [
+"MOVE(=+4) BODY",
+"i",
+""
+]
+},
+{
+"m": "open",
+"c": [
+"DO JOIN(=-3) INSIDE(=+3)",
+"i",
+""
+]
+},
+{
+"m": "interest (curiosity)",
+"c": [
+"WANT KNOW",
+"o",
+""
+]
+},
+{
+"m": "line (drawn)",
+"c": [
+"LONG(=-4) SEE",
+"o",
+""
+]
+},
+{
+"m": "put",
+"c": [
+"DO PLACE",
+"i",
+""
+]
+},
+{
+"m": "change",
+"c": [
+"CHANGE",
+"i",
+""
+]
+},
+{
+"m": "general",
+"c": [
+"MANY(=+5) PART(=+2)",
+"a",
+""
+]
+},
+{
+"m": "set (collection)",
+"c": [
+"PART(=+5) SAME(=+3)",
+"o",
+""
+]
+},
+{
+"m": "right (correct)",
+"c": [
+"GOOD CARE(=+5)",
+"a",
+""
+]
+},
+{
+"m": "part",
+"c": [
+"PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "case (instance), instance",
+"c": [
+"HAPPEN PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "order (command)",
+"c": [
+"SAY RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "find",
+"c": [
+"SEE GIVE(=0)",
+"i",
+""
+]
+},
+{
+"m": "city",
+"c": [
+"PLACE LIVE BIG(=+4)",
+"o",
+""
+]
+},
+{
+"m": "present (current), current",
+"c": [
+"TIME(=0)",
+"a",
+""
+]
+},
+{
+"m": "unite",
+"c": [
+"JOIN PART(=+2)",
+"i",
+""
+]
+},
+{
+"m": "force (strength)",
+"c": [
+"DO TOUCH(=+4)",
+"o",
+""
+]
+},
+{
+"m": "live",
+"c": [
+"LIVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "move",
+"c": [
+"MOVE",
+"i",
+""
+]
+},
+{
+"m": "war",
+"c": [
+"FIGHT(=+5)",
+"o",
+""
+]
+},
+{
+"m": "number",
+"c": [
+"TEXT MEASURE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "bring",
+"c": [
+"MOVE GIVE NEAR(=+5)",
+"i",
+""
+]
+},
+{
+"m": "increase",
+"c": [
+"CHANGE MANY(=+3)",
+"i",
+""
+]
+},
+{
+"m": "provide",
+"c": [
+"GIVE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "side (of object)",
+"c": [
+"PART(=-2) INSIDE(=0)",
+"o",
+""
+]
+},
+{
+"m": "government",
+"c": [
+"PART(=+5) RULE(=+4) LAND",
+"o",
+""
+]
+},
+{
+"m": "try",
+"c": [
+"DO WANT THINK(=-2)",
+"i",
+""
+]
+},
+{
+"m": "plan",
+"c": [
+"THINK DO TIME(=+3)",
+"o",
+""
+]
+},
+{
+"m": "result, effect",
+"c": [
+"HAPPEN",
+"o",
+"result"
+]
+},
+{
+"m": "hand",
+"c": [
+"BODY DO",
+"o",
+""
+]
+},
+{
+"m": "study",
+"c": [
+"CONSUME(=+4) KNOW",
+"i",
+""
+]
+},
+{
+"m": "member",
+"c": [
+"SOMEONE PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "water",
+"c": [
+"GRAIN(=-3) LAND(=-5)",
+"o",
+""
+]
+},
+{
+"m": "always",
+"c": [
+"MANY(=+5) TIME",
+"e",
+""
+]
+},
+{
+"m": "away",
+"c": [
+"NEAR(=-3)",
+"e",
+""
+]
+},
+{
+"m": "play (game)",
+"c": [
+"FIGHT(=-5)",
+"i",
+""
+]
+},
+{
+"m": "light (brightness)",
+"c": [
+"SEE GIVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "help",
+"c": [
+"DO CAN(=+4) FRIEND(=+4)",
+"i",
+""
+]
+},
+{
+"m": "question",
+"c": [
+"SAY WANT(=+3) KNOW(=+5)",
+"o",
+""
+]
+},
+{
+"m": "night",
+"c": [
+"TIME LIVE(=-2)",
+"o",
+""
+]
+},
+{
+"m": "church",
+"c": [
+"PLACE WANT(=+5) ABOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "public",
+"c": [
+"SOMEONE MANY(=+5)",
+"a",
+""
+]
+},
+{
+"m": "hear",
+"c": [
+"CONSUME(=+4) SAY",
+"i",
+""
+]
+},
+{
+"m": "let",
+"c": [
+"GIVE CAN",
+"i",
+""
+]
+},
+{
+"m": "woman",
+"c": [
+"SOMEONE SEX(=-5)",
+"o",
+""
+]
+},
+{
+"m": "once (one time)",
+"c": [
+"HAPPEN MANY(=-3)",
+"e",
+""
+]
+},
+{
+"m": "mean (signify)",
+"c": [
+"SAY THINK",
+"i",
+""
+]
+},
+{
+"m": "week",
+"c": [
+"TIME PART(=+5) DO",
+"o",
+""
+]
+},
+{
+"m": "large",
+"c": [
+"BIG(=+4)",
+"a",
+""
+]
+},
+{
+"m": "business",
+"c": [
+"DO VALUE",
+"o",
+""
+]
+},
+{
+"m": "better",
+"c": [
+"GOOD ABOVE(=+3)",
+"a",
+""
+]
+},
+{
+"m": "power",
+"c": [
+"CAN RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "family",
+"c": [
+"PART(=+5) SOMEONE BODY",
+"o",
+""
+]
+},
+{
+"m": "later",
+"c": [
+"TIME(=+2)",
+"e",
+""
+]
+},
+{
+"m": "president",
+"c": [
+"RULE(=+4) ABOVE(=+5) LAND",
+"o",
+"agent"
+]
+},
+{
+"m": "close (shut)",
+"c": [
+"JOIN INSIDE(=0)",
+"i",
+""
+]
+},
+{
+"m": "young",
+"c": [
+"LIVE BEGIN(=-4)",
+"a",
+""
+]
+},
+{
+"m": "report (document)",
+"c": [
+"TEXT KNOW(=+5) HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "experience",
+"c": [
+"KNOW DO",
+"o",
+""
+]
+},
+{
+"m": "room (in a house)",
+"c": [
+"PLACE INSIDE(=+5) PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "car",
+"c": [
+"MOVE ART(=-5) LAND(=+5)",
+"o",
+"tool"
+]
+},
+{
+"m": "mind",
+"c": [
+"THINK INSIDE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "boy",
+"c": [
+"SOMEONE SEX(=+5) BEGIN(=-4)",
+"o",
+""
+]
+},
+{
+"m": "big",
+"c": [
+"BIG(=+3)",
+"a",
+""
+]
+},
+{
+"m": "name",
+"c": [
+"SAY SAME(=-4) SOMEONE",
+"o",
+""
+]
+},
+{
+"m": "social",
+"c": [
+"SOMEONE PART(=+5)",
+"a",
+""
+]
+},
+{
+"m": "national",
+"c": [
+"LAND RULE(=+4)",
+"a",
+""
+]
+},
+{
+"m": "matter (affair)",
+"c": [
+"HAPPEN THINK",
+"o",
+""
+]
+},
+{
+"m": "company (firm)",
+"c": [
+"PART(=+5) DO VALUE",
+"o",
+""
+]
+},
+{
+"m": "development",
+"c": [
+"CHANGE SIDE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "possible",
+"c": [
+"CAN",
+"a",
+""
+]
+},
+{
+"m": "often",
+"c": [
+"HAPPEN MANY(=+3)",
+"e",
+""
+]
+},
+{
+"m": "important",
+"c": [
+"VALUE(=+5)",
+"a",
+""
+]
+},
+{
+"m": "act",
+"c": [
+"DO SOMEONE",
+"i",
+""
+]
+},
+{
+"m": "return (go back)",
+"c": [
+"MOVE SIDE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "lead (guide)",
+"c": [
+"RULE SIDE(=+5) MOVE",
+"i",
+""
+]
+},
+{
+"m": "girl",
+"c": [
+"SOMEONE SEX(=-5) BEGIN(=-4)",
+"o",
+""
+]
+},
+{
+"m": "white",
+"c": [
+"SEE HEAT(=-4) GRAIN(=0)",
+"a",
+""
+]
+},
+{
+"m": "early",
+"c": [
+"BEGIN(=-4) TIME",
+"a",
+""
+]
+},
+{
+"m": "pay",
+"c": [
+"GIVE VALUE",
+"i",
+""
+]
+},
+{
+"m": "action",
+"c": [
+"DO",
+"o",
+""
+]
+},
+{
+"m": "foot (body part)",
+"c": [
+"BODY MOVE ABOVE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "appear",
+"c": [
+"BEGIN(=-5) SEE CAN",
+"i",
+""
+]
+},
+{
+"m": "reason (cause)",
+"c": [
+"THINK HAPPEN",
+"o",
+"agent"
+]
+},
+{
+"m": "kind (sort), sort",
+"c": [
+"PART(=+5) SAME(=+4)",
+"o",
+""
+]
+},
+{
+"m": "sense",
+"c": [
+"FEEL KNOW",
+"o",
+""
+]
+},
+{
+"m": "door",
+"c": [
+"LONG(=+5) INSIDE(=0) MOVE",
+"o",
+""
+]
+},
+{
+"m": "meet",
+"c": [
+"JOIN SOMEONE NEAR(=+5)",
+"i",
+""
+]
+},
+{
+"m": "figure (number)",
+"c": [
+"MEASURE TEXT",
+"o",
+""
+]
+},
+{
+"m": "best",
+"c": [
+"GOOD(=+5) MANY(=+5)",
+"a",
+""
+]
+},
+{
+"m": "example",
+"c": [
+"PART(=-2) SEE KNOW(=+5)",
+"o",
+""
+]
+},
+{
+"m": "student",
+"c": [
+"KNOW CONSUME(=+5)",
+"o",
+"agent"
+]
+},
+{
+"m": "continue",
+"c": [
+"BEGIN(=0) CHANGE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "reach, arrive",
+"c": [
+"MOVE BEGIN(=+5)",
+"i",
+""
+]
+},
+{
+"m": "require",
+"c": [
+"WANT RULE",
+"i",
+""
+]
+},
+{
+"m": "body",
+"c": [
+"BODY",
+"o",
+""
+]
+},
+{
+"m": "ever",
+"c": [
+"TIME MANY(=0)",
+"e",
+""
+]
+},
+{
+"m": "idea",
+"c": [
+"THINK BEGIN(=-5)",
+"o",
+"result"
+]
+},
+{
+"m": "expect",
+"c": [
+"THINK HAPPEN TIME(=+1)",
+"i",
+""
+]
+},
+{
+"m": "believe",
+"c": [
+"THINK KNOW(=+5)",
+"i",
+""
+]
+},
+{
+"m": "thing",
+"c": [
+"THING",
+"o",
+""
+]
+},
+{
+"m": "pass (go by)",
+"c": [
+"MOVE NEAR SIDE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "first",
+"c": [
+"BEGIN(=-5)",
+"a",
+""
+]
+},
+{
+"m": "like",
+"c": [
+"WANT(=+2)",
+"i",
+""
+]
+},
+{
+"m": "walk",
+"c": [
+"MOVE(=0)",
+"i",
+""
+]
+},
+{
+"m": "type (kind)",
+"c": [
+"PART(=+5) SAME",
+"o",
+""
+]
+},
+{
+"m": "develop",
+"c": [
+"CHANGE BIG(=+3) GOOD(=+3)",
+"i",
+""
+]
+},
+{
+"m": "love",
+"c": [
+"WANT(=+5) FRIEND(=+5)",
+"i",
+""
+]
+},
+{
+"m": "month",
+"c": [
+"TIME ABOVE(=+5) CHANGE",
+"o",
+""
+]
+},
+{
+"m": "service",
+"c": [
+"DO GIVE(=+5) SOMEONE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "consider",
+"c": [
+"THINK(=0) CARE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "control",
+"c": [
+"RULE CAN",
+"o",
+"quality"
+]
+},
+{
+"m": "talk",
+"c": [
+"SAY GIVE(=0)",
+"i",
+""
+]
+},
+{
+"m": "sit",
+"c": [
+"BODY ABOVE(=-3) MOVE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "nation",
+"c": [
+"LAND SOMEONE RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "remain",
+"c": [
+"MOVE(=-5) CHANGE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "different",
+"c": [
+"SAME(=-5)",
+"a",
+""
+]
+},
+{
+"m": "period (of time)",
+"c": [
+"TIME PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "whole, entire",
+"c": [
+"PART(=+2)",
+"a",
+""
+]
+},
+{
+"m": "speak",
+"c": [
+"SAY(=0)",
+"i",
+""
+]
+},
+{
+"m": "perhaps, maybe",
+"c": [
+"HAPPEN THINK(=-3)",
+"e",
+""
+]
+},
+{
+"m": "college",
+"c": [
+"PLACE KNOW(=+5) ABOVE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "level, degree",
+"c": [
+"MEASURE(=0)",
+"o",
+""
+]
+},
+{
+"m": "carry",
+"c": [
+"MOVE THING JOIN",
+"i",
+""
+]
+},
+{
+"m": "individual",
+"c": [
+"SOMEONE JOIN(=-4)",
+"o",
+""
+]
+},
+{
+"m": "street",
+"c": [
+"PLACE MOVE NEAR(=+4)",
+"o",
+""
+]
+},
+{
+"m": "feel",
+"c": [
+"FEEL KNOW(=0)",
+"i",
+""
+]
+},
+{
+"m": "home",
+"c": [
+"PLACE LIVE SOMEONE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "job",
+"c": [
+"DO VALUE PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "office",
+"c": [
+"PLACE DO TEXT",
+"o",
+""
+]
+},
+{
+"m": "serve",
+"c": [
+"DO GIVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "hope",
+"c": [
+"WANT GOOD TIME(=+3)",
+"i",
+""
+]
+},
+{
+"m": "law",
+"c": [
+"RULE(=+5) TEXT",
+"o",
+""
+]
+},
+{
+"m": "age (years lived)",
+"c": [
+"TIME LIVE MEASURE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "sound (noise)",
+"c": [
+"SAY HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "human",
+"c": [
+"THING(=+4) SAY KNOW",
+"o",
+""
+]
+},
+{
+"m": "grow",
+"c": [
+"CHANGE BIG(=+3) LIVE",
+"i",
+""
+]
+},
+{
+"m": "history",
+"c": [
+"KNOW TIME(=-4) HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "book",
+"c": [
+"TEXT PART(=+5) JOIN",
+"o",
+""
+]
+},
+{
+"m": "position",
+"c": [
+"PLACE THING",
+"o",
+"quality"
+]
+},
+{
+"m": "moment",
+"c": [
+"TIME PART(=-5)",
+"o",
+""
+]
+},
+{
+"m": "person",
+"c": [
+"SOMEONE",
+"o",
+""
+]
+},
+{
+"m": "cause",
+"c": [
+"HAPPEN",
+"o",
+"agent"
+]
+},
+{
+"m": "far",
+"c": [
+"NEAR(=-4)",
+"a",
+""
+]
+},
+{
+"m": "class (students)",
+"c": [
+"PART(=+5) KNOW(=+5)",
+"o",
+""
+]
+},
+{
+"m": "center (middle)",
+"c": [
+"PLACE INSIDE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "add",
+"c": [
+"JOIN(=+5)",
+"i",
+""
+]
+},
+{
+"m": "note",
+"c": [
+"TEXT BIG(=-3)",
+"o",
+""
+]
+},
+{
+"m": "friend",
+"c": [
+"SOMEONE FRIEND(=+5)",
+"o",
+""
+]
+},
+{
+"m": "policy",
+"c": [
+"RULE(=+4) DO THINK",
+"o",
+""
+]
+},
+{
+"m": "local",
+"c": [
+"NEAR(=+4) PLACE",
+"a",
+""
+]
+},
+{
+"m": "record (document)",
+"c": [
+"TEXT HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "process",
+"c": [
+"DO PART(=+5) CHANGE",
+"o",
+""
+]
+},
+{
+"m": "death",
+"c": [
+"LIVE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "method",
+"c": [
+"DO ART",
+"o",
+"tool"
+]
+},
+{
+"m": "court (law)",
+"c": [
+"PLACE RULE(=+5) THINK(=+5)",
+"o",
+""
+]
+},
+{
+"m": "free (at liberty)",
+"c": [
+"CAN(=+5) DO WANT",
+"a",
+""
+]
+},
+{
+"m": "cut",
+"c": [
+"JOIN(=-4) TOUCH(=+4)",
+"i",
+""
+]
+},
+{
+"m": "word",
+"c": [
+"TEXT SAY PART(=-3)",
+"o",
+""
+]
+},
+{
+"m": "society",
+"c": [
+"SOMEONE PART(=+5) BIG(=+5)",
+"o",
+""
+]
+},
+{
+"m": "happen, occur",
+"c": [
+"HAPPEN",
+"i",
+""
+]
+},
+{
+"m": "answer",
+"c": [
+"SAY SIDE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "support",
+"c": [
+"DO FRIEND(=+4) ABOVE(=+3)",
+"i",
+""
+]
+},
+{
+"m": "concern (worry)",
+"c": [
+"THINK MOOD(=-2) CARE(=+3)",
+"o",
+""
+]
+},
+{
+"m": "party (political)",
+"c": [
+"PART(=+5) RULE(=+4) FIGHT(=0)",
+"o",
+""
+]
+},
+{
+"m": "almost, nearly",
+"c": [
+"NEAR(=+4) PART(=+2)",
+"e",
+""
+]
+},
+{
+"m": "low",
+"c": [
+"ABOVE(=-4)",
+"a",
+""
+]
+},
+{
+"m": "read",
+"c": [
+"TEXT CONSUME(=+5)",
+"i",
+""
+]
+},
+{
+"m": "lose (something)",
+"c": [
+"JOIN(=-5) CARE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "determine (find out)",
+"c": [
+"SEE KNOW(=+5) THINK(=+5)",
+"i",
+""
+]
+},
+{
+"m": "issue (problem)",
+"c": [
+"HAPPEN CAN(=-3) THINK",
+"o",
+""
+]
+},
+{
+"m": "effort",
+"c": [
+"DO CAN(=-3)",
+"o",
+""
+]
+},
+{
+"m": "community",
+"c": [
+"SOMEONE PART(=+5) NEAR(=+4)",
+"o",
+""
+]
+},
+{
+"m": "view (opinion)",
+"c": [
+"THINK SEE",
+"o",
+""
+]
+},
+{
+"m": "fire",
+"c": [
+"HEAT(=+5) GRAIN(=-5)",
+"o",
+""
+]
+},
+{
+"m": "already",
+"c": [
+"BEGIN(=+5) TIME(=-1)",
+"e",
+""
+]
+},
+{
+"m": "material (substance)",
+"c": [
+"THING(=-5) DO",
+"o",
+"tool"
+]
+},
+{
+"m": "field (farmland)",
+"c": [
+"LAND THING(=0) DO",
+"o",
+""
+]
+},
+{
+"m": "information",
+"c": [
+"KNOW(=+5)",
+"o",
+"result"
+]
+},
+{
+"m": "voice",
+"c": [
+"SAY BODY",
+"o",
+""
+]
+},
+{
+"m": "complete",
+"c": [
+"BEGIN(=+5) PART(=+2)",
+"a",
+""
+]
+},
+{
+"m": "land",
+"c": [
+"LAND",
+"o",
+""
+]
+},
+{
+"m": "tax",
+"c": [
+"VALUE GIVE RULE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "wait",
+"c": [
+"MOVE(=-5) TIME(=+1)",
+"i",
+""
+]
+},
+{
+"m": "clear (obvious)",
+"c": [
+"SEE CAN(=+5)",
+"a",
+""
+]
+},
+{
+"m": "money",
+"c": [
+"VALUE",
+"o",
+"tool"
+]
+},
+{
+"m": "together",
+"c": [
+"JOIN(=+5)",
+"e",
+""
+]
+},
+{
+"m": "subject (topic)",
+"c": [
+"KNOW PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "stop",
+"c": [
+"MOVE(=-5) BEGIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "sure",
+"c": [
+"THINK(=+5)",
+"a",
+""
+]
+},
+{
+"m": "town",
+"c": [
+"PLACE LIVE PART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "drive (vehicle)",
+"c": [
+"MOVE ART(=-4) DO",
+"i",
+""
+]
+},
+{
+"m": "probably",
+"c": [
+"THINK(=+3) HAPPEN",
+"e",
+""
+]
+},
+{
+"m": "include, involve",
+"c": [
+"JOIN INSIDE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "air",
+"c": [
+"GRAIN(=-5) LIVE",
+"o",
+""
+]
+},
+{
+"m": "political",
+"c": [
+"RULE(=+4) FIGHT(=0)",
+"a",
+""
+]
+},
+{
+"m": "strong",
+"c": [
+"BODY TOUCH(=+4)",
+"a",
+""
+]
+},
+{
+"m": "design",
+"c": [
+"ART THINK",
+"o",
+"result"
+]
+},
+{
+"m": "section",
+"c": [
+"PART(=-2) JOIN(=-4)",
+"o",
+""
+]
+},
+{
+"m": "learn",
+"c": [
+"GIVE(=0) KNOW(=+5)",
+"i",
+""
+]
+},
+{
+"m": "cover",
+"c": [
+"JOIN ABOVE(=+5) INSIDE(=0)",
+"i",
+""
+]
+},
+{
+"m": "rise",
+"c": [
+"MOVE ABOVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "send",
+"c": [
+"GIVE(=+5) NEAR(=-5)",
+"i",
+""
+]
+},
+{
+"m": "century",
+"c": [
+"TIME MEASURE(=-5) BIG(=+4)",
+"o",
+""
+]
+},
+{
+"m": "break",
+"c": [
+"CHANGE PART(=-5)",
+"i",
+""
+]
+},
+{
+"m": "department",
+"c": [
+"PART(=-2) RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "special",
+"c": [
+"SAME(=-4)",
+"a",
+""
+]
+},
+{
+"m": "build",
+"c": [
+"DO PLACE JOIN",
+"i",
+""
+]
+},
+{
+"m": "remember",
+"c": [
+"THINK TIME(=-3)",
+"i",
+""
+]
+},
+{
+"m": "wife",
+"c": [
+"SOMEONE SEX(=-5) JOIN",
+"o",
+""
+]
+},
+{
+"m": "board (committee), council",
+"c": [
+"PART(=+5) RULE(=+4) THINK(=+5)",
+"o",
+""
+]
+},
+{
+"m": "situation",
+"c": [
+"HAPPEN PLACE TIME(=0)",
+"o",
+""
+]
+},
+{
+"m": "cost (price), price",
+"c": [
+"VALUE MEASURE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "federal",
+"c": [
+"RULE(=+4) LAND JOIN",
+"a",
+""
+]
+},
+{
+"m": "major",
+"c": [
+"BIG VALUE(=+4)",
+"a",
+""
+]
+},
+{
+"m": "university",
+"c": [
+"PLACE KNOW(=+5) ABOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "ago",
+"c": [
+"TIME(=-3)",
+"e",
+""
+]
+},
+{
+"m": "available",
+"c": [
+"CAN(=+4) GIVE(=0)",
+"a",
+""
+]
+},
+{
+"m": "stage (phase)",
+"c": [
+"PART(=-2) TIME CHANGE",
+"o",
+""
+]
+},
+{
+"m": "indicate",
+"c": [
+"KNOW(=+5) SEE",
+"i",
+""
+]
+},
+{
+"m": "real",
+"c": [
+"HAPPEN TOUCH",
+"a",
+""
+]
+},
+{
+"m": "economic",
+"c": [
+"VALUE LAND",
+"a",
+""
+]
+},
+{
+"m": "table (furniture)",
+"c": [
+"LONG(=+5) CONSUME(=+5)",
+"o",
+""
+]
+},
+{
+"m": "mother",
+"c": [
+"SOMEONE SEX(=-5) BEGIN(=-5)",
+"o",
+""
+]
+},
+{
+"m": "purpose",
+"c": [
+"BEGIN(=+5) WANT",
+"o",
+""
+]
+},
+{
+"m": "understand",
+"c": [
+"KNOW INSIDE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "watch (look at)",
+"c": [
+"SEE CARE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "base (bottom support)",
+"c": [
+"PART(=-2) ABOVE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "full",
+"c": [
+"INSIDE(=+5) MANY(=+5)",
+"a",
+""
+]
+},
+{
+"m": "picture",
+"c": [
+"ART SEE",
+"o",
+"result"
+]
+},
+{
+"m": "around",
+"c": [
+"SIDE MANY(=+5)",
+"e",
+""
+]
+},
+{
+"m": "measure",
+"c": [
+"KNOW MEASURE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "true",
+"c": [
+"SAME(=+5) HAPPEN",
+"a",
+""
+]
+},
+{
+"m": "hard (difficult), difficult",
+"c": [
+"CAN(=-3)",
+"a",
+""
+]
+},
+{
+"m": "total",
+"c": [
+"MEASURE(=-5) PART(=+2)",
+"a",
+""
+]
+},
+{
+"m": "charge (ask payment)",
+"c": [
+"WANT VALUE",
+"i",
+""
+]
+},
+{
+"m": "fall",
+"c": [
+"MOVE ABOVE(=-5) CARE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "front",
+"c": [
+"PART(=-2) SIDE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "activity",
+"c": [
+"DO HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "offer",
+"c": [
+"SAY GIVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "lay (put down)",
+"c": [
+"DO PLACE ABOVE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "draw (a picture)",
+"c": [
+"DO ART SEE",
+"i",
+""
+]
+},
+{
+"m": "short",
+"c": [
+"BIG(=-3) LONG",
+"a",
+""
+]
+},
+{
+"m": "surface",
+"c": [
+"PART INSIDE(=0)",
+"o",
+""
+]
+},
+{
+"m": "test",
+"c": [
+"DO KNOW THINK(=-5)",
+"o",
+""
+]
+},
+{
+"m": "future",
+"c": [
+"TIME(=+4)",
+"o",
+""
+]
+},
+{
+"m": "difference",
+"c": [
+"SAME(=-5)",
+"o",
+"quality"
+]
+},
+{
+"m": "wall",
+"c": [
+"PLACE JOIN(=-4) TOUCH(=+5)",
+"o",
+""
+]
+},
+{
+"m": "rate",
+"c": [
+"MEASURE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "really",
+"c": [
+"SAME(=+5) HAPPEN",
+"e",
+""
+]
+},
+{
+"m": "market",
+"c": [
+"PLACE VALUE(=-4)",
+"o",
+""
+]
+},
+{
+"m": "produce",
+"c": [
+"DO THING(=-5) MANY(=+3)",
+"i",
+""
+]
+},
+{
+"m": "common",
+"c": [
+"SAME(=+3) MANY(=+3)",
+"a",
+""
+]
+},
+{
+"m": "deal (agreement)",
+"c": [
+"JOIN THINK(=+5) VALUE(=-4)",
+"o",
+""
+]
+},
+{
+"m": "claim (assert)",
+"c": [
+"SAY THINK(=+4)",
+"i",
+""
+]
+},
+{
+"m": "pressure",
+"c": [
+"DO TOUCH(=+4) ABOVE(=-4)",
+"o",
+""
+]
+},
+{
+"m": "necessary",
+"c": [
+"VALUE(=+5) JOIN(=-4) CAN(=-5)",
+"a",
+""
+]
+},
+{
+"m": "evidence",
+"c": [
+"KNOW(=+5) HAPPEN",
+"o",
+"tool"
+]
+},
+{
+"m": "property (possessions)",
+"c": [
+"THING(=-5) RULE(=-4) VALUE",
+"o",
+""
+]
+},
+{
+"m": "amount",
+"c": [
+"MEASURE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "top",
+"c": [
+"PLACE ABOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "sometimes",
+"c": [
+"HAPPEN MANY(=0)",
+"e",
+""
+]
+},
+{
+"m": "certain (sure)",
+"c": [
+"KNOW(=+5) THINK(=+5)",
+"a",
+""
+]
+},
+{
+"m": "bear (endure)",
+"c": [
+"FEEL(=-4) TOUCH(=+4)",
+"i",
+""
+]
+},
+{
+"m": "approach",
+"c": [
+"MOVE NEAR(=+4)",
+"i",
+""
+]
+},
+{
+"m": "morning",
+"c": [
+"TIME LIVE(=-2) BEGIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "piece",
+"c": [
+"PART(=-3)",
+"o",
+""
+]
+},
+{
+"m": "able",
+"c": [
+"CAN DO",
+"a",
+""
+]
+},
+{
+"m": "value, worth",
+"c": [
+"VALUE",
+"o",
+"quality"
+]
+},
+{
+"m": "rest (remainder)",
+"c": [
+"PART SAME(=-5)",
+"o",
+""
+]
+},
+{
+"m": "mile",
+"c": [
+"MEASURE(=-5) NEAR(=-3) MOVE",
+"o",
+""
+]
+},
+{
+"m": "train (railway)",
+"c": [
+"MOVE LONG(=0) BIG(=+4)",
+"o",
+"tool"
+]
+},
+{
+"m": "music",
+"c": [
+"ART(=+5) SAY",
+"o",
+""
+]
+},
+{
+"m": "education",
+"c": [
+"KNOW(=+5) RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "range",
+"c": [
+"MEASURE BEGIN(=-5) BEGIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "demand",
+"c": [
+"SAY WANT TOUCH(=+4)",
+"i",
+""
+]
+},
+{
+"m": "list",
+"c": [
+"TEXT PART(=-2) MANY(=+3)",
+"o",
+""
+]
+},
+{
+"m": "enter",
+"c": [
+"MOVE INSIDE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "fight",
+"c": [
+"FIGHT(=+2) BODY",
+"i",
+""
+]
+},
+{
+"m": "much",
+"c": [
+"MANY(=+3) MEASURE(=-5)",
+"a",
+""
+]
+},
+{
+"m": "military",
+"c": [
+"FIGHT(=+5) RULE(=+4)",
+"a",
+""
+]
+},
+{
+"m": "union (organization)",
+"c": [
+"JOIN RULE(=+3)",
+"o",
+""
+]
+},
+{
+"m": "story",
+"c": [
+"SAY HAPPEN ART(=+4)",
+"o",
+"result"
+]
+},
+{
+"m": "apply (request)",
+"c": [
+"SAY WANT RULE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "direct (straight)",
+"c": [
+"MOVE SIDE(=+5) CHANGE(=-5)",
+"a",
+""
+]
+},
+{
+"m": "statement",
+"c": [
+"SAY RULE(=+4)",
+"o",
+"result"
+]
+},
+{
+"m": "allow",
+"c": [
+"GIVE CAN RULE",
+"i",
+""
+]
+},
+{
+"m": "stay",
+"c": [
+"CHANGE(=-5) PLACE",
+"i",
+""
+]
+},
+{
+"m": "industry",
+"c": [
+"DO ART(=-4) BIG(=+4)",
+"o",
+""
+]
+},
+{
+"m": "limit",
+"c": [
+"MEASURE BEGIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "usually",
+"c": [
+"SAME(=+3) TIME",
+"e",
+""
+]
+},
+{
+"m": "decide",
+"c": [
+"THINK(=+5)",
+"i",
+""
+]
+},
+{
+"m": "share",
+"c": [
+"GIVE PART(=-2)",
+"i",
+""
+]
+},
+{
+"m": "space (empty room)",
+"c": [
+"PLACE THING MANY(=-5)",
+"o",
+""
+]
+},
+{
+"m": "sign (signal)",
+"c": [
+"SEE KNOW(=+5)",
+"o",
+"tool"
+]
+},
+{
+"m": "father",
+"c": [
+"LIVE BEGIN(=-5) SEX(=+5)",
+"o",
+"agent"
+]
+},
+{
+"m": "visit",
+"c": [
+"MOVE SEE FRIEND",
+"i",
+""
+]
+},
+{
+"m": "rule (regulation)",
+"c": [
+"RULE(=+4) DO",
+"o",
+""
+]
+},
+{
+"m": "exist",
+"c": [
+"SAME(=-5) MANY(=-5)",
+"i",
+""
+]
+},
+{
+"m": "modern",
+"c": [
+"TIME(=0) CHANGE(=+3)",
+"a",
+""
+]
+},
+{
+"m": "suggest",
+"c": [
+"SAY GIVE THINK(=0)",
+"i",
+""
+]
+},
+{
+"m": "secretary",
+"c": [
+"TEXT CARE(=+3) RULE(=+3)",
+"o",
+"agent"
+]
+},
+{
+"m": "describe",
+"c": [
+"SAY SEE",
+"i",
+""
+]
+},
+{
+"m": "soon",
+"c": [
+"TIME(=+1)",
+"e",
+""
+]
+},
+{
+"m": "food",
+"c": [
+"THING CONSUME(=+5)",
+"o",
+""
+]
+},
+{
+"m": "plant",
+"c": [
+"THING(=0)",
+"o",
+""
+]
+},
+{
+"m": "peace",
+"c": [
+"FIGHT(=+5) SAME(=-5)",
+"o",
+""
+]
+},
+{
+"m": "supply (provide)",
+"c": [
+"GIVE(=+5) MANY(=+3)",
+"i",
+""
+]
+},
+{
+"m": "road",
+"c": [
+"PLACE MOVE NEAR(=-5)",
+"o",
+""
+]
+},
+{
+"m": "island",
+"c": [
+"LAND(=+5) INSIDE(=+5) LAND(=-5)",
+"o",
+""
+]
+},
+{
+"m": "feed",
+"c": [
+"GIVE(=+5) CONSUME(=+5)",
+"i",
+""
+]
+},
+{
+"m": "more",
+"c": [
+"MANY(=+3) JOIN(=+5)",
+"a",
+""
+]
+},
+{
+"m": "personal",
+"c": [
+"SOMEONE SAME(=-4)",
+"a",
+""
+]
+},
+{
+"m": "care (looking after)",
+"c": [
+"CARE(=+5) FRIEND(=+5)",
+"o",
+""
+]
+},
+{
+"m": "minutes (time)",
+"c": [
+"TIME MEASURE(=-5) PART(=-5)",
+"o",
+""
+]
+},
+{
+"m": "raise (lift)",
+"c": [
+"DO MOVE ABOVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "establish",
+"c": [
+"DO BEGIN(=-5) RULE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "alone",
+"c": [
+"SOMEONE JOIN(=-5)",
+"a",
+""
+]
+},
+{
+"m": "nature",
+"c": [
+"LAND THING(=0) LIVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "product",
+"c": [
+"DO VALUE(=-5)",
+"o",
+"result"
+]
+},
+{
+"m": "art",
+"c": [
+"ART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "drop (fall)",
+"c": [
+"MOVE ABOVE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "spend (money)",
+"c": [
+"GIVE(=+5) VALUE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "wish",
+"c": [
+"WANT CAN(=-3)",
+"i",
+""
+]
+},
+{
+"m": "accept",
+"c": [
+"GIVE(=0) WANT(=+3)",
+"i",
+""
+]
+},
+{
+"m": "fear",
+"c": [
+"FEEL GOOD(=-5) TIME(=+1)",
+"o",
+""
+]
+},
+{
+"m": "ground (earth surface)",
+"c": [
+"LAND(=+5) INSIDE(=0)",
+"o",
+""
+]
+},
+{
+"m": "die",
+"c": [
+"CHANGE LIVE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "son",
+"c": [
+"SOMEONE BODY SEX(=+5)",
+"o",
+"result"
+]
+},
+{
+"m": "further (farther)",
+"c": [
+"NEAR(=-5) SIDE(=+5)",
+"e",
+""
+]
+},
+{
+"m": "finally",
+"c": [
+"BEGIN(=+5)",
+"e",
+""
+]
+},
+{
+"m": "private",
+"c": [
+"RULE(=-5)",
+"a",
+""
+]
+},
+{
+"m": "county",
+"c": [
+"LAND PART(=-2) RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "unit (of measure)",
+"c": [
+"PART(=-2) MEASURE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "trouble",
+"c": [
+"HAPPEN CAN(=-3) GOOD(=-3)",
+"o",
+""
+]
+},
+{
+"m": "press (push)",
+"c": [
+"DO TOUCH(=+4) ABOVE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "organization",
+"c": [
+"PART(=+5) RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "attempt",
+"c": [
+"DO WANT CAN(=-3)",
+"o",
+""
+]
+},
+{
+"m": "spirit (soul)",
+"c": [
+"BODY SAME(=-5) LIVE",
+"o",
+""
+]
+},
+{
+"m": "simple",
+"c": [
+"CAN(=+5) KNOW(=0)",
+"a",
+""
+]
+},
+{
+"m": "greater",
+"c": [
+"BIG(=+3) JOIN(=+5)",
+"a",
+""
+]
+},
+{
+"m": "contain",
+"c": [
+"PLACE INSIDE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "committee",
+"c": [
+"PART(=+5) THINK(=+5)",
+"o",
+""
+]
+},
+{
+"m": "dark",
+"c": [
+"SEE CAN(=-3)",
+"a",
+""
+]
+},
+{
+"m": "horse",
+"c": [
+"THING(=+4) MOVE(=+5) NEAR(=-5)",
+"o",
+""
+]
+},
+{
+"m": "trade",
+"c": [
+"GIVE(=0) VALUE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "officer",
+"c": [
+"RULE(=+4) DO",
+"o",
+"agent"
+]
+},
+{
+"m": "basis",
+"c": [
+"PART(=-2) ABOVE(=-5) VALUE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "standard",
+"c": [
+"MEASURE(=0) RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "fine (all right)",
+"c": [
+"GOOD(=+2)",
+"a",
+""
+]
+},
+{
+"m": "fill",
+"c": [
+"DO INSIDE(=+5) MANY(=+5)",
+"i",
+""
+]
+},
+{
+"m": "red",
+"c": [
+"SEE BODY GRAIN(=-3)",
+"a",
+""
+]
+},
+{
+"m": "source",
+"c": [
+"PLACE BEGIN(=-5)",
+"o",
+""
+]
+},
+{
+"m": "event",
+"c": [
+"HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "cold",
+"c": [
+"HEAT(=-3)",
+"a",
+""
+]
+},
+{
+"m": "river",
+"c": [
+"LAND(=-5) MOVE LONG(=-5)",
+"o",
+""
+]
+},
+{
+"m": "cent",
+"c": [
+"VALUE MEASURE(=-5) PART(=-5)",
+"o",
+""
+]
+},
+{
+"m": "project",
+"c": [
+"DO THINK(=+5) TIME(=+3)",
+"o",
+""
+]
+},
+{
+"m": "step",
+"c": [
+"MOVE(=0) PART(=-5)",
+"o",
+""
+]
+},
+{
+"m": "black",
+"c": [
+"SEE ART MOOD(=-5)",
+"a",
+""
+]
+},
+{
+"m": "attention",
+"c": [
+"SEE CARE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "principle",
+"c": [
+"RULE BEGIN(=-5) THINK",
+"o",
+""
+]
+},
+{
+"m": "recent",
+"c": [
+"TIME(=-1)",
+"a",
+""
+]
+},
+{
+"m": "reduce",
+"c": [
+"CHANGE MANY(=-2)",
+"i",
+""
+]
+},
+{
+"m": "volume (space)",
+"c": [
+"MEASURE(=-5) INSIDE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "defense",
+"c": [
+"FIGHT CARE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "late",
+"c": [
+"TIME(=+2) CARE(=-3)",
+"a",
+""
+]
+},
+{
+"m": "seek",
+"c": [
+"SEE WANT(=+3)",
+"i",
+""
+]
+},
+{
+"m": "color",
+"c": [
+"SEE ART",
+"o",
+""
+]
+},
+{
+"m": "game",
+"c": [
+"FIGHT(=-5)",
+"o",
+""
+]
+},
+{
+"m": "operate (machine)",
+"c": [
+"DO ART(=-5)",
+"i",
+""
+]
+},
+{
+"m": "choose, select",
+"c": [
+"THINK(=+5) WANT",
+"i",
+""
+]
+},
+{
+"m": "explain",
+"c": [
+"KNOW(=+5) CAN(=+4)",
+"i",
+""
+]
+},
+{
+"m": "factor",
+"c": [
+"HAPPEN PART(=-2)",
+"o",
+"agent"
+]
+},
+{
+"m": "create",
+"c": [
+"DO THING BEGIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "easy",
+"c": [
+"CAN(=+5)",
+"a",
+""
+]
+},
+{
+"m": "wear (clothes)",
+"c": [
+"LONG(=-5) BODY",
+"i",
+""
+]
+},
+{
+"m": "smile",
+"c": [
+"BODY MOOD(=+3) SEE",
+"o",
+""
+]
+},
+{
+"m": "movement",
+"c": [
+"MOVE",
+"o",
+""
+]
+},
+{
+"m": "hours",
+"c": [
+"TIME PART(=-2) MEASURE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "research",
+"c": [
+"SEE KNOW CARE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "district",
+"c": [
+"PLACE PART(=-2) RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "instead",
+"c": [
+"CHANGE PLACE",
+"e",
+""
+]
+},
+{
+"m": "trial (court)",
+"c": [
+"RULE(=+5) THINK(=+5) HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "decision",
+"c": [
+"THINK(=+5)",
+"o",
+"result"
+]
+},
+{
+"m": "heart",
+"c": [
+"BODY LIVE WANT(=+5)",
+"o",
+""
+]
+},
+{
+"m": "dead",
+"c": [
+"LIVE(=-5)",
+"a",
+""
+]
+},
+{
+"m": "data",
+"c": [
+"KNOW MEASURE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "opportunity",
+"c": [
+"HAPPEN CAN(=+3) GOOD(=+3)",
+"o",
+""
+]
+},
+{
+"m": "basic",
+"c": [
+"BEGIN(=-5) ABOVE(=-5)",
+"a",
+""
+]
+},
+{
+"m": "club (society)",
+"c": [
+"PART(=+5) FRIEND JOIN",
+"o",
+""
+]
+},
+{
+"m": "simply",
+"c": [
+"CAN(=+5) SAME(=+3)",
+"e",
+""
+]
+},
+{
+"m": "permit",
+"c": [
+"GIVE(=+5) CAN RULE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "firm (company)",
+"c": [
+"PART(=+5) VALUE DO",
+"o",
+""
+]
+},
+{
+"m": "floor",
+"c": [
+"PLACE ABOVE(=-5) INSIDE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "particular",
+"c": [
+"SAME(=-4) PART(=-2)",
+"a",
+""
+]
+},
+{
+"m": "practice",
+"c": [
+"DO KNOW MANY(=+4)",
+"o",
+""
+]
+},
+{
+"m": "spring (season)",
+"c": [
+"TIME HEAT(=+2) BEGIN(=-5)",
+"o",
+""
+]
+},
+{
+"m": "function (role)",
+"c": [
+"DO PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "account (bank)",
+"c": [
+"TEXT VALUE",
+"o",
+""
+]
+},
+{
+"m": "lack",
+"c": [
+"MANY(=-5) WANT",
+"o",
+""
+]
+},
+{
+"m": "equipment",
+"c": [
+"DO PART(=+5)",
+"o",
+"tool"
+]
+},
+{
+"m": "science",
+"c": [
+"KNOW ART(=-5)",
+"o",
+""
+]
+},
+{
+"m": "reaction",
+"c": [
+"DO SIDE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "drink",
+"c": [
+"CONSUME(=+5) GRAIN(=-3)",
+"i",
+""
+]
+},
+{
+"m": "pattern",
+"c": [
+"SEE SAME(=+5) MANY(=+3)",
+"o",
+""
+]
+},
+{
+"m": "actually",
+"c": [
+"HAPPEN TOUCH",
+"e",
+""
+]
+},
+{
+"m": "central",
+"c": [
+"INSIDE(=+5) NEAR(=+5)",
+"a",
+""
+]
+},
+{
+"m": "religious",
+"c": [
+"THINK ABOVE(=+5) RULE",
+"a",
+""
+]
+},
+{
+"m": "influence",
+"c": [
+"CHANGE TOUCH(=-4)",
+"o",
+""
+]
+},
+{
+"m": "represent",
+"c": [
+"SAY SOMEONE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "direction",
+"c": [
+"SIDE MOVE",
+"o",
+""
+]
+},
+{
+"m": "prepare",
+"c": [
+"DO SIDE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "suppose",
+"c": [
+"THINK(=-2)",
+"i",
+""
+]
+},
+{
+"m": "win",
+"c": [
+"FIGHT GOOD(=+4)",
+"i",
+""
+]
+},
+{
+"m": "association",
+"c": [
+"PART(=+5) JOIN RULE(=+2)",
+"o",
+""
+]
+},
+{
+"m": "medical",
+"c": [
+"BODY CARE KNOW(=+5)",
+"a",
+""
+]
+},
+{
+"m": "mark (sign, spot)",
+"c": [
+"TEXT PART(=-4)",
+"o",
+""
+]
+},
+{
+"m": "recognize",
+"c": [
+"KNOW SEE SIDE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "administration",
+"c": [
+"DO RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "average",
+"c": [
+"MEASURE(=0) SAME(=+3)",
+"o",
+""
+]
+},
+{
+"m": "square (shape)",
+"c": [
+"SIDE SAME(=+5)",
+"o",
+""
+]
+},
+{
+"m": "buy",
+"c": [
+"GIVE(=-2) VALUE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "temperature",
+"c": [
+"MEASURE HEAT",
+"o",
+""
+]
+},
+{
+"m": "attack",
+"c": [
+"FIGHT BEGIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "higher",
+"c": [
+"ABOVE(=+3)",
+"a",
+""
+]
+},
+{
+"m": "assume",
+"c": [
+"THINK BEGIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "before (earlier), earlier",
+"c": [
+"TIME(=-2)",
+"e",
+""
+]
+},
+{
+"m": "hair",
+"c": [
+"BODY LONG(=-5)",
+"o",
+""
+]
+},
+{
+"m": "technique, ways",
+"c": [
+"DO ART",
+"o",
+""
+]
+},
+{
+"m": "tree",
+"c": [
+"THING(=0) LONG(=+5)",
+"o",
+""
+]
+},
+{
+"m": "quality",
+"c": [
+"GOOD MEASURE(=0)",
+"o",
+""
+]
+},
+{
+"m": "police",
+"c": [
+"RULE(=+5) CARE",
+"o",
+"agent"
+]
+},
+{
+"m": "aid",
+"c": [
+"GIVE CAN(=+4)",
+"o",
+""
+]
+},
+{
+"m": "foreign",
+"c": [
+"LAND NEAR(=-5)",
+"a",
+""
+]
+},
+{
+"m": "pull",
+"c": [
+"MOVE NEAR(=+4) GIVE(=-4)",
+"i",
+""
+]
+},
+{
+"m": "desire",
+"c": [
+"WANT FEEL(=+4)",
+"o",
+""
+]
+},
+{
+"m": "similar",
+"c": [
+"SAME(=+4)",
+"a",
+""
+]
+},
+{
+"m": "kill",
+"c": [
+"DO LIVE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "final",
+"c": [
+"BEGIN(=+5)",
+"a",
+""
+]
+},
+{
+"m": "along",
+"c": [
+"NEAR LONG(=0)",
+"e",
+""
+]
+},
+{
+"m": "chance",
+"c": [
+"HAPPEN CAN",
+"o",
+""
+]
+},
+{
+"m": "paper",
+"c": [
+"LONG(=-5) TEXT",
+"o",
+""
+]
+},
+{
+"m": "machine",
+"c": [
+"DO ART(=-5)",
+"o",
+"tool"
+]
+},
+{
+"m": "date (day)",
+"c": [
+"TIME TEXT",
+"o",
+""
+]
+},
+{
+"m": "couple",
+"c": [
+"JOIN WANT(=+5)",
+"o",
+""
+]
+},
+{
+"m": "natural",
+"c": [
+"LAND LIVE",
+"a",
+""
+]
+},
+{
+"m": "prove",
+"c": [
+"KNOW THINK(=+5)",
+"i",
+""
+]
+},
+{
+"m": "growth",
+"c": [
+"CHANGE BIG(=+3)",
+"o",
+""
+]
+},
+{
+"m": "labor",
+"c": [
+"DO VALUE CAN(=-3)",
+"o",
+""
+]
+},
+{
+"m": "image",
+"c": [
+"SEE ART",
+"o",
+"result"
+]
+},
+{
+"m": "regard (consider)",
+"c": [
+"SEE THINK",
+"i",
+""
+]
+},
+{
+"m": "international",
+"c": [
+"LAND JOIN MANY(=+3)",
+"a",
+""
+]
+},
+{
+"m": "performance (show)",
+"c": [
+"DO ART SEE",
+"o",
+""
+]
+},
+{
+"m": "touch",
+"c": [
+"BODY JOIN",
+"i",
+""
+]
+},
+{
+"m": "production",
+"c": [
+"DO MANY(=+3)",
+"o",
+""
+]
+},
+{
+"m": "attitude",
+"c": [
+"THINK FEEL",
+"o",
+""
+]
+},
+{
+"m": "arm (body)",
+"c": [
+"BODY LONG ABOVE(=+3)",
+"o",
+""
+]
+},
+{
+"m": "stress (strain)",
+"c": [
+"FEEL TOUCH(=+4)",
+"o",
+""
+]
+},
+{
+"m": "character (personality)",
+"c": [
+"SOMEONE SAME(=-4)",
+"o",
+"quality"
+]
+},
+{
+"m": "size",
+"c": [
+"MEASURE BIG",
+"o",
+""
+]
+},
+{
+"m": "realize",
+"c": [
+"KNOW BEGIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "farm",
+"c": [
+"LAND DO CONSUME(=+5)",
+"o",
+""
+]
+},
+{
+"m": "teach",
+"c": [
+"KNOW(=+5) GIVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "park (green space)",
+"c": [
+"PLACE THING(=0) NEAR(=+5)",
+"o",
+""
+]
+},
+{
+"m": "throw",
+"c": [
+"JOIN(=-5) MOVE(=+5) BODY",
+"i",
+""
+]
+},
+{
+"m": "hit",
+"c": [
+"TOUCH(=+5) MOVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "suddenly",
+"c": [
+"HAPPEN MOVE(=+5)",
+"e",
+""
+]
+},
+{
+"m": "dance",
+"c": [
+"MOVE BODY ART(=+5)",
+"i",
+""
+]
+},
+{
+"m": "wonder (ask oneself)",
+"c": [
+"THINK KNOW(=+5) WANT",
+"i",
+""
+]
+},
+{
+"m": "maintain",
+"c": [
+"DO CHANGE(=-5) CARE(=+3)",
+"i",
+""
+]
+},
+{
+"m": "likely",
+"c": [
+"HAPPEN THINK(=+3)",
+"a",
+""
+]
+},
+{
+"m": "addition",
+"c": [
+"JOIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "deep",
+"c": [
+"ABOVE(=-4) INSIDE(=+4)",
+"a",
+""
+]
+},
+{
+"m": "agree",
+"c": [
+"THINK SAME(=+5)",
+"i",
+""
+]
+},
+{
+"m": "express (show feelings)",
+"c": [
+"CONSUME(=-5) FEEL THINK",
+"i",
+""
+]
+},
+{
+"m": "catch",
+"c": [
+"GIVE(=-4) MOVE(=+3)",
+"i",
+""
+]
+},
+{
+"m": "hall",
+"c": [
+"PLACE INSIDE(=+4) BIG(=+3)",
+"o",
+""
+]
+},
+{
+"m": "earth (planet)",
+"c": [
+"LAND BIG(=+5) LIVE",
+"o",
+""
+]
+},
+{
+"m": "race (contest)",
+"c": [
+"FIGHT(=-5) MOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "teacher",
+"c": [
+"KNOW(=+5) GIVE(=+5)",
+"o",
+"agent"
+]
+},
+{
+"m": "store (shop), shop",
+"c": [
+"PLACE VALUE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "language",
+"c": [
+"SAY LAND",
+"o",
+""
+]
+},
+{
+"m": "lie (untruth)",
+"c": [
+"SAY SAME(=-5) KNOW",
+"i",
+""
+]
+},
+{
+"m": "theory",
+"c": [
+"THINK ART(=-4)",
+"o",
+""
+]
+},
+{
+"m": "pick (choose)",
+"c": [
+"THINK(=+5) GIVE(=-3)",
+"i",
+""
+]
+},
+{
+"m": "stock (share)",
+"c": [
+"VALUE PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "army",
+"c": [
+"PART(=+5) FIGHT(=+5)",
+"o",
+""
+]
+},
+{
+"m": "ship",
+"c": [
+"MOVE LAND(=-5) BIG(=+3)",
+"o",
+"tool"
+]
+},
+{
+"m": "letter (mail)",
+"c": [
+"TEXT GIVE(=+3) NEAR(=-5)",
+"o",
+""
+]
+},
+{
+"m": "ride",
+"c": [
+"MOVE ABOVE(=+3) THING(=+4)",
+"i",
+""
+]
+},
+{
+"m": "file (document folder)",
+"c": [
+"TEXT INSIDE(=+4) JOIN",
+"o",
+""
+]
+},
+{
+"m": "gain",
+"c": [
+"GIVE(=0) MANY(=+3)",
+"i",
+""
+]
+},
+{
+"m": "remove",
+"c": [
+"JOIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "hotel",
+"c": [
+"PLACE LIVE(=-2) NEAR(=-5)",
+"o",
+""
+]
+},
+{
+"m": "writer",
+"c": [
+"TEXT",
+"o",
+"agent"
+]
+},
+{
+"m": "cell (biology)",
+"c": [
+"BODY PART(=-5) LIVE",
+"o",
+""
+]
+},
+{
+"m": "vote",
+"c": [
+"SAY THINK(=+5) RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "knowledge",
+"c": [
+"KNOW(=+5)",
+"o",
+"quality"
+]
+},
+{
+"m": "hour",
+"c": [
+"TIME MEASURE(=-5) PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "various",
+"c": [
+"SAME(=-3) MANY(=+2)",
+"a",
+""
+]
+},
+{
+"m": "dog",
+"c": [
+"THING(=+4) FRIEND(=+5)",
+"o",
+""
+]
+},
+{
+"m": "husband",
+"c": [
+"SOMEONE SEX(=+5) JOIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "indeed",
+"c": [
+"THINK(=+5) SAME(=+5)",
+"e",
+""
+]
+},
+{
+"m": "ready",
+"c": [
+"SIDE(=+5)",
+"a",
+""
+]
+},
+{
+"m": "gun",
+"c": [
+"FIGHT(=+4) HEAT(=+4)",
+"o",
+"tool"
+]
+},
+{
+"m": "population",
+"c": [
+"PART(=+5) LIVE LAND",
+"o",
+""
+]
+},
+{
+"m": "yes",
+"c": [
+"SAY SAME(=+5)",
+"e",
+""
+]
+},
+{
+"m": "summer",
+"c": [
+"TIME HEAT(=+4)",
+"o",
+""
+]
+},
+{
+"m": "object (thing)",
+"c": [
+"THING(=-5)",
+"o",
+""
+]
+},
+{
+"m": "mention",
+"c": [
+"SAY PART(=-4)",
+"i",
+""
+]
+},
+{
+"m": "dollar",
+"c": [
+"VALUE LAND BIG(=+4)",
+"o",
+""
+]
+},
+{
+"m": "certainly",
+"c": [
+"THINK(=+5)",
+"e",
+""
+]
+},
+{
+"m": "responsibility",
+"c": [
+"CARE(=+4) RULE",
+"o",
+"quality"
+]
+},
+{
+"m": "industrial",
+"c": [
+"DO ART(=-5) MANY(=+3)",
+"a",
+""
+]
+},
+{
+"m": "bad",
+"c": [
+"GOOD(=-3)",
+"a",
+""
+]
+},
+{
+"m": "doubt",
+"c": [
+"THINK(=-5)",
+"o",
+""
+]
+},
+{
+"m": "wide, broad",
+"c": [
+"BIG SIDE(=0)",
+"a",
+""
+]
+},
+{
+"m": "respect",
+"c": [
+"THINK GOOD ABOVE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "fail",
+"c": [
+"DO BEGIN(=+5) GOOD(=-4)",
+"i",
+""
+]
+},
+{
+"m": "due (owed)",
+"c": [
+"GIVE RULE TIME(=0)",
+"a",
+""
+]
+},
+{
+"m": "moral",
+"c": [
+"GOOD DO RULE",
+"a",
+""
+]
+},
+{
+"m": "experiment",
+"c": [
+"DO KNOW ART(=-4)",
+"o",
+""
+]
+},
+{
+"m": "blue",
+"c": [
+"SEE ABOVE(=+5) GRAIN(=-5)",
+"a",
+""
+]
+},
+{
+"m": "hot",
+"c": [
+"HEAT(=+4)",
+"a",
+""
+]
+},
+{
+"m": "especially, particularly",
+"c": [
+"SAME(=-4)",
+"e",
+""
+]
+},
+{
+"m": "progress",
+"c": [
+"CHANGE SIDE(=+5) GOOD",
+"o",
+""
+]
+},
+{
+"m": "strength",
+"c": [
+"TOUCH(=+4) BODY",
+"o",
+"quality"
+]
+},
+{
+"m": "rather (instead)",
+"c": [
+"WANT SAME(=-5)",
+"e",
+""
+]
+},
+{
+"m": "procedure",
+"c": [
+"DO RULE SAME(=+5)",
+"o",
+""
+]
+},
+{
+"m": "opinion",
+"c": [
+"THINK RULE(=-5)",
+"o",
+"result"
+]
+},
+{
+"m": "check (verify)",
+"c": [
+"SEE KNOW CARE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "bed",
+"c": [
+"LONG(=+5) LIVE(=-2)",
+"o",
+""
+]
+},
+{
+"m": "plane (aircraft)",
+"c": [
+"MOVE ABOVE(=+5)",
+"o",
+"tool"
+]
+},
+{
+"m": "length",
+"c": [
+"MEASURE(=-5) LONG",
+"o",
+""
+]
+},
+{
+"m": "strike (hit)",
+"c": [
+"TOUCH(=+4) MOVE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "institution",
+"c": [
+"PLACE RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "boat",
+"c": [
+"MOVE LAND(=-5)",
+"o",
+"tool"
+]
+},
+{
+"m": "join",
+"c": [
+"JOIN(=+4)",
+"i",
+""
+]
+},
+{
+"m": "role",
+"c": [
+"DO PART(=-2) SOMEONE",
+"o",
+""
+]
+},
+{
+"m": "treatment (medical)",
+"c": [
+"DO GOOD(=+3) BODY",
+"o",
+""
+]
+},
+{
+"m": "shape",
+"c": [
+"SEE INSIDE(=0)",
+"o",
+""
+]
+},
+{
+"m": "physical",
+"c": [
+"BODY",
+"a",
+""
+]
+},
+{
+"m": "official",
+"c": [
+"RULE(=+5)",
+"a",
+""
+]
+},
+{
+"m": "normal, usual",
+"c": [
+"SAME(=+3)",
+"a",
+""
+]
+},
+{
+"m": "southern",
+"c": [
+"LAND ABOVE(=-5) HEAT(=+3)",
+"a",
+""
+]
+},
+{
+"m": "western",
+"c": [
+"LAND HEAT(=+4) BEGIN(=+5)",
+"a",
+""
+]
+},
+{
+"m": "relate, associate",
+"c": [
+"JOIN THINK",
+"i",
+""
+]
+},
+{
+"m": "structure",
+"c": [
+"JOIN PART(=-2)",
+"o",
+"result"
+]
+},
+{
+"m": "religion",
+"c": [
+"THINK ABOVE(=+5) RULE",
+"o",
+""
+]
+},
+{
+"m": "past",
+"c": [
+"TIME(=-3)",
+"o",
+""
+]
+},
+{
+"m": "wrong",
+"c": [
+"CARE(=-4)",
+"a",
+""
+]
+},
+{
+"m": "finish",
+"c": [
+"BEGIN(=+5) DO",
+"i",
+""
+]
+},
+{
+"m": "communist",
+"c": [
+"RULE GIVE SAME(=+5)",
+"a",
+""
+]
+},
+{
+"m": "eye",
+"c": [
+"BODY SEE",
+"o",
+"tool"
+]
+},
+{
+"m": "corner",
+"c": [
+"PLACE INSIDE(=0) JOIN",
+"o",
+""
+]
+},
+{
+"m": "scene (in a play)",
+"c": [
+"HAPPEN SEE PLACE",
+"o",
+""
+]
+},
+{
+"m": "doctor",
+"c": [
+"BODY GOOD DO",
+"o",
+"agent"
+]
+},
+{
+"m": "bill (invoice)",
+"c": [
+"TEXT VALUE GIVE",
+"o",
+""
+]
+},
+{
+"m": "literature",
+"c": [
+"TEXT ART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "achieve",
+"c": [
+"DO GIVE(=0) GOOD(=+3)",
+"i",
+""
+]
+},
+{
+"m": "sales",
+"c": [
+"VALUE(=-4) GIVE",
+"o",
+""
+]
+},
+{
+"m": "directly",
+"c": [
+"SIDE(=+5) CHANGE(=-5)",
+"e",
+""
+]
+},
+{
+"m": "estimate",
+"c": [
+"THINK MEASURE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "separate",
+"c": [
+"JOIN(=-5)",
+"a",
+""
+]
+},
+{
+"m": "advance",
+"c": [
+"MOVE SIDE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "film (movie)",
+"c": [
+"ART SEE MOVE",
+"o",
+""
+]
+},
+{
+"m": "audience",
+"c": [
+"PART(=+5) SEE CONSUME(=+4)",
+"o",
+""
+]
+},
+{
+"m": "freedom",
+"c": [
+"CAN DO WANT",
+"o",
+"quality"
+]
+},
+{
+"m": "christian",
+"c": [
+"THINK(=+5) LONG(=+5) JOIN",
+"o",
+"agent"
+]
+},
+{
+"m": "sleep",
+"c": [
+"LIVE(=-2)",
+"i",
+""
+]
+},
+{
+"m": "poet",
+"c": [
+"TEXT ART(=+5) FEEL",
+"o",
+"agent"
+]
+},
+{
+"m": "hospital",
+"c": [
+"PLACE CARE(=+4) BODY",
+"o",
+""
+]
+},
+{
+"m": "merely",
+"c": [
+"BIG(=-4) MANY(=-1)",
+"e",
+""
+]
+},
+{
+"m": "series",
+"c": [
+"PART(=+5) LONG(=0)",
+"o",
+""
+]
+},
+{
+"m": "prevent",
+"c": [
+"DO CAN(=-5) HAPPEN",
+"i",
+""
+]
+},
+{
+"m": "truth",
+"c": [
+"SAY SAME(=+5) HAPPEN",
+"o",
+"quality"
+]
+},
+{
+"m": "heat",
+"c": [
+"HEAT(=+4)",
+"o",
+"quality"
+]
+},
+{
+"m": "dress",
+"c": [
+"LONG(=-5) BODY SEX(=-5)",
+"o",
+""
+]
+},
+{
+"m": "objective (goal), goal",
+"c": [
+"WANT BEGIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "poem",
+"c": [
+"TEXT ART(=+5) FEEL",
+"o",
+""
+]
+},
+{
+"m": "generally",
+"c": [
+"SAME(=+3) MANY(=+4)",
+"e",
+""
+]
+},
+{
+"m": "effective",
+"c": [
+"DO GOOD(=+3) HAPPEN",
+"a",
+""
+]
+},
+{
+"m": "marry",
+"c": [
+"JOIN FRIEND(=+5) RULE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "feature",
+"c": [
+"PART SAME(=-4) SEE",
+"o",
+""
+]
+},
+{
+"m": "radio",
+"c": [
+"SAY NEAR(=-4) ART(=-5)",
+"o",
+"tool"
+]
+},
+{
+"m": "possibility",
+"c": [
+"CAN HAPPEN",
+"o",
+"quality"
+]
+},
+{
+"m": "pool (swimming)",
+"c": [
+"PLACE LAND(=-5) FIGHT(=-5)",
+"o",
+""
+]
+},
+{
+"m": "hang",
+"c": [
+"JOIN ABOVE(=+4) LONG(=-4)",
+"i",
+""
+]
+},
+{
+"m": "election",
+"c": [
+"THINK(=+5) RULE(=+4) PART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "sell",
+"c": [
+"GIVE(=+4) VALUE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "model (small copy)",
+"c": [
+"THING SAME(=+4) BIG(=-3)",
+"o",
+""
+]
+},
+{
+"m": "enjoy",
+"c": [
+"FEEL GOOD(=+4)",
+"i",
+""
+]
+},
+{
+"m": "conduct (carry out)",
+"c": [
+"DO RULE(=+2)",
+"i",
+""
+]
+},
+{
+"m": "item",
+"c": [
+"PART(=-2) THING",
+"o",
+""
+]
+},
+{
+"m": "extend",
+"c": [
+"CHANGE BIG(=+3) LONG",
+"i",
+""
+]
+},
+{
+"m": "choice",
+"c": [
+"THINK(=+5) WANT",
+"o",
+""
+]
+},
+{
+"m": "surprise",
+"c": [
+"FEEL(=+3) HAPPEN SAME(=-4)",
+"o",
+""
+]
+},
+{
+"m": "distance",
+"c": [
+"MEASURE(=-5) NEAR(=-3)",
+"o",
+""
+]
+},
+{
+"m": "season",
+"c": [
+"PART(=-2) TIME HEAT",
+"o",
+""
+]
+},
+{
+"m": "song",
+"c": [
+"SAY ART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "beautiful",
+"c": [
+"GOOD(=+4) SEE",
+"a",
+""
+]
+},
+{
+"m": "outside",
+"c": [
+"INSIDE(=-5)",
+"e",
+""
+]
+},
+{
+"m": "vary",
+"c": [
+"CHANGE SAME(=-3)",
+"i",
+""
+]
+},
+{
+"m": "address (location)",
+"c": [
+"TEXT PLACE LIVE",
+"o",
+""
+]
+},
+{
+"m": "discussion",
+"c": [
+"SAY GIVE(=0) THINK",
+"o",
+""
+]
+},
+{
+"m": "treat (care for)",
+"c": [
+"DO CARE(=+3) BODY",
+"i",
+""
+]
+},
+{
+"m": "heavy",
+"c": [
+"CAN(=-3) MOVE ABOVE(=+3)",
+"a",
+""
+]
+},
+{
+"m": "edge",
+"c": [
+"PLACE INSIDE(=0)",
+"o",
+""
+]
+},
+{
+"m": "animal",
+"c": [
+"THING(=+4)",
+"o",
+""
+]
+},
+{
+"m": "relationship",
+"c": [
+"JOIN SOMEONE FRIEND",
+"o",
+"quality"
+]
+},
+{
+"m": "inch",
+"c": [
+"MEASURE(=-5) LONG BIG(=-4)",
+"o",
+""
+]
+},
+{
+"m": "chief (leader)",
+"c": [
+"RULE(=+4) ABOVE(=+5)",
+"o",
+"agent"
+]
+},
+{
+"m": "staff (employees)",
+"c": [
+"PART(=+5) DO PLACE",
+"o",
+"agent"
+]
+},
+{
+"m": "wave (water)",
+"c": [
+"LAND(=-5) MOVE ABOVE(=+3)",
+"o",
+""
+]
+},
+{
+"m": "ball",
+"c": [
+"THING FIGHT(=-5) MOVE",
+"o",
+"tool"
+]
+},
+{
+"m": "dry",
+"c": [
+"GRAIN(=-3) MANY(=-5)",
+"a",
+""
+]
+},
+{
+"m": "dream",
+"c": [
+"SEE LIVE(=-2)",
+"o",
+""
+]
+},
+{
+"m": "manner (way of acting)",
+"c": [
+"DO SEE",
+"o",
+"quality"
+]
+},
+{
+"m": "apparently",
+"c": [
+"SEE THINK(=-2)",
+"e",
+""
+]
+},
+{
+"m": "detail",
+"c": [
+"PART(=-5) KNOW",
+"o",
+""
+]
+},
+{
+"m": "lot (large amount)",
+"c": [
+"MANY(=+3) MEASURE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "notice",
+"c": [
+"SEE KNOW(=0)",
+"i",
+""
+]
+},
+{
+"m": "cool",
+"c": [
+"HEAT(=-2)",
+"a",
+""
+]
+},
+{
+"m": "discover",
+"c": [
+"SEE BEGIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "larger",
+"c": [
+"BIG ABOVE(=+3)",
+"a",
+""
+]
+},
+{
+"m": "blood",
+"c": [
+"BODY GRAIN(=-3) LIVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "patient (medical)",
+"c": [
+"SOMEONE BODY GOOD(=-3)",
+"o",
+""
+]
+},
+{
+"m": "difficulty",
+"c": [
+"CAN(=-3)",
+"o",
+"quality"
+]
+},
+{
+"m": "daily",
+"c": [
+"TIME SEE MANY(=+5)",
+"a",
+""
+]
+},
+{
+"m": "listen",
+"c": [
+"CONSUME(=+5) SAY",
+"i",
+""
+]
+},
+{
+"m": "clearly, obviously",
+"c": [
+"SEE CAN(=+5)",
+"e",
+""
+]
+},
+{
+"m": "division (splitting)",
+"c": [
+"JOIN(=-5) PART",
+"o",
+""
+]
+},
+{
+"m": "marriage",
+"c": [
+"JOIN WANT(=+5) RULE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "improve",
+"c": [
+"CHANGE GOOD(=+3)",
+"i",
+""
+]
+},
+{
+"m": "save (rescue)",
+"c": [
+"GIVE LIVE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "analysis",
+"c": [
+"THINK JOIN(=-5) PART",
+"o",
+""
+]
+},
+{
+"m": "conference",
+"c": [
+"HAPPEN SAY RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "agreement",
+"c": [
+"THINK SAME(=+5)",
+"o",
+""
+]
+},
+{
+"m": "eat",
+"c": [
+"CONSUME(=+5) GRAIN(=+5)",
+"i",
+""
+]
+},
+{
+"m": "grant (money)",
+"c": [
+"GIVE VALUE RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "fit (right size)",
+"c": [
+"BIG SAME(=+5)",
+"i",
+""
+]
+},
+{
+"m": "additional",
+"c": [
+"MANY JOIN(=+5)",
+"a",
+""
+]
+},
+{
+"m": "director",
+"c": [
+"RULE ABOVE(=+3)",
+"o",
+"agent"
+]
+},
+{
+"m": "technical",
+"c": [
+"ART(=-5)",
+"a",
+""
+]
+},
+{
+"m": "fiscal",
+"c": [
+"VALUE RULE(=+4)",
+"a",
+""
+]
+},
+{
+"m": "main",
+"c": [
+"VALUE(=+5) ABOVE(=+5)",
+"a",
+""
+]
+},
+{
+"m": "observe",
+"c": [
+"SEE CARE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "characteristic (trait)",
+"c": [
+"PART SAME(=-4)",
+"o",
+""
+]
+},
+{
+"m": "sing",
+"c": [
+"SAY ART(=+5)",
+"i",
+""
+]
+},
+{
+"m": "style",
+"c": [
+"DO ART SAME(=-4)",
+"o",
+""
+]
+},
+{
+"m": "attend (event)",
+"c": [
+"NEAR(=+5) HAPPEN",
+"i",
+""
+]
+},
+{
+"m": "afternoon",
+"c": [
+"TIME SEE BEGIN(=+2)",
+"o",
+""
+]
+},
+{
+"m": "poor (no money)",
+"c": [
+"VALUE MANY(=-4)",
+"a",
+""
+]
+},
+{
+"m": "hill",
+"c": [
+"LAND ABOVE(=+2)",
+"o",
+""
+]
+},
+{
+"m": "frame (border)",
+"c": [
+"LONG INSIDE(=0)",
+"o",
+""
+]
+},
+{
+"m": "forward",
+"c": [
+"SIDE(=+5) MOVE",
+"e",
+""
+]
+},
+{
+"m": "middle",
+"c": [
+"PLACE SIDE(=0)",
+"o",
+""
+]
+},
+{
+"m": "paint (substance)",
+"c": [
+"GRAIN(=-3) ART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "window",
+"c": [
+"PLACE SEE INSIDE(=0)",
+"o",
+""
+]
+},
+{
+"m": "agency (organization)",
+"c": [
+"PART(=+5) DO SOMEONE(=-3)",
+"o",
+""
+]
+},
+{
+"m": "remark (comment), comment",
+"c": [
+"SAY THINK BIG(=-3)",
+"o",
+""
+]
+},
+{
+"m": "block (obstruct)",
+"c": [
+"MOVE CAN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "forget",
+"c": [
+"KNOW JOIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "citizen",
+"c": [
+"SOMEONE LAND RULE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "announce",
+"c": [
+"SAY KNOW(=+5) RULE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "commission (committee)",
+"c": [
+"PART(=+5) RULE(=+4) THINK",
+"o",
+""
+]
+},
+{
+"m": "immediately",
+"c": [
+"TIME(=+1) MOVE(=+5)",
+"e",
+""
+]
+},
+{
+"m": "serious",
+"c": [
+"MOOD(=0)",
+"a",
+""
+]
+},
+{
+"m": "worker",
+"c": [
+"DO VALUE",
+"o",
+"agent"
+]
+},
+{
+"m": "specific",
+"c": [
+"SAME(=-4) THINK(=+5)",
+"a",
+""
+]
+},
+{
+"m": "shoulder",
+"c": [
+"BODY JOIN ABOVE(=+2)",
+"o",
+""
+]
+},
+{
+"m": "travel",
+"c": [
+"MOVE NEAR(=-5)",
+"i",
+""
+]
+},
+{
+"m": "shoot (gun)",
+"c": [
+"FIGHT(=+5) MOVE(=+5) GRAIN(=+5)",
+"i",
+""
+]
+},
+{
+"m": "corporation",
+"c": [
+"PART(=+5) VALUE RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "balance",
+"c": [
+"MEASURE SAME(=+5)",
+"o",
+"quality"
+]
+},
+{
+"m": "nuclear",
+"c": [
+"PART(=-5) INSIDE(=+5)",
+"a",
+""
+]
+},
+{
+"m": "enemy",
+"c": [
+"SOMEONE FRIEND(=-5)",
+"o",
+""
+]
+},
+{
+"m": "worry",
+"c": [
+"THINK MOOD(=-3) TIME(=+2)",
+"i",
+""
+]
+},
+{
+"m": "professional",
+"c": [
+"ART KNOW(=+5) VALUE",
+"a",
+""
+]
+},
+{
+"m": "sun",
+"c": [
+"THING(=-5) HEAT(=+5) ABOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "success",
+"c": [
+"HAPPEN GOOD(=+3) WANT(=+5)",
+"o",
+""
+]
+},
+{
+"m": "tradition",
+"c": [
+"DO TIME(=-4) CHANGE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "slowly",
+"c": [
+"MOVE(=-3)",
+"e",
+""
+]
+},
+{
+"m": "promise",
+"c": [
+"SAY THINK(=+5) TIME(=+3)",
+"i",
+""
+]
+},
+{
+"m": "condition (state)",
+"c": [
+"GOOD MEASURE(=0) TIME(=0)",
+"o",
+""
+]
+},
+{
+"m": "trip (journey)",
+"c": [
+"MOVE NEAR(=-5)",
+"o",
+""
+]
+},
+{
+"m": "mouth",
+"c": [
+"BODY CONSUME(=+5) SAY",
+"o",
+""
+]
+},
+{
+"m": "compare",
+"c": [
+"SEE SAME",
+"i",
+""
+]
+},
+{
+"m": "brother",
+"c": [
+"FRIEND BODY SEX(=+5)",
+"o",
+""
+]
+},
+{
+"m": "operation (organized action)",
+"c": [
+"DO RULE(=+3)",
+"o",
+""
+]
+},
+{
+"m": "post (online message)",
+"c": [
+"TEXT GIVE(=+5)",
+"o",
+"result"
+]
+},
+{
+"m": "discuss",
+"c": [
+"SAY GIVE(=0) THINK",
+"i",
+""
+]
+},
+{
+"m": "cross (go across)",
+"c": [
+"MOVE SIDE SAME(=-5)",
+"i",
+""
+]
+},
+{
+"m": "oil",
+"c": [
+"GRAIN(=-3) TOUCH(=-5) HEAT(=+3)",
+"o",
+""
+]
+},
+{
+"m": "honor",
+"c": [
+"VALUE(=+5) GOOD",
+"o",
+"quality"
+]
+},
+{
+"m": "manager",
+"c": [
+"RULE DO",
+"o",
+"agent"
+]
+},
+{
+"m": "clean",
+"c": [
+"JOIN(=-5) GRAIN(=0)",
+"a",
+""
+]
+},
+{
+"m": "artist",
+"c": [
+"ART(=+5)",
+"o",
+"agent"
+]
+},
+{
+"m": "command",
+"c": [
+"SAY RULE(=+4) TOUCH(=+3)",
+"o",
+""
+]
+},
+{
+"m": "concept",
+"c": [
+"THINK PART(=+2)",
+"o",
+"result"
+]
+},
+{
+"m": "aspect",
+"c": [
+"SEE PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "facility",
+"c": [
+"PLACE CAN DO",
+"o",
+""
+]
+},
+{
+"m": "speed",
+"c": [
+"MOVE MEASURE",
+"o",
+""
+]
+},
+{
+"m": "energy",
+"c": [
+"HEAT MOVE CAN",
+"o",
+""
+]
+},
+{
+"m": "camp",
+"c": [
+"PLACE LIVE LONG(=-5)",
+"o",
+""
+]
+},
+{
+"m": "happy",
+"c": [
+"MOOD(=+3)",
+"a",
+""
+]
+},
+{
+"m": "roll (turn over)",
+"c": [
+"MOVE CHANGE SIDE",
+"i",
+""
+]
+},
+{
+"m": "rock (stone)",
+"c": [
+"THING(=-5) TOUCH(=+5)",
+"o",
+""
+]
+},
+{
+"m": "wash",
+"c": [
+"JOIN(=-5) GRAIN(=0) LAND(=-5)",
+"i",
+""
+]
+},
+{
+"m": "laugh",
+"c": [
+"SAY MOOD(=+5)",
+"i",
+""
+]
+},
+{
+"m": "propose",
+"c": [
+"GIVE(=+5) THINK",
+"i",
+""
+]
+},
+{
+"m": "requirement",
+"c": [
+"WANT RULE",
+"o",
+""
+]
+},
+{
+"m": "reply",
+"c": [
+"SAY SIDE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "fix (repair)",
+"c": [
+"DO SIDE(=-5) GOOD",
+"i",
+""
+]
+},
+{
+"m": "favor (kind act)",
+"c": [
+"GIVE(=+5) FRIEND(=+4)",
+"o",
+""
+]
+},
+{
+"m": "station (transport stop)",
+"c": [
+"PLACE MOVE(=-5) NEAR(=-5)",
+"o",
+""
+]
+},
+{
+"m": "income",
+"c": [
+"VALUE GIVE(=0)",
+"o",
+"result"
+]
+},
+{
+"m": "green",
+"c": [
+"SEE THING(=0)",
+"a",
+""
+]
+},
+{
+"m": "suffer",
+"c": [
+"FEEL GOOD(=-5)",
+"i",
+""
+]
+},
+{
+"m": "faith",
+"c": [
+"THINK(=+4) ABOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "finger",
+"c": [
+"BODY LONG(=0) GIVE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "shake",
+"c": [
+"MOVE SIDE(=-5) MANY(=+3)",
+"i",
+""
+]
+},
+{
+"m": "extent",
+"c": [
+"MEASURE(=0) BEGIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "democratic",
+"c": [
+"RULE(=+4) SOMEONE MANY(=+5)",
+"a",
+""
+]
+},
+{
+"m": "deny",
+"c": [
+"SAY SAME(=-5)",
+"i",
+""
+]
+},
+{
+"m": "gas",
+"c": [
+"GRAIN(=-5)",
+"o",
+""
+]
+},
+{
+"m": "push",
+"c": [
+"MOVE TOUCH SIDE(=+5)",
+"i",
+""
+]
+},
+{
+"m": "ahead",
+"c": [
+"SIDE(=+5)",
+"e",
+""
+]
+},
+{
+"m": "straight",
+"c": [
+"LONG SIDE(=+5)",
+"a",
+""
+]
+},
+{
+"m": "consist",
+"c": [
+"PART(=+2) PART(=-2)",
+"i",
+""
+]
+},
+{
+"m": "team",
+"c": [
+"SOMEONE PART(=+5) FIGHT(=-5)",
+"o",
+""
+]
+},
+{
+"m": "refer",
+"c": [
+"SAY JOIN",
+"i",
+""
+]
+},
+{
+"m": "publish",
+"c": [
+"TEXT GIVE(=+4) MANY(=+5)",
+"i",
+""
+]
+},
+{
+"m": "contribute",
+"c": [
+"GIVE JOIN(=+5)",
+"i",
+""
+]
+},
+{
+"m": "spread",
+"c": [
+"MOVE PLACE MANY(=+5)",
+"i",
+""
+]
+},
+{
+"m": "above",
+"c": [
+"ABOVE(=+5)",
+"e",
+""
+]
+},
+{
+"m": "importance",
+"c": [
+"VALUE(=+5)",
+"o",
+"quality"
+]
+},
+{
+"m": "elements",
+"c": [
+"PART(=-2) BEGIN(=-5)",
+"o",
+""
+]
+},
+{
+"m": "motor",
+"c": [
+"MOVE DO ART(=-5)",
+"o",
+"tool"
+]
+},
+{
+"m": "leaders",
+"c": [
+"RULE SIDE(=+5)",
+"o",
+"agent"
+]
+},
+{
+"m": "fly",
+"c": [
+"MOVE ABOVE(=+5) GRAIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "column (pillar)",
+"c": [
+"LONG(=+3) ABOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "lady",
+"c": [
+"SOMEONE SEX(=-5) GOOD(=+3)",
+"o",
+""
+]
+},
+{
+"m": "burn",
+"c": [
+"HEAT(=+5) CHANGE",
+"i",
+""
+]
+},
+{
+"m": "existence",
+"c": [
+"LIVE HAPPEN",
+"o",
+"quality"
+]
+},
+{
+"m": "engineer",
+"c": [
+"ART(=-5) DO",
+"o",
+"agent"
+]
+},
+{
+"m": "reflect (mirror)",
+"c": [
+"SEE SIDE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "title (heading)",
+"c": [
+"TEXT ABOVE(=+5)",
+"o",
+""
+]
+},
+{
+"m": "depend (rely on)",
+"c": [
+"LIVE JOIN(=+5)",
+"i",
+""
+]
+},
+{
+"m": "parent",
+"c": [
+"LIVE BEGIN(=-5)",
+"o",
+"agent"
+]
+},
+{
+"m": "original",
+"c": [
+"BEGIN(=-5) SAME(=-4)",
+"a",
+""
+]
+},
+{
+"m": "weight",
+"c": [
+"MEASURE(=-5) ABOVE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "health",
+"c": [
+"BODY GOOD(=+4)",
+"o",
+"quality"
+]
+},
+{
+"m": "response",
+"c": [
+"SAY SIDE(=-5)",
+"o",
+"result"
+]
+},
+{
+"m": "campaign",
+"c": [
+"DO FIGHT RULE",
+"o",
+""
+]
+},
+{
+"m": "settle (in a place)",
+"c": [
+"LIVE PLACE BEGIN(=-5)",
+"i",
+""
+]
+},
+{
+"m": "sea",
+"c": [
+"LAND(=-5) BIG",
+"o",
+""
+]
+},
+{
+"m": "sample",
+"c": [
+"PART(=-2) SEE",
+"o",
+""
+]
+},
+{
+"m": "destroy",
+"c": [
+"DO BEGIN(=+5) PART(=-5)",
+"i",
+""
+]
+},
+{
+"m": "key (for locks)",
+"c": [
+"INSIDE(=+4) LONG(=0)",
+"o",
+"tool"
+]
+},
+{
+"m": "easily",
+"c": [
+"CAN(=+5)",
+"e",
+""
+]
+},
+{
+"m": "tend (be inclined)",
+"c": [
+"DO MANY(=+3)",
+"i",
+""
+]
+},
+{
+"m": "exercise (workout)",
+"c": [
+"MOVE BODY",
+"o",
+""
+]
+},
+{
+"m": "corps",
+"c": [
+"FIGHT(=+5) PART(=+5) BIG",
+"o",
+""
+]
+},
+{
+"m": "handle (manage)",
+"c": [
+"DO CAN",
+"i",
+""
+]
+},
+{
+"m": "newspaper",
+"c": [
+"TEXT HAPPEN TIME(=0)",
+"o",
+""
+]
+},
+{
+"m": "round (shape)",
+"c": [
+"LONG(=0) SIDE(=-5)",
+"a",
+""
+]
+},
+{
+"m": "circle",
+"c": [
+"LONG(=0) SIDE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "weapon",
+"c": [
+"FIGHT(=+5)",
+"o",
+"tool"
+]
+},
+{
+"m": "teeth",
+"c": [
+"BODY TOUCH(=+5) CONSUME(=+5)",
+"o",
+""
+]
+},
+{
+"m": "judge",
+"c": [
+"RULE(=+5) THINK(=+5)",
+"o",
+"agent"
+]
+},
+{
+"m": "crowd",
+"c": [
+"SOMEONE PART(=+5) BIG",
+"o",
+""
+]
+},
+{
+"m": "relations",
+"c": [
+"JOIN SOMEONE FRIEND",
+"o",
+""
+]
+},
+{
+"m": "justice",
+"c": [
+"RULE(=+5) SAME(=+5)",
+"o",
+"quality"
+]
+},
+{
+"m": "junior (lower in rank)",
+"c": [
+"ABOVE(=-3) RULE(=+4)",
+"a",
+""
+]
+},
+{
+"m": "crisis",
+"c": [
+"HAPPEN GOOD(=-4) FEEL(=+4)",
+"o",
+""
+]
+},
+{
+"m": "payment",
+"c": [
+"GIVE(=+3) VALUE",
+"o",
+""
+]
+},
+{
+"m": "match (game)",
+"c": [
+"FIGHT(=-5) HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "advantage",
+"c": [
+"ABOVE(=+3) CAN(=+4)",
+"o",
+""
+]
+},
+{
+"m": "mass (weight, bulk)",
+"c": [
+"MEASURE(=-5) GRAIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "news",
+"c": [
+"KNOW(=+5) TIME(=-1)",
+"o",
+""
+]
+},
+{
+"m": "stare",
+"c": [
+"SEE MOVE(=-5)",
+"i",
+""
+]
+},
+{
+"m": "telephone",
+"c": [
+"SAY NEAR(=-5)",
+"o",
+"tool"
+]
+},
+{
+"m": "miss (someone absent)",
+"c": [
+"WANT NEAR(=-5) MOOD(=-3)",
+"i",
+""
+]
+},
+{
+"m": "north",
+"c": [
+"PLACE ABOVE(=+5) HEAT(=-4)",
+"o",
+""
+]
+},
+{
+"m": "contrast",
+"c": [
+"SAME(=-5) SEE",
+"o",
+""
+]
+},
+{
+"m": "search",
+"c": [
+"SEE WANT",
+"i",
+""
+]
+},
+{
+"m": "dinner",
+"c": [
+"CONSUME(=+5) BIG",
+"o",
+""
+]
+},
+{
+"m": "thin",
+"c": [
+"BIG(=-3) BODY",
+"a",
+""
+]
+},
+{
+"m": "radiation",
+"c": [
+"CONSUME(=-5) HEAT GOOD(=-3)",
+"o",
+""
+]
+},
+{
+"m": "benefit",
+"c": [
+"GOOD GIVE(=0)",
+"o",
+""
+]
+},
+{
+"m": "security (safety, guarding)",
+"c": [
+"CARE(=+5) FRIEND(=-4)",
+"o",
+"quality"
+]
+},
+{
+"m": "equal",
+"c": [
+"SAME(=+5) MEASURE(=0)",
+"a",
+""
+]
+},
+{
+"m": "status (social rank)",
+"c": [
+"ABOVE MEASURE(=0) SOMEONE",
+"o",
+""
+]
+},
+{
+"m": "yard (ground by house)",
+"c": [
+"PLACE INSIDE(=-3) LIVE",
+"o",
+""
+]
+},
+{
+"m": "shelter",
+"c": [
+"PLACE CARE(=+4) INSIDE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "cry (weep)",
+"c": [
+"CONSUME(=-5) GRAIN(=-3) MOOD(=-3)",
+"i",
+""
+]
+},
+{
+"m": "glass (material)",
+"c": [
+"GRAIN(=+5) SEE TOUCH(=+3)",
+"o",
+""
+]
+},
+{
+"m": "bridge",
+"c": [
+"LONG JOIN LAND(=-5)",
+"o",
+""
+]
+},
+{
+"m": "jazz",
+"c": [
+"ART SAY CHANGE",
+"o",
+""
+]
+},
+{
+"m": "murder",
+"c": [
+"DO LIVE(=-5) FRIEND(=-5)",
+"o",
+""
+]
+},
+{
+"m": "actual",
+"c": [
+"HAPPEN SAME(=+5)",
+"a",
+""
+]
+},
+{
+"m": "article (news piece)",
+"c": [
+"TEXT TIME(=-1) PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "primary (main, first)",
+"c": [
+"VALUE(=+4) BEGIN(=-5)",
+"a",
+""
+]
+},
+{
+"m": "term (special word)",
+"c": [
+"SAY PART(=-2) SAME(=-4)",
+"o",
+""
+]
+},
+{
+"m": "purchase",
+"c": [
+"VALUE(=-5) GIVE(=0)",
+"o",
+""
+]
+},
+{
+"m": "construction (building work)",
+"c": [
+"DO JOIN PLACE",
+"o",
+""
+]
+},
+{
+"m": "east",
+"c": [
+"PLACE HEAT BEGIN(=-5)",
+"o",
+""
+]
+},
+{
+"m": "repeat",
+"c": [
+"DO SAME(=+5)",
+"i",
+""
+]
+},
+{
+"m": "appeal (plea)",
+"c": [
+"SAY WANT RULE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "popular",
+"c": [
+"WANT(=+4) MANY(=+3)",
+"a",
+""
+]
+},
+{
+"m": "secret",
+"c": [
+"KNOW RULE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "apartment",
+"c": [
+"PLACE LIVE PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "tone (of voice)",
+"c": [
+"SAY FEEL",
+"o",
+"quality"
+]
+},
+{
+"m": "battle",
+"c": [
+"FIGHT(=+5) HAPPEN",
+"o",
+""
+]
+},
+{
+"m": "expense",
+"c": [
+"VALUE GIVE(=+5) MEASURE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "signal",
+"c": [
+"SAY SEE",
+"o",
+"tool"
+]
+},
+{
+"m": "inside",
+"c": [
+"INSIDE(=+5)",
+"e",
+""
+]
+},
+{
+"m": "hole",
+"c": [
+"PLACE INSIDE(=+3) ABOVE(=-4)",
+"o",
+""
+]
+},
+{
+"m": "guest",
+"c": [
+"SOMEONE NEAR(=-3) FRIEND(=+3)",
+"o",
+""
+]
+},
+{
+"m": "exactly",
+"c": [
+"SAME(=+5) CARE(=+5)",
+"e",
+""
+]
+},
+{
+"m": "behavior",
+"c": [
+"DO SOMEONE",
+"o",
+"quality"
+]
+},
+{
+"m": "reveal",
+"c": [
+"SEE GIVE(=+5) INSIDE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "complex",
+"c": [
+"CAN(=-3) PART(=+5)",
+"a",
+""
+]
+},
+{
+"m": "cattle",
+"c": [
+"THING(=+4) GIVE(=+5) GRAIN(=-3)",
+"o",
+""
+]
+},
+{
+"m": "bar (pub)",
+"c": [
+"PLACE CONSUME(=+5) GRAIN(=-3)",
+"o",
+""
+]
+},
+{
+"m": "principal (main)",
+"c": [
+"VALUE(=+4) SIDE(=+5)",
+"a",
+""
+]
+},
+{
+"m": "beat (strike)",
+"c": [
+"TOUCH(=+4) DO MANY(=+3)",
+"i",
+""
+]
+},
+{
+"m": "soldier",
+"c": [
+"FIGHT(=+5)",
+"o",
+"agent"
+]
+},
+{
+"m": "flow",
+"c": [
+"MOVE GRAIN(=-3)",
+"i",
+""
+]
+},
+{
+"m": "active",
+"c": [
+"DO MANY(=+3)",
+"a",
+""
+]
+},
+{
+"m": "bottom",
+"c": [
+"PART ABOVE(=-5)",
+"o",
+""
+]
+},
+{
+"m": "phase",
+"c": [
+"PART TIME CHANGE",
+"o",
+""
+]
+},
+{
+"m": "considerable",
+"c": [
+"BIG(=+3) MEASURE",
+"a",
+""
+]
+},
+{
+"m": "wine",
+"c": [
+"GRAIN(=-3) THING(=0) CHANGE",
+"o",
+""
+]
+},
+{
+"m": "distribution",
+"c": [
+"GIVE(=+5) PART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "duty",
+"c": [
+"DO WANT RULE",
+"o",
+""
+]
+},
+{
+"m": "suit (clothes)",
+"c": [
+"LONG(=-5) BODY RULE(=+3)",
+"o",
+""
+]
+},
+{
+"m": "wind (air)",
+"c": [
+"GRAIN(=-5) MOVE",
+"o",
+""
+]
+},
+{
+"m": "declare",
+"c": [
+"SAY RULE(=+4)",
+"i",
+""
+]
+},
+{
+"m": "encourage",
+"c": [
+"GIVE(=+4) WANT(=+3) DO",
+"i",
+""
+]
+},
+{
+"m": "affect",
+"c": [
+"DO CHANGE",
+"i",
+""
+]
+},
+{
+"m": "liberal",
+"c": [
+"FRIEND(=+4) CHANGE",
+"a",
+""
+]
+},
+{
+"m": "proper",
+"c": [
+"GOOD RULE",
+"a",
+""
+]
+},
+{
+"m": "successful",
+"c": [
+"BEGIN(=+5) GOOD(=+4)",
+"a",
+""
+]
+},
+{
+"m": "conclusion",
+"c": [
+"THINK(=+5) BEGIN(=+5)",
+"o",
+"result"
+]
+},
+{
+"m": "editor",
+"c": [
+"TEXT CHANGE",
+"o",
+"agent"
+]
+},
+{
+"m": "kitchen",
+"c": [
+"PLACE HEAT(=+4) CONSUME(=+5)",
+"o",
+""
+]
+},
+{
+"m": "bottle",
+"c": [
+"INSIDE(=+4) GRAIN(=-3)",
+"o",
+"tool"
+]
+},
+{
+"m": "sex (male or female)",
+"c": [
+"SEX",
+"o",
+"quality"
+]
+},
+{
+"m": "contract (agreement)",
+"c": [
+"TEXT RULE(=+5) JOIN(=+4)",
+"o",
+""
+]
+},
+{
+"m": "west",
+"c": [
+"LAND HEAT(=+4) BEGIN(=+5)",
+"o",
+""
+]
+},
+{
+"m": "mission",
+"c": [
+"DO VALUE(=+4) NEAR(=-4)",
+"o",
+""
+]
+},
+{
+"m": "garden",
+"c": [
+"PLACE THING(=0) CARE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "contact",
+"c": [
+"JOIN(=+4) TOUCH",
+"o",
+""
+]
+},
+{
+"m": "page",
+"c": [
+"TEXT INSIDE(=0) PART(=-2)",
+"o",
+""
+]
+},
+{
+"m": "reality",
+"c": [
+"HAPPEN MANY(=+5)",
+"o",
+""
+]
+},
+{
+"m": "expression",
+"c": [
+"SAY FEEL",
+"o",
+"result"
+]
+},
+{
+"m": "failure",
+"c": [
+"BEGIN(=+5) GOOD(=-4)",
+"o",
+""
+]
+},
+{
+"m": "management",
+"c": [
+"DO CARE(=+4) RULE",
+"o",
+""
+]
+},
+{
+"m": "bond (tie)",
+"c": [
+"JOIN FRIEND(=+4)",
+"o",
+""
+]
+},
+{
+"m": "authority",
+"c": [
+"RULE(=+4) CAN",
+"o",
+""
+]
+},
+{
+"m": "older",
+"c": [
+"LIVE TIME(=-4) MANY(=+3)",
+"a",
+""
+]
+},
+{
+"m": "annual",
+"c": [
+"TIME HEAT CHANGE",
+"a",
+""
+]
+},
+{
+"m": "application (request)",
+"c": [
+"TEXT WANT(=+4)",
+"o",
+""
+]
+},
+{
+"m": "hardly",
+"c": [
+"MANY(=-4) CAN(=-3)",
+"e",
+""
+]
+},
+{
+"m": "youth",
+"c": [
+"LIVE BEGIN(=-3)",
+"o",
+"quality"
+]
+},
+{
+"m": "variety",
+"c": [
+"SAME(=-3) PART(=+5)",
+"o",
+""
+]
+},
+{
+"m": "struggle",
+"c": [
+"DO CAN(=-3) FIGHT(=0)",
+"o",
+""
+]
+},
+{
+"m": "leadership",
+"c": [
+"SIDE(=+5) RULE",
+"o",
+"quality"
+]
+},
+{
+"m": "count (numbers)",
+"c": [
+"KNOW MANY",
+"i",
+""
+]
+},
+{
+"m": "assure",
+"c": [
+"SAY THINK(=+5) FEEL(=-4)",
+"i",
+""
+]
+},
+{
+"m": "escape",
+"c": [
+"MOVE(=+4) INSIDE(=-4)",
+"i",
+""
+]
+},
+{
+"m": "obvious",
+"c": [
+"KNOW CAN(=+4) SEE",
+"a",
+""
+]
+},
+{
+"m": "refuse",
+"c": [
+"SAY WANT(=-4)",
+"i",
+""
+]
+},
+{
+"m": "collection",
+"c": [
+"PART(=+5) JOIN(=+3)",
+"o",
+"result"
+]
+},
+{
+"m": "index",
+"c": [
+"TEXT SEE PLACE",
+"o",
+"tool"
+]
+},
+{
+"m": "stick",
+"c": [
+"LONG(=+3) BIG(=-2)",
+"o",
+""
+]
+},
+{
+"m": "imagine",
+"c": [
+"THINK SEE",
+"i",
+""
+]
+},
+{
+"m": "sight (vision)",
+"c": [
+"SEE CAN",
+"o",
+"quality"
+]
+},
+{
+"m": "governor",
+"c": [
+"RULE(=+4) LAND PART(=-2)",
+"o",
+"agent"
+]
+},
+{
+"m": "locate (find)",
+"c": [
+"SEE PLACE",
+"i",
+""
+]
+},
+{
+"m": "admit (confess)",
+"c": [
+"SAY CARE(=-4)",
+"i",
+""
+]
+},
+{
+"m": "avoid",
+"c": [
+"MOVE NEAR(=-3) WANT(=-3)",
+"i",
+""
+]
+},
+{
+"m": "civil (of citizens)",
+"c": [
+"SOMEONE LAND",
+"a",
+""
+]
+},
+{
+"m": "frequently",
+"c": [
+"MANY(=+3) HAPPEN",
+"e",
+""
+]
+},
+{
+"m": "slow",
+"c": [
+"MOVE(=-2)",
+"a",
+""
+]
+},
+{
+"m": "bright (light)",
+"c": [
+"SEE FEEL(=+4)",
+"a",
+""
+]
+},
+{
+"m": "warm",
+"c": [
+"HEAT(=+2)",
+"a",
+""
+]
+},
+{
+"m": "switch (change over)",
+"c": [
+"CHANGE SAME(=-4)",
+"i",
+""
+]
+},
+{
+"m": "memory (recollection)",
+"c": [
+"THINK TIME(=-3)",
+"o",
+""
+]
+},
+{
+"m": "lock (fastener)",
+"c": [
+"JOIN CAN(=-4) GIVE(=-4)",
+"o",
+"tool"
+]
+},
+{
+"m": "clay",
+"c": [
+"LAND TOUCH(=-3) ART",
+"o",
+""
+]
+},
+{
+"m": "bank (money)",
+"c": [
+"PLACE VALUE CARE(=+4)",
+"o",
+""
+]
+},
+{
+"m": "symbol",
+"c": [
+"SEE KNOW",
+"o",
+"tool"
+]
+},
+{
+"m": "please (polite request)",
+"c": [
+"WANT FRIEND(=+4)",
+"e",
+""
+]
+}
+]
